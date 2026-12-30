@@ -44,8 +44,13 @@ mark{background:var(--yellow);color:#14171c;padding:0 .22em;border-radius:3px}
 #nav{scrollbar-width:thin}
 #nav .gap{flex:1 0 0;border-bottom:1px solid var(--line);margin:0 12px 8px;min-height:8px}
 #nav .grp{font-size:var(--s1);color:var(--gray);padding:9px 12px 2px}
-#nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 12px;border-radius:8px;color:var(--ink);text-decoration:none;min-height:38px}
+#nav a{display:flex;align-items:center;gap:11px;padding:4px 12px;border-radius:8px;color:var(--ink);text-decoration:none;min-height:38px}
 #nav a:hover{background:var(--sunk)}
+#nav a .t{flex:1}
+.ni{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#nav a .ni{color:var(--gray)}
+#nav a[aria-current=page] .ni{color:inherit}
+#more,#veil{display:none}
 #nav a[aria-current=page]{background:var(--blue);color:var(--blue-ink);font-weight:700}
 #nav a .n{font-size:var(--s1);font-variant-numeric:tabular-nums;color:var(--gray)}
 #nav a[aria-current=page] .n{color:inherit}
@@ -163,7 +168,7 @@ section{margin:0 0 36px}
 .blank.fill{color:var(--green)!important;border-color:var(--green)!important}
 .bar i.g0{background:var(--gray)}
 .bar i.g1{background:var(--green)}
-h1+.panel,h1+.pic,h1+.passage,h1+.split,h1+section{margin-top:14px}
+h1+.panel,h1+.player,h1+.pic,h1+.passage,h1+.split,h1+section{margin-top:14px}
 /* 寬螢幕：文章固定在左邊，題目在右邊，不用上下來回捲 */
 @media(min-width:1080px){
  #main:has(.split){max-width:1240px}
@@ -372,12 +377,19 @@ details.panel summary{color:inherit}
  #app{display:block}
  #nav{position:fixed;inset:auto 0 0 0;top:auto;height:auto;z-index:15;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);gap:2px;justify-content:space-around;overflow:visible}
  #nav .brand,#nav .grp,#nav .gap,#nav a.x,.keys{display:none}
- #nav a,#morebtn{flex:1;flex-direction:column;justify-content:center;gap:0;padding:4px 2px;font-size:var(--s1);min-height:48px;text-align:center}
+ #nav a,#morebtn{flex:1;flex-direction:column;justify-content:center;gap:1px;padding:5px 2px 3px;font-size:var(--s1);line-height:1.4;min-height:52px;text-align:center;position:relative}
+ #nav a .t{flex:none}
  #morebtn{display:flex;align-items:center;border:0;background:none;border-radius:8px}
  #nav a .n{display:none}
- #nav.open{flex-wrap:wrap}
- #nav.open a.x{display:flex;flex:0 0 24%}
- #nav.open a{flex:0 0 24%}
+ /* 更多：從底部拉出來的分組面板，按旁邊暗的地方就關閉 */
+ .menu{overflow:hidden}
+ .menu #more{display:block;position:absolute;left:0;right:0;bottom:100%;background:var(--panel);border-top:1px solid var(--line);border-radius:16px 16px 0 0;padding:18px 12px 12px;max-height:calc(100vh - 120px);overflow-y:auto}
+ #more h2{font-size:var(--s1);font-weight:400;color:var(--gray);margin:0 6px 6px}
+ .mg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}
+ #more .mg a{background:var(--sunk);min-height:68px;gap:4px}
+ #more .mg a[aria-current=page]{background:var(--blue)}
+ #more .mg a .n{display:block;position:absolute;right:8px;top:4px}
+ .menu #veil{display:block;position:fixed;inset:0;z-index:14;background:rgba(0,0,0,.55)}
  #main{padding:20px 16px 120px}
  h1{font-size:var(--s4)}
  .word{font-size:var(--s6)}
@@ -432,7 +444,7 @@ details.panel summary{color:inherit}
 @media(max-width:820px){.btn{white-space:normal;max-width:100%;text-align:left}}
 /* 手機做題時：收起底部選單，按鈕貼齊底部，左上角有「離開」 */
 #morebtn.cur{background:var(--blue);color:var(--blue-ink);font-weight:700}
-#nav.open #morebtn.cur{background:none;color:inherit}
+.menu #morebtn.cur{background:none;color:inherit;font-weight:400}
 @media(max-width:820px){
  .doing #nav{display:none}
  .doing #main{padding-bottom:32px}
@@ -442,11 +454,62 @@ details.panel summary{color:inherit}
  .doing #toast{bottom:96px}
  .meter{grid-template-columns:84px minmax(0,1fr) max-content}
 }
+
+/* 中文對照：按「看中文」才打開 */
+.pzb{float:right;min-width:6.4em;margin:-4px -8px 8px 12px;font-family:var(--zh);font-size:var(--s1);color:var(--blue)}
+.passage .pz{display:none;font-family:var(--zh);font-size:var(--s1);line-height:1.7;color:var(--gray);border-left:3px solid var(--line);padding-left:12px;margin:-6px 0 16px}
+.passage.on .pz{display:block}
+.passage.big{font-size:var(--s4)}
+.clock:empty{display:none}
+/* 播放列留在畫面上方，邊唸邊看得到停止鈕 */
+.player.top{position:sticky;top:8px;z-index:4}
+/* 並排的大數字 */
+.stats{display:flex;gap:48px;margin:16px 0 28px}
+.stats .score{margin:0}
+/* 錯題本：點開看解說 */
+.ed summary{list-style:none;color:inherit}
+.ed summary::-webkit-details-marker{display:none}
+.ed summary:hover{background:var(--panel)}
+.ed summary .r::after{content:"";display:inline-block;width:8px;height:8px;margin:0 4px 3px 12px;border-right:2px solid var(--gray);border-bottom:2px solid var(--gray);transform:rotate(45deg)}
+.ed[open] summary .r::after{transform:rotate(-135deg);margin-bottom:-2px}
+.edx{padding:6px 6px 20px}
+
+@media(max-width:820px){
+ /* 分頁籤排成等寬的格子，名稱在上、數量在下 */
+ .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tabs:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tabs:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tabs button,.tabs a{flex-direction:column;justify-content:center;text-align:center;gap:0;padding:6px 2px;line-height:1.4}
+ /* 主要按鈕各頁一樣寬 */
+ .btn.big{justify-content:center;text-align:center}
+ .btn.main.big,.row>.btn.big{width:100%;flex:1 1 100%}
+ .actions{gap:8px}
+ .actions .btn.big{width:auto;flex:1 1 auto}
+ /* 首頁：倒數和標題同一排 */
+ .today-top{flex-wrap:nowrap;align-items:flex-start;gap:12px;margin-bottom:16px}
+ .count{text-align:right;white-space:nowrap}
+ .hm{display:none}
+ .dv{display:block;height:0;overflow:hidden}
+ .player{padding:10px 12px;gap:8px}
+ .player .btn{padding:9px 12px}
+ .passage.big{font-size:var(--s3)}
+ .stats{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px}
+ .stats .score small{display:block;font-size:var(--s1);margin-top:4px}
+ /* 考試日程：一場一塊 */
+ .sch,.sch tbody{display:block}
+ .sch tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+ .sch tr:first-child{display:none}
+ .sch td{border:0;padding:0!important}
+ .sch td:nth-child(2) b{font-size:var(--s4)}
+ .sch td:nth-child(5){grid-column:3;grid-row:1}
+ .sch td[data-h]{grid-column:1/-1}
+ .sch td[data-h]::before{content:attr(data-h);display:inline-block;width:5em;color:var(--gray)}
+}
 </style>
 </head>
 <body>
 <div id="app"><nav id="nav" aria-label="主選單"></nav><main id="main"></main></div>
-<div id="pop" role="dialog" hidden></div><div id="toast" role="status" hidden></div>
+<div id="veil" data-a="more"></div><div id="pop" role="dialog" hidden></div><div id="toast" role="status" hidden></div>
 <script type="text/plain" id="d-vocab">
 # 個性與態度
 ambitious|adj.|有企圖心的|She is an *ambitious* student who wants to become a doctor.|她是個有企圖心的學生，想當醫生。
@@ -2158,7 +2221,7 @@ Z: 各位旅客請注意，9:15 往花蓮的列車改由第四月台發車，不
 T: Hi, Kevin. This is Laura. I'm supposed to pick you up at six, but my car won't start. Could you take a taxi to the restaurant? I'll meet you there and pay for it.
 Q: What does Laura ask Kevin to do?
 + Go to the restaurant by taxi
-- Pick her up at six
+- Pick her up at her office at six
 - Repair her car
 - Pay for dinner
 E: Could you take a taxi to the restaurant? 是請求句，答案就在 Could you 後面。
@@ -2180,7 +2243,7 @@ E: 星期三是雨天圖示，24 度，比星期二的 29 度低。
 Q: Look at the picture again. Which is the best day for a picnic?
 + Tuesday, because it will be sunny and not too hot.
 - Wednesday, because it will be dry.
-- Friday, because there will be no wind.
+- Friday, because there will be no wind in the afternoon.
 - Monday, because it will rain.
 E: 每個選項有「日期＋理由」，兩個都要對。星期三下雨、星期五有雷雨。
 @@ l-pic2|pic|看圖練習 2：咖啡店菜單|drill
@@ -2246,12 +2309,12 @@ Q: Why didn't you answer my call last night?
 + My phone was out of power.
 - I'll call you tonight.
 - Yes, I answered it.
-- My number is on the card.
+- My phone number is on the business card.
 E: Why 要答原因。out of power＝沒電。Wh- 問句不能用 Yes / No 回答。
 Q: How far is it from here to the post office?
 + It's only a five-minute walk.
 - It closes at five.
-- I need some stamps.
+- I need to buy some stamps and envelopes.
 - You can take a number.
 E: How far 可用距離或「走路幾分鐘」回答。
 Q: Which bus should I take to get to the zoo?
@@ -2264,7 +2327,7 @@ E: Which bus 問哪一班，要答號碼。
 Q: Can you give me a hand with these boxes?
 + Sure. Where do you want them?
 - Yes, my hands are clean.
-- They're made of paper.
+- They're made of very strong paper.
 - No, I don't have a box.
 E: give me a hand＝幫我忙，不是真的「給手」。
 Q: Would you like to join us for dinner tonight?
@@ -2275,7 +2338,7 @@ Q: Would you like to join us for dinner tonight?
 E: 邀請句。I'd love to, but … 是最常見的委婉拒絕。
 Q: Why don't we take a taxi?
 + Good idea. It's getting late.
-- Because it's too expensive.
+- Because taxis are too expensive for me.
 - We took a taxi yesterday.
 - No, we don't.
 E: Why don't we … ＝我們…好嗎（提議），不是真的問原因。Because 是陷阱。
@@ -2294,20 +2357,20 @@ E: Could you tell me where … 要回答位置。rest 和 restroom 音近，是�
 Q: Let's go hiking this weekend, shall we?
 + I'd rather stay home and rest.
 - Yes, we did.
-- It was a long walk.
+- It was a long walk, but the view was great.
 - He goes hiking every week.
 E: 提議可以婉拒：I'd rather ＋ 原形。
 @@ l-qa3|qa|問答練習 3：直述句的回應|drill
 Q: I can't find my wallet anywhere.
 + When did you last use it?
 - You're welcome.
-- It's a nice wallet.
+- It's a nice wallet. Where did you buy it?
 - I found it interesting.
 E: 對方說找不到皮夾，自然的反應是問「最後一次用是什麼時候」。
 Q: I'm going to have an operation next week.
 + I hope everything goes well.
 - Congratulations!
-- You did a good job.
+- You did a good job on the project.
 - That sounds delicious.
 E: operation 手術。要給予祝福或關心，不是恭喜。
 Q: This soup is too salty for me.
@@ -2345,7 +2408,7 @@ Q: Haven't you finished your homework yet?
 + No, I still have one page left.
 - Yes, I haven't.
 - I did it with my friend.
-- Homework is important.
+- My homework is about animals in Africa.
 E: 否定問句：沒做完就說 No。Yes, I haven't 這種說法不存在。
 Q: Is Dr. Wang available tomorrow afternoon?
 + I'm sorry, he's fully booked.
@@ -2368,13 +2431,13 @@ E: allergic 過敏的。常在點餐、看診情境出現。
 Q: Has the mail come yet?
 + Not yet. It usually comes around two.
 - Yes, I'm coming.
-- I'll e-mail you.
+- I'll e-mail you as soon as I get to the office.
 - He's a mailman.
 E: yet 問「…了嗎」，Not yet＝還沒。
 @@ l-qa5|qa|問答練習 5：生活慣用語|drill
 Q: How come you're home so early today?
 + My afternoon class was canceled.
-- I came by train.
+- I came home by train with my classmates.
 - At about three o'clock.
 - I'll be home soon.
 E: How come＝Why，問原因，不是問「怎麼來」。
@@ -2382,7 +2445,7 @@ Q: What's the matter with your computer?
 + It keeps shutting down by itself.
 - It doesn't matter.
 - It's on my desk.
-- I bought it last year.
+- I bought it last year at a store near my house.
 E: What's the matter＝怎麼了，要說明問題。
 Q: Thanks for looking after my dog.
 + It was my pleasure. He's really cute.
@@ -2510,7 +2573,7 @@ W: Fifteen thousand a month, including water.
 Q: What are the speakers most likely doing?
 + Looking at an apartment
 - Cleaning a house
-- Buying furniture
+- Buying a sofa at a furniture store
 - Cooking dinner
 E: kitchen, living room, rent 合起來是看房子。單聽到 kitchen 會誤選 cooking。
 Z: 女：廚房有點小，但客廳採光很好。男：租金多少？女：一個月一萬五，含水費。
@@ -2590,7 +2653,7 @@ M: I'd be happy to lend them to you, but I was absent, too.
 Q: Why can't the man help the woman?
 + He didn't go to the class either.
 - He lost his notes.
-- He needs his notes.
+- He needs his notes for a test tomorrow.
 - He doesn't like the woman.
 E: was absent＝didn't go。聽到 I'd be happy to … but，重點在 but 後面。
 Z: 女：可以借我星期一的筆記嗎？男：我很樂意，但我那天也缺課。
@@ -2626,7 +2689,7 @@ T: Ladies and gentlemen, this is your captain speaking. We will be landing in To
 Q: What are the passengers asked to do?
 + Sit down and put on their seat belts
 - Prepare their umbrellas
-- Fill out a form
+- Fill out a form before they get off
 - Finish their meals
 E: 請求句 Please … 就是答案：return to your seats＝sit down。
 Z: 各位旅客，這是機長廣播。我們約三十分鐘後降落東京，當地時間下午 4:20，下著小雨。請回座位並繫好安全帶。
@@ -2742,7 +2805,7 @@ Q: What should you do right after adding the soap?
 + Choose the water temperature
 - Put in the coins
 - Close the door
-- Wait for forty minutes
+- Wait for at least forty minutes
 E: 順序題抓 first, next, then。加洗劑（next）之後是選冷熱水（then）。
 Z: 使用洗衣機：先放衣服、關門，接著加洗劑，然後選熱水或冷水，投三枚十元硬幣。機器四十分鐘後停止。
 @@ m1-pic|pic|第一部分　看圖辨義|mock1
@@ -2769,14 +2832,14 @@ E: 長條最高的是 Bus（40%）。the most popular way＝最多人用的方�
 Q: Question 4. Please look at Picture B again. What is true about the chart?
 + More students walk to school than ride bicycles.
 - As many students go by car as by bus.
-- Half of the students ride bicycles.
+- More than half of the students ride their bicycles.
 - No students go to school by car.
 E: 走路 30%、腳踏車 20%，走路較多。on foot＝walk。
 G: sign
 Q: For question 5, please look at Picture C. What does the sign tell people?
 + They may not swim after six in the evening.
 - They must bring their dogs.
-- They have to pay to enter.
+- They have to pay before they enter the beach.
 - They can camp here overnight.
 E: 告示寫 NO SWIMMING after 6 p.m.，狗和露營都是禁止。
 @@ m1-qa|qa|第二部分　問答|mock1
@@ -2812,7 +2875,7 @@ Q: Don't you think this dress is too bright for a funeral?
 E: 對方覺得太鮮豔，合理回應是換一件。
 Q: The elevator is out of order again.
 + I guess we'll have to take the stairs.
-- I'd like to order now.
+- I'd like to order a cup of coffee and a sandwich.
 - Let me push the button for you.
 - It's on the second floor.
 E: out of order 故障，不是點餐的 order。
@@ -2820,7 +2883,7 @@ Q: Have you decided what to major in?
 + I'm thinking about computer science.
 - Yes, he's in the army.
 - I'll go to college.
-- My major problem is time.
+- My major problem is that I don't have time.
 E: major in 主修，要回答科系。
 Q: How do you like living in the countryside?
 + It's quiet, but there's not much to do.
@@ -2908,7 +2971,7 @@ W: I'll have it sent up right away.
 Q: What will the woman probably do?
 + Have the food delivered to the man's room
 - Give the man his money back
-- Change the man's room
+- Move the man to a bigger room on another floor
 - Cook dinner for the man
 E: have it sent up＝請人送上去。
 Z: 男：客房服務嗎？我四十分鐘前點了三明治。女：非常抱歉，先生，請問房號？男：508。女：我馬上請人送上去。
@@ -2979,7 +3042,7 @@ Q: What can members do on Tuesday?
 + Use the gym without paying
 - Swim for free
 - Clean the pool
-- Get their money back
+- Get back the money they paid
 E: for free＝without paying。週二在關閉期間，不能游泳。
 Z: 請注意，游泳池週一到週三清潔關閉，期間會員可免費使用健身房。泳池週四早上六點重新開放。
 T: Here is the traffic report. There has been a serious accident on Highway One, just south of the airport. Two lanes are closed. Drivers going to the airport should take Highway Three instead. Expect delays of up to forty minutes.
@@ -3003,7 +3066,7 @@ Q: What is the speaker doing?
 + Saying goodbye before retiring
 - Opening a new company
 - Introducing his wife
-- Planning a business trip
+- Planning a business trip to Japan
 E: thirty years, I will miss, starting next week … travel with my wife，是退休感言。
 Z: 謝謝大家今晚來。在這工作三十年是我人生最美好的時光。我會想念喝咖啡的時光，甚至漫長的會議。下週起終於有時間和太太旅行，請保持聯絡。
 T: Do you often forget names? Here is a simple trick. When you meet someone, repeat the name aloud right away. Then connect the name with something you know. For example, if you meet a man named Baker, picture him making bread.
@@ -3060,14 +3123,14 @@ E: 到達時間要早於 12:00，8:50 出發、11:20 到是最晚的一班。
 Q: Question 4. Please look at Picture B again. What is true about the ten thirty train?
 + It takes more time than the other trains.
 - It is the fastest train.
-- It is the most expensive one.
+- It is the most expensive of all the trains.
 - It doesn't stop at Hualien.
 E: 10:30 出發、14:05 到，要三個多小時，最久；票價反而最便宜。
 G: kitchen
 Q: For question 5, please look at Picture C. What is happening in the picture?
 + A man is cooking while a girl is setting the table.
 - A man is washing the dishes.
-- A family is having dinner.
+- A family is having dinner and watching television together.
 - A girl is opening the refrigerator.
 E: 男子在爐子前煮東西，女孩在擺餐具（set the table）。
 @@ m2-qa|qa|第二部分　問答|mock2
@@ -3081,12 +3144,12 @@ Q: Is this seat taken?
 + No, it's free. Please sit down.
 - Yes, you can take it.
 - I took it yesterday.
-- It's too far.
+- It's too far. Let's take the bus instead.
 E: taken＝有人坐。No 表示沒人坐，可以坐。
 Q: I was wondering if you could drive me to the station.
 + Sure. When do you need to be there?
 - No wonder you're late.
-- The station is old.
+- The station was built almost a hundred years ago.
 - I drove there last week.
 E: I was wondering if you could … 是非常客氣的請求。
 Q: What was the weather like in London?
@@ -3121,14 +3184,14 @@ Q: What if it rains on the day of the wedding?
 E: What if＝萬一…怎麼辦，要說備案。
 Q: Is there anything I can do to help?
 + You could cut the vegetables.
-- Yes, he is very helpful.
+- Yes, he is always kind and helpful.
 - There is nothing in the box.
 - I helped him yesterday.
 E: 對方主動幫忙，You could ＋ 原形給建議。
 Q: Neither of us remembered to bring a camera.
 + Never mind. We can use my phone.
 - Both of them are new.
-- I remember you.
+- Yes, I remember both of you very well.
 - Say cheese!
 E: Neither of us＝兩人都沒有。提出解決辦法最合理。
 @@ m2-conv|conv|第三部分　簡短對話|mock2
@@ -3151,7 +3214,7 @@ W: Then we can do it in an hour for an extra two hundred dollars.
 M: That's fine.
 Q: What does the man agree to do?
 + Pay more for faster service
-- Come back in two days
+- Come back in two or three days
 - Buy a different pair
 - Wear the long pants
 E: an hour for an extra two hundred＝多付錢換快速服務。
@@ -3219,7 +3282,7 @@ M: Really? I'm still sweating from my run. Here, you can use my jacket.
 Q: What does the man do?
 + He offers his jacket to the woman.
 - He turns off the fan.
-- He goes out for a run.
+- He goes out to buy her a hot drink.
 - He opens the window.
 E: 他沒有關風扇（還在流汗），而是借外套。
 Z: 女：可以關電扇嗎？有點冷。男：真的？我剛跑完還在流汗。來，外套給你。
@@ -3260,7 +3323,7 @@ T: The hundred-year-old Pine Bridge will be closed next month. The city governme
 Q: Who can use the bridge after next spring?
 + People riding bicycles
 - Bus drivers
-- Taxi drivers
+- Taxi drivers with passengers
 - No one
 E: only people and bicycles will be allowed。no longer safe for cars。
 Z: 百年松橋下個月關閉，市府說已不適合車輛通行。明年春天修好後，只開放行人和腳踏車。附近正在蓋汽車用的新橋。
@@ -3284,7 +3347,7 @@ T: Attention, all staff. The company will hold a health check next Wednesday fro
 Q: What should the staff do before the health check?
 + Stop eating at ten the night before
 - Eat a good breakfast
-- Drink a lot of milk
+- Drink a lot of milk before going to bed
 - Go to work earlier
 E: do not eat … after ten on Tuesday night。早餐是檢查後才有。
 Z: 全體同仁請注意，下週三 9:00–11:30 健康檢查。週二晚上十點後除了水請勿進食。檢查後提供早餐。
@@ -3407,15 +3470,15 @@ Q: Look at the picture again. What time is the meeting?
 - At twelve o'clock.
 E: 白板寫 MEETING 2:00。牆上時鐘是十點十分，那是現在的時間，不是開會時間。
 @@ l-qa6|qa|問答練習 6：反問與否定問句|drill
-Q: You haven't seen my glasses, have you?
-+ I think they're next to the TV.
-- Yes, I wear glasses.
-- No, the glass is empty.
-- I'd like a glass of water.
-E: 意思是「你有沒有看到我的眼鏡？」要答位置。glass（玻璃杯）是發音陷阱。
+Q: You haven't met our new neighbors, have you?
++ Not yet. What are they like?
+- Yes, I like my new apartment very much.
+- No, the meeting was canceled.
+- The news was on TV last night.
+E: 意思是「你還沒見過新鄰居吧？」Not yet＝還沒，再反問他們人怎麼樣。meet（見面）和 meeting（會議）是陷阱。
 Q: Don't you want to take a break?
 + Not yet. I'm almost finished.
-- It broke last night.
+- The cup broke when I dropped it last night.
 - Yes, I can fix it.
 - No, it isn't broken.
 E: take a break 是「休息一下」，和 break（弄壞）無關。
@@ -3452,7 +3515,7 @@ Q: Who's going to give the presentation tomorrow?
 E: Who 要答「人」。presentation（簡報）和 present（禮物）發音相近。
 Q: The printer is out of paper again.
 + There's some more in the cabinet.
-- I read it in the paper.
+- I read about it in the paper this morning.
 - Let's go out tonight.
 - It's black and white.
 E: out of paper 是「沒紙了」，回答哪裡還有紙。
@@ -3462,12 +3525,12 @@ Q: How did your interview go?
 - At ten in the morning.
 - With two managers.
 E: How did … go? 問「進行得如何」，不是問怎麼去。
-Q: When is the report due?
-+ By the end of this week.
-- It's about our sales.
-- Because I was busy.
-- I've already read it.
-E: due 是「到期、該交」。When 要答時間。
+Q: Where do we keep the extra chairs?
++ Try the room next to the elevator.
+- Yes, the chairs are very comfortable to sit on.
+- I'll keep it a secret.
+- No, not until next week.
+E: Where 要答位置。Try the room … ＝去那間房間找找看。keep 在這裡是「放」，keep a secret 是「保守祕密」。
 Q: Would you like me to make copies for everyone?
 + That would be a big help.
 - No, I don't drink coffee.
@@ -3484,15 +3547,15 @@ E: figure out 是「弄懂」。對方遇到困難，合理的回應是示範給
 Q: Do you have these shoes in a size eight?
 + Let me check in the back.
 - They open at eight.
-- Yes, they fit me well.
+- Yes, they fit me perfectly. Thank you.
 - I have eight pairs.
 E: 客人問尺寸，店員回答「我到後面查一下」。
-Q: How would you like your steak?
-+ Medium, please.
-- I like it very much.
-- It's five hundred dollars.
-- With my family.
-E: 問牛排幾分熟：rare 三分、medium 五分、well done 全熟。
+Q: Are you ready to order, or do you need more time?
++ Could you give us a few more minutes?
+- Dinner is ready. Please come to the table.
+- Yes, the order arrived yesterday.
+- It's almost two o'clock.
+E: order 在這裡是「點餐」，不是「訂單」。還沒決定好，就請對方再等幾分鐘。
 Q: Will that be cash or credit card?
 + I'll pay in cash.
 - Yes, that will be fine.
@@ -3501,19 +3564,19 @@ Q: Will that be cash or credit card?
 E: A or B 的選擇問句不能用 Yes / No 回答。
 Q: This soup tastes a little salty.
 + I'm sorry. I'll bring you another one.
-- The soap is in the bathroom.
+- The soap is in the bathroom, next to the sink.
 - Yes, I'd love some salt.
 - It's a small bowl.
 E: 客人在抱怨湯太鹹，服務生道歉並更換。soup 和 soap 要分清楚。
 Q: Is there anything else I can get for you?
 + No, that's all. Thank you.
-- I got here at noon.
+- I got here at noon with two friends.
 - Someone else did it.
 - You're welcome.
 E: 店員問還需要什麼，不需要就說 That's all。
 Q: Could I have a bag for these?
 + Sure, but it's two dollars.
-- My bag is over there.
+- My bag is over there on the chair.
 - No, they're not bad.
 - I've packed already.
 E: 客人要袋子，店員說可以，但要兩元。bag 和 bad 發音相近。
@@ -3527,7 +3590,7 @@ E: What do you think of …? 問看法，要說感想。
 Q: I'm nervous about the driving test.
 + Don't worry. You've practiced a lot.
 - I drove there this morning.
-- The test has five pages.
+- The test has five pages and forty questions.
 - I took a taxi home.
 E: 對方緊張，合理的回應是鼓勵。
 Q: I'm afraid we've missed the last bus.
@@ -3550,17 +3613,17 @@ Q: Which do you prefer, the mountains or the beach?
 E: It depends（看情況）是選擇問句很常見的正確答案。
 Q: I can't believe Tom got first prize!
 + He really worked hard for it.
-- The price is too high.
+- The price is too high for most people.
 - I don't believe in ghosts.
 - He was the last to arrive.
 E: prize（獎）和 price（價格）要分清楚。回應是「他真的很努力」。
 @@ l-qa10|qa|問答練習 10：電話與時間|drill
-Q: May I speak to Ms. Chen, please?
-+ I'm sorry, she's on another line.
+Q: Is Ms. Chen in the office today?
++ Yes, but she's in a meeting right now.
 - She speaks very good English.
-- Yes, you may go now.
-- Ms. Chen is from Taipei.
-E: 電話用語。on another line 是「在講另一通電話」。
+- It's on the ninth floor.
+- Her office is much bigger than the old one.
+E: 打電話找人。要回答人在不在、方不方便接電話。in a meeting＝在開會。office 出現在選項裡是陷阱。
 Q: How long have you been waiting here?
 + Since half past two.
 - It's ten meters long.
@@ -3575,7 +3638,7 @@ Q: Can I take a message?
 E: take a message 是「幫你留話」。massage（按摩）是發音陷阱。
 Q: What time does the post office close today?
 + At noon, because it's Saturday.
-- It's very close to my house.
+- It's very close to my house. You can walk there.
 - I mailed it yesterday.
 - It takes ten minutes.
 E: close 在這裡是動詞「關門」，不是形容詞「近的」。
@@ -3671,7 +3734,7 @@ Q: What does the woman think of Linda?
 + She isn't strong enough to help.
 - She is too busy to help.
 - She has already moved.
-- She doesn't want to help.
+- She doesn't want to help them this time.
 E: 連自己的背包都提不動，表示力氣不夠，幫不上忙。
 Z: 男：我想請 Linda 幫我們搬家。女：Linda？她連自己的背包都提不動！
 W: How was the service at the new restaurant?
@@ -3773,7 +3836,7 @@ M: I've already unpacked. Please just send someone.
 Q: What does the man want?
 + To have the air conditioner fixed
 - To change to another room
-- To check out of the hotel
+- To check out of the hotel a day early
 - To open his suitcase
 E: 他已經拿出行李（unpacked），不想換房，只要派人來修。
 Z: 男：這裡是 306 房，冷氣壞了。女：抱歉，我可以馬上派人上去，或幫您換房。男：行李都拿出來了，請派人來就好。
@@ -3951,7 +4014,7 @@ Q: Who should think about getting a cat?
 + Someone who is often away from home
 - Someone who has children
 - Someone who enjoys walking
-- Someone who already has a dog
+- Someone who already has a dog at home
 E: travel often or work long hours（常出差、工時長）＝often away from home。
 Z: 想養狗嗎？先想清楚。狗每天都要運動，下雨也一樣，獨處也會難過。如果你常旅行或工時長，養貓可能比較適合。
 T: My grandfather is eighty-two, and he just learned how to use a smartphone. At first, he couldn't even make a call. Now he sends me photos of his breakfast every morning. He says that learning new things keeps him young.
@@ -5129,7 +5192,7 @@ Q: It's going to be cold tonight. Don't forget to take a ___ with you.
 - ticket
 - basket
 - pocket
-E: 天冷要帶外套。
+E: 今晚會冷，要帶的是「外套」。take … with you＝帶在身上。ticket 票、basket 籃子、pocket 口袋，都和天冷無關。
 Q: She has worked so hard that she really ___ a long vacation.
 + deserves
 - reserves
@@ -5494,12 +5557,12 @@ Q: I'm afraid this size is out of ___ at the moment. We will get more next week.
 - date
 E: out of stock：缺貨。out of order 故障，out of date 過期。
 @@ r-voc5|voc|詞彙練習 5|drill
-Q: This medicine may make you feel ___, so do not drive after taking it.
+Q: The long car ride made the children ___, and they soon closed their eyes.
 + sleepy
 - steady
 - sticky
 - speedy
-E: 吃了不能開車，因為會「想睡」。
+E: 很快就閉上眼睛，表示「想睡」。make ＋ 人 ＋ 形容詞＝讓人覺得…。
 Q: The museum ___ visitors to take photos, but they must not use a flash.
 + allows
 - avoids
@@ -5567,12 +5630,12 @@ Q: Regular exercise can ___ the risk of heart disease.
 - repeat
 - replace
 E: 規律運動能「降低」風險。reduce the risk of 是常考搭配。
-Q: He is so ___ that he never admits he is wrong.
-+ stubborn
-- modest
+Q: He is so ___ that he never talks about the prizes he has won.
++ modest
+- stubborn
 - generous
 - flexible
-E: 從不認錯＝「固執」。so … that 後面就是線索。
+E: 從不提自己得過的獎＝「謙虛」。so … that 後面就是線索。
 Q: The train was so ___ that I had to stand all the way to Taichung.
 + crowded
 - empty
@@ -6761,6 +6824,646 @@ wear|wore|worn|穿、戴
 win|won|won|贏
 write|wrote|written|寫
 </script>
+<script type="text/plain" id="d-zh">
+@@ d-clz
+去年夏天，我在家附近的一間小咖啡館工作。一開始我常常出錯。例如，有一次我把鹽當成糖拿給客人。不過老闆很有耐心，她告訴我，每個人都需要時間學習。一個月後，我會做十種咖啡，也記得常客喜歡喝什麼。雖然我只在那裡工作八週，學到的卻比預期的多。現在我非常尊敬每天為別人服務的人。
+@@ d-rc
+致全體住戶：
+因為三樓的水管需要更換，本大樓將在 3 月 12 日星期四上午 9 點到下午 4 點停水。請在上午 9 點前先儲存足夠的水，供煮飯和清洗使用。
+電梯照常運作，但停車場會關閉到中午，讓工人卸下設備。如果當天早上需要用車，請在前一晚把車停在路邊。
+造成不便，敬請見諒。如有問題，請撥 2555-0134 找何先生。
+@@ r-clz1
+大多數人煮完咖啡就把咖啡渣丟掉。其實咖啡渣有很多用途。用小碗裝一些放進冰箱，可以去除異味。你也可以把它拌進土裡，幫助植物生長。此外，有些公司已經開始把用過的咖啡渣做成杯子和衣服。下次喝完咖啡，把咖啡渣丟進垃圾桶之前，請再想一想。
+@@ r-clz2
+客服人員您好：
+我在 6 月 3 日從你們的網站訂了一雙慢跑鞋。網站上說五天內應該會送到。然而兩個星期過去了，我還是沒有收到。我打了好幾次電話到你們公司，但都沒有人接。我需要這雙鞋參加 6 月 25 日的比賽。如果那天之前送不到，請取消訂單並退款。
+高丹尼爾 敬上
+@@ r-clz3
+你覺得早上很難起床嗎？你並不孤單。醫生說，成人需要七到九小時的睡眠，但每三個人就有一個睡不夠。在床上用手機是主要原因之一。螢幕的藍光會讓大腦以為現在還是白天。想睡得更好，睡前一小時就該關掉手機。每天晚上同一時間上床也有幫助，連週末也一樣。照這些簡單的步驟試兩個星期，你就會感覺到不同。
+@@ r-clz4
+我家那條街的轉角，有一間開了五十年的書店。老闆蔡先生幾乎認得架上的每一本書。幾年前，很多客人開始上網買書，書店差點關門。蔡先生沒有放棄。他把半間店改成閱覽室，還免費供應茶水。很快地，學生來這裡讀書，家長帶孩子來聽故事。現在，這間店比以前更熱鬧。蔡先生說：「書到哪裡都買得到，但大家來這裡，是為了認識其他愛看書的人。」
+@@ r-clz5
+上大學的第一天，我很早起床，因為不想遲到。我找到教室，坐在第一排，拿出筆記本。教授開始講課時，我才發現不對勁。他在說法語！我太尷尬了，不敢站起來離開，就在那裡坐了兩個小時，假裝聽得懂。下課後，教授走過來跟我說了一些話。我完全不知道他在說什麼，只好微笑點頭。後來同學告訴我，我剛才答應下星期要上台演講。
+@@ r-clz6
+說到蜜蜂，我們通常會想到鄉下的農場和花朵。然而，愈來愈多人在城市裡養蜂。在飯店和辦公大樓的屋頂上，蜜蜂採附近公園的花來釀蜜。城市的蜜蜂往往比鄉下的更健康，因為農夫使用較多化學藥劑。養蜂也對環境有幫助，因為很多植物沒有蜜蜂就無法結果。當然，不是每個人都能在屋頂養蜂。養蜂人必須上課，並確保鄰居不會有危險。
+@@ r-rc1
+陽光夏令營
+對象：8 到 12 歲兒童，7 月 6 日至 7 月 17 日（星期一到星期五）
+每天早上 9 點先上英文課，下午是游泳、烹飪或美術。最後一天會邀請家長來看孩子們的表演。
+費用：新台幣 12,000 元（含午餐和所有材料）。5 月 31 日前報名可省 10%。兄弟姊妹一起參加可省 15%，但只能使用一種折扣。
+不會游泳的孩子也歡迎參加。為了安全，他們會分在另外一組。請自備泳衣、毛巾和水壺。
+@@ r-rc2
+寄件人：Grace Liu　收件人：藍灣飯店
+我訂了 8 月 8 日和 9 日的海景房。我剛得知父母會跟我一起去，所以如果可以的話，想換成家庭房。我們會很晚到，大約晚上 10 點。那時櫃台還有人嗎？另外，我父親不太能爬樓梯。請問有電梯嗎？
+寄件人：藍灣飯店　收件人：Grace Liu
+謝謝您的來信。那兩晚我們還剩一間家庭房。房間在一樓，所以您父親不需要爬樓梯。可惜它面向花園，不是海。價格和您目前的房間一樣。我們的櫃台晚上 9 點關閉，但您到的時候打電話給我們，會有人替您開門。如果想換房，請在星期五前告訴我們。
+@@ r-rc3
+Ben Lo 十歲時，老師要全班寫下自己的夢想。Ben 寫他想當飛行員。其他孩子都笑了，因為 Ben 怕高，連梯子都不敢爬。
+Ben 沒有忘記他的夢想。上高中後，他每星期爬高一點：先是學校的樓梯，再來是小山丘，最後是一座山。他說：「我還是會怕，但我學到，害怕不一定會阻止你。」
+三十歲時，Ben 成為飛行員。現在他駕駛小飛機，把藥品送到沒有好路可走的山區村落。每年他都會回母校，把自己的故事說給學生聽。他總是用同一句話結尾：「不要等到勇敢了才開始。先開始，你就會變勇敢。」
+@@ r-rc4
+你有沒有想過，為什麼打呵欠好像會傳染？你看到有人打呵欠，幾秒後自己也跟著打。科學家研究這件事很多年了，但對答案仍然沒有共識。
+有些人認為打呵欠能讓大腦降溫。這也許能解釋，為什麼人在溫暖的房間裡比較常打呵欠。另一些人認為，這是表示我們了解別人感受的一種方式。在一項研究中，人看到家人打呵欠時，比看到陌生人時更容易跟著打。四歲以下的孩子還在學習了解別人，很少會被「傳染」。
+就連狗也會被主人傳染呵欠。所以下次你的狗跟著你打呵欠，不要以為牠無聊。牠也許只是在告訴你，你們是朋友。
+@@ r-rc5
+社區中心晚間課程（3 月到 5 月）
+星期一：瑜伽，7:00–8:00，1,500 元
+星期二：吉他，7:30–9:00，2,400 元
+星期三：攝影，6:30–8:00，2,000 元
+星期四：烹飪，6:00–8:00，2,800 元（含材料）
+學生不到八人的課程會取消並退費。最多可以缺課兩次。第二週之後不退費。
+Jill 傳給 Tina 的訊息：嗨，Tina！想跟我一起上課嗎？我 6:30 下班，到中心要半小時。我最多可以花 2,000 元。我星期二有日文課。再跟我說！
+@@ r-rc6
+每年，全世界的人丟掉數百萬支舊手機。大部分最後都放在抽屜或垃圾桶裡。這很浪費，因為手機含有貴重金屬，例如金和銅。事實上，一噸舊手機所含的金子，比金礦裡一噸的石頭多很多。
+舊手機也可能有危險。埋進地下後，電池的化學物質可能滲進土壤和水裡。因此，有些國家現在要求手機公司回收用過的手機。
+你可以做什麼？第一，手機能用多久就用多久。換電池比買新手機便宜很多。第二，如果手機還能用，就送給需要的人。最後，真的不能用了，就拿到回收手機的店家。別忘了先刪除你的個人資料。
+@@ r-rc7
+快煮電鍋：使用方法
+1. 把米洗好放進內鍋。每杯米加一杯水。
+2. 內鍋放進電鍋之前，先把外側擦乾。濕的鍋子可能會損壞機器。
+3. 蓋上鍋蓋，按下「開始」。紅燈代表正在煮。煮好後燈會變成綠色。
+4. 鍋蓋再悶十分鐘，味道最好。
+警告：絕對不要把電鍋本體放進水裡。等它冷卻後，用濕布擦拭外側。不要讓兒童靠近蒸氣。
+遇到問題？如果燈都不亮，請檢查電鍋有沒有插電。如果飯太硬，下次多加一點水。
+@@ r-rc8
+在許多國家，人們送禮來表達感謝或愛。但在一個地方讓人開心的禮物，在另一個地方可能會惹麻煩。
+在台灣，人們避免送時鐘，因為「送鐘」聽起來像「送終」。在一些歐洲國家，雙數的花只用在喪禮，所以客人會帶五朵或七朵玫瑰，而不是六朵。在日本，禮物怎麼包裝和裡面裝什麼一樣重要，而且通常不會當著送禮的人打開。相反地，在美國，人們常常馬上打開禮物，並說自己有多喜歡。
+如果不確定該送什麼，就問熟悉那個文化的朋友。畢竟，好的禮物代表你有替對方著想。
+@@ m1-clz1
+我叔叔以前每天開車上班。車程超過一小時，到公司時常常心情很差。去年他決定做個改變。他賣掉車子，買了一輛腳踏車。一開始他的腿痛到差點放棄。然而幾個星期後，他發現自己睡得比較好，體重也在減輕。他也開始看見以前從沒注意過的東西，例如一間小麵包店和一座古老的廟。現在他逢人就說：「賣掉車子是我做過最好的決定。」
+@@ m1-clz2
+巧克力是世界上最受歡迎的甜食之一，但它並非一直都是拿來吃的。兩千多年前，中美洲的人用可可豆做成飲料。它一點也不甜，而是又苦又辣。可可豆非常珍貴，甚至被當成錢來用。巧克力傳到歐洲後，人們加進糖和牛奶。有很長一段時間，只有有錢人買得起。直到 1800 年代，機器才讓巧克力能便宜地生產。從那時起，各行各業的人都能享用巧克力。
+@@ m1-rc1
+尋貓啟事
+我們的灰貓 Momo 從 4 月 4 日星期日傍晚就不見了。最後有人看到牠，是在湖濱公園的遊樂場附近。牠三歲，左耳有一塊白斑，戴著有小鈴鐺的紅色項圈。
+Momo 怕陌生人。如果你看到牠，請不要試著抓牠。拍張照片，馬上打 0912-000-345 給我們。如果你放一點魚，牠可能會靠近。
+幫我們把牠帶回家的人，可獲得新台幣 3,000 元酬謝。
+@@ m1-rc2
+寄件人：Peter Yang　收件人：全體業務人員
+如各位所知，我們的辦公室將在 6 月 14 日星期一搬到湖濱大樓。請在 6 月 11 日星期五下午 5 點前，把私人物品裝進公司提供的箱子。每個箱子都要寫上姓名和新的座位號碼。搬家工人星期六早上會來。
+不要打包電腦，電腦部門的同事會處理。如果有植物或易碎物品，請自己帶回家，因為搬家公司不會賠償任何損壞。
+星期一請上午 10 點到，不是 9 點。會先簡短參觀大樓，接著在屋頂花園用午餐。
+@@ m1-rc3
+文章
+逛超市看起來很簡單，但你看到的幾乎每樣東西都經過仔細安排。新鮮水果和花常放在入口附近，因為鮮豔的顏色讓顧客心情變好。多數人都需要的牛奶和雞蛋，通常放在最裡面。要拿到它們，你得走過幾百種其他商品。
+貨架上的位置也很重要。最貴的牌子放在眼睛的高度，比較便宜的常常靠近地面。兒童商品放得比較低，讓孩子看得到，就會要爸媽買。連慢節奏的音樂也有目的：走得慢的人往往買得多。
+如果你想省錢，就列一張清單，出門前先吃點東西，也別忘了往下看。
+讀者留言
+上星期我照作者的建議試了，真的有用。我通常下班後去買東西，那時又累又餓，回家時總是多了沒打算買的餅乾和冰淇淋。這次我先吃了晚餐，帶著一張寫了八樣東西的清單。就像文章說的，我在靠近地面的地方找到比較便宜的米和油。我只在店裡待了十五分鐘，比平常少花了將近四百元。
+只有一個問題。我六歲的兒子跟我一起去，他在低處的貨架上看到一台玩具車。接下來的事你猜得到。下次我會把他留在家裡給奶奶顧。Joan
+@@ m1-rc4
+文章：從明年一月起，河濱市的所有公園和政府大樓將停止販賣塑膠瓶裝水。市政府會改設兩百個飲水站，讓民眾免費裝水。市長希望這能在三年內把塑膠垃圾減少一半。
+讀者投書：我同意我們需要減少塑膠垃圾，但我擔心這個計畫。我的父母七十多歲，每天早上都在公園散步。地圖上最近的飲水站，離大門超過一公里。天氣熱的時候，如果忘了帶水瓶，他們該怎麼辦？我建議市政府先多設幾個飲水站，之後再停賣瓶裝水。Helen Su
+@@ m1-rc5
+1968 年，一位名叫 Spencer Silver 的科學家想做出非常強力的膠水。他失敗了。他得到的膠水黏性很弱，兩張紙輕輕一拉就能分開。公司裡沒有人想得出它有什麼用途。
+六年後，他的同事 Art Fry 遇到一個小問題。他在教會的合唱團唱歌，用來標記頁數的紙片老是從歌本裡掉出來。他突然想起 Silver 的膠水。他在紙上塗了一點，效果非常好。紙片會固定在原位，拿掉時又不會弄壞書。
+公司不確定大家會不會買有黏性的紙，所以免費發送樣品。試用過的人有九成以上還想要更多。今天，全世界的辦公室都看得到這些黃色小便條。有時候，失敗只是一個答案，在等待對的問題。
+@@ m2-clz1
+嗨，Emma：
+謝謝你上週邀請我去你家住。我玩得很開心。你媽媽的蘋果派是我吃過最好吃的！我也很喜歡帶你的狗在湖邊散步。那裡好安靜，讓我把工作全忘了。對了，我想我把藍色圍巾忘在客房了。如果你找到，可以幫我保管嗎？你不用寄給我。我下個月會再去你的城市，到時候可以去拿。希望你有一天也能來找我。我很樂意帶你逛逛台南。
+愛你的 Vicky
+@@ m2-clz2
+不管你幾歲，學一種新語言都能讓大腦更強壯。在一項研究中，一群六十多歲的人上了四個月的英文課。之後接受測驗時，他們的記憶力比以前好。科學家認為，這是因為學語言會讓大腦的許多部分一起運作。你不需要學到完美。最重要的是每天練習一點點。所以如果你覺得自己太老學不來，請再想一想。
+@@ m2-rc1
+綠谷動物園：遊客資訊
+開放時間：上午 9:00 到下午 5:00（最後入園時間下午 4:00）。每月第一個星期一休園。
+門票：成人 200 元，學生 120 元，6 歲以下兒童和超過 65 歲者免費
+動物解說：企鵝 10:30，大象 1:30，猴子 3:00（只有週末）
+請勿餵食動物。食物只能在野餐區吃。不可攜帶腳踏車和寵物入園。大門口可以免費借輪椅。
+@@ m2-rc2
+親愛的 Amy：
+我兩個月前搬進新公寓，幾乎樣樣都喜歡。問題是我的室友 Jenny。她很友善又風趣，但從來不打掃廚房。我至少幫她洗過二十次碗。我不想傷她的心，但我愈來愈生氣。我該怎麼辦？洗碗洗到累的人
+親愛的「累」：
+Jenny 可能根本不知道你不高興。如果你一直幫她洗碗，她會以為你不介意。選一個你們兩個都放鬆的時間，把你的感受告訴她。不要說「你很懶」，要說「廚房髒的時候，我覺得壓力很大」。然後一起訂個簡單的計畫。例如，一個人煮飯，另一個人清理。如果一個月後還是沒改變，也許就該找新室友了。Amy
+@@ m2-rc3
+文章
+在挪威北部，有一個小鎮每年冬天大約有兩個月看不到太陽升起。你可能會以為那裡的人又難過又疲倦。然而，一位美國研究人員去那裡住了一年，發現一件令人驚訝的事。大多數人其實很期待冬天。
+他們喜歡在星空下滑雪、點蠟燭、和朋友喝熱巧克力。對他們來說，冬天不是要熬過去的東西，而是可以享受的東西。這位研究人員逐漸相信，人們怎麼看待冬天，會改變他們的感受。
+去挪威之前，她討厭寒冷。現在她住在冬天很長的地方，也學會說：「沒有壞天氣，只有穿錯的衣服。」
+電子郵件
+嗨，媽。這是我在挪威的第三個星期，我還是沒看到太陽。一開始，我下課後都待在房間裡，累到七點就上床睡覺。後來室友 Ingrid 借我一件厚外套，帶我去滑雪。天空滿是綠色的光！現在我們每天晚上點蠟燭、喝熱巧克力，我還加入了游泳社。
+老師給我們看了一篇文章，講這裡的人怎麼看待冬天。我一開始不相信，但現在信了。請寄一些茶給我，但不要寄那盞特別的燈。我已經不需要了。愛你的 Vicky
+@@ m2-rc4
+徵人啟事：快樂農場徵求週末幫手。工作內容：帶遊客參觀、賣水果、餵小動物。必須年滿 18 歲、會說基本英文，而且星期六、日都有空。有經驗更好，但不是必要條件。薪資：每小時 220 元，供午餐。請在 4 月 20 日前寄一封簡短的信給郭小姐。
+信件：親愛的郭小姐，我是十九歲的大學生，想應徵週末幫手的工作。我在祖父母的農場長大，所以習慣在戶外工作。我沒有接待過外國遊客，但我通過了英文檢定中級。除了每個月最後一個星期日我要到醫院當志工，其他週末都有空。希望這不會造成問題。Jason Fan
+@@ m2-rc5
+對許多人來說，地圖是手機裡的東西。但兩百年前，馬紹爾群島的水手使用木條做成的地圖。這些地圖上沒有道路或城市，呈現的是海洋。
+彎曲的木條代表海浪繞著島嶼移動的方式，小貝殼標出島嶼的位置。水手在出發前會花很長時間研究地圖，但不會把它帶走。到了海上，他就躺在船裡，用身體感覺海浪的動向。這樣一來，即使看不到陸地，他也能知道陸地在哪裡。
+這項技術一直保密，只有少數人學過怎麼看這種地圖。今天，島上大多數水手都用現代工具。不過，有些年輕人開始向祖父學習老方法，因為他們不希望這種知識消失。
+@@ r-clz7
+去年母親節，我和姊姊決定為媽媽煮晚餐。我們以前從沒煮過飯，所以先看了一些網路影片。看起來都很簡單。然而真的動手時，什麼都不照計畫走。姊姊切到手指，我在湯裡放了糖，而不是鹽。媽媽到家時，廚房一團亂，魚也燒焦了。我們以為她會生氣，她卻大笑起來。最後我們訂了披薩，媽媽說這是她過過最棒的母親節。
+@@ r-clz8
+親愛的會員：
+星辰健身房的游泳池將在 5 月 10 日到 5 月 14 日關閉清潔。這段期間，二樓的健身房照常開放。為了感謝您的耐心，我們會免費延長您的會員資格一週。已經報名游泳課的會員，會收到通知新上課時間的電子郵件。如果 5 月 8 日前沒有收到，請到櫃台和我們聯絡。
+@@ r-clz9
+貓為什麼愛紙箱？如果你在地上放一個空箱子，你的貓可能幾分鐘內就會跳進去。科學家發現，箱子讓貓覺得安全。在自然環境中，貓會躲在狹小的地方，讓大型動物找不到。箱子也很溫暖。貓喜歡待在溫度超過三十度的地方，而紙箱能保溫。有一項研究觀察剛到動物收容所的貓。有箱子的貓，適應新家的速度比沒有箱子的快很多。所以買昂貴的玩具給貓之前，先給牠一個箱子試試。
+@@ r-clz10
+十年前，我們鎮上很少人騎腳踏車上班。路很窄，駕駛人也不注意騎車的人。後來市政府蓋了自行車道，還設立共享單車系統，情況才開始改變。現在，只要有智慧型手機，幾秒鐘就能租到車，並在鎮上任何一站歸還。路上的汽車減少了 15%，空氣也比以前乾淨。雖然仍有一些問題，例如腳踏車被丟在人行道上，但多數人都同意這項計畫很成功。
+@@ r-clz11
+親愛的周先生：
+我寫這封信，是要謝謝您上星期六幫我找到爺爺。他八十五歲了，有時會忘記回家的路。發現他不見時，我們擔心到幾乎無法思考。您不但注意到他迷路了，還陪著他直到我們趕到。因為當時在下雨，您甚至買了熱飲給他。爺爺記得的不多，但他一直說遇到了一位很親切的年輕人。我們想在下星期找個時間請您吃晚餐。請告訴我們您什麼時候有空。
+賴佩琪 敬上
+@@ r-clz12
+你有沒有在車上看書看到不舒服過？這是因為你的眼睛和耳朵告訴大腦不一樣的事。你的眼睛看著書，說你沒有在動；內耳卻感覺得到車子在轉彎和停下。大腦被搞糊塗了，你就開始覺得想吐。想舒服一點，就收起書本或手機，看窗外遠方的東西。打開窗戶讓新鮮空氣進來，也可能有幫助。如果你常暈車，盡量坐前座，出發前避免吃得太飽。
+@@ r-rc9
+市立圖書館：3 月 1 日起的變更
+開放時間：星期二到星期六，上午 9 點到晚上 8 點；星期日，上午 9 點到下午 5 點。星期一休館。
+借書：現在最多可借 15 本書（以前是 10 本），借期 28 天。如果沒有其他人在等這本書，可以再借 14 天，但只能延一次。可以在網路上辦理。
+逾期：不用再付罰款。不過，逾期的書還清之前，不能再借其他書。
+遺失：請買一本相同的新書，或到櫃台照原價賠償。
+@@ r-rc10
+評論 1：Kelly，4 月 3 日
+我們在綠丘民宿住了兩晚。房間小但很乾淨，山景美極了。老闆蔡太太用自己養的雞生的蛋，為我們做了很棒的早餐。唯一的問題是交通。公車一天只有三班，所以我建議租車。我們一定會再去。
+評論 2：Martin，4 月 20 日
+我看過好評，所以期待很高。早餐就像大家說的一樣好吃。不過牆壁很薄，我聽得到隔壁房間的人聊到半夜。然後雞在五點就把我吵醒。如果你容易被吵醒，這裡不適合你。
+@@ r-rc11
+林美華五十歲失業時，不知道該怎麼辦。她在同一間工廠工作了二十六年，沒有公司想雇用她這個年紀的人。為了省錢，她開始自己烤麵包。鄰居太喜歡那個香味，跑來敲門問她在做什麼。
+不久，她每天在自家廚房賣出三十條麵包。一年後，她在火車站附近租了一間小店。這間店特別的地方不只是麵包。美華雇用了四位同樣失業的女性，把自己會的全部教給她們。
+今天，這間店每天賣出超過五百條麵包。曾有一家大公司出高價想買下它，但美華拒絕了。她說：「如果我把店賣了，我的姊妹們怎麼辦？」她就是這樣稱呼跟她一起工作的女性。
+@@ r-rc12
+你做筆記是用手寫還是用電腦？現在大多數大學生用打字的，因為比較快。然而，有幾項研究指出，手寫可能對學習更好。
+學生打字時，常常想都沒想就把老師說的每個字打下來。手寫的人跟不上老師，所以必須判斷什麼重要，再用自己的話寫出來。這個多出來的功夫幫助大腦記住內容。
+這不代表你該把電腦丟掉。需要完整紀錄，或想和別人分享筆記時，打字很有用。最好的方法也許是上課時打字，課後再用手寫一份簡短的摘要。
+@@ r-rc13
+一日遊：綠島
+7:30 在港口集合
+8:00 開船
+9:00 騎腳踏車環島
+12:00 海鮮午餐
+1:30 浮潛，或參觀海龜中心
+4:00 船返航
+價格：每人 2,200 元，含午餐和腳踏車。浮潛另加 500 元。天氣不好時會取消行程，並全額退費。
+訊息：嗨，Leo！我幫我們兩個訂了這星期六的行程。我知道你不會游泳，所以幫你選了海龜，我選浮潛。午餐也不用擔心。我跟他們說你不吃海鮮，他們會幫你做炒飯。船不會等人，所以這次拜託不要遲到！Nina
+@@ r-rc14
+親愛的 May 醫師：
+我兒子十五歲。他以前什麼都跟我說，但現在放學後就直接進房間關上門。我問他今天過得怎樣，他只說「還好」。因為擔心，我趁他睡著時看了他的手機，昨晚被他發現了。他非常生氣。我該怎麼辦？擔心的媽媽
+親愛的擔心的媽媽：
+青少年想要更多隱私是正常的。我了解你為什麼看他的手機，但這傷害了他對你的信任。先從道歉開始。然後，不要一直問問題，找一件可以一起做的事，例如煮飯或散步。青少年不用和你四目相對時，往往會說得比較多。要有耐心，他可能需要一段時間才會再對你敞開心房。May 醫師
+@@ r-rc15
+全世界都吃泡麵，但很少人知道發明它的人。第二次世界大戰後，日本糧食短缺。安藤百福看到人們在寒冷的夜晚排著長隊，只為了買一碗熱麵。他想：「如果在家只用熱水就能做出麵來，會怎麼樣？」
+安藤獨自在後院的小木屋裡工作。整整一年，他努力尋找把麵弄乾的方法，卻一再失敗。有一天，他看著太太用熱油炸食物。他放了一些麵到油裡，發現麵裡的水分很快就消失了。1958 年，第一款泡麵上市。
+一開始，泡麵比新鮮的麵還貴，但大家還是很喜歡，因為實在太方便了。1971 年，安藤把麵放進杯子裡，讓人在任何地方都能吃。
+@@ r-rc16
+你晚餐後做什麼？很多人坐在沙發上看電視。但研究顯示，飯後就算只是散一下步，也對身體有益。我們吃東西時，血液裡的糖分會上升。走路幫助肌肉用掉這些糖，糖就不會在血液裡停留太久。
+你不必走得快或走得遠。有一份報告發現，飯後只走二到五分鐘的人，結果比坐著的人好。站著也比坐著好，但沒有走路那麼好。
+不過，剛吃完不要做太激烈的運動，不然可能會肚子痛。和家人或狗輕鬆散個步就夠了。
+@@ r-rc17
+雜誌：比較短的一週
+全世界有愈來愈多公司在試行每週上班四天。員工做同樣的工作、領同樣的薪水，但只有星期一到星期四進公司。許多老闆一開始很擔心，以為完成的工作會變少。然而，英國約有六十家公司試行六個月後，大多數發現員工工作更快、病假更少，也比較不會辭職。
+祕訣不是更努力工作，而是少浪費時間。公司縮減冗長的會議，員工每天有一段時間關掉手機。不過，這個計畫不適合所有人。醫院、商店和餐廳每天都需要人手，所以其中有些讓員工輪流多休一天。
+電子郵件：給我們書店的新點子
+親愛的 Mark：
+我在這個月的雜誌上讀到一篇每週上班四天的文章，我覺得這對我們書店有幫助。去年我們有兩位最優秀的員工因為太累而離職，花了三個月才找到新人。
+我知道我們不能在星期五休息，因為那是最忙的日子之一。但我們有八位員工。如果他們在不同天休息，店裡就會一直有足夠的人。我們也可以不要每天早上開會，傳個簡短的訊息就夠了。
+何不在今年春天、暑假開始前先試兩個月？如果業績下滑，隨時可以改回原本的做法。等你從日本回來，我很樂意跟你討論。
+祝好　Diane
+@@ r-rc18
+公告：加拿大的夏天
+今年夏天，你想在加拿大待三個星期嗎？本校將在 7 月 5 日到 7 月 26 日送二十位學生到溫哥華。早上學英文，下午參觀有趣的地方。週末則和寄宿家庭一起度過。
+參加資格：通過英文檢定初級的二年級學生。
+費用：新台幣 95,000 元。包含機票、課程，以及寄宿家庭的早餐和晚餐。午餐要自己付費。
+申請方式：用英文寫一封短信說明你為什麼想去，在 3 月 20 日前交給潘老師。她會用英文和每位學生面談。錄取名單 4 月 10 日會公布在學校網站上。
+部落格：我在溫哥華的三個星期
+我差點沒有申請。我從沒出過國，怕沒有人聽得懂我的英文。潘老師和我面談時，我緊張到忘了「weather」（天氣）這個字。看到名單上有我的名字時，我簡直不敢相信。
+第一個星期很辛苦。寄宿家庭的媽媽講話很快，我只能微笑點頭。後來有一天晚上，我決定為這家人煮晚餐。我做了炒飯和餃子，我們聊了兩個小時的食物。從那之後，我就不再怕說錯了。
+我在課堂上學到很多，但在那個廚房裡學到更多。如果你考慮明年參加，不要等到英文完美了才行動。Peggy Yu
+@@ r-rc19
+雜誌：買二手衣的四個好理由
+省錢：在二手店，一件保暖的冬季外套可能不到兩張電影票的價錢。
+保護地球：只做一件棉 T 恤，就要用掉大約 2,700 公升的水。買二手的，就不需要用新的水。
+有樂趣：你永遠不知道會找到什麼。有些人買到了看起來全新的名牌。
+幫助別人：許多二手店會用賺來的錢幫助有需要的人。
+想看你所在城市最棒的二手店名單，請翻到第 14 頁。
+給編輯的信
+親愛的編輯：
+我很喜歡你們關於二手衣的文章，但我想補充一點。我在二手店工作了八年，看到一個你們沒有提到的問題。
+因為二手衣很便宜，有些人買的比需要的多很多。有一位客人每星期都來，離開時帶著滿滿兩袋。幾個月後，她又把大部分衣服送回來給我們，其中很多從來沒穿過。我們不可能把收到的全部賣掉，所以最後有很多都丟掉了。
+我的建議很簡單。去任何一家店之前，先看看自己的衣櫃。把掉了鈕扣的襯衫補好。和朋友交換衣服。對地球最好的衣服，就是你已經擁有的那些。
+董法蘭 敬上
+@@ r-rc20
+公告：老街藝術節
+老街藝術節將在 10 月 16 日星期六和 10 月 17 日星期日舉行，上午 10 點到晚上 8 點。來自六個國家的四十多位藝術家，會在老建築的牆上作畫。遊客可以看他們工作，甚至可以一起畫郵局旁邊的那面牆。
+活動期間，老街禁止汽車進入。請從火車站搭免費公車，每十五分鐘一班。如果下雨，星期六的戶外音樂表演會移到學校體育館。壁畫會照常進行，因為藝術家會在帳篷下工作。
+我們需要三十位志工引導遊客。志工可以得到一件 T 恤和一份免費午餐。請在 9 月 30 日前到社區中心報名。
+新聞：老街活了過來
+五年前，老街大部分的店都關了，年輕人也紛紛離開。上週末，超過八千名遊客擠滿這條街，參加鎮上第一次的藝術節。
+這個藝術節是退休教師盧淑芬的點子，她就在這條街上出生。她說：「大家都說不會有人來看老牆。所以我請藝術家給它們一張新的臉。」
+星期六的大雨沒有擋住人潮。音樂表演太受歡迎，許多人只能站著看。在公車站附近開小餐館的康先生說：「我兩天賣出的麵，比平常一個月還多。」鎮上計畫每年都舉辦這個活動。
+@@ r-clz13
+在某些城市，你能借的東西遠遠不只是書。「物品圖書館」出借工具、帳篷、縫紉機，甚至樂器。它的概念很簡單。大多數人一輩子只會用到電鑽幾分鐘，所以沒有必要買一把。會員每年付一點錢，需要什麼就可以帶回家用一星期。結果，他們省了錢，家裡也多出空間。還有另一個好處。從來沒說過話的鄰居在這裡相遇，開始交流修東西的點子。一位會員說：「我來這裡是要借梯子，離開時卻多了一個新朋友。」
+@@ r-clz14
+你有沒有注意過，飛機上的食物沒什麼味道？該怪的不一定是廚師。在高空中，機艙裡的空氣非常乾燥，會讓鼻子變得比較不靈。我們所說的「味道」大多其實來自嗅覺，所以食物吃起來就很平淡。引擎的巨大噪音讓問題更嚴重。科學家發現，人在吵雜的地方，嚐不太出甜味和鹹味。不過，番茄汁在空中比在地面上更好喝，所以很多乘客只有搭飛機時才點它。下次搭飛機，不妨喝一點，看看你覺得如何。
+@@ q
+d-qa.0|問：你多久去一次健身房？　答：不太忙的話，一週兩次。
+d-qa.1|問：可以麻煩你把音樂關小聲嗎？　答：抱歉，我不知道太大聲了。
+d-qa.2|問：我聽說你沒得到那份工作。　答：對，不過我還在找。
+l-qa1.0|問：你在這裡工作多久了？　答：從去年十月開始。
+l-qa1.1|問：你覺得新經理怎麼樣？　答：她好像很友善，也很好聊。
+l-qa1.2|問：椅子上這件外套是誰的？　答：我想是 Peter 的。
+l-qa1.3|問：你昨晚怎麼沒接我電話？　答：我的手機沒電了。
+l-qa1.4|問：從這裡到郵局有多遠？　答：走路只要五分鐘。
+l-qa1.5|問：去動物園要搭哪一班公車？　答：236 號，在對面搭。
+l-qa2.0|問：可以幫我搬這些箱子嗎？　答：好啊，要放哪裡？
+l-qa2.1|問：今晚要不要跟我們一起吃晚餐？　答：我很想，但我得加班。
+l-qa2.2|問：我們何不搭計程車？　答：好主意，時間不早了。
+l-qa2.3|問：你介意我坐這裡嗎？　答：不介意，請坐。
+l-qa2.4|問：請問洗手間在哪裡？　答：直走，在轉角左轉。
+l-qa2.5|問：這週末去爬山，好嗎？　答：我寧願待在家休息。
+l-qa3.0|問：我到處都找不到我的皮夾。　答：你最後一次用是什麼時候？
+l-qa3.1|問：我下星期要動手術。　答：希望一切順利。
+l-qa3.2|問：這湯對我來說太鹹了。　答：我加點水進去。
+l-qa3.3|問：我的班機又延誤了。　答：你要等多久？
+l-qa3.4|問：我從來沒去看過棒球賽。　答：那你星期六該跟我一起去。
+l-qa3.5|問：有人把車停在我們家門口。　答：我們請他把車移開吧。
+l-qa4.0|問：你要付現還是刷卡？　答：付現，謝謝。
+l-qa4.1|問：你功課還沒寫完嗎？　答：還沒，還剩一頁。
+l-qa4.2|問：王醫師明天下午有空嗎？　答：抱歉，他的時間都約滿了。
+l-qa4.3|問：你有記得鎖門嗎？　答：糟了！我最好回去看一下。
+l-qa4.4|問：你對什麼過敏嗎？　答：有，我不能吃蝦。
+l-qa4.5|問：信來了嗎？　答：還沒，通常兩點左右會到。
+l-qa5.0|問：你今天怎麼這麼早回家？　答：我下午的課取消了。
+l-qa5.1|問：你的電腦怎麼了？　答：它一直自己關機。
+l-qa5.2|問：謝謝你幫我照顧狗。　答：我很樂意，牠真的很可愛。
+l-qa5.3|問：可以幫我看一下包包嗎？　答：可以，但請快一點。
+l-qa5.4|問：不好意思，我們的咖啡沒了。　答：沒關係，那我喝茶。
+l-qa5.5|問：你的面試還順利嗎？　答：我覺得表現得不錯。
+m1-qa.0|問：這個專案什麼時候要交？　答：下週結束以前。
+m1-qa.1|問：您的牛排要幾分熟？　答：五分熟，謝謝。
+m1-qa.2|問：抱歉讓你久等了。　答：沒關係，我也剛到。
+m1-qa.3|問：明天誰要演講？　答：林先生，除非他病還沒好。
+m1-qa.4|問：你不覺得這件洋裝穿去喪禮太鮮豔了嗎？　答：你說得對，我穿那件黑的。
+m1-qa.5|問：電梯又壞了。　答：看來我們得走樓梯了。
+m1-qa.6|問：你決定要主修什麼了嗎？　答：我在考慮電腦科學。
+m1-qa.7|問：你覺得住在鄉下怎麼樣？　答：很安靜，但沒什麼事可做。
+m1-qa.8|問：請問張小姐在嗎？　答：她在講另一通電話，您要稍等嗎？
+m1-qa.9|問：你應該提醒我要開會的。　答：我有啊，昨晚傳了訊息給你。
+m2-qa.0|問：你姊姊做什麼工作？　答：她是兒童醫院的護理師。
+m2-qa.1|問：這個位子有人坐嗎？　答：沒有，請坐。
+m2-qa.2|問：不知道你能不能開車載我去車站？　答：可以，你什麼時候要到？
+m2-qa.3|問：倫敦的天氣怎麼樣？　答：幾乎天天下雨。
+m2-qa.4|問：你沒看到我的眼鏡吧？　答：鋼琴上那副不是你的嗎？
+m2-qa.5|問：會議改到星期四了。　答：那我得改機票了。
+m2-qa.6|問：你多快可以畫完？　答：三天後應該就好了。
+m2-qa.7|問：婚禮那天如果下雨怎麼辦？　答：我們會改在飯店裡面辦。
+m2-qa.8|問：有什麼我可以幫忙的嗎？　答：你可以切菜。
+m2-qa.9|問：我們兩個都忘了帶相機。　答：沒關係，可以用我的手機。
+l-qa6.0|問：你還沒見過我們的新鄰居吧？　答：還沒，他們人怎麼樣？
+l-qa6.1|問：你不想休息一下嗎？　答：還不用，我快做完了。
+l-qa6.2|問：會議改到星期四了，對吧？　答：對，星期四兩點。
+l-qa6.3|問：要不要試試那家新的泰式餐廳？　答：好啊，聽說不錯。
+l-qa6.4|問：現在打給她會不會太晚？　答：她通常都到半夜才睡。
+l-qa6.5|問：你不介意等一下吧？　答：不介意，你慢慢來。
+l-qa7.0|問：明天誰要做簡報？　答：Kevin 主動說他要做。
+l-qa7.1|問：印表機又沒紙了。　答：櫃子裡還有一些。
+l-qa7.2|問：你的面試順利嗎？　答：比我預期的好。
+l-qa7.3|問：多的椅子放在哪裡？　答：去電梯旁邊那間找找看。
+l-qa7.4|問：要我幫大家影印嗎？　答：那真是幫了大忙。
+l-qa7.5|問：我搞不懂這個程式怎麼用。　答：我示範給你看。
+l-qa8.0|問：這雙鞋有八號的嗎？　答：我到後面查一下。
+l-qa8.1|問：您準備好點餐了嗎，還是需要多一點時間？　答：可以再給我們幾分鐘嗎？
+l-qa8.2|問：付現還是刷卡？　答：我付現。
+l-qa8.3|問：這湯有點鹹。　答：抱歉，我幫您換一碗。
+l-qa8.4|問：還需要什麼嗎？　答：不用，這樣就好，謝謝。
+l-qa8.5|問：可以給我一個袋子裝這些嗎？　答：可以，不過要兩塊錢。
+l-qa9.0|問：你覺得那部電影怎麼樣？　答：太長了，不過我看得很開心。
+l-qa9.1|問：我對路考很緊張。　答：別擔心，你練習很多了。
+l-qa9.2|問：我們恐怕錯過末班車了。　答：那我們一起搭計程車吧。
+l-qa9.3|問：我的貓從昨天就沒吃東西。　答：你最好帶牠去看獸醫。
+l-qa9.4|問：你比較喜歡山上還是海邊？　答：看季節。
+l-qa9.5|問：真不敢相信 Tom 得了第一名！　答：他真的很努力。
+l-qa10.0|問：陳小姐今天在辦公室嗎？　答：在，不過她正在開會。
+l-qa10.1|問：你在這裡等多久了？　答：從兩點半開始。
+l-qa10.2|問：要我幫您留話嗎？　答：好，請他回電給我。
+l-qa10.3|問：郵局今天幾點關門？　答：中午，因為是星期六。
+l-qa10.4|問：你多快可以到這裡？　答：大約二十分鐘後。
+l-qa10.5|問：抱歉，我好像打錯電話了。　答：沒關係，再見。
+d-voc.0|因為大霧，班機延誤了兩個小時。
+d-voc.1|收據要留著，以免你想退鞋子。
+d-voc.2|我爺爺八十多歲了，但還是精力充沛。他每天走五公里。
+d-voc.3|公司決定把會議延期，等所有成員都能出席再開。
+d-voc.4|我沒辦法專心看書，因為鄰居唱歌唱得很大聲。
+d-voc.5|這兩兄弟雖然長得像，個性卻完全不同。
+r-voc1.0|你下午可以提醒我打電話給牙醫嗎？我老是忘記。
+r-voc1.1|台灣以夜市和美味小吃聞名。
+r-voc1.2|那個男孩因為打破窗戶向老師道歉。
+r-voc1.3|戶外活動全都取消了，我們只好待在飯店。
+r-voc1.4|這種藥可能會讓你想睡，所以服用後應該避免開車。
+r-voc1.5|說明書太複雜了，沒有人看得懂。
+r-voc1.6|有兩百多人應徵這份工作，但只錄取一個。
+r-voc1.7|這家餐廳太熱門，要提前一週訂位。
+r-voc1.8|醫院內禁止吸菸。
+r-voc1.9|他對這座城市很熟，因為他在那裡開了十年計程車。
+r-voc2.0|醫生說病人兩週內就會完全康復。
+r-voc2.1|請填寫表格，再交回櫃台。
+r-voc2.2|你幫那位老太太提袋子，真是體貼。
+r-voc2.3|颱風過後，菜價通常會上漲。
+r-voc2.4|這間博物館每天吸引超過一千名遊客。
+r-voc2.5|沒有經理的許可，你不能進入大樓。
+r-voc2.6|兩家公司談了好幾個月，終於達成協議。
+r-voc2.7|我打了一整天電話給他，但他一直在忙線中。
+r-voc2.8|紙類和玻璃瓶應該回收，而不是丟掉。
+r-voc2.9|新法律會對小型企業造成很大的影響。
+m1-voc.0|這家飯店提供所有房客免費早餐。
+m1-voc.1|離開房間時請關燈，這樣才能節約能源。
+m1-voc.2|王先生非常固執。就算錯了，他也從不改變想法。
+m1-voc.3|這部電影改編自 1965 年發生在小鎮的真實故事。
+m1-voc.4|抱歉，經理現在不方便。您要留言嗎？
+m1-voc.5|警方請目擊者描述偷車的男子。
+m1-voc.6|我們塞在車陣裡快兩個小時。
+m1-voc.7|她父母不贊成她這麼年輕就結婚。
+m1-voc.8|團隊努力了好幾個月，終於在期限前完成專案。
+m1-voc.9|機器如果有任何問題，請先參考說明書。
+m2-voc.0|今晚會很冷，別忘了帶件外套。
+m2-voc.1|她工作這麼努力，真的應該好好放個長假。
+m2-voc.2|老師清楚說明了這台機器怎麼運作。
+m2-voc.3|那個男孩對旅行太興奮，前一晚都睡不著。
+m2-voc.4|這個村子的人口十年內從 900 人減少到 300 人。
+m2-voc.5|你必須出示學生證，門票才能打折。
+m2-voc.6|星期天與其待在家，我們何不去野餐？
+m2-voc.7|寶寶睡著了，請降低音量。
+m2-voc.8|很多人在事故中受傷，立刻被送往醫院。
+m2-voc.9|我不確定能不能去，要看老闆讓不讓我請假。
+r-voc3.0|醫生要他每餐飯後吃一顆藥。
+r-voc3.1|我叔叔說英文有很重的蘇格蘭口音。
+r-voc3.2|兩隊都很強，沒有人能預測比賽結果。
+r-voc3.3|我們抄捷徑穿過公園，所以早到了十分鐘。
+r-voc3.4|她猶豫了一下，才回答那個難題。
+r-voc3.5|飯店有免費接駁車，每小時載客人到機場。
+r-voc3.6|就算坐後座，也必須繫安全帶。
+r-voc3.7|把食物放上桌之前，請先擦桌子。
+r-voc3.8|那座舊橋不夠堅固，撐不住大卡車。
+r-voc3.9|他在全班面前叫老師「媽」，覺得很尷尬。
+r-voc4.0|飛機快要起飛了，請繫好安全帶。
+r-voc4.1|我們的車在高速公路上拋錨，只好打電話求救。
+r-voc4.2|我和弟弟輪流洗碗，我洗平日，他洗週末。
+r-voc4.3|牛奶用完了，你回家路上可以買一點嗎？
+r-voc4.4|颱風要來了，戶外演唱會因此取消。
+r-voc4.5|大家都說我姊姊像媽媽，眼睛和笑容都一樣。
+r-voc4.6|儘管下大雨，還是有好幾百人來看遊行。
+r-voc4.7|那個男人讓我想起我爺爺，他們笑起來都很大聲。
+r-voc4.8|我去洗手間的時候，可以幫我看一下包包嗎？
+r-voc4.9|這個尺寸目前恐怕缺貨，下週會再進貨。
+r-voc5.0|車坐得太久，孩子們都想睡了，很快就閉上眼睛。
+r-voc5.1|博物館允許遊客拍照，但不能用閃光燈。
+r-voc5.2|這對雙胞胎長得太像，很難分辨誰是誰。
+r-voc5.3|地震後，世界各地的人捐了食物和衣服。
+r-voc5.4|這家公司下個月要推出新手機，粉絲等不及要買。
+r-voc5.5|沒有證據證明他偷了錢，所以警方放他走。
+r-voc5.6|說明書太令人困惑，沒有人能把桌子組裝起來。
+r-voc5.7|訂計畫之前，先設定清楚的目標很重要。
+r-voc5.8|我祖父母住在鄉下地區，離大城市很遠。
+r-voc5.9|價格包含早餐和一張溫泉門票。
+r-voc6.0|兩國的新領導人見面後，兩國關係已經改善。
+r-voc6.1|規律運動可以降低罹患心臟病的風險。
+r-voc6.2|他非常謙虛，從來不提自己得過的獎。
+r-voc6.3|火車太擠了，我一路站到台中。
+r-voc6.4|賣家聲稱包包是真皮做的，其實不是。
+r-voc6.5|今天早上，新開的麵包店外面大排長龍。
+r-voc6.6|她整個週末都在準備期末考。
+r-voc6.7|市政府計畫把舊工廠改成博物館。
+r-voc6.8|謝謝您的耐心，我們會盡快回信。
+r-voc6.9|我的新鄰居很友善，看到誰都會微笑打招呼。
+g0.0|我們從小學就認識了。
+g0.1|她昨晚把鑰匙忘在公車上。
+g0.2|我哥哥通常騎腳踏車上班。
+g0.3|你吃過韓國料理嗎？
+g0.4|他大學畢業已經五年了。
+g0.5|這個月到目前為止，我們收到兩百多張訂單。
+g0.6|公車還沒來，所以我們還在等。
+g0.7|水在一百度沸騰。
+g0.8|我祖父母在 1970 年結婚，然後搬到台北。
+g0.9|她到目前為止去過日本三次。
+g0.10|Kevin 不在，他去銀行了。
+g0.11|你學英文多久了？
+g1.0|我們到電影院時，電影已經開演了。
+g1.1|電話響的時候，我正在洗澡。
+g1.2|請在這裡等到醫生回來。
+g1.3|媽媽煮飯的時候，爸爸在擺餐具。
+g1.4|她很緊張，因為她從來沒搭過飛機。
+g1.5|明年這個時候，我已經高中畢業了。
+g1.6|昨晚九點我正在看書，所以沒聽到電話。
+g1.7|她說她以前看過那部電影。
+g1.8|經理一到，我們就開會。
+g1.9|孩子們很累，因為他們玩了一整天。
+g1.10|報告沒寫完，我不會去睡。
+g1.11|我到家時，媽媽已經煮好晚餐，所以我們馬上就吃了。
+g2.0|昨晚有一扇窗戶被打破了。
+g2.1|學生和老師都不知道答案。
+g2.2|遊客的人數每年都在增加。
+g2.3|有一些人在店外面等。
+g2.4|林先生和他的兩個兒子都喜歡打高爾夫球。
+g2.5|每個房間都有自己的浴室。
+g2.6|我父母和我姊姊都不喝咖啡。
+g2.7|十公里對我來說太遠，走不到。
+g2.8|帶著兩隻狗的男孩是我的鄰居。
+g2.9|學新單字要花很多時間。
+g2.10|我們班每個人都想去海邊。
+g2.11|不只學生，連老師也對這次旅行很興奮。
+g3.0|新圖書館明年春天啟用。
+g3.1|您的訂單還沒寄出，請再等幾天。
+g3.2|會議室正在打掃，所以不能用。
+g3.3|意外是什麼時候發生的？
+g3.4|考試期間，所有手機都必須關機。
+g3.5|老先生被鄰居送到醫院。
+g3.6|這首歌是去年一位高中生寫的。
+g3.7|許多亞洲國家都種稻米。
+g3.8|這項工作必須在星期五前完成。
+g3.9|窗戶從上個月到現在都沒擦過。
+g3.10|你的手臂怎麼了？在流血！
+g3.11|我有受邀參加派對，但太忙沒辦法去。
+g4.0|地是濕的，昨晚一定下過雨。
+g4.1|你不用帶午餐，現場會提供食物。
+g4.2|我考試沒過，早知道該更用功。
+g4.3|那不可能是 John，他這星期在日本。
+g4.4|參觀者不可觸摸畫作，這是禁止的。
+g4.5|你咳成這樣，最好去看醫生。
+g4.6|他昨晚沒接電話，可能睡著了。
+g4.7|旅途這麼長，你一定累了，請坐。
+g4.8|你應該告訴我實話的，我擔心死了！
+g4.9|我年輕時游得很快，但現在不行了。
+g4.10|這裡不能停車，牌子上寫著「禁止停車」。
+g4.11|天快黑了，我們最好現在回家。
+g5.0|你介意關一下窗戶嗎？
+g5.1|她決定辭職，去旅行一年。
+g5.2|離開時別忘了關燈。
+g5.3|他一句話都沒說就離開房間。
+g5.4|我不習慣這麼早起床。
+g5.5|醫生建議多吃蔬菜。
+g5.6|期待很快收到你的消息。
+g5.7|她停下來買飲料，因為她口渴了。
+g5.8|擔心過去的事沒有用。
+g5.9|他年紀太小，不能開車。
+g5.10|我記得有鎖門，但現在門是開的。
+g5.11|我哥哥答應要幫我做功課。
+g6.0|老師要我們把這個句子寫十遍。
+g6.1|我需要把電腦送修。
+g6.2|她終於讓兒子去打掃房間了。
+g6.3|我剛才聽到有人叫我的名字。
+g6.4|我父母不准我十點以後還在外面。
+g6.5|你在哪裡拍照的？
+g6.6|請把箱子送到我辦公室。
+g6.7|這個悲傷的故事讓大家都哭了。
+g6.8|你剛才有看到那位老先生過馬路嗎？
+g6.9|我會請助理今天下午打給你。
+g6.10|老師幫我填寫表格。
+g6.11|他讓我們等了快一個小時。
+g7.0|贏得比賽的女孩是我表妹。
+g7.1|我有個朋友，他父親是有名的作家。
+g7.2|我們住的飯店靠近海邊。
+g7.3|我的車是去年買的，已經拋錨兩次了。
+g7.4|他給我一本書，說明怎麼拍出更好的照片。
+g7.5|我還記得我們第一次見面的那天。
+g7.6|車子被偷的那位女士報了警。
+g7.7|這是我們去年去過的餐廳。
+g7.8|他是唯一能解決這個問題的人。
+g7.9|告訴我你遲到的原因。
+g7.10|我姊姊住在加拿大，下星期要回家。
+g7.11|和我一起工作的人都很友善。
+g8.0|可以告訴我這個包包多少錢嗎？
+g8.1|不知道明天會不會下雨。
+g8.2|她需要的是好好休息。
+g8.3|我不懂他為什麼那麼生氣。
+g8.4|他說謊這件事讓大家都很驚訝。
+g8.5|沒有人知道他去了哪裡。
+g8.6|你知道火車幾點開嗎？
+g8.7|我不確定他會不會接受這個提議。
+g8.8|我問她從哪裡來。
+g8.9|吸菸確實有害健康。
+g8.10|請示範給我看怎麼使用這台機器。
+g8.11|他說的不是真的。
+g9.0|如果我有足夠的錢，就會買新筆電。（實際上沒有）
+g9.1|如果明天下雨，我們就待在家。
+g9.2|如果她當時有吃藥，早就好多了。（當時沒吃）
+g9.3|真希望我會說西班牙文，我下個月要去墨西哥。
+g9.4|如果我是你，會先跟老師談。
+g9.5|他表現得好像是老闆，其實只是個職員。
+g9.6|如果我早知道你住院，就會去看你。（當時不知道）
+g9.7|如果你贏了一百萬元，會做什麼？
+g9.8|你休息一下，就會覺得好一點。
+g9.9|真希望我去年有聽她的建議。
+g9.10|沒有你幫忙，我們昨天不可能完成工作。
+g9.11|我們該回家了，都快半夜了。
+g10.0|今年夏天比去年夏天熱很多。
+g10.1|你愈早出發，路上的車就愈少。
+g10.2|她是隊上最有經驗的球員。
+g10.3|台北的人口比台南多。
+g10.4|我的舊手機沒有這支貴。
+g10.5|這座橋是那座的三倍長。
+g10.6|火車和公車，哪一個比較快？
+g10.7|這是我看過最好笑的電影。
+g10.8|Tom 跑得比隊上任何人都快。
+g10.9|天氣愈來愈冷了。
+g10.10|這間房和那間一樣大，價錢卻是兩倍。
+g10.11|健康遠比金錢重要。
+g11.0|儘管塞車很嚴重，我們還是準時到了。
+g11.1|除非你現在就走，不然會遲到。
+g11.2|那家飯店很貴，而且服務很差。
+g11.3|他雖然只有十歲，卻會說三種語言。
+g11.4|野餐因為天氣不好而取消。
+g11.5|帶著雨傘，不然你會淋濕。
+g11.6|我很累，但還是工作到半夜。
+g11.7|他努力讀書，為了通過考試。
+g11.8|只要不更改設定，你就可以用我的電腦。
+g11.9|我走路回家的時候，看到一場車禍。
+g11.10|Amy 和她妹妹都很會畫畫。
+g11.11|快一點，不然你會錯過火車。
+g12.0|電影太無聊了，我看到睡著。
+g12.1|站在門邊的女士是我老闆。
+g12.2|我們對人群的規模感到驚訝。
+g12.3|巴西說的語言是葡萄牙語。
+g12.4|從山頂上看，這座城市很美。
+g12.5|他覺得累，所以很早就去睡了。
+g12.6|我有興趣學做菜。
+g12.7|她不知道該說什麼，只是微笑。
+g12.8|1950 年蓋的那座橋，今天還在使用。
+g12.9|他的演講太感人了，大家都鼓掌。
+g12.10|那個令人震驚的消息讓她哭了。
+g12.11|店外面有很多人在排隊。
+g13.0|我們時間不多，火車五分鐘後就要開了。
+g13.1|她在這裡沒什麼朋友，因為才剛搬來。
+g13.2|面試前，他給了我兩個建議。
+g13.3|消息太好了，她高興得哭了。
+g13.4|壺裡還有一點咖啡，你要喝嗎？
+g13.5|辦公室買了一些新設備。
+g13.6|可以給我一些那家飯店的資訊嗎？
+g13.7|演唱會人太多，我們動都動不了。
+g13.8|你要帶多少行李？
+g13.9|她很誠實，你可以相信她。
+g13.10|我沒剩什麼錢了，所以沒辦法買午餐。
+g13.11|他每天晚上彈鋼琴。
+g14.0|她有兩隻貓，一隻黑的，另一隻白的。
+g14.1|這件襯衫太小了，可以拿另一件給我看嗎？
+g14.2|有些人喜歡茶，有些人比較喜歡咖啡。
+g14.3|我的雨傘壞了，得買一把新的。
+g14.4|學生們互相幫忙完成專題。
+g14.5|他煮飯時切到自己。
+g14.6|我有兩個兄弟，他們都住在台北。
+g14.7|桌上本來有三把鑰匙，一把在這裡，其他的在哪裡？
+g14.8|兩個答案都不對，都是錯的。
+g14.9|這個包包是你的還是她的？
+g14.10|我想試穿這雙鞋，但我需要大一點的。
+g14.11|別客氣，把這裡當自己家，晚餐快好了。
+g15.0|這家店營業到晚上九點。
+g15.1|所有表格必須在 5 月 28 日前交出。
+g15.2|電影放映時，我睡著了。
+g15.3|我們通常星期天早上去爬山。
+g15.4|這件外套是我弟弟的。
+g15.5|她在這裡工作十年了。
+g15.6|會議將在 7 月 5 日舉行。
+g15.7|她在 1998 年出生。
+g15.8|他很會修電腦。
+g15.9|我們必須在兩天內完成工作。
+g15.10|我昨天在機場巧遇一位老朋友。
+g15.11|圖書館就在公園對面。
+g16.0|這個蛋糕很好吃。
+g16.1|他英文說得很流利。
+g16.2|那天太熱了，我們就待在室內。
+g16.3|我累到眼睛幾乎睜不開。
+g16.4|她不夠高，碰不到最上層的架子。
+g16.5|寶寶在睡覺，請保持安靜。
+g16.6|她聽到壞消息時，看起來很難過。
+g16.7|他開車很小心，因為上星期收到一張罰單。
+g16.8|咖啡太燙了，不能喝。
+g16.9|請說大聲一點，讓大家都聽得到。
+g16.10|我已經寫完功課，現在可以出門了。
+g16.11|他努力工作，終於升遷了。
+g17.0|你去過花蓮，對不對？
+g17.1|我們休息一下，好嗎？
+g17.2|「我不喜歡恐怖片。」「我也不喜歡。」
+g17.3|「Amy 考試通過了。」「Kevin 也是。」
+g17.4|他幾乎不運動，對吧？
+g17.5|不要遲到，好嗎？
+g17.6|她不會開車，對吧？
+g17.7|這附近有一家銀行，對不對？
+g17.8|你哥哥在醫院工作，對不對？
+g17.9|「我好餓。」「我也是，我們去吃吧。」
+g17.10|今天早上沒有人打給我，對吧？
+g17.11|「還要再來點茶嗎？」「好，一點點就好，謝謝。」
+g18.0|我從來沒看過這麼美的夕陽。
+g18.1|直到他離開，我才發現自己有多喜歡他。
+g18.2|我就是在京都遇見我太太的。
+g18.3|這裡的食物不但好吃，而且便宜。
+g18.4|我真的相信你，但我需要更多證據。
+g18.5|暴風雨過後，我們才能出門。
+g18.6|他上班很少遲到。
+g18.7|我才剛坐下，電話就響了。
+g18.8|公車來了！走吧。
+g18.9|是我姊姊告訴我這個消息的。
+g18.10|他完全不知道這個派對是為他辦的。
+g18.11|山頂上矗立著一座古老的廟。
+g19.0|她花了兩個小時煮晚餐。
+g19.1|這次修理花了我三千元。
+g19.2|可以借我你的雨傘嗎？我明天還你。
+g19.3|今天早上六點日出。
+g19.4|他躺在沙發上睡著了。
+g19.5|走路到車站大約要十分鐘。
+g19.6|有問題請舉手。
+g19.7|可以告訴我怎麼去車站嗎？
+g19.8|可以跟你借筆嗎？我的忘在家裡了。
+g19.9|她把書放在桌上就離開了。
+g19.10|壞天氣影響了我們的計畫。
+g19.11|他弄丟鑰匙，所以打不開門。
+</script>
 <script>
 /* 題目圖:黑白線稿,模仿試題冊。一律白底,深色模式也一樣。 */
 const PIC=(()=>{
@@ -7014,6 +7717,9 @@ const parseSets=(id)=>{let s=null,q=null,ctx=null,fresh=true,tab=null;
 parseSets('listening');parseSets('reading');
 Object.values(SETS).forEach(s=>s.q.forEach(q=>QX[q.id]=q));
 G.forEach(g=>g.q.forEach(q=>QX[q.id]=q));
+/* 中文對照：文章一段對一段，題目一題一行。作答後才看得到 */
+{let s=null,qz=false;raw('zh').forEach(l=>{if(l.startsWith('@@ ')){const k=l.slice(3).trim();qz=k==='q';s=SETS[k];if(s)s.C=[];return}
+ if(!l.trim())return;if(!qz)return s?.C.push(l);const i=l.indexOf('|'),q=QX[l.slice(0,i)];if(q)q.tz=l.slice(i+1)})}
 const drill=p=>Object.values(SETS).filter(s=>s.use==='drill'&&s.part===p);
 
 const WR=[],SP=[];
@@ -7091,12 +7797,13 @@ const speak=(list,{rate,end}={})=>{
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const main=()=>$('#main');
 const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav();
- const on=!!P||!!$('.prog,.exambar',main());document.body.classList.toggle('doing',on);awake(on)};
+ const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);awake(on)};
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
 const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wlOn)awake(true)});
-const backBtn=(h,t)=>`<button class="back" data-a="go" data-h="${h}">${IC.back}${t}</button>`;
+/* 第三個參數：這一頁是在練習，手機上收起底部選單 */
+const backBtn=(h,t,on)=>`<button class="back" ${on?'data-do':''} data-a="go" data-h="${h}">${IC.back}${t}</button>`;
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">${[1,2,3,4,5,6].map(i=>`<i class="${i<=b?'on':''}"></i>`).join('')}</span>`;
 
@@ -7182,9 +7889,16 @@ const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextSte
 /* ---------- 選單 ---------- */
 const NAV=[['today','今天'],['*','練習'],['vocab','單字'],['grammar','文法'],['listen','聽力'],['read','閱讀'],['write','寫作'],['speak','口說'],['*','複習與檢查'],['notes','重點整理'],['errors','錯題本'],['mock','模擬考'],['progress','進度'],['-'],['exam','說明'],['settings','設定']];
 const MOB=['today','vocab','listen','read'];
+/* 選單圖示：單色線條，顏色跟著文字走 */
+const NI={today:'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',vocab:'M8 4h11a1 1 0 0 1 1 1v11M5 8h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM7.500 17l2.500-6 2.500 6M8.300 15.200h3.400',grammar:'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',listen:'M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z',read:'M12 6.500C10 5 7 4.500 3 4.500v13c4 0 7 .5 9 2 2-1.500 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.500v13',write:'M4 20l1-4.500L16 4.500 19.500 8 8.500 19zM13.500 7L17 10.500',speak:'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6',notes:'M6 4h12v16l-6-4-6 4z',errors:'M4 12a8 8 0 1 0 8-8 8.600 8.600 0 0 0-6 2.500L4 8.500M4 4v4.500h4.500',mock:'M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 9v4l2.800 1.800M9.500 2h5',progress:'M5 20v-7M12 20V5M19 20V10',exam:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5.500M12 7.500v.2',settings:'M4 7h9M17 7h3M4 17h3M11 17h9M15 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',more:'M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z',close:'M6 6l12 12M18 6L6 18'};
+const ni=k=>`<svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="${NI[k]}"/></svg>`;
 const nav=()=>{const c=(location.hash.slice(1)||'today').split('/')[0].replace('how','exam'),n={vocab:dueN()||'',errors:dueErr().length||''};
- $('#nav').innerHTML=`<div class="brand">英檢中級<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':`<a href="#${h}" class="${MOB.includes(h)?'':'x'}" ${c===h?'aria-current="page"':''}>${t}${n[h]?`<span class="n" title="今天到期">${n[h]}</span>`:''}</a>`).join('')+`<button id="morebtn" data-a="more" ${MOB.includes(c)?'':'class="cur"'}>更多</button>`;
- $('#nav').classList.remove('open')};
+ const a=(h,t,x='')=>`<a href="#${h}" class="${x}" ${c===h?'aria-current="page"':''}>${ni(h)}<span class="t">${t}</span>${n[h]?`<span class="n" title="今天到期">${n[h]}</span>`:''}</a>`;
+ /* 手機底部放不下的，分組放進「更多」 */
+ const gs=[];NAV.forEach(([h,t])=>h==='*'?gs.push([t,[]]):h==='-'?gs.push(['其他',[]]):MOB.includes(h)||gs[gs.length-1][1].push([h,t]));
+ $('#nav').innerHTML=`<div class="brand">英檢中級<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':a(h,t,MOB.includes(h)?'':'x')).join('')+`<button id="morebtn" data-a="more" ${MOB.includes(c)?'':'class="cur"'}></button><div id="more">${gs.map(([t,l])=>`<h2>${t}</h2><div class="mg">${l.map(([h,t])=>a(h,t)).join('')}</div>`).join('')}</div>`;
+ menu(false)};
+const menu=on=>{document.body.classList.toggle('menu',on);const b=$('#morebtn');b.innerHTML=ni(on?'close':'more')+`<span class="t">${on?'關閉':'更多'}</span>`;b.setAttribute('aria-expanded',on)};
 
 /* ---------- 共用：分頁籤、中英混排、線索標記 ---------- */
 const TB={};
@@ -7216,8 +7930,8 @@ const vToday=()=>{
  if(lr&&t>=lr.r&&lr.sw===0&&t<=SW[0].b)note=`<div class="notice"><b>趕快報說寫</b> 聽讀成績已公布，${md(SW[0].d)} 說寫報名只到 ${md(SW[0].b)}。</div>`;
  const sw=left<0&&SW.find(x=>x.d>=t);if(sw&&!note&&t<=sw.b)note=`<div class="notice"><b>記得報名說寫</b> ${md(sw.d)} 說寫的報名期間是 ${md(sw.a)}–${md(sw.b)}。沒通過聽讀的話，到<a href="#settings">設定</a>改成下一場聽讀。</div>`;
  const bk=S.backup||S.start;if(!note&&tnum()-dnum(bk)>=14)note=`<div class="notice"><b>備份進度</b> 已經 ${tnum()-dnum(bk)} 天沒備份。到<a href="#settings">設定</a>按一下「下載備份」。</div>`;
- show(`<div class="today-top"><div><h1>${n?(done?'繼續今天的練習':'今天照這個順序練'):'今天的練習做完了'}</h1><p class="gray" style="margin:0">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p></div>
- <div class="count">${left>=0?`<span class="gray">距離聽讀 ${md(ex)}</span><br><b>${left}</b> 天`:sw?`<span class="gray">距離說寫 ${md(sw.d)}</span><br><b>${daysTo(sw.d)}</b> 天`:`<span class="gray">聽讀 ${md(ex)} 已考完</span>`}</div></div>${note}
+ show(`<div class="today-top"><div><h1>${n?(done?'繼續今天的練習':'今天照這個順序練'):'今天的練習做完了'}</h1><p class="gray" style="margin:0">${md(t)}（${wk(t)}）<span class="dv">　</span>${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p></div>
+ <div class="count">${left>=0?`<span class="gray">距離聽讀<span class="hm"> ${md(ex)}</span></span><br><b>${left}</b> 天`:sw?`<span class="gray">距離說寫<span class="hm"> ${md(sw.d)}</span></span><br><b>${daysTo(sw.d)}</b> 天`:`<span class="gray">聽讀 ${md(ex)} 已考完</span>`}</div></div>${note}
  <ol class="path">${p.map((s,i)=>`<li class="${s.done?'done':s===n?'now':''}"><span class="dot">${s.done?TICK:i+1}</span><a href="#${stepHash(s)}"><span><strong>${esc(s.t)}</strong><span class="gray">${s.done?'完成':half(s)||esc(s.s)}</span></span><span class="m">${s.done?'':s.m+' 分鐘'}</span></a></li>`).join('')}</ol>
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>${done?'繼續':'開始'}：${esc(n.t)}</button>`:`<button class="btn main big" data-a="extra" data-primary>還想練，再排一輪</button>`}</div>${left>=0?routeH():''}`)};
 const vWelcome=()=>{const o=S.set;show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
@@ -7333,12 +8047,18 @@ const scriptH=q=>{const ln=(who,t,v)=>`<div class="ln"><button class="iconbtn" d
  else if(c?.lines)h=c.lines.map(([w,t])=>ln(w==='W'?'女':'男',t,w)).join('')+ln('問',q.q,'M');
  else if(c?.talk)h=splitS(c.talk).map(t=>ln('',t,hash(q.id)%2?'M':'F')).join('')+ln('問',q.q,'M');
  else h=ln('問',q.q,'M');
- return`<div class="script">${h}</div>${q.z?`<p class="gray">${esc(q.z)}</p>`:''}`};
+ return`<div class="script">${h}</div>${q.z||q.tz?`<p class="gray">${esc(q.z||q.tz)}</p>`:''}`};
+/* 一題的完整解說，模擬考結果和錯題本共用。a＝當時選的，-1＝沒作答，不給就不列 */
+const qFull=(q,a)=>`${ctxH(q)}${isL(q)?scriptH(q):`<p class="en"><b>${SETS[q.set]?.part==='clz'?`(${q.q})`:fillH(q)}</b></p>`}<p class="en"><b class="green">${TICK} ${esc(q.o[0])}</b>${a>0?`<br><span class="red">${CROSS} ${esc(q.o[a])}</span>`:a===-1?'<br><span class="gray" style="font-family:var(--zh)">沒有作答</span>':''}</p><p>${esc(q.e)}</p>${tzH(q)}`;
+/* 答案填回句子。有兩個空格的題目，答案用「 … 」分開 */
+const fillH=q=>{const a=q.o[0].split(' … ');let i=0;return q.q.split('___').map(glossH).reduce((x,y)=>`${x}<span class="blank fill">${esc(a[i++]??a[0])}</span>${y}`)};
+const tzH=q=>!isL(q)&&q.tz?`<p class="gray">${esc(q.tz)}</p>`:'';
 const optsH=(q,ord,a,{shown,letters,act='pick',id=''}={})=>`<div class="opts ${letters?'letters':''}" role="group">${ord.map((o,k)=>{const cls=shown?(o===0?'ok':a===k?'no':''):(a===k?'sel':'');
  return`<button class="opt ${cls}" data-a="${act}" data-k="${k}" ${id!==""?`data-q="${id}"`:''} ${shown?'disabled':''} ${!shown?`aria-pressed="${a===k}"`:''}><span class="k">${AB[k]}</span>${letters?'':`<span class="tx">${esc(q.o[o])}</span>`}${shown&&(o===0||a===k)?`<span class="st">${o===0?TICK+' 正解':CROSS+' 你選的'}</span>`:''}</button>`}).join('')}</div>`;
 const WHY=['單字不懂','文法不會','沒聽清楚','看太快','用猜的'];
-const whyH=id=>`<div class="why" data-why="${id}"><span class="gray small">為什麼錯？</span>${WHY.map(w=>`<button data-a="why" data-q="${id}" data-w="${w}" aria-pressed="${S.e[id]?.y===w}">${w}</button>`).join('')}</div>`;
-const passageH=(s,{fill,gloss}={})=>{const f=gloss?glossH:esc;return`<div class="passage">${s.H?`<p class="hd">${esc(s.H)}</p>`:''}${s.P.map(p=>p.startsWith('## ')?`<h3 class="doc">${esc(p.slice(3))}</h3>`:`<p>${f(p).replace(/\[(\d)\]/g,(m,n)=>{const q=s.q[n-1];return fill?`<span class="blank fill">(${n}) ${esc(q.o[0])}</span>`:`<span class="blank">(${n})</span>`})}</p>`).join('')}</div>`};
+const whyH=id=>`<div class="why" data-why="${id}"><span class="gray small">為什麼錯？</span>${WHY.filter(w=>w!=='沒聽清楚'||isL(QX[id])).map(w=>`<button data-a="why" data-q="${id}" data-w="${w}" aria-pressed="${S.e[id]?.y===w}">${w}</button>`).join('')}</div>`;
+/* zh：作答後才給，文章每段下面有中文，按「看中文」才打開 */
+const passageH=(s,{fill,gloss,zh}={})=>{const f=gloss?glossH:esc,z=zh&&s.C?.length===s.P.length;return`<div class="passage">${z?'<button class="btn sm pzb" data-a="pz" aria-pressed="false">看中文</button>':''}${s.H?`<p class="hd">${esc(s.H)}</p>`:''}${s.P.map((p,i)=>(p.startsWith('## ')?`<h3 class="doc">${esc(p.slice(3))}</h3>`:`<p>${f(p).replace(/\[(\d)\]/g,(m,n)=>{const q=s.q[n-1];return fill?`<span class="blank fill">(${n}) ${esc(q.o[0])}</span>`:`<span class="blank">(${n})</span>`})}</p>`)+(z?`<p class="pz">${esc(s.C[i])}</p>`:'')).join('')}</div>`};
 const stage=(names,i)=>`<ol class="stage">${names.map((n,k)=>`<li class="${k<i?'past':k===i?'on':''}">${k<i?TICK+' ':''}${n}</li>`).join('')}</ol>`;
 
 /* ---------- 一次一題 ---------- */
@@ -7359,10 +8079,11 @@ const qPlay=r=>{const x=Q.items[Q.i],p=$('#pst');if(p)p.textContent='播放中';
 const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,ok=x.ord[k]===0;if(ok)Q.ok++;record(q,ok,{err:Q.err});qSave();
  if(isL(q))hush();
  /* 作答後，選項和題目裡的字也可以點開看中文 */
- $('#ob').innerHTML=optsH(q,x.ord,k,{shown:1});if(!isL(q)&&!SETS[q.set]?.P.length){const st=$('.stem');if(st)st.innerHTML=q.q.split('___').map(glossH).join(`<span class="blank fill">${esc(q.o[0])}</span>`)}const p=$('#pst');if(p)p.textContent=isL(q)?'看著稿再聽一次，然後跟著唸':'';const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],2);
- $('#fb').innerHTML=`<div class="fb"><p class="verdict ${ok?'green':'red'}">${ok?'答對':'答錯'}</p><p>${esc(q.e)}</p>${Q.lesson?`<p class="gray small">這題考的是第 ${q.g+1} 課「${G[q.g].t}」</p>`:''}${isL(q)?scriptH(q):''}${ok?'':whyH(q.id)}</div>
+ $('#ob').innerHTML=optsH(q,x.ord,k,{shown:1});if(!isL(q)&&!SETS[q.set]?.P.length){const st=$('.stem');if(st)st.innerHTML=fillH(q)}const pg=$('.passage');if(pg&&SETS[q.set]?.P.length)pg.outerHTML=passageH(SETS[q.set],{gloss:1,zh:1});const p=$('#pst');if(p)p.textContent=isL(q)?'看著稿再聽一次，然後跟著唸':'';const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],2);
+ $('#fb').innerHTML=`<div class="fb"><p class="verdict ${ok?'green':'red'}">${ok?'答對':'答錯'}</p><p>${esc(q.e)}</p>${tzH(q)}${Q.lesson?`<p class="gray small">這題考的是第 ${q.g+1} 課「${G[q.g].t}」</p>`:''}${isL(q)?scriptH(q):''}${ok?'':whyH(q.id)}</div>
  <div class="actions"><button class="btn main big" data-a="qnext" data-primary>${Q.i+1<Q.items.length?'下一題':'看結果'}</button>${isL(q)?`<button class="btn" data-a="shadow">跟讀一遍</button>`:''}<span class="keys"><kbd>Enter</kbd> 下一題${isL(q)?'　<kbd>空白鍵</kbd> 再聽':''}</span></div>`;
- const b=$('#fb');if(b.getBoundingClientRect().top>innerHeight*.7)b.scrollIntoView({block:'center'})};
+ /* 捲到解說都看得到，但「答對／答錯」不能跑出畫面上緣 */
+ const f=$('#fb .fb').getBoundingClientRect(),n=f.bottom+$('#fb .actions').offsetHeight-innerHeight;if(n>0)scrollBy(0,Math.min(n,f.top-12))};
 /* 跟讀:逐句播放,每句後面留時間給人唸 */
 const shadow=()=>{const q=Q.items[Q.i].q,c=q.ctx,ls=q.part==='qa'?[['F',q.q]]:c?.lines?c.lines:c?.talk?splitS(c.talk).map(t=>['F',t]):[['F',q.o[0]]],a=[];
  ls.forEach(([v,t])=>splitS(t).forEach(z=>a.push({t:z,v},{pause:900+z.length*75})));
@@ -7391,10 +8112,10 @@ const czShow=keep=>{const s=P.s,i=P.cur,q=s.q[i],left=P.a.filter(a=>a==null).len
  show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">先把整篇讀過一遍，再一格一格選。想改哪一格，就按文章裡的那一格。</p><div class="split"><div class="lft">${czPass()}</div><div class="czo"><p class="stem"><b>第 (${i+1}) 格</b></p><div id="ob" class="${g2(q)}">${optsH(q,P.ord[i],P.a[i],{act:'czpick'})}</div></div></div>
  <div class="actions"><button class="btn big ${left?'':'main'}" data-a="gcheck" data-primary>對答案</button><span class="gray">${left?`還有 ${left} 格沒填`:'都填好了'}</span><span class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選答案</span></div>`,keep);
  if(keep&&innerWidth<1080){const r=$('.cz.on').getBoundingClientRect();if(r.top<0||r.bottom>$('.czo').getBoundingClientRect().top-8)scrollBy(0,r.top-90)}};
-const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">文章裡有虛線的字可以點開看中文。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):''}</section>`}).join('')}</div></div>
+const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">有虛線的字可以點開看意思，看不懂整句就按「看中文」。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1,zh:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):''}</section>`}).join('')}</div></div>
  <div class="actions"><button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.c} / ${s.q.length} 題答對</b></div>`,true)};
 const gShow=keep=>{const s=P.s,sh=P.shown;if(s.part==='clz')return sh?czDone():czShow(keep);
- show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'文章裡有虛線的字可以點開看中文。':`先看題目再讀文章，建議 ${s.H.includes('長文')?7:5} 分鐘內完成。`}</p><div class="split"><div class="lft">${passageH(s,{gloss:sh})}</div><div>
+ show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'有虛線的字可以點開看意思，看不懂整句就按「看中文」。':`先看題目再讀文章，建議 ${s.H.includes('長文')?7:5} 分鐘內完成。`}</p><div class="split"><div class="lft">${passageH(s,{gloss:sh,zh:sh})}</div><div>
  ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?'':whyH(q.id)}`:''}</section>`).join('')}</div></div>
  <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
 const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}$('#q'+m).scrollIntoView({block:'center'});return}
@@ -7437,7 +8158,7 @@ const dCheck=()=>{if(D.done)return;const v=D.q[D.i],u=$('#dt').value;if(!u.trim(
 const nextOf=(all,st)=>all.find(x=>!st[x.id]?.n)||[...all].sort((a,b)=>st[a.id].d-st[b.id].d)[0];
 /* 寫作和口說的清單頁。ks：[代號, 名稱, 說明, 對應的題型攻略] */
 const outList=(key,ks,all,st,right,sub=()=>'')=>{const cur=TB[key]||ks[0][0],k=ks.find(x=>x[0]===cur),ls=all.filter(w=>w.k===cur),s=nextOf(ls,st);
- return`${tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]}))}<section><h2>${k[1]}</h2><p class="gray">${k[2]}</p>${k[3]?tipH(k[3]):''}<p><button class="btn main big" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${s.t}</button></p>
+ return`${tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]}))}<section><h2>${k[1]}</h2><p class="gray">${k[2]}</p>${k[3]?tipH(k[3]):''}<p style="margin-bottom:22px"><button class="btn main big" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${s.t}</button></p>
  <ul class="list">${ls.map(w=>`<li><a href="#${key}/${w.id}"><span class="t">${w.t}${sub(w)}</span><span class="r">${right(st[w.id])}</span></a></li>`).join('')}</ul></section>`};
 
 /* ---------- 寫作 ---------- */
@@ -7448,10 +8169,10 @@ const vWrite=id=>{
  const w=byId(WR,id);if(!w||!['sent','pass','essay'].includes(w.k))return go('write');TB.write=w.k;
  if(w.k==='sent'){WS={w,i:0,ok:0};return wsShow()}
  const r=S.w[id]||{},es=w.k==='essay';
- show(`${backBtn('write','寫作')}<h1>${w.t}</h1>${es?'<div class="split"><div class="lft">':''}<div class="panel" style="font-size:var(--s3)">${esc(w.C)}</div>
+ show(`${backBtn('write','寫作',1)}<h1>${w.t}</h1>${es?'<div class="split"><div class="lft">':''}<div class="panel" style="font-size:var(--s3)">${esc(w.C)}</div>
  ${es?`<section><h2>先照這個順序想內容</h2><ul class="ruleset">${w.O.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></section><section><h2>可以用的句子</h2><ul class="ruleset">${w.U.map(o=>`<li class="en">${esc(o)}</li>`).join('')}</ul></section></div><div>`:''}
  <section><h2>你的${es?'作文':'翻譯'}</h2><textarea id="wt" class="${es?'tall':''}" data-id="${id}" spellcheck="false" aria-label="輸入英文">${esc(r.x||'')}</textarea><p class="gray num" id="wc" style="margin-top:6px"></p></section>${es?'</div></div>':''}
- <div id="fb"></div><div class="actions" id="wa"><button class="btn main big" data-a="wmodel" data-id="${id}" data-primary>寫完了，看範例</button><button class="btn" data-a="wcopy" data-id="${id}">複製去請 Claude 批改</button></div>`);wcount()};
+ <div id="fb"></div><div class="actions" id="wa"><button class="btn main big" data-a="wmodel" data-id="${id}" data-primary>寫完了，看範例</button></div>`);wcount()};
 const wcount=()=>{const t=$('#wt');if(!t)return;const n=(t.value.match(/[A-Za-z0-9'’-]+/g)||[]).length,s=(t.value.match(/[.!?](\s|$)/g)||[]).length,es=byId(WR,t.dataset.id).k==='essay';$('#wc').textContent=`${n} 字、${s} 句${es?'（目標約 120 字、8 至 12 句）':''}　草稿會自動保存`};
 const wModel=id=>{const w=byId(WR,id),t=$('#wt').value.trim();if(t.split(/\s+/).length<8){toast('先自己寫，寫不完整也沒關係');$('#wt').focus();return}
  const es=w.k==='essay',ck=es?['內容有回答題目的每一點','有開頭、經過、結尾','用了連接詞（However、Therefore、First）','過去的事都用過去式','主詞和動詞一致（he goes、they go）','約 120 字']:w.K;
@@ -7479,10 +8200,10 @@ let K=null;
 const vSpeak=id=>{
  if(!id)return show(`<h1>口說</h1><p class="lead">正式考試約 15 分鐘、13 題，對著麥克風錄音，80 分通過。錄音只留在這個畫面，離開就清除。<a href="#notes/ssent">萬用句型</a></p>${outList('speak',[['read','朗讀短文','考試第一部分，2 篇。看 1 分鐘，2 分鐘內唸完。','朗讀短文'],['ans','回答問題','考試第二部分，10 題。題目播兩次，第 1–5 題各 15 秒，第 6–10 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第三部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述']],SP,S.sp,r=>r?`練過 ${r.n} 次`:'還沒做',w=>w.k==='read'?`<small class="en">${esc(w.P.split(' ').slice(0,7).join(' '))} …</small>`:'')}`);
  const s=byId(SP,id);if(!s||!['read','ans','desc'].includes(s.k))return go('speak');TB.speak=s.k;K={s,i:0};
- if(s.k==='read')return show(`${backBtn('speak','口說')}<h1>${s.t}</h1>${stage(['聽示範','錄自己的','比較'],0)}<div class="passage" style="font-size:var(--s4)">${glossH(s.P)}</div><p class="trap" style="border:0;padding:0"><b>發音重點</b>　${esc(s.T)}</p>
-  <div class="player"><button class="btn" data-a="say" data-t="${esc(s.P)}">${IC.play}聽示範</button><button class="btn" data-a="say" data-t="${esc(s.P)}" data-r=".75">慢速</button><button class="btn" data-a="rrec">${IC.rec}<span>開始錄音</span></button><span class="clock" id="rt"></span></div><div id="mine" style="margin-bottom:16px"></div><div id="asr"></div>
+ if(s.k==='read')return show(`${backBtn('speak','口說',1)}<h1>${s.t}</h1>${stage(['聽示範','錄自己的','比較'],0)}
+  <div class="player top"><button class="btn" data-a="say" data-t="${esc(s.P)}">${IC.play}聽示範</button><button class="btn" data-a="say" data-t="${esc(s.P)}" data-r=".75">慢速</button><button class="btn" data-a="rrec">${IC.rec}<span>開始錄音</span></button><span class="clock" id="rt"></span></div><div id="mine" style="margin-bottom:16px"></div><div class="passage big">${glossH(s.P)}</div><p class="trap" style="border:0;padding:0"><b>發音重點</b>　${esc(s.T)}</p><div id="asr"></div>
   <div class="actions"><button class="btn main big" data-a="spdone" data-primary>練完了</button>${'webkitSpeechRecognition'in window?'<button class="btn" data-a="asr">檢查發音（語音辨識）</button>':''}</div>`);
- if(s.k==='desc')return show(`${backBtn('speak','口說')}<h1>${s.t}</h1>${PIC(s.G)}<ul class="ruleset" style="margin-bottom:20px">${s.N.map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="player"><span id="kst">先看圖 30 秒，想好順序：地點 → 人物 → 動作 → 物品 → 自己的經驗</span><span class="clock" id="rt"></span></div><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div><div class="actions" id="ka"><button class="btn main big" data-a="dstart" data-primary>開始計時</button><button class="btn" data-a="kans">直接看範例</button></div>`);
+ if(s.k==='desc')return show(`${backBtn('speak','口說',1)}<h1>${s.t}</h1><div class="player top"><span id="kst">順序：地點 → 人物 → 動作 → 物品 → 自己的經驗</span><span class="clock" id="rt"></span></div>${PIC(s.G)}<ul class="ruleset" style="margin-bottom:20px">${s.N.map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div><div class="actions" id="ka"><button class="btn main big" data-a="dstart" data-primary>開始計時</button><button class="btn" data-a="kans">直接看範例</button></div>`);
  kShow()};
 const kShow=()=>{const s=K.s,q=s.Q[K.i];if(!q){doneS(s.id);return finish({t:s.t,sub:'講不順的題目，把範例大聲唸三遍，再換成自己的內容。',back:'speak',backT:'回口說'})}
  K.on=false;show(`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="speak">${IC.back}離開</button><div class="bar"><i style="width:${K.i/s.Q.length*100}%"></i></div><span>${K.i+1} / ${s.Q.length}</span></div><h1 id="kq">仔細聽題目</h1><p class="lead">題目播兩次，播完有 ${q[0]} 秒回答。不必每句都完整，但要一直說。</p><div class="player"><span class="clock" id="rt">${mmss(+q[0])}</span><span class="st" id="kst">按開始後播放題目</span></div><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div>
@@ -7508,7 +8229,7 @@ const vNotes=(id,sub)=>{const gr={id:'gram',t:'文法 20 課',s:'一課一行。
  const st=S.nt[n.id]||{},k=Math.min(+(TB['n-'+n.id]||0),segN(n.r.length)-1),rows=segCut(n.r,k),bad=n.r.filter(r=>st[r[0]]===0).length;
  if(sub!=null&&can)return nStart(n,sub,say);
  const cell=(c,i)=>{const x=n.id==='gram'&&!i?`<a href="#grammar/${parseInt(c)-1}">${esc(c)}</a>`:enH(c);return n.cv[i]?`<span class="cv-an" data-a="peek">${x}</span>`:x};
- show(`<h1>重點整理</h1><p class="lead">考前複習用，一行一件事。看過一遍，就按「考這 ${rows.length} 個」。</p><nav class="tabs" aria-label="重點分類">${all.map(x=>`<a href="#notes/${x.id}" ${x===n?'aria-current="true"':''}>${x.t}</a>`).join('')}</nav>
+ show(`<h1>重點整理</h1><p class="lead">考前複習用，一行一件事。看過一遍，就按「考這 ${rows.length} 個」。</p><nav class="tabs" aria-label="重點分類">${all.map(x=>`<a href="#notes/${x.id}" ${x===n?'aria-current="true"':''}>${x.id==='verb'?'動詞接法':x.t}</a>`).join('')}</nav>
  <section><h2>${n.t}<span class="gray small" style="font-weight:400">　${n.r.length} 項</span></h2><p class="gray">${n.s}</p>${can?`<div class="row" style="margin:0 0 18px"><button class="btn main big" data-a="go" data-h="notes/${n.id}/${k}" data-primary>考這 ${rows.length} 個</button>${bad?`<button class="btn big" data-a="go" data-h="notes/${n.id}/w">只考忘過的 ${bad} 個</button>`:''}</div>${coverH('',[['','全部顯示'],['an','遮住答案']],segH('n-'+n.id,n.r.length,k,i=>segCut(n.r,i).every(r=>st[r[0]]===1)?' '+TICK:''))}`:''}
  <div class="scroll" id="cover"><table class="tbl nt nt-${n.id}"><thead><tr>${say?'<th></th>':''}${n.h.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${say?`<td class="s">${sayBtn(say(r).join('. '))}</td>`:''}${n.h.map((h,i)=>`<td data-h="${h}">${cell(r[i],i)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`)};
 
@@ -7635,10 +8356,10 @@ const vResult=i=>{const m=S.m[i];if(!m)return go('mock');const l=pct(...m.L),r=p
  else msg=lo>=80?'兩項都達到練習目標，維持手感就好。':lo>=65?'接近了。把下面最弱的兩個題型補起來。':'先不要急著做下一回，回到單字、文法和分項練習。';
  const n=nextStep();
  const sets=[...new Set(m.wr.map(w=>QX[w[0]]?.set))].filter(Boolean);
- show(`${backBtn('mock','模擬考')}<h1>${EX[m.id].t}結果</h1><div class="row" style="gap:48px;margin:14px 0 20px"><div><span class="gray">聽力</span><p class="score" style="margin:0">${m.L[0]}<small> / ${m.L[1]}</small></p></div><div><span class="gray">閱讀</span><p class="score" style="margin:0">${m.R[0]}<small> / ${m.R[1]}</small></p></div></div>
+ show(`${backBtn('mock','模擬考')}<h1>${EX[m.id].t}結果</h1><div class="stats"><div><span class="gray">聽力</span><p class="score" style="margin:0">${m.L[0]}<small> / ${m.L[1]}</small></p></div><div><span class="gray">閱讀</span><p class="score" style="margin:0">${m.R[0]}<small> / ${m.R[1]}</small></p></div></div>
  <p style="font-size:var(--s3)"><b>${msg}</b></p><p class="gray">${dg?'題數少，只能粗略看出方向。':'正式成績是換算過的量尺分數（每項滿分 120），不能用答對題數直接推算。這裡用答對 80% 當練習目標。'}</p>
  <section><h2>各題型答對率</h2>${Object.entries(m.parts).map(([p,[c,n]])=>meter(PART[p],c,n)).join('')}<p class="gray small">直線是 80% 目標。${weak.length?`先補：<b style="color:var(--ink)">${weak.map(w=>PART[w.p]).join('、')}</b>，之後的每日練習會優先排到。`:''}</p></section>
- ${m.wr.length?`<section><h2>答錯的 ${m.wr.length} 題</h2><p class="gray">已放進錯題本。想現在看解說，點開題目。</p>${sets.map(sid=>{const s=SETS[sid];return`<details class="panel" style="padding:12px 18px"><summary style="cursor:pointer;min-height:32px"><b>${s.t}</b>　<span class="gray">${m.wr.filter(w=>QX[w[0]].set===sid).length} 題</span></summary><div style="margin-top:14px">${s.P.length?passageH(s,{fill:s.part==='clz',gloss:1}):''}${m.wr.filter(w=>QX[w[0]].set===sid).map(([id,a])=>{const q=QX[id],pc=ctxH(q);return`<div style="border-top:1px solid var(--line);padding:14px 0">${pc}${isL(q)?scriptH(q):`<p class="en"><b>${s.part==='clz'?`(${q.q})`:esc(q.q)}</b></p>`}<p class="en"><b class="green">${TICK} ${esc(q.o[0])}</b>${a>0?`<br><span class="red">${CROSS} ${esc(q.o[a])}</span>`:'<br><span class="gray" style="font-family:var(--zh)">沒有作答</span>'}</p><p>${esc(q.e)}</p>${whyH(id)}</div>`}).join('')}</div></details>`}).join('')}</section>`:''}
+ ${m.wr.length?`<section><h2>答錯的 ${m.wr.length} 題</h2><p class="gray">已放進錯題本。想現在看解說，點開題目。</p>${sets.map(sid=>{const s=SETS[sid];return`<details class="panel" style="padding:12px 18px"><summary style="cursor:pointer;min-height:32px"><b>${s.t}</b>　<span class="gray">${m.wr.filter(w=>QX[w[0]].set===sid).length} 題</span></summary><div style="margin-top:14px">${s.P.length?passageH(s,{fill:s.part==='clz',gloss:1,zh:1}):''}${m.wr.filter(w=>QX[w[0]].set===sid).map(([id,a])=>{return`<div style="border-top:1px solid var(--line);padding:14px 0">${qFull(QX[id],a)}${whyH(id)}</div>`}).join('')}</div></details>`}).join('')}</section>`:''}
  <div class="actions"><button class="btn main big" data-a="go" data-h="${n?stepHash(n):'today'}" data-primary>${n?'下一步：'+esc(n.t):'回今天'}</button></div>`)};
 
 /* ---------- 錯題本 ---------- */
@@ -7650,7 +8371,7 @@ const vErr=sub=>{const all=Object.keys(S.e).filter(k=>QX[k]),due=dueErr();
  show(`<h1>錯題本</h1><p class="lead">錯過的題目隔 1、3、7 天再考，連續答對 3 次就移除。${S.gone?`已移除 ${S.gone} 題。`:''}</p>
  ${all.length?`<section class="row">${due.length?`<button class="btn main big" data-a="go" data-h="errors/run" data-primary>重做 ${Math.min(12,due.length)} 題到期的錯題</button>`:`<button class="btn big" data-a="go" data-h="errors/free">今天沒有到期的，先隨機練 ${Math.min(12,all.length)} 題</button>`}</section>
  <section><h2>為什麼錯</h2>${Object.keys(by).length===1&&by['還沒標原因']?'<p class="gray">答錯時，順手按一下「為什麼錯」，這裡就會告訴你該怎麼補。</p>':Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([y,n])=>`<div class="meter"><span>${y}</span><div class="bar"><i style="width:${n/all.length*100}%"></i></div><span class="v">${n} 題</span></div>${tip[y]?`<p class="gray small" style="margin:-4px 0 8px">${tip[y]}</p>`:''}`).join('')}</section>
- <section><h2>全部 ${all.length} 題</h2>${segH('err',all.length,sg)}<ul class="list" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><div class="it"><span class="t"><span class="en">${esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'')).slice(0,90))}</span><small>${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></div></li>`}).join('')}</ul></section>`
+ <section><h2>全部 ${all.length} 題</h2><p class="gray">點開可以看正解和解說。</p>${segH('err',all.length,sg)}<ul class="list" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><details class="ed"><summary class="it"><span class="t"><span class="en">${esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'')).slice(0,90))}</span><small>${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></summary><div class="edx">${SETS[q.set]?.P.length?passageH(SETS[q.set],{gloss:1,zh:1}):''}${qFull(q)}</div></details></li>`}).join('')}</ul></section>`
  :`<p>目前沒有錯題。做完聽力、閱讀或文法後，答錯的題目會自動收進來。</p>`}`)};
 
 /* ---------- 進度 ---------- */
@@ -7658,7 +8379,7 @@ const vProg=()=>{const t=tnum(),ds=[...Array(14)].map((_,i)=>{const d=nday(t-13+
  let st=0;for(let i=t;;i--){const s=S.d[nday(i)]?.sec||0;if(s>=300)st++;else if(i<t)break;if(t-i>999)break}
  const tot=Object.values(S.d).reduce((a,x)=>a+(x.sec||0),0),ok=V.filter(v=>(vs(v.i)?.b||0)>=3).length;
  const tb=S.m.filter(m=>m.id!=='diag');
- show(`<h1>進度</h1><div class="row" style="gap:48px;margin:16px 0 32px"><div><span class="gray">連續練習</span><p class="score" style="margin:0">${st}<small> 天</small></p></div><div><span class="gray">總時間</span><p class="score" style="margin:0">${(tot/3600).toFixed(1)}<small> 小時</small></p></div><div><span class="gray">記住的單字</span><p class="score" style="margin:0">${ok}<small> / ${V.length}</small></p></div></div>
+ show(`<h1>進度</h1><div class="stats"><div><span class="gray">連續練習</span><p class="score" style="margin:0">${st}<small> 天</small></p></div><div><span class="gray">總時間</span><p class="score" style="margin:0">${(tot/3600).toFixed(1)}<small> 小時</small></p></div><div><span class="gray">記住的單字</span><p class="score" style="margin:0">${ok}<small> / ${V.length}</small></p></div></div>
  <section><h2>最近 14 天練習時間（分鐘）</h2><div class="week">${ds.map(x=>`<div title="${md(x.d)}:${x.m} 分鐘"><span>${x.m||''}</span><i style="height:${x.m?Math.max(3,x.m/mx*100):0}%"></i></div>`).join('')}</div><div class="weekx">${ds.map(x=>`<span>${wk(x.d)}</span>`).join('')}</div></section>
  <section><h2>各題型答對率</h2><p class="gray small">最近 40 題的結果，直線是 80% 目標。</p>${[...LP,...RP,'gram'].map(p=>{const h=S.p[p]?.h||'';return h?meter(PART[p],[...h].filter(x=>x==='1').length,h.length):`<div class="meter"><span>${PART[p]}</span><div class="bar"></div><span class="v gray">還沒做</span></div>`}).join('')}</section>
  ${tb.length?`<section><h2>模擬考</h2><table class="tbl"><tr><th>日期</th><th>回數</th><th>聽力</th><th>閱讀</th></tr>${tb.map(m=>`<tr><td>${md(m.d)}</td><td>${EX[m.id].t.slice(4)}</td><td>${m.L[0]} / ${m.L[1]}</td><td>${m.R[0]} / ${m.R[1]}</td></tr>`).join('')}</table></section>`:''}`)};
@@ -7668,7 +8389,7 @@ const helpH=c=>`<h1>說明</h1><nav class="tabs" aria-label="說明分類">${[['
 const vExam=()=>{const t=today(),st=x=>t<x.a?'還沒開始':t<=x.b?'<b class="green">報名中</b>':'已截止';
  show(`${helpH('exam')}<p class="lead">先考聽讀，通過後 2 年內可以報考說寫。四項都過才有中級合格證書。</p>
  <section><h2>通過標準</h2><table class="tbl"><tr><td>聽力＋閱讀</td><td>合計 <b><mark>160</mark></b> 分，而且每項不低於 <b><mark>72</mark></b> 分</td><td class="gray">每項滿分 120</td></tr><tr><td>寫作</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr><tr><td>口說</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr></table></section>
- <section><h2>2027 年日程</h2><div class="scroll"><table class="tbl"><tr><th>項目</th><th>考試</th><th>報名期間</th><th>成績公布</th><th>報名狀態</th></tr>${[...LR.map(x=>({...x,k:'聽讀'})),...SW.map(x=>({...x,k:'說寫'}))].sort((a,b)=>a.d<b.d?-1:1).map(x=>`<tr><td>${x.k}</td><td><b>${md(x.d)}</b>${x.d==='2027-11-13'?'、14':''}${x.d===S.set.exam?' <span class="sw" style="background:var(--blue);color:var(--blue-ink);font-size:var(--s1)">你的目標</span>':''}</td><td>${md(x.a)}–${md(x.b)}</td><td>${md(x.r)}</td><td>${st(x)}</td></tr>`).join('')}</table></div>
+ <section><h2>2027 年日程</h2><div class="scroll"><table class="tbl sch"><tr><th>項目</th><th>考試</th><th>報名期間</th><th>成績公布</th><th>報名狀態</th></tr>${[...LR.map(x=>({...x,k:'聽讀'})),...SW.map(x=>({...x,k:'說寫'}))].sort((a,b)=>a.d<b.d?-1:1).map(x=>`<tr><td>${x.k}</td><td><b>${md(x.d)}</b>${x.d==='2027-11-13'?'、14':''}${x.d===S.set.exam?' <span class="nowtag">你的目標</span>':''}</td><td data-h="報名">${md(x.a)}–${md(x.b)}</td><td data-h="成績公布">${md(x.r)}</td><td>${st(x)}</td></tr>`).join('')}</table></div>
  <p class="notice" style="margin-top:18px"><b>注意</b>　5/8 聽讀的成績 5/25 才公布，7/17 說寫的報名 5/28 就截止，中間只有 4 天。</p><p class="gray">報名費：聽讀 900 元；說寫兩項 1,630 元；口說單項 970 元；寫作單項 660 元。第一次考說寫必須兩項一起報。</p></section>
  <section><h2>考什麼</h2><div class="scroll"><table class="tbl"><tr><th>項目</th><th>內容</th><th>時間</th></tr><tr><td>聽力<br>35 題</td><td>看圖辨義 5、問答 10、簡短對話 10、簡短談話 10。每題只播一次</td><td>約 30 分鐘</td></tr><tr><td>閱讀<br>35 題</td><td>詞彙 10、段落填空 10、閱讀理解 15</td><td>45 分鐘</td></tr><tr><td>寫作<br>2 題</td><td>中譯英 40%、英文作文 60%（約 120 字）</td><td>40 分鐘</td></tr><tr><td>口說<br>13 題</td><td>朗讀短文 2 篇、回答問題 10 題、看圖敘述 1 題</td><td>約 15 分鐘</td></tr></table></div></section>
  <section><h2>資料來源</h2><p>語言訓練測驗中心（LTTC）<a href="https://www.gept.org.tw/info/registration_guide.pdf" target="_blank" rel="noopener">2027 年報名須知</a>、<a href="https://www.gept.org.tw/Exam_Intro/t02_introduction.asp" target="_blank" rel="noopener">中級測驗介紹</a>，2026/12/30 查。報名前請再到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>確認一次。本系統的題目是依官方題型自編，不是考古題。</p></section>`)};
@@ -7743,7 +8464,8 @@ const route=()=>{const[a,b,c]=(location.hash.slice(1)||'today').split('/');hush(
 /* 放在 claude.ai 的手機版網頁不能直接下載，要透過它提供的功能；電腦上的檔案沒有 window.claude，照舊 */
 const DL=window.claude?.use?window.claude.use('downloads').catch(()=>null):null;
 const A={
- go:e=>go(e.dataset.h),more:e=>{e.textContent=$('#nav').classList.toggle('open')?'關閉':'更多'},
+ go:e=>go(e.dataset.h),more:()=>menu(!document.body.classList.contains('menu')),
+ pz:e=>{const on=e.closest('.passage').classList.toggle('on');e.textContent=on?'收起中文':'看中文';e.setAttribute('aria-pressed',on);if(on){const z=$('.pz',e.closest('.passage'));if(z.getBoundingClientRect().top>innerHeight*.75)z.scrollIntoView({block:'center'})}},
  say:e=>speak([{t:e.dataset.t,v:e.dataset.v||'F'}],{rate:+e.dataset.r||1}),
  begin:()=>{S.init=true;S.start=today();day().plan=null;save();route()},
  mins:e=>{S.set.mins=+e.dataset.m;if(S.init)replan();save();$$('[data-a=mins]').forEach(b=>b.setAttribute('aria-pressed',b===e));if(S.init)toast('已更新，今天的進度也重新排好了')},
@@ -7795,7 +8517,7 @@ document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.
   $('#bres').innerHTML=`<div class="panel" style="margin-top:16px"><p><b>這台</b>　${sumS(S)}<br><b>備份</b>　${sumS(j)}</p><div class="row"><button class="btn main" data-a="bmerge">合在一起（建議）</button><button class="btn" data-a="breplace">整份換成備份</button></div></div>`;$('#bres').scrollIntoView({block:'center'})}).catch(()=>toast('這個檔案不是本系統的備份'))}});
 document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;vSearch()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?'（目標約 120 字、8 至 12 句）':'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
 document.addEventListener('keydown',ev=>{if(ev.isComposing||ev.ctrlKey||ev.metaKey||ev.altKey)return;const t=ev.target,ty=/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
- if(ev.key==='Escape'){$('#pop').hidden=true;$('#nav').classList.remove('open');return}
+ if(ev.key==='Escape'){$('#pop').hidden=true;menu(false);return}
  if(ev.key==='Enter'){if(t.id==='dt'||t.id==='st'){if(!ev.shiftKey){ev.preventDefault();$('[data-primary]')?.click()}return}if(ty||/^(BUTTON|A|SUMMARY)$/.test(t.tagName))return;const b=$$('[data-primary]').filter(x=>!x.disabled).pop();if(b){ev.preventDefault();b.click()}return}
  if(ty)return;
  if((ev.key==='Enter'||ev.key===' ')&&t.dataset?.a==='peek'){ev.preventDefault();t.click();return}

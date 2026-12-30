@@ -35,8 +35,13 @@ mark{background:var(--yellow);color:#14171c;padding:0 .22em;border-radius:3px}
 #nav{scrollbar-width:thin}
 #nav .gap{flex:1 0 0;border-bottom:1px solid var(--line);margin:0 12px 8px;min-height:8px}
 #nav .grp{font-size:var(--s1);color:var(--gray);padding:9px 12px 2px}
-#nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 12px;border-radius:8px;color:var(--ink);text-decoration:none;min-height:38px}
+#nav a{display:flex;align-items:center;gap:11px;padding:4px 12px;border-radius:8px;color:var(--ink);text-decoration:none;min-height:38px}
 #nav a:hover{background:var(--sunk)}
+#nav a .t{flex:1}
+.ni{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#nav a .ni{color:var(--gray)}
+#nav a[aria-current=page] .ni{color:inherit}
+#more,#veil{display:none}
 #nav a[aria-current=page]{background:var(--blue);color:var(--blue-ink);font-weight:700}
 #nav a .n{font-size:var(--s1);font-variant-numeric:tabular-nums;color:var(--gray)}
 #nav a[aria-current=page] .n{color:inherit}
@@ -154,7 +159,7 @@ section{margin:0 0 36px}
 .blank.fill{color:var(--green)!important;border-color:var(--green)!important}
 .bar i.g0{background:var(--gray)}
 .bar i.g1{background:var(--green)}
-h1+.panel,h1+.pic,h1+.passage,h1+.split,h1+section{margin-top:14px}
+h1+.panel,h1+.player,h1+.pic,h1+.passage,h1+.split,h1+section{margin-top:14px}
 /* 寬螢幕：文章固定在左邊，題目在右邊，不用上下來回捲 */
 @media(min-width:1080px){
  #main:has(.split){max-width:1240px}
@@ -363,12 +368,19 @@ details.panel summary{color:inherit}
  #app{display:block}
  #nav{position:fixed;inset:auto 0 0 0;top:auto;height:auto;z-index:15;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);gap:2px;justify-content:space-around;overflow:visible}
  #nav .brand,#nav .grp,#nav .gap,#nav a.x,.keys{display:none}
- #nav a,#morebtn{flex:1;flex-direction:column;justify-content:center;gap:0;padding:4px 2px;font-size:var(--s1);min-height:48px;text-align:center}
+ #nav a,#morebtn{flex:1;flex-direction:column;justify-content:center;gap:1px;padding:5px 2px 3px;font-size:var(--s1);line-height:1.4;min-height:52px;text-align:center;position:relative}
+ #nav a .t{flex:none}
  #morebtn{display:flex;align-items:center;border:0;background:none;border-radius:8px}
  #nav a .n{display:none}
- #nav.open{flex-wrap:wrap}
- #nav.open a.x{display:flex;flex:0 0 24%}
- #nav.open a{flex:0 0 24%}
+ /* 更多：從底部拉出來的分組面板，按旁邊暗的地方就關閉 */
+ .menu{overflow:hidden}
+ .menu #more{display:block;position:absolute;left:0;right:0;bottom:100%;background:var(--panel);border-top:1px solid var(--line);border-radius:16px 16px 0 0;padding:18px 12px 12px;max-height:calc(100vh - 120px);overflow-y:auto}
+ #more h2{font-size:var(--s1);font-weight:400;color:var(--gray);margin:0 6px 6px}
+ .mg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}
+ #more .mg a{background:var(--sunk);min-height:68px;gap:4px}
+ #more .mg a[aria-current=page]{background:var(--blue)}
+ #more .mg a .n{display:block;position:absolute;right:8px;top:4px}
+ .menu #veil{display:block;position:fixed;inset:0;z-index:14;background:rgba(0,0,0,.55)}
  #main{padding:20px 16px 120px}
  h1{font-size:var(--s4)}
  .word{font-size:var(--s6)}
@@ -423,7 +435,7 @@ details.panel summary{color:inherit}
 @media(max-width:820px){.btn{white-space:normal;max-width:100%;text-align:left}}
 /* 手機做題時：收起底部選單，按鈕貼齊底部，左上角有「離開」 */
 #morebtn.cur{background:var(--blue);color:var(--blue-ink);font-weight:700}
-#nav.open #morebtn.cur{background:none;color:inherit}
+.menu #morebtn.cur{background:none;color:inherit;font-weight:400}
 @media(max-width:820px){
  .doing #nav{display:none}
  .doing #main{padding-bottom:32px}
@@ -432,4 +444,55 @@ details.panel summary{color:inherit}
  .doing .actions .btn.main{flex:1 1 auto;text-align:center;justify-content:center}
  .doing #toast{bottom:96px}
  .meter{grid-template-columns:84px minmax(0,1fr) max-content}
+}
+
+/* 中文對照：按「看中文」才打開 */
+.pzb{float:right;min-width:6.4em;margin:-4px -8px 8px 12px;font-family:var(--zh);font-size:var(--s1);color:var(--blue)}
+.passage .pz{display:none;font-family:var(--zh);font-size:var(--s1);line-height:1.7;color:var(--gray);border-left:3px solid var(--line);padding-left:12px;margin:-6px 0 16px}
+.passage.on .pz{display:block}
+.passage.big{font-size:var(--s4)}
+.clock:empty{display:none}
+/* 播放列留在畫面上方，邊唸邊看得到停止鈕 */
+.player.top{position:sticky;top:8px;z-index:4}
+/* 並排的大數字 */
+.stats{display:flex;gap:48px;margin:16px 0 28px}
+.stats .score{margin:0}
+/* 錯題本：點開看解說 */
+.ed summary{list-style:none;color:inherit}
+.ed summary::-webkit-details-marker{display:none}
+.ed summary:hover{background:var(--panel)}
+.ed summary .r::after{content:"";display:inline-block;width:8px;height:8px;margin:0 4px 3px 12px;border-right:2px solid var(--gray);border-bottom:2px solid var(--gray);transform:rotate(45deg)}
+.ed[open] summary .r::after{transform:rotate(-135deg);margin-bottom:-2px}
+.edx{padding:6px 6px 20px}
+
+@media(max-width:820px){
+ /* 分頁籤排成等寬的格子，名稱在上、數量在下 */
+ .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tabs:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tabs:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tabs button,.tabs a{flex-direction:column;justify-content:center;text-align:center;gap:0;padding:6px 2px;line-height:1.4}
+ /* 主要按鈕各頁一樣寬 */
+ .btn.big{justify-content:center;text-align:center}
+ .btn.main.big,.row>.btn.big{width:100%;flex:1 1 100%}
+ .actions{gap:8px}
+ .actions .btn.big{width:auto;flex:1 1 auto}
+ /* 首頁：倒數和標題同一排 */
+ .today-top{flex-wrap:nowrap;align-items:flex-start;gap:12px;margin-bottom:16px}
+ .count{text-align:right;white-space:nowrap}
+ .hm{display:none}
+ .dv{display:block;height:0;overflow:hidden}
+ .player{padding:10px 12px;gap:8px}
+ .player .btn{padding:9px 12px}
+ .passage.big{font-size:var(--s3)}
+ .stats{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px}
+ .stats .score small{display:block;font-size:var(--s1);margin-top:4px}
+ /* 考試日程：一場一塊 */
+ .sch,.sch tbody{display:block}
+ .sch tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+ .sch tr:first-child{display:none}
+ .sch td{border:0;padding:0!important}
+ .sch td:nth-child(2) b{font-size:var(--s4)}
+ .sch td:nth-child(5){grid-column:3;grid-row:1}
+ .sch td[data-h]{grid-column:1/-1}
+ .sch td[data-h]::before{content:attr(data-h);display:inline-block;width:5em;color:var(--gray)}
 }

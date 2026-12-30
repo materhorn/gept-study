@@ -75,7 +75,7 @@ Z: 各位旅客請注意，9:15 往花蓮的列車改由第四月台發車，不
 T: Hi, Kevin. This is Laura. I'm supposed to pick you up at six, but my car won't start. Could you take a taxi to the restaurant? I'll meet you there and pay for it.
 Q: What does Laura ask Kevin to do?
 + Go to the restaurant by taxi
-- Pick her up at six
+- Pick her up at her office at six
 - Repair her car
 - Pay for dinner
 E: Could you take a taxi to the restaurant? 是請求句，答案就在 Could you 後面。
@@ -97,7 +97,7 @@ E: 星期三是雨天圖示，24 度，比星期二的 29 度低。
 Q: Look at the picture again. Which is the best day for a picnic?
 + Tuesday, because it will be sunny and not too hot.
 - Wednesday, because it will be dry.
-- Friday, because there will be no wind.
+- Friday, because there will be no wind in the afternoon.
 - Monday, because it will rain.
 E: 每個選項有「日期＋理由」，兩個都要對。星期三下雨、星期五有雷雨。
 @@ l-pic2|pic|看圖練習 2：咖啡店菜單|drill
@@ -163,12 +163,12 @@ Q: Why didn't you answer my call last night?
 + My phone was out of power.
 - I'll call you tonight.
 - Yes, I answered it.
-- My number is on the card.
+- My phone number is on the business card.
 E: Why 要答原因。out of power＝沒電。Wh- 問句不能用 Yes / No 回答。
 Q: How far is it from here to the post office?
 + It's only a five-minute walk.
 - It closes at five.
-- I need some stamps.
+- I need to buy some stamps and envelopes.
 - You can take a number.
 E: How far 可用距離或「走路幾分鐘」回答。
 Q: Which bus should I take to get to the zoo?
@@ -181,7 +181,7 @@ E: Which bus 問哪一班，要答號碼。
 Q: Can you give me a hand with these boxes?
 + Sure. Where do you want them?
 - Yes, my hands are clean.
-- They're made of paper.
+- They're made of very strong paper.
 - No, I don't have a box.
 E: give me a hand＝幫我忙，不是真的「給手」。
 Q: Would you like to join us for dinner tonight?
@@ -192,7 +192,7 @@ Q: Would you like to join us for dinner tonight?
 E: 邀請句。I'd love to, but … 是最常見的委婉拒絕。
 Q: Why don't we take a taxi?
 + Good idea. It's getting late.
-- Because it's too expensive.
+- Because taxis are too expensive for me.
 - We took a taxi yesterday.
 - No, we don't.
 E: Why don't we … ＝我們…好嗎（提議），不是真的問原因。Because 是陷阱。
@@ -211,20 +211,20 @@ E: Could you tell me where … 要回答位置。rest 和 restroom 音近，是�
 Q: Let's go hiking this weekend, shall we?
 + I'd rather stay home and rest.
 - Yes, we did.
-- It was a long walk.
+- It was a long walk, but the view was great.
 - He goes hiking every week.
 E: 提議可以婉拒：I'd rather ＋ 原形。
 @@ l-qa3|qa|問答練習 3：直述句的回應|drill
 Q: I can't find my wallet anywhere.
 + When did you last use it?
 - You're welcome.
-- It's a nice wallet.
+- It's a nice wallet. Where did you buy it?
 - I found it interesting.
 E: 對方說找不到皮夾，自然的反應是問「最後一次用是什麼時候」。
 Q: I'm going to have an operation next week.
 + I hope everything goes well.
 - Congratulations!
-- You did a good job.
+- You did a good job on the project.
 - That sounds delicious.
 E: operation 手術。要給予祝福或關心，不是恭喜。
 Q: This soup is too salty for me.
@@ -262,7 +262,7 @@ Q: Haven't you finished your homework yet?
 + No, I still have one page left.
 - Yes, I haven't.
 - I did it with my friend.
-- Homework is important.
+- My homework is about animals in Africa.
 E: 否定問句：沒做完就說 No。Yes, I haven't 這種說法不存在。
 Q: Is Dr. Wang available tomorrow afternoon?
 + I'm sorry, he's fully booked.
@@ -285,13 +285,13 @@ E: allergic 過敏的。常在點餐、看診情境出現。
 Q: Has the mail come yet?
 + Not yet. It usually comes around two.
 - Yes, I'm coming.
-- I'll e-mail you.
+- I'll e-mail you as soon as I get to the office.
 - He's a mailman.
 E: yet 問「…了嗎」，Not yet＝還沒。
 @@ l-qa5|qa|問答練習 5：生活慣用語|drill
 Q: How come you're home so early today?
 + My afternoon class was canceled.
-- I came by train.
+- I came home by train with my classmates.
 - At about three o'clock.
 - I'll be home soon.
 E: How come＝Why，問原因，不是問「怎麼來」。
@@ -299,7 +299,7 @@ Q: What's the matter with your computer?
 + It keeps shutting down by itself.
 - It doesn't matter.
 - It's on my desk.
-- I bought it last year.
+- I bought it last year at a store near my house.
 E: What's the matter＝怎麼了，要說明問題。
 Q: Thanks for looking after my dog.
 + It was my pleasure. He's really cute.
@@ -427,7 +427,7 @@ W: Fifteen thousand a month, including water.
 Q: What are the speakers most likely doing?
 + Looking at an apartment
 - Cleaning a house
-- Buying furniture
+- Buying a sofa at a furniture store
 - Cooking dinner
 E: kitchen, living room, rent 合起來是看房子。單聽到 kitchen 會誤選 cooking。
 Z: 女：廚房有點小，但客廳採光很好。男：租金多少？女：一個月一萬五，含水費。
@@ -507,7 +507,7 @@ M: I'd be happy to lend them to you, but I was absent, too.
 Q: Why can't the man help the woman?
 + He didn't go to the class either.
 - He lost his notes.
-- He needs his notes.
+- He needs his notes for a test tomorrow.
 - He doesn't like the woman.
 E: was absent＝didn't go。聽到 I'd be happy to … but，重點在 but 後面。
 Z: 女：可以借我星期一的筆記嗎？男：我很樂意，但我那天也缺課。
@@ -543,7 +543,7 @@ T: Ladies and gentlemen, this is your captain speaking. We will be landing in To
 Q: What are the passengers asked to do?
 + Sit down and put on their seat belts
 - Prepare their umbrellas
-- Fill out a form
+- Fill out a form before they get off
 - Finish their meals
 E: 請求句 Please … 就是答案：return to your seats＝sit down。
 Z: 各位旅客，這是機長廣播。我們約三十分鐘後降落東京，當地時間下午 4:20，下著小雨。請回座位並繫好安全帶。
@@ -659,7 +659,7 @@ Q: What should you do right after adding the soap?
 + Choose the water temperature
 - Put in the coins
 - Close the door
-- Wait for forty minutes
+- Wait for at least forty minutes
 E: 順序題抓 first, next, then。加洗劑（next）之後是選冷熱水（then）。
 Z: 使用洗衣機：先放衣服、關門，接著加洗劑，然後選熱水或冷水，投三枚十元硬幣。機器四十分鐘後停止。
 @@ m1-pic|pic|第一部分　看圖辨義|mock1
@@ -686,14 +686,14 @@ E: 長條最高的是 Bus（40%）。the most popular way＝最多人用的方�
 Q: Question 4. Please look at Picture B again. What is true about the chart?
 + More students walk to school than ride bicycles.
 - As many students go by car as by bus.
-- Half of the students ride bicycles.
+- More than half of the students ride their bicycles.
 - No students go to school by car.
 E: 走路 30%、腳踏車 20%，走路較多。on foot＝walk。
 G: sign
 Q: For question 5, please look at Picture C. What does the sign tell people?
 + They may not swim after six in the evening.
 - They must bring their dogs.
-- They have to pay to enter.
+- They have to pay before they enter the beach.
 - They can camp here overnight.
 E: 告示寫 NO SWIMMING after 6 p.m.，狗和露營都是禁止。
 @@ m1-qa|qa|第二部分　問答|mock1
@@ -729,7 +729,7 @@ Q: Don't you think this dress is too bright for a funeral?
 E: 對方覺得太鮮豔，合理回應是換一件。
 Q: The elevator is out of order again.
 + I guess we'll have to take the stairs.
-- I'd like to order now.
+- I'd like to order a cup of coffee and a sandwich.
 - Let me push the button for you.
 - It's on the second floor.
 E: out of order 故障，不是點餐的 order。
@@ -737,7 +737,7 @@ Q: Have you decided what to major in?
 + I'm thinking about computer science.
 - Yes, he's in the army.
 - I'll go to college.
-- My major problem is time.
+- My major problem is that I don't have time.
 E: major in 主修，要回答科系。
 Q: How do you like living in the countryside?
 + It's quiet, but there's not much to do.
@@ -825,7 +825,7 @@ W: I'll have it sent up right away.
 Q: What will the woman probably do?
 + Have the food delivered to the man's room
 - Give the man his money back
-- Change the man's room
+- Move the man to a bigger room on another floor
 - Cook dinner for the man
 E: have it sent up＝請人送上去。
 Z: 男：客房服務嗎？我四十分鐘前點了三明治。女：非常抱歉，先生，請問房號？男：508。女：我馬上請人送上去。
@@ -896,7 +896,7 @@ Q: What can members do on Tuesday?
 + Use the gym without paying
 - Swim for free
 - Clean the pool
-- Get their money back
+- Get back the money they paid
 E: for free＝without paying。週二在關閉期間，不能游泳。
 Z: 請注意，游泳池週一到週三清潔關閉，期間會員可免費使用健身房。泳池週四早上六點重新開放。
 T: Here is the traffic report. There has been a serious accident on Highway One, just south of the airport. Two lanes are closed. Drivers going to the airport should take Highway Three instead. Expect delays of up to forty minutes.
@@ -920,7 +920,7 @@ Q: What is the speaker doing?
 + Saying goodbye before retiring
 - Opening a new company
 - Introducing his wife
-- Planning a business trip
+- Planning a business trip to Japan
 E: thirty years, I will miss, starting next week … travel with my wife，是退休感言。
 Z: 謝謝大家今晚來。在這工作三十年是我人生最美好的時光。我會想念喝咖啡的時光，甚至漫長的會議。下週起終於有時間和太太旅行，請保持聯絡。
 T: Do you often forget names? Here is a simple trick. When you meet someone, repeat the name aloud right away. Then connect the name with something you know. For example, if you meet a man named Baker, picture him making bread.
@@ -977,14 +977,14 @@ E: 到達時間要早於 12:00，8:50 出發、11:20 到是最晚的一班。
 Q: Question 4. Please look at Picture B again. What is true about the ten thirty train?
 + It takes more time than the other trains.
 - It is the fastest train.
-- It is the most expensive one.
+- It is the most expensive of all the trains.
 - It doesn't stop at Hualien.
 E: 10:30 出發、14:05 到，要三個多小時，最久；票價反而最便宜。
 G: kitchen
 Q: For question 5, please look at Picture C. What is happening in the picture?
 + A man is cooking while a girl is setting the table.
 - A man is washing the dishes.
-- A family is having dinner.
+- A family is having dinner and watching television together.
 - A girl is opening the refrigerator.
 E: 男子在爐子前煮東西，女孩在擺餐具（set the table）。
 @@ m2-qa|qa|第二部分　問答|mock2
@@ -998,12 +998,12 @@ Q: Is this seat taken?
 + No, it's free. Please sit down.
 - Yes, you can take it.
 - I took it yesterday.
-- It's too far.
+- It's too far. Let's take the bus instead.
 E: taken＝有人坐。No 表示沒人坐，可以坐。
 Q: I was wondering if you could drive me to the station.
 + Sure. When do you need to be there?
 - No wonder you're late.
-- The station is old.
+- The station was built almost a hundred years ago.
 - I drove there last week.
 E: I was wondering if you could … 是非常客氣的請求。
 Q: What was the weather like in London?
@@ -1038,14 +1038,14 @@ Q: What if it rains on the day of the wedding?
 E: What if＝萬一…怎麼辦，要說備案。
 Q: Is there anything I can do to help?
 + You could cut the vegetables.
-- Yes, he is very helpful.
+- Yes, he is always kind and helpful.
 - There is nothing in the box.
 - I helped him yesterday.
 E: 對方主動幫忙，You could ＋ 原形給建議。
 Q: Neither of us remembered to bring a camera.
 + Never mind. We can use my phone.
 - Both of them are new.
-- I remember you.
+- Yes, I remember both of you very well.
 - Say cheese!
 E: Neither of us＝兩人都沒有。提出解決辦法最合理。
 @@ m2-conv|conv|第三部分　簡短對話|mock2
@@ -1068,7 +1068,7 @@ W: Then we can do it in an hour for an extra two hundred dollars.
 M: That's fine.
 Q: What does the man agree to do?
 + Pay more for faster service
-- Come back in two days
+- Come back in two or three days
 - Buy a different pair
 - Wear the long pants
 E: an hour for an extra two hundred＝多付錢換快速服務。
@@ -1136,7 +1136,7 @@ M: Really? I'm still sweating from my run. Here, you can use my jacket.
 Q: What does the man do?
 + He offers his jacket to the woman.
 - He turns off the fan.
-- He goes out for a run.
+- He goes out to buy her a hot drink.
 - He opens the window.
 E: 他沒有關風扇（還在流汗），而是借外套。
 Z: 女：可以關電扇嗎？有點冷。男：真的？我剛跑完還在流汗。來，外套給你。
@@ -1177,7 +1177,7 @@ T: The hundred-year-old Pine Bridge will be closed next month. The city governme
 Q: Who can use the bridge after next spring?
 + People riding bicycles
 - Bus drivers
-- Taxi drivers
+- Taxi drivers with passengers
 - No one
 E: only people and bicycles will be allowed。no longer safe for cars。
 Z: 百年松橋下個月關閉，市府說已不適合車輛通行。明年春天修好後，只開放行人和腳踏車。附近正在蓋汽車用的新橋。
@@ -1201,7 +1201,7 @@ T: Attention, all staff. The company will hold a health check next Wednesday fro
 Q: What should the staff do before the health check?
 + Stop eating at ten the night before
 - Eat a good breakfast
-- Drink a lot of milk
+- Drink a lot of milk before going to bed
 - Go to work earlier
 E: do not eat … after ten on Tuesday night。早餐是檢查後才有。
 Z: 全體同仁請注意，下週三 9:00–11:30 健康檢查。週二晚上十點後除了水請勿進食。檢查後提供早餐。
@@ -1324,15 +1324,15 @@ Q: Look at the picture again. What time is the meeting?
 - At twelve o'clock.
 E: 白板寫 MEETING 2:00。牆上時鐘是十點十分，那是現在的時間，不是開會時間。
 @@ l-qa6|qa|問答練習 6：反問與否定問句|drill
-Q: You haven't seen my glasses, have you?
-+ I think they're next to the TV.
-- Yes, I wear glasses.
-- No, the glass is empty.
-- I'd like a glass of water.
-E: 意思是「你有沒有看到我的眼鏡？」要答位置。glass（玻璃杯）是發音陷阱。
+Q: You haven't met our new neighbors, have you?
++ Not yet. What are they like?
+- Yes, I like my new apartment very much.
+- No, the meeting was canceled.
+- The news was on TV last night.
+E: 意思是「你還沒見過新鄰居吧？」Not yet＝還沒，再反問他們人怎麼樣。meet（見面）和 meeting（會議）是陷阱。
 Q: Don't you want to take a break?
 + Not yet. I'm almost finished.
-- It broke last night.
+- The cup broke when I dropped it last night.
 - Yes, I can fix it.
 - No, it isn't broken.
 E: take a break 是「休息一下」，和 break（弄壞）無關。
@@ -1369,7 +1369,7 @@ Q: Who's going to give the presentation tomorrow?
 E: Who 要答「人」。presentation（簡報）和 present（禮物）發音相近。
 Q: The printer is out of paper again.
 + There's some more in the cabinet.
-- I read it in the paper.
+- I read about it in the paper this morning.
 - Let's go out tonight.
 - It's black and white.
 E: out of paper 是「沒紙了」，回答哪裡還有紙。
@@ -1379,12 +1379,12 @@ Q: How did your interview go?
 - At ten in the morning.
 - With two managers.
 E: How did … go? 問「進行得如何」，不是問怎麼去。
-Q: When is the report due?
-+ By the end of this week.
-- It's about our sales.
-- Because I was busy.
-- I've already read it.
-E: due 是「到期、該交」。When 要答時間。
+Q: Where do we keep the extra chairs?
++ Try the room next to the elevator.
+- Yes, the chairs are very comfortable to sit on.
+- I'll keep it a secret.
+- No, not until next week.
+E: Where 要答位置。Try the room … ＝去那間房間找找看。keep 在這裡是「放」，keep a secret 是「保守祕密」。
 Q: Would you like me to make copies for everyone?
 + That would be a big help.
 - No, I don't drink coffee.
@@ -1401,15 +1401,15 @@ E: figure out 是「弄懂」。對方遇到困難，合理的回應是示範給
 Q: Do you have these shoes in a size eight?
 + Let me check in the back.
 - They open at eight.
-- Yes, they fit me well.
+- Yes, they fit me perfectly. Thank you.
 - I have eight pairs.
 E: 客人問尺寸，店員回答「我到後面查一下」。
-Q: How would you like your steak?
-+ Medium, please.
-- I like it very much.
-- It's five hundred dollars.
-- With my family.
-E: 問牛排幾分熟：rare 三分、medium 五分、well done 全熟。
+Q: Are you ready to order, or do you need more time?
++ Could you give us a few more minutes?
+- Dinner is ready. Please come to the table.
+- Yes, the order arrived yesterday.
+- It's almost two o'clock.
+E: order 在這裡是「點餐」，不是「訂單」。還沒決定好，就請對方再等幾分鐘。
 Q: Will that be cash or credit card?
 + I'll pay in cash.
 - Yes, that will be fine.
@@ -1418,19 +1418,19 @@ Q: Will that be cash or credit card?
 E: A or B 的選擇問句不能用 Yes / No 回答。
 Q: This soup tastes a little salty.
 + I'm sorry. I'll bring you another one.
-- The soap is in the bathroom.
+- The soap is in the bathroom, next to the sink.
 - Yes, I'd love some salt.
 - It's a small bowl.
 E: 客人在抱怨湯太鹹，服務生道歉並更換。soup 和 soap 要分清楚。
 Q: Is there anything else I can get for you?
 + No, that's all. Thank you.
-- I got here at noon.
+- I got here at noon with two friends.
 - Someone else did it.
 - You're welcome.
 E: 店員問還需要什麼，不需要就說 That's all。
 Q: Could I have a bag for these?
 + Sure, but it's two dollars.
-- My bag is over there.
+- My bag is over there on the chair.
 - No, they're not bad.
 - I've packed already.
 E: 客人要袋子，店員說可以，但要兩元。bag 和 bad 發音相近。
@@ -1444,7 +1444,7 @@ E: What do you think of …? 問看法，要說感想。
 Q: I'm nervous about the driving test.
 + Don't worry. You've practiced a lot.
 - I drove there this morning.
-- The test has five pages.
+- The test has five pages and forty questions.
 - I took a taxi home.
 E: 對方緊張，合理的回應是鼓勵。
 Q: I'm afraid we've missed the last bus.
@@ -1467,17 +1467,17 @@ Q: Which do you prefer, the mountains or the beach?
 E: It depends（看情況）是選擇問句很常見的正確答案。
 Q: I can't believe Tom got first prize!
 + He really worked hard for it.
-- The price is too high.
+- The price is too high for most people.
 - I don't believe in ghosts.
 - He was the last to arrive.
 E: prize（獎）和 price（價格）要分清楚。回應是「他真的很努力」。
 @@ l-qa10|qa|問答練習 10：電話與時間|drill
-Q: May I speak to Ms. Chen, please?
-+ I'm sorry, she's on another line.
+Q: Is Ms. Chen in the office today?
++ Yes, but she's in a meeting right now.
 - She speaks very good English.
-- Yes, you may go now.
-- Ms. Chen is from Taipei.
-E: 電話用語。on another line 是「在講另一通電話」。
+- It's on the ninth floor.
+- Her office is much bigger than the old one.
+E: 打電話找人。要回答人在不在、方不方便接電話。in a meeting＝在開會。office 出現在選項裡是陷阱。
 Q: How long have you been waiting here?
 + Since half past two.
 - It's ten meters long.
@@ -1492,7 +1492,7 @@ Q: Can I take a message?
 E: take a message 是「幫你留話」。massage（按摩）是發音陷阱。
 Q: What time does the post office close today?
 + At noon, because it's Saturday.
-- It's very close to my house.
+- It's very close to my house. You can walk there.
 - I mailed it yesterday.
 - It takes ten minutes.
 E: close 在這裡是動詞「關門」，不是形容詞「近的」。
@@ -1588,7 +1588,7 @@ Q: What does the woman think of Linda?
 + She isn't strong enough to help.
 - She is too busy to help.
 - She has already moved.
-- She doesn't want to help.
+- She doesn't want to help them this time.
 E: 連自己的背包都提不動，表示力氣不夠，幫不上忙。
 Z: 男：我想請 Linda 幫我們搬家。女：Linda？她連自己的背包都提不動！
 W: How was the service at the new restaurant?
@@ -1690,7 +1690,7 @@ M: I've already unpacked. Please just send someone.
 Q: What does the man want?
 + To have the air conditioner fixed
 - To change to another room
-- To check out of the hotel
+- To check out of the hotel a day early
 - To open his suitcase
 E: 他已經拿出行李（unpacked），不想換房，只要派人來修。
 Z: 男：這裡是 306 房，冷氣壞了。女：抱歉，我可以馬上派人上去，或幫您換房。男：行李都拿出來了，請派人來就好。
@@ -1868,7 +1868,7 @@ Q: Who should think about getting a cat?
 + Someone who is often away from home
 - Someone who has children
 - Someone who enjoys walking
-- Someone who already has a dog
+- Someone who already has a dog at home
 E: travel often or work long hours（常出差、工時長）＝often away from home。
 Z: 想養狗嗎？先想清楚。狗每天都要運動，下雨也一樣，獨處也會難過。如果你常旅行或工時長，養貓可能比較適合。
 T: My grandfather is eighty-two, and he just learned how to use a smartphone. At first, he couldn't even make a call. Now he sends me photos of his breakfast every morning. He says that learning new things keeps him young.

@@ -853,7 +853,7 @@ Q: It's going to be cold tonight. Don't forget to take a ___ with you.
 - ticket
 - basket
 - pocket
-E: 天冷要帶外套。
+E: 今晚會冷，要帶的是「外套」。take … with you＝帶在身上。ticket 票、basket 籃子、pocket 口袋，都和天冷無關。
 Q: She has worked so hard that she really ___ a long vacation.
 + deserves
 - reserves
@@ -1218,12 +1218,12 @@ Q: I'm afraid this size is out of ___ at the moment. We will get more next week.
 - date
 E: out of stock：缺貨。out of order 故障，out of date 過期。
 @@ r-voc5|voc|詞彙練習 5|drill
-Q: This medicine may make you feel ___, so do not drive after taking it.
+Q: The long car ride made the children ___, and they soon closed their eyes.
 + sleepy
 - steady
 - sticky
 - speedy
-E: 吃了不能開車，因為會「想睡」。
+E: 很快就閉上眼睛，表示「想睡」。make ＋ 人 ＋ 形容詞＝讓人覺得…。
 Q: The museum ___ visitors to take photos, but they must not use a flash.
 + allows
 - avoids
@@ -1291,12 +1291,12 @@ Q: Regular exercise can ___ the risk of heart disease.
 - repeat
 - replace
 E: 規律運動能「降低」風險。reduce the risk of 是常考搭配。
-Q: He is so ___ that he never admits he is wrong.
-+ stubborn
-- modest
+Q: He is so ___ that he never talks about the prizes he has won.
++ modest
+- stubborn
 - generous
 - flexible
-E: 從不認錯＝「固執」。so … that 後面就是線索。
+E: 從不提自己得過的獎＝「謙虛」。so … that 後面就是線索。
 Q: The train was so ___ that I had to stand all the way to Taichung.
 + crowded
 - empty

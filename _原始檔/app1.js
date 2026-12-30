@@ -80,6 +80,9 @@ const parseSets=(id)=>{let s=null,q=null,ctx=null,fresh=true,tab=null;
 parseSets('listening');parseSets('reading');
 Object.values(SETS).forEach(s=>s.q.forEach(q=>QX[q.id]=q));
 G.forEach(g=>g.q.forEach(q=>QX[q.id]=q));
+/* 中文對照：文章一段對一段，題目一題一行。作答後才看得到 */
+{let s=null,qz=false;raw('zh').forEach(l=>{if(l.startsWith('@@ ')){const k=l.slice(3).trim();qz=k==='q';s=SETS[k];if(s)s.C=[];return}
+ if(!l.trim())return;if(!qz)return s?.C.push(l);const i=l.indexOf('|'),q=QX[l.slice(0,i)];if(q)q.tz=l.slice(i+1)})}
 const drill=p=>Object.values(SETS).filter(s=>s.use==='drill'&&s.part===p);
 
 const WR=[],SP=[];
@@ -157,12 +160,13 @@ const speak=(list,{rate,end}={})=>{
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const main=()=>$('#main');
 const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav();
- const on=!!P||!!$('.prog,.exambar',main());document.body.classList.toggle('doing',on);awake(on)};
+ const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);awake(on)};
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
 const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wlOn)awake(true)});
-const backBtn=(h,t)=>`<button class="back" data-a="go" data-h="${h}">${IC.back}${t}</button>`;
+/* 第三個參數：這一頁是在練習，手機上收起底部選單 */
+const backBtn=(h,t,on)=>`<button class="back" ${on?'data-do':''} data-a="go" data-h="${h}">${IC.back}${t}</button>`;
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">${[1,2,3,4,5,6].map(i=>`<i class="${i<=b?'on':''}"></i>`).join('')}</span>`;
 

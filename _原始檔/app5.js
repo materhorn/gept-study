@@ -5,7 +5,7 @@ const vNotes=(id,sub)=>{const gr={id:'gram',t:'文法 20 課',s:'一課一行。
  const st=S.nt[n.id]||{},k=Math.min(+(TB['n-'+n.id]||0),segN(n.r.length)-1),rows=segCut(n.r,k),bad=n.r.filter(r=>st[r[0]]===0).length;
  if(sub!=null&&can)return nStart(n,sub,say);
  const cell=(c,i)=>{const x=n.id==='gram'&&!i?`<a href="#grammar/${parseInt(c)-1}">${esc(c)}</a>`:enH(c);return n.cv[i]?`<span class="cv-an" data-a="peek">${x}</span>`:x};
- show(`<h1>重點整理</h1><p class="lead">考前複習用，一行一件事。看過一遍，就按「考這 ${rows.length} 個」。</p><nav class="tabs" aria-label="重點分類">${all.map(x=>`<a href="#notes/${x.id}" ${x===n?'aria-current="true"':''}>${x.t}</a>`).join('')}</nav>
+ show(`<h1>重點整理</h1><p class="lead">考前複習用，一行一件事。看過一遍，就按「考這 ${rows.length} 個」。</p><nav class="tabs" aria-label="重點分類">${all.map(x=>`<a href="#notes/${x.id}" ${x===n?'aria-current="true"':''}>${x.id==='verb'?'動詞接法':x.t}</a>`).join('')}</nav>
  <section><h2>${n.t}<span class="gray small" style="font-weight:400">　${n.r.length} 項</span></h2><p class="gray">${n.s}</p>${can?`<div class="row" style="margin:0 0 18px"><button class="btn main big" data-a="go" data-h="notes/${n.id}/${k}" data-primary>考這 ${rows.length} 個</button>${bad?`<button class="btn big" data-a="go" data-h="notes/${n.id}/w">只考忘過的 ${bad} 個</button>`:''}</div>${coverH('',[['','全部顯示'],['an','遮住答案']],segH('n-'+n.id,n.r.length,k,i=>segCut(n.r,i).every(r=>st[r[0]]===1)?' '+TICK:''))}`:''}
  <div class="scroll" id="cover"><table class="tbl nt nt-${n.id}"><thead><tr>${say?'<th></th>':''}${n.h.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${say?`<td class="s">${sayBtn(say(r).join('. '))}</td>`:''}${n.h.map((h,i)=>`<td data-h="${h}">${cell(r[i],i)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`)};
 
