@@ -99,7 +99,32 @@ const vHow=()=>show(`${helpH('how')}<p class="lead">你只要每天打開「今�
  <tr><td>同一種題型一直錯</td><td><a href="#errors">錯題本</a>：看最常見的錯誤原因和補救方法</td></tr></table></section>
  <section><h2>到考試前的三個階段</h2><table class="tbl"><tr><th>階段</th><th>重點</th></tr>${(()=>{const m=mockDates();return`<tr><td>現在到 ${md(m.mock1)}</td><td><b>打底</b><br>每天新字、文法一課或閱讀一組、聽力一組</td></tr><tr><td>${md(m.mock1)} 到 ${md(m.mock2)}</td><td><b>補弱</b><br>做第 1 回模擬考，之後優先練最弱的題型</td></tr><tr><td>${md(m.mock2)} 到 ${md(S.set.exam)}</td><td><b>衝刺</b><br>做第 2 回模擬考，不再學新字，只複習和清錯題</td></tr>`})()}</table></section>
  <section><h2>顏色的意思</h2><dl class="legend"><dt><span class="sw" style="background:var(--blue);color:var(--blue-ink)">藍</span></dt><dd>可以按的按鈕、你現在的位置</dd><dt><mark class="sw">黃底</mark></dt><dd>要記住的字或數字</dd><dt><b class="green">綠字</b></dt><dd>答對、已完成、熟悉度</dd><dt><b class="red">紅字</b></dt><dd>答錯</dd><dt><b class="orange">橘字</b></dt><dd>容易錯的地方、要注意的期限</dd><dt><span class="gray">灰字</span></dt><dd>中文翻譯和補充說明</dd></dl></section>
- <section><h2>鍵盤操作</h2><p><kbd>1</kbd>–<kbd>4</kbd> 選答案　<kbd>Enter</kbd> 下一題　<kbd>空白鍵</kbd> 再聽一次　<kbd>/</kbd> 查單字</p></section>`);
+ ${PHONE?`<section id="home"><h2>放到手機主畫面</h2><ul class="ruleset"><li><b>iPhone：</b>用 Safari 開，按分享鈕，選「加入主畫面」。</li><li><b>Android：</b>用 Chrome 開，按右上角選單，選「加到主畫面」或「安裝應用程式」。</li><li>從主畫面打開是全螢幕，開過一次之後沒有網路也能練。</li><li><b class="orange">iPhone 要注意：</b>主畫面和 Safari 的進度是分開的。先放到主畫面再開始練。已經練過的話，用「設定」的備份搬過去。</li></ul></section>`:''}
+ ${PHONE?'':`<section><h2>鍵盤操作</h2><p><kbd>1</kbd>–<kbd>4</kbd> 選答案　<kbd>Enter</kbd> 下一題　<kbd>空白鍵</kbd> 再聽一次　<kbd>/</kbd> 查單字</p></section>`}`);
+
+/* ---------- 合併兩台的進度 ---------- */
+/* 同一個字或同一題，留練得比較多次的那一筆；次數一樣就留比較新的 */
+const mergeS=(a,b)=>{const o={...a},pick=(x,y,n,t)=>!x?y:!y?x:n(y)>n(x)||(n(y)===n(x)&&t(y)>t(x))?y:x,
+ all=(k,n,t)=>{const r={};new Set([...Object.keys(a[k]),...Object.keys(b[k])]).forEach(i=>r[i]=pick(a[k][i],b[k][i],n,t));return r},n=x=>x.n||0,t=x=>x.d||0;
+ o.v=all('v',x=>(x.r||0)+(x.w||0),x=>x.b*1e6+x.d);
+ ['q','g','s','sp','sm'].forEach(k=>o[k]=all(k,n,t));
+ o.w=all('w',n,t);Object.keys(o.w).forEach(i=>{const x=[a.w[i]?.x,b.w[i]?.x].filter(Boolean).sort((p,q)=>q.length-p.length)[0];if(x)o.w[i]={...o.w[i],x}});
+ o.p={};new Set([...Object.keys(a.p),...Object.keys(b.p)]).forEach(k=>{const c=s=>Object.keys(s.q).filter(i=>QX[i]?.part===k).reduce((m,i)=>m+s.q[i].n,0);o.p[k]=!a.p[k]?b.p[k]:!b.p[k]?a.p[k]:c(b)>c(a)?b.p[k]:a.p[k]});
+ /* 錯題跟著作答紀錄走：練得比較多的那一台已經移除，就算移除 */
+ o.e={};new Set([...Object.keys(a.e),...Object.keys(b.e)]).forEach(i=>{const x=a.q[i],y=b.q[i],e=!x?b.e[i]:!y?a.e[i]:pick(x,y,n,t)===y&&(y.n!==x.n||y.d!==x.d)?b.e[i]:a.e[i]||b.e[i];if(e)o.e[i]=e});
+ o.gone=Math.max(a.gone||0,b.gone||0);
+ o.nt={};[b,a].forEach(s=>Object.entries(s.nt).forEach(([k,x])=>o.nt[k]={...o.nt[k],...x}));
+ o.my=[...a.my,...b.my.filter(m=>!a.my.some(x=>x.w===m.w))];
+ const id=m=>JSON.stringify([m.id,m.d,m.L,m.R]);o.m=[...a.m,...b.m.filter(m=>!a.m.some(x=>id(x)===id(m)))].sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
+ o.d={};new Set([...Object.keys(a.d),...Object.keys(b.d)]).forEach(k=>{const x=a.d[k],y=b.d[k];o.d[k]=!x?y:!y?x:{...x,sec:Math.max(x.sec,y.sec),plan:x.plan?x.plan.map(p=>p.done||!(y.plan||[]).some(z=>z.done&&z.k===p.k&&(['new','review','err'].includes(p.k)||z.id===p.id))?p:{...p,done:1}):y.plan}});
+ o.diag=a.diag||b.diag;o.cur=a.cur||b.cur;o.cw=a.cw||b.cw;o.start=a.init&&b.init?(a.start<b.start?a.start:b.start):a.init?a.start:b.start;o.init=a.init||b.init;
+ return JSON.parse(JSON.stringify(o))};
+const fillS=j=>{if(!j||j.ver!==1||typeof j.v!=='object'||!j.v)throw 0;const b=blank();return{...b,...j,set:{...b.set,...j.set}}};
+let BK=null;
+const sumS=s=>`學過 ${Object.keys(s.v).length} 個字，做過 ${Object.keys(s.q).length} 題`;
+const useS=(s,t)=>{BK=null;S=s;loadMy();if(S.init&&S.d[today()])replan();save();theme();toast(t);go('today')};
+const bkName=x=>`英檢進度備份_${today()}.${x}`;
+const canShare=()=>{try{return PHONE&&!window.claude&&!!navigator.canShare?.({files:[new File(['{}'],'a.txt',{type:'text/plain'})]})}catch(e){return false}};
 
 /* ---------- 設定 ---------- */
 const REG={'en-US':'美式','en-CA':'加拿大','en-GB':'英式','en-AU':'澳洲'};
@@ -110,8 +135,8 @@ const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]
  <div class="field"><label>每天練習時間</label>${segMins()}</div>
  <div class="field"><label>畫面</label><div class="seg">${[['auto','跟裝置一樣'],['dark','深色'],['light','淺色']].map(([k,t])=>`<button data-a="theme" data-v="${k}" aria-pressed="${o.theme===k}">${t}</button>`).join('')}</div></div></section>
  <section><h2>英文語音</h2><div class="field"><label>女聲</label>${vo('vf',o.vf)}</div><div class="field"><label>男聲</label>${vo('vm',o.vm)}</div><div class="field"><label>速度</label><div class="seg">${[[.8,'慢'],[.95,'正常'],[1.1,'快']].map(([v,t])=>`<button data-a="rate" data-v="${v}" aria-pressed="${o.rate===v}">${t}</button>`).join('')}</div></div>
- <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
- <section><h2>備份</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。清除瀏覽資料或換裝置前，請先下載備份。</p><div class="row"><button class="btn main" data-a="backup">下載備份</button><button class="btn" data-a="restore">從備份還原</button><input type="file" id="bf" accept=".json" hidden></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
+ <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':PHONE?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
+ <section id="bk"><h2>備份、換裝置</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。兩台都有練的話，把一台的備份拿到另一台，可以合在一起。</p><div class="row">${canShare()?'<button class="btn main" data-a="shareb">傳到另一台裝置</button><button class="btn" data-a="backup">下載備份</button>':'<button class="btn main" data-a="backup">下載備份</button>'}<button class="btn" data-a="restore">讀取備份</button><input type="file" id="bf" accept=".json,.txt,application/json,text/plain" hidden></div><div id="bres"></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
  <section><h2>重新開始</h2><button class="btn" data-a="reset">清除所有進度</button></section>`)};
 const theme=()=>{const t=S.set.theme;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t};
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
@@ -133,8 +158,8 @@ const A={
  begin:()=>{S.init=true;S.start=today();day().plan=null;save();route()},
  mins:e=>{S.set.mins=+e.dataset.m;if(S.init)replan();save();$$('[data-a=mins]').forEach(b=>b.setAttribute('aria-pressed',b===e));if(S.init)toast('已更新，今天的進度也重新排好了')},
  extra:()=>{const d=day();const o=d.plan.length;const t=tnum()-dnum(S.start);d.plan.push(listenStep(0),o%2?gramStep():readStep(),outStep());save();vToday()},
- wnext:()=>{if(!W)return;W.at++;wShow()},
- wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;toast('16 天後會考一次，確認真的會');wShow()},
+ wnext:()=>{if(!W)return;W.at++;W.done=false;wSave();wShow()},
+ wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;wSave();toast('16 天後會考一次，確認真的會');wShow()},
  wpick:e=>{if(W.done)return;const x=W.q[W.at],k=+e.dataset.k,ok=x.o[k].i===x.i;$$('.opt').forEach((b,j)=>{b.disabled=true;if(x.o[j].i===x.i){b.classList.add('ok');b.insertAdjacentHTML('beforeend',`<span class="st">${TICK} 正解</span>`)}else if(j===k){b.classList.add('no');b.insertAdjacentHTML('beforeend',`<span class="st">${CROSS} ${esc(x.o[k].zh.split(/[；;]/)[0])}</span>`)}});wResult(ok)},
  wgive:()=>wResult(false),
  unitnew:e=>{const ids=UNITS[+e.dataset.i].ids.filter(x=>!vs(x)).slice(0,10);if(ids.length){startNew(ids);W.unit=1}},
@@ -152,7 +177,7 @@ const A={
  czgo:e=>{P.cur=+e.dataset.i;gShow(true)},czpick:e=>czPick(+e.dataset.k),
  qplay:e=>qPlay(+e.dataset.r||1),pick:e=>qPick(+e.dataset.k),qnext:()=>{Q.i++;qShow()},shadow,
  why:e=>{const x=S.e[e.dataset.q];if(!x)return;x.y=x.y===e.dataset.w?'':e.dataset.w;save();$$('button',e.parentNode).forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===x.y))},
- gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了'},
+ gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;gSave();$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了'},
  gcheck:()=>gCheck(),gend:()=>{const s=P.s,c=P.c;finish({t:s.t,big:`${c}<small> / ${s.q.length} 題答對</small>`,sub:c===s.q.length?'全部答對。':'答錯的題目已放進錯題本，明天會再考。',back:'read',backT:'回閱讀'})},
  gloss:e=>{const v=V[+e.dataset.i],p=$('#pop'),r=e.getBoundingClientRect();p.innerHTML=`<div class="row between" style="flex-wrap:nowrap"><b class="en" style="font-size:var(--s3)">${esc(v.w)}</b>${sayBtn(v.w)}</div><p style="margin:4px 0 0"><b>${esc(v.zh)}</b> <span class="gray">${v.pos}</span></p>${v.note?`<p class="small gray" style="margin:6px 0 0">${esc(v.note)}</p>`:''}<div class="row" style="margin-top:10px">${vs(v.i)?`${boxes(vs(v.i).b)}<span class="gray small">${vs(v.i).d<=tnum()?'今天要複習':vs(v.i).d-tnum()+' 天後複習'}</span>${vs(v.i).d-tnum()>1?`<button class="btn sm" data-a="addrev" data-i="${v.i}">忘了，明天就考</button>`:''}`:`<button class="btn sm" data-a="addrev" data-i="${v.i}">加入複習</button>`}</div>`;p.hidden=false;p.style.left=Math.max(8,Math.min(r.left+scrollX,innerWidth-316))+'px';p.style.top=(r.bottom+scrollY+8)+'px'},
  dcheck:()=>dCheck(),dnext:()=>{D.i++;dShow()},
@@ -167,13 +192,17 @@ const A={
  backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份')};
   if(window.claude?.use){try{const dl=await DL;if(!dl)throw 0;await dl.save({filename:nm,data:new Blob([tx],{type:'application/json'})});ok()}catch(e){toast('這裡沒有存成備份，請再試一次，或改用瀏覽器開這個網頁')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([tx],{type:'application/json'}));a.download=nm;a.click();ok()},
+ shareb:async()=>{try{await navigator.share({files:[new File([JSON.stringify({...S,backup:today()})],bkName('txt'),{type:'text/plain'})]});S.backup=today();save();toast('傳過去後，在另一台按「讀取備份」')}catch(e){if(e.name!=='AbortError')toast('傳不出去，請改按「下載備份」')}},
  restore:()=>$('#bf').click(),
+ bmerge:()=>{if(BK)useS(mergeS(S,BK),'兩邊的進度已經合在一起')},
+ breplace:e=>{if(!BK)return;if(!e.dataset.sure){e.dataset.sure=1;e.textContent='確定？這台的進度會不見';e.classList.add('red');return}useS(BK,'已換成備份的進度')},
  reset:e=>{if(e.dataset.sure){localStorage.removeItem(KEY);S=blank();loadMy();go('today');route()}else{e.dataset.sure=1;e.textContent='確定清除？按下去就無法復原';e.classList.add('red')}}
 };
 document.addEventListener('click',ev=>{const e=ev.target.closest('[data-a]');if(!ev.target.closest('#pop')&&e?.dataset.a!=='gloss')$('#pop').hidden=true;if(!e||e.disabled)return;if(e.tagName==='A')ev.preventDefault();A[e.dataset.a]?.(e)});
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f==='my')return mySave();if(ev.target.dataset.f==='wtype'){const t=$('#ti').value,x=V[W.q[W.at].i];if(!t.trim()){toast('先寫寫看，想不起來就按右邊的按鈕');return}const h=s=>norm(s).replace(/-/g,' '),n=h(t),a=h(x.ans),base=h(x.w);wResult(n===a||n===base,t,n!==a&&n===base)}});
 document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){replan();toast('已更新考試日期');nav()}if(k==='vf'||k==='vm')voices()}
- if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=JSON.parse(t);if(j.ver!==1||!j.v)throw 0;const bl=blank();S={...bl,...j,set:{...bl.set,...j.set}};loadMy();save();toast('已還原');go('today')}).catch(()=>toast('這個檔案不是本系統的備份'))}});
+ if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=fillS(JSON.parse(t));e.value='';if(!Object.keys(S.v).length&&!Object.keys(S.q).length)return useS(j,'已讀取備份');BK=j;
+  $('#bres').innerHTML=`<div class="panel" style="margin-top:16px"><p><b>這台</b>　${sumS(S)}<br><b>備份</b>　${sumS(j)}</p><div class="row"><button class="btn main" data-a="bmerge">合在一起（建議）</button><button class="btn" data-a="breplace">整份換成備份</button></div></div>`;$('#bres').scrollIntoView({block:'center'})}).catch(()=>toast('這個檔案不是本系統的備份'))}});
 document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;vSearch()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?'（目標約 120 字、8 至 12 句）':'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
 document.addEventListener('keydown',ev=>{if(ev.isComposing||ev.ctrlKey||ev.metaKey||ev.altKey)return;const t=ev.target,ty=/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
  if(ev.key==='Escape'){$('#pop').hidden=true;$('#nav').classList.remove('open');return}
@@ -192,4 +221,9 @@ addEventListener('hashchange',route);
 addEventListener('pagehide',()=>{hush();save()});
 /* 跨過午夜回到「今天」時重新排 */
 let dd=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dd!==today()){dd=today();if(cx==='today')route()}});
+/* iPhone 要先在手指按下時出過聲，之後才會自動播放 */
+if(PHONE&&'speechSynthesis'in window)document.addEventListener('click',()=>{if(TTS.on)return;const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)},{once:true,capture:true});
+/* 只有公開網址用得到：放到主畫面、沒有網路也能開。電腦上的檔案不會執行這一段 */
+if(/\.github\.io$|^localhost$/.test(location.hostname)){[['manifest','app.webmanifest'],['apple-touch-icon','icon-192.png']].forEach(([r,h])=>{const l=document.createElement('link');l.rel=r;l.href=h;document.head.append(l)});
+ navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
 theme();route();

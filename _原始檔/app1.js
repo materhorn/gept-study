@@ -102,7 +102,7 @@ const SW=[{d:'2027-07-17',a:'2027-04-26',b:'2027-05-28',r:'2027-08-24'},{d:'2027
 
 /* ---------- 紀錄 ---------- */
 const KEY='gept_mid_v1';
-const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:''},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,init:false});
+const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:''},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,init:false});
 let S=blank(),memOnly=false;
 const load=()=>{try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.ver===1){const b=blank();S={...b,...j,set:{...b.set,...j.set}}}}catch(e){memOnly=true}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}};
@@ -113,25 +113,32 @@ const loadMy=()=>{V.slice(VB).forEach(v=>{VMAP.delete(v.w);if(FORM.get(v.w.toLow
  S.my.forEach(m=>{const i=V.length,phr=m.w.includes(' '),re=new RegExp('\\b('+m.w.replace(/[^\w ]/g,'\\$&')+"[a-z]*)",'i'),has=re.test(m.ex||''),ex=has?m.ex.replace(re,'*$1*'):`*${m.w}*`;
   V.push({i,w:m.w,pos:phr?'phr.':'',zh:m.zh,ex,plain:ex.replace(/\*/g,''),exz:m.zh,note:'',ans:ex.match(/\*(.+?)\*/)[1],phr,u:UB,my:1});u.ids.push(i);VMAP.set(m.w,i);if(!phr)FORM.set(m.w.toLowerCase(),i)})};
 loadMy();
+/* 做到一半的練習。手機切走 App 時網頁可能被關掉，回來要能接著做。只記最近一組，隔天以後就不接 */
+const rsGet=k=>S.rs&&S.rs.k===k&&tnum()-S.rs.d<=1?S.rs:null;
+const rsSet=(k,x)=>{S.rs={k,d:tnum(),...x};save()};
+const rsEnd=k=>{if(S.rs?.k===k){S.rs=null;save()}};
 const day=()=>S.d[today()]||(S.d[today()]={sec:0,plan:null});
 const daysTo=d=>dnum(d)-tnum();
 
 /* ---------- 語音 ---------- */
+const PHONE=/Android|iPhone|iPad/i.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+/* iPhone 會列出一些搞笑或機器人聲音，不要自動選到 */
+const ODD=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|grandma|grandpa/i;
 const TTS={F:null,M:null,all:[],tok:0,on:false,u:null};
-const FN=/zira|aria|jenny|samantha|susan|hazel|ava|emma|michelle|google us english|female/i,MN=/david|mark|guy|george|andrew|brian|christopher|daniel|uk english male/i;
-const voices=()=>{if(!('speechSynthesis'in window))return;const a=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));if(!a.length)return;
+const FN=/zira|aria|jenny|samantha|susan|hazel|ava|emma|michelle|google us english|female/i,MN=/david|mark|guy|george|andrew|brian|christopher|aaron|evan|nathan|reed|eddy|daniel|uk english male/i;
+const voices=()=>{if(!('speechSynthesis'in window))return;const a=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang)&&!ODD.test(v.name));if(!a.length)return;
  TTS.all=a;const us=a.filter(v=>/US/i.test(v.lang)),pool=us.length?us:a,by=n=>a.find(v=>v.name===n);
  TTS.F=by(S.set.vf)||pool.find(v=>/google us english/i.test(v.name))||pool.find(v=>FN.test(v.name))||pool[0];
- TTS.M=by(S.set.vm)||a.find(v=>/uk english male/i.test(v.name)&&/google us/i.test(TTS.F.name))||pool.find(v=>MN.test(v.name)&&v!==TTS.F)||a.find(v=>v!==TTS.F)||TTS.F};
+ TTS.M=by(S.set.vm)||a.find(v=>/uk english male/i.test(v.name)&&/google us/i.test(TTS.F.name))||pool.find(v=>MN.test(v.name)&&v!==TTS.F)||pool.find(v=>v!==TTS.F)||a.find(v=>v!==TTS.F)||TTS.F};
 if('speechSynthesis'in window){voices();speechSynthesis.onvoiceschanged=voices}
 const hush=()=>{TTS.tok++;TTS.on=false;try{speechSynthesis.cancel()}catch(e){}$$('[data-st]').forEach(e=>e.textContent=e.dataset.st)};
 const splitS=t=>{const k='\u0001';return t.replace(/\b(Mr|Mrs|Ms|Dr|P\.E|a\.m|p\.m)\./g,'$1'+k).split(/(?<=[.?!])["”]?\s+/).map(x=>x.replaceAll(k,'.')).filter(Boolean)};
 /* list: [{t,v:'F'|'M'} 或 {pause:毫秒}] */
 const speak=(list,{rate,end}={})=>{
  hush();
- if(!('speechSynthesis'in window)){toast('這個瀏覽器沒有語音功能，請改用 Edge');end&&end();return}
+ if(!('speechSynthesis'in window)){toast(PHONE?'這個瀏覽器沒有語音功能，請改用 Chrome 或 Safari':'這個瀏覽器沒有語音功能，請改用 Edge');end&&end();return}
  if(!TTS.all.length)voices();
- if(!TTS.all.length&&performance.now()>2500){toast("這個瀏覽器沒有英文語音，請改用 Edge 開啟");TTS.on=true;const k=TTS.tok;setTimeout(()=>{if(k===TTS.tok){TTS.on=false;end&&end()}},900);return}
+ if(!TTS.all.length&&performance.now()>2500){toast(PHONE?'手機還沒有英文語音。到手機設定搜尋「文字轉語音」，安裝英文':'這個瀏覽器沒有英文語音，請改用 Edge 開啟');TTS.on=true;const k=TTS.tok;setTimeout(()=>{if(k===TTS.tok){TTS.on=false;end&&end()}},900);return}
  const tok=TTS.tok,rt=(rate||1)*S.set.rate,q=[];
  /* Edge 的自然語音每播一段結尾都有空白，所以同一人的話合併播；其他語音太長會中斷，所以逐句播 */
  const nat=/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'');
@@ -149,7 +156,12 @@ const speak=(list,{rate,end}={})=>{
 /* ---------- 提示 ---------- */
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const main=()=>$('#main');
-const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav()};
+const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav();
+ const on=!!P||!!$('.prog,.exambar',main());document.body.classList.toggle('doing',on);awake(on)};
+/* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
+let WL=null,wlOn=false;
+const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wlOn)awake(true)});
 const backBtn=(h,t)=>`<button class="back" data-a="go" data-h="${h}">${IC.back}${t}</button>`;
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">${[1,2,3,4,5,6].map(i=>`<i class="${i<=b?'on':''}"></i>`).join('')}</span>`;
@@ -229,7 +241,7 @@ const stepHash=s=>({diag:'mock/diag',review:'vocab/review',new:'vocab/new',err:'
 const markStep=(k,id)=>{const p=plan(),x=p.find(s=>!s.done&&s.k===k&&(id==null||String(s.id)===String(id)));if(x){x.done=1;save()}};
 const nextStep=()=>plan().find(s=>!s.done);
 /* 每個練習結束都用同一個收尾畫面 */
-const finish=({t,big,sub='',body='',back,backT})=>{hush();const n=nextStep(),left=plan().filter(s=>!s.done).length;
+const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextStep(),left=plan().filter(s=>!s.done).length;
  show(`<h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}<p class="lead">${sub}</p>${body}
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>下一步：${esc(n.t)}</button>`:`<button class="btn main big" data-a="go" data-h="today" data-primary>今天的進度完成，回首頁</button>`}
  <button class="btn" data-a="go" data-h="${back}">${backT}</button>${n?`<span class="gray small">今天還有 ${left} 步</span>`:''}</div>`)};

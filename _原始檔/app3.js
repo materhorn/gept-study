@@ -29,8 +29,11 @@ const stage=(names,i)=>`<ol class="stage">${names.map((n,k)=>`<li class="${k<i?'
 
 /* ---------- 一次一題 ---------- */
 let Q=null;
-const startQ=(items,o)=>{Q={items:items.map(q=>({q,ord:shuffle([0,1,2,3]),a:null})),i:0,ok:0,...o};qShow()};
-const qShow=()=>{const x=Q.items[Q.i];if(!x)return Q.end(Q);const q=x.q,L=isL(q),s=q.set&&SETS[q.set];
+const startQ=(items,o)=>{const r=o.key&&rsGet(o.key),old=r&&r.q.every(x=>QX[x[0]]);
+ const it=old?r.q.map(([id,ord,a])=>({q:QX[id],ord,a})):items.map(q=>({q,ord:shuffle([0,1,2,3]),a:null})),k=it.findIndex(x=>x.a==null);
+ Q={items:it,i:k<0?it.length:k,ok:it.filter(x=>x.a!=null&&x.ord[x.a]===0).length,...o};if(old&&k>0)toast(`接著上次，從第 ${k+1} 題繼續`);qShow()};
+const qSave=()=>{if(Q.key)rsSet(Q.key,{q:Q.items.map(x=>[x.q.id,x.ord,x.a])})};
+const qShow=()=>{const x=Q.items[Q.i];if(!x){if(Q.key)rsEnd(Q.key);return Q.end(Q)}const q=x.q,L=isL(q),s=q.set&&SETS[q.set];
  const bar=`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="${Q.back}">${IC.back}離開</button><div class="bar"><i style="width:${Q.i/Q.items.length*100}%"></i></div><span>${Q.i+1} / ${Q.items.length}</span></div>`;
  x.t=0;let h=bar;
  if(L){h+=`<div id="stg">${stage(['盲聽','作答','看稿找線索','跟讀'],0)}</div>${ctxH(q)}
@@ -39,7 +42,7 @@ const qShow=()=>{const x=Q.items[Q.i];if(!x)return Q.end(Q);const q=x.q,L=isL(q)
  else{const ctx=s&&s.P.length?passageH(s):'';h+=ctx+(Q.tag?`<p class="gray">${PART[q.part]}</p>`:'')+`<p class="stem en">${s&&s.part==='clz'?`第 (${q.q}) 格該填哪一個？`:esc(q.q).replace(/_{3}/g,'<span class="blank">　　</span>')}</p><div id="ob">${optsH(q,x.ord,null)}</div><div id="fb"></div>`}
  show(h);if(L)qPlay()};
 const qPlay=r=>{const x=Q.items[Q.i],p=$('#pst');if(p)p.textContent='播放中';x.t++;speak(audioOf(x.q,x.ord),{rate:r,end:()=>{const e=$('#pst');if(e)e.textContent='播放完畢';if(x.a==null){const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],1)}}})};
-const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,ok=x.ord[k]===0;if(ok)Q.ok++;record(q,ok,{err:Q.err});
+const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,ok=x.ord[k]===0;if(ok)Q.ok++;record(q,ok,{err:Q.err});qSave();
  if(isL(q))hush();
  /* 作答後，選項和題目裡的字也可以點開看中文 */
  $('#ob').innerHTML=optsH(q,x.ord,k,{shown:1});if(!isL(q)&&!SETS[q.set]?.P.length){const st=$('.stem');if(st)st.innerHTML=q.q.split('___').map(glossH).join(`<span class="blank fill">${esc(q.o[0])}</span>`)}const p=$('#pst');if(p)p.textContent=isL(q)?'看著稿再聽一次，然後跟著唸':'';const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],2);
@@ -54,20 +57,22 @@ const wrongBody=items=>{const w=items.filter(x=>x.a!=null&&x.ord[x.a]!==0);retur
 const setDone=(id,c,n)=>{const r=S.s[id]||(S.s[id]={n:0});r.n++;r.c=c;r.t=n;r.d=tnum();save();markStep('set',id)};
 const runSet=id=>{const s=SETS[id];if(!s||s.use!=='drill')return go('today');const b=isL(s)?'listen':'read';
  if(s.part==='clz'||s.part==='rc')return gStart(s);
- startQ(s.q,{back:b,end:x=>{setDone(id,x.ok,s.q.length);finish({t:s.t,big:`${x.ok}<small> / ${s.q.length} 題答對</small>`,sub:x.ok/s.q.length>=.8?'已達練習目標 80%。':'練習目標是答對 80%，之後會再排到這一組。',body:wrongBody(x.items),back:b,backT:b==='listen'?'回聽力':'回閱讀'})}})};
-const startG=(i,k)=>{const g=G[i];startQ(g.q.slice(k*6,k*6+6),{back:'grammar/'+i,end:x=>{const a=gScore(i),r=S.g[i]||(S.g[i]={n:0});a[k]=x.ok;r.a=a;r.k=k;r.n++;r.s=x.ok;r.d=tnum();save();markStep('gram',i);finish({t:`${g.t}，第 ${k+1} 組`,big:`${x.ok}<small> / 6 題答對</small>`,sub:x.ok>=5?'這一組過關。':'建議再看一次規則和「最常寫錯」。',body:wrongBody(x.items),back:'grammar/'+i,backT:'回這一課'})}})};
+ startQ(s.q,{key:'s:'+id,back:b,end:x=>{setDone(id,x.ok,s.q.length);finish({t:s.t,big:`${x.ok}<small> / ${s.q.length} 題答對</small>`,sub:x.ok/s.q.length>=.8?'已達練習目標 80%。':'練習目標是答對 80%，之後會再排到這一組。',body:wrongBody(x.items),back:b,backT:b==='listen'?'回聽力':'回閱讀'})}})};
+const startG=(i,k)=>{const g=G[i];startQ(g.q.slice(k*6,k*6+6),{key:`g:${i}.${k}`,back:'grammar/'+i,end:x=>{const a=gScore(i),r=S.g[i]||(S.g[i]={n:0});a[k]=x.ok;r.a=a;r.k=k;r.n++;r.s=x.ok;r.d=tnum();save();markStep('gram',i);finish({t:`${g.t}，第 ${k+1} 組`,big:`${x.ok}<small> / 6 題答對</small>`,sub:x.ok>=5?'這一組過關。':'建議再看一次規則和「最常寫錯」。',body:wrongBody(x.items),back:'grammar/'+i,backT:'回這一課'})}})};
 /* 混合練習：從學過的課各抽一題，上次答錯的優先，再來是沒做過的 */
 const startMix=()=>{const ls=G.filter(g=>S.g[g.i]),pool=ls.length>=4?ls:G,w=q=>{const r=S.q[q.id];return(!r?1:r.ok?2+r.n*.1+r.d/1e6:0)+Math.random()*.5};
  let qs=[];for(let r=0;qs.length<10&&r<4;r++)shuffle(pool).forEach(g=>{const q=[...g.q].filter(q=>!qs.includes(q)).sort((a,b)=>w(a)-w(b))[0];if(q&&qs.length<10)qs.push(q)});
- startQ(shuffle(qs),{back:'grammar',lesson:1,end:x=>{const r=S.s.mix||(S.s.mix={n:0});r.n++;r.d=tnum();save();markStep('mix');const bad=[...new Set(x.items.filter(y=>y.ord[y.a]!==0).map(y=>y.q.g))];
+ startQ(shuffle(qs),{key:'mix',back:'grammar',lesson:1,end:x=>{const r=S.s.mix||(S.s.mix={n:0});r.n++;r.d=tnum();save();markStep('mix');const bad=[...new Set(x.items.filter(y=>y.ord[y.a]!==0).map(y=>y.q.g))];
   finish({t:'混合練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,sub:'答錯的題目已放進錯題本，明天會再考。',body:bad.length?`<section><h2>該回去看的課</h2><ul class="list">${bad.map(g=>`<li><a href="#grammar/${g}"><span class="t">${g+1}. ${G[g].t}<small>${enH(G[g].s)}</small></span></a></li>`).join('')}</ul></section>`:'',back:'grammar',backT:'回文法'})}})};
 
 /* ---------- 一篇文章多題 ---------- */
 let P=null;
-const gStart=s=>{P={s,ord:s.q.map(()=>shuffle([0,1,2,3])),a:s.q.map(()=>null),shown:false,cur:0};gShow()};
+const gStart=s=>{const r=rsGet('s:'+s.id),old=r?.ord?.length===s.q.length;P={s,ord:old?r.ord:s.q.map(()=>shuffle([0,1,2,3])),a:old?[...r.a]:s.q.map(()=>null),shown:false,cur:0};
+ if(old){P.cur=Math.max(0,P.a.indexOf(null));toast('上次選的答案還在，接著做')}gShow()};
+const gSave=()=>rsSet('s:'+P.s.id,{ord:P.ord,a:P.a});
 /* 段落填空：文章在左邊，右邊只放目前這一格的選項。選了就填進文章，跳到下一個空格 */
 const czPass=()=>`<div class="passage">${P.s.P.map(p=>`<p>${esc(p).replace(/\[(\d)\]/g,(m,n)=>{const i=n-1,a=P.a[i];return`<button class="cz ${i===P.cur?'on':''}" data-a="czgo" data-i="${i}" aria-label="第 ${n} 格${a==null?'，還沒填':''}">(${n})${a==null?'':' '+esc(P.s.q[i].o[P.ord[i][a]])}</button>`})}</p>`).join('')}</div>`;
-const czPick=k=>{P.a[P.cur]=k;const n=P.a.length;for(let j=1;j<n;j++){const i=(P.cur+j)%n;if(P.a[i]==null){P.cur=i;break}}gShow(true)};
+const czPick=k=>{P.a[P.cur]=k;gSave();const n=P.a.length;for(let j=1;j<n;j++){const i=(P.cur+j)%n;if(P.a[i]==null){P.cur=i;break}}gShow(true)};
 const czShow=keep=>{const s=P.s,i=P.cur,q=s.q[i],left=P.a.filter(a=>a==null).length;
  show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">先把整篇讀過一遍，再一格一格選。想改哪一格，就按文章裡的那一格。</p><div class="split"><div class="lft">${czPass()}</div><div class="czo"><p class="stem"><b>第 (${i+1}) 格</b></p><div id="ob" class="${g2(q)}">${optsH(q,P.ord[i],P.a[i],{act:'czpick'})}</div></div></div>
  <div class="actions"><button class="btn big ${left?'':'main'}" data-a="gcheck" data-primary>對答案</button><span class="gray">${left?`還有 ${left} 格沒填`:'都填好了'}</span><span class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選答案</span></div>`,keep);
@@ -79,7 +84,7 @@ const gShow=keep=>{const s=P.s,sh=P.shown;if(s.part==='clz')return sh?czDone():c
  ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?'':whyH(q.id)}`:''}</section>`).join('')}</div></div>
  <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
 const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}$('#q'+m).scrollIntoView({block:'center'});return}
- P.shown=true;P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
+ P.shown=true;rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
 
 /* ---------- 聽力、閱讀清單 ---------- */
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */

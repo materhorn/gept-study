@@ -430,6 +430,18 @@ details.panel summary{color:inherit}
 }
 /* 手機：按鈕文字太長就換行，不要撐出畫面 */
 @media(max-width:820px){.btn{white-space:normal;max-width:100%;text-align:left}}
+/* 手機做題時：收起底部選單，按鈕貼齊底部，左上角有「離開」 */
+#morebtn.cur{background:var(--blue);color:var(--blue-ink);font-weight:700}
+#nav.open #morebtn.cur{background:none;color:inherit}
+@media(max-width:820px){
+ .doing #nav{display:none}
+ .doing #main{padding-bottom:32px}
+ .doing .actions{bottom:0;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+ .doing .czo{bottom:0}
+ .doing .actions .btn.main{flex:1 1 auto;text-align:center;justify-content:center}
+ .doing #toast{bottom:96px}
+ .meter{grid-template-columns:84px minmax(0,1fr) max-content}
+}
 </style>
 </head>
 <body>
@@ -7024,7 +7036,7 @@ const SW=[{d:'2027-07-17',a:'2027-04-26',b:'2027-05-28',r:'2027-08-24'},{d:'2027
 
 /* ---------- 紀錄 ---------- */
 const KEY='gept_mid_v1';
-const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:''},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,init:false});
+const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:''},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,init:false});
 let S=blank(),memOnly=false;
 const load=()=>{try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.ver===1){const b=blank();S={...b,...j,set:{...b.set,...j.set}}}}catch(e){memOnly=true}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}};
@@ -7035,25 +7047,32 @@ const loadMy=()=>{V.slice(VB).forEach(v=>{VMAP.delete(v.w);if(FORM.get(v.w.toLow
  S.my.forEach(m=>{const i=V.length,phr=m.w.includes(' '),re=new RegExp('\\b('+m.w.replace(/[^\w ]/g,'\\$&')+"[a-z]*)",'i'),has=re.test(m.ex||''),ex=has?m.ex.replace(re,'*$1*'):`*${m.w}*`;
   V.push({i,w:m.w,pos:phr?'phr.':'',zh:m.zh,ex,plain:ex.replace(/\*/g,''),exz:m.zh,note:'',ans:ex.match(/\*(.+?)\*/)[1],phr,u:UB,my:1});u.ids.push(i);VMAP.set(m.w,i);if(!phr)FORM.set(m.w.toLowerCase(),i)})};
 loadMy();
+/* 做到一半的練習。手機切走 App 時網頁可能被關掉，回來要能接著做。只記最近一組，隔天以後就不接 */
+const rsGet=k=>S.rs&&S.rs.k===k&&tnum()-S.rs.d<=1?S.rs:null;
+const rsSet=(k,x)=>{S.rs={k,d:tnum(),...x};save()};
+const rsEnd=k=>{if(S.rs?.k===k){S.rs=null;save()}};
 const day=()=>S.d[today()]||(S.d[today()]={sec:0,plan:null});
 const daysTo=d=>dnum(d)-tnum();
 
 /* ---------- 語音 ---------- */
+const PHONE=/Android|iPhone|iPad/i.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+/* iPhone 會列出一些搞笑或機器人聲音，不要自動選到 */
+const ODD=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|grandma|grandpa/i;
 const TTS={F:null,M:null,all:[],tok:0,on:false,u:null};
-const FN=/zira|aria|jenny|samantha|susan|hazel|ava|emma|michelle|google us english|female/i,MN=/david|mark|guy|george|andrew|brian|christopher|daniel|uk english male/i;
-const voices=()=>{if(!('speechSynthesis'in window))return;const a=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));if(!a.length)return;
+const FN=/zira|aria|jenny|samantha|susan|hazel|ava|emma|michelle|google us english|female/i,MN=/david|mark|guy|george|andrew|brian|christopher|aaron|evan|nathan|reed|eddy|daniel|uk english male/i;
+const voices=()=>{if(!('speechSynthesis'in window))return;const a=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang)&&!ODD.test(v.name));if(!a.length)return;
  TTS.all=a;const us=a.filter(v=>/US/i.test(v.lang)),pool=us.length?us:a,by=n=>a.find(v=>v.name===n);
  TTS.F=by(S.set.vf)||pool.find(v=>/google us english/i.test(v.name))||pool.find(v=>FN.test(v.name))||pool[0];
- TTS.M=by(S.set.vm)||a.find(v=>/uk english male/i.test(v.name)&&/google us/i.test(TTS.F.name))||pool.find(v=>MN.test(v.name)&&v!==TTS.F)||a.find(v=>v!==TTS.F)||TTS.F};
+ TTS.M=by(S.set.vm)||a.find(v=>/uk english male/i.test(v.name)&&/google us/i.test(TTS.F.name))||pool.find(v=>MN.test(v.name)&&v!==TTS.F)||pool.find(v=>v!==TTS.F)||a.find(v=>v!==TTS.F)||TTS.F};
 if('speechSynthesis'in window){voices();speechSynthesis.onvoiceschanged=voices}
 const hush=()=>{TTS.tok++;TTS.on=false;try{speechSynthesis.cancel()}catch(e){}$$('[data-st]').forEach(e=>e.textContent=e.dataset.st)};
 const splitS=t=>{const k='\u0001';return t.replace(/\b(Mr|Mrs|Ms|Dr|P\.E|a\.m|p\.m)\./g,'$1'+k).split(/(?<=[.?!])["”]?\s+/).map(x=>x.replaceAll(k,'.')).filter(Boolean)};
 /* list: [{t,v:'F'|'M'} 或 {pause:毫秒}] */
 const speak=(list,{rate,end}={})=>{
  hush();
- if(!('speechSynthesis'in window)){toast('這個瀏覽器沒有語音功能，請改用 Edge');end&&end();return}
+ if(!('speechSynthesis'in window)){toast(PHONE?'這個瀏覽器沒有語音功能，請改用 Chrome 或 Safari':'這個瀏覽器沒有語音功能，請改用 Edge');end&&end();return}
  if(!TTS.all.length)voices();
- if(!TTS.all.length&&performance.now()>2500){toast("這個瀏覽器沒有英文語音，請改用 Edge 開啟");TTS.on=true;const k=TTS.tok;setTimeout(()=>{if(k===TTS.tok){TTS.on=false;end&&end()}},900);return}
+ if(!TTS.all.length&&performance.now()>2500){toast(PHONE?'手機還沒有英文語音。到手機設定搜尋「文字轉語音」，安裝英文':'這個瀏覽器沒有英文語音，請改用 Edge 開啟');TTS.on=true;const k=TTS.tok;setTimeout(()=>{if(k===TTS.tok){TTS.on=false;end&&end()}},900);return}
  const tok=TTS.tok,rt=(rate||1)*S.set.rate,q=[];
  /* Edge 的自然語音每播一段結尾都有空白，所以同一人的話合併播；其他語音太長會中斷，所以逐句播 */
  const nat=/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'');
@@ -7071,7 +7090,12 @@ const speak=(list,{rate,end}={})=>{
 /* ---------- 提示 ---------- */
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const main=()=>$('#main');
-const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav()};
+const show=(html,keep)=>{main().innerHTML=html;$('#pop').hidden=true;if(!keep)scrollTo(0,0);nav();
+ const on=!!P||!!$('.prog,.exambar',main());document.body.classList.toggle('doing',on);awake(on)};
+/* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
+let WL=null,wlOn=false;
+const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wlOn)awake(true)});
 const backBtn=(h,t)=>`<button class="back" data-a="go" data-h="${h}">${IC.back}${t}</button>`;
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">${[1,2,3,4,5,6].map(i=>`<i class="${i<=b?'on':''}"></i>`).join('')}</span>`;
@@ -7151,7 +7175,7 @@ const stepHash=s=>({diag:'mock/diag',review:'vocab/review',new:'vocab/new',err:'
 const markStep=(k,id)=>{const p=plan(),x=p.find(s=>!s.done&&s.k===k&&(id==null||String(s.id)===String(id)));if(x){x.done=1;save()}};
 const nextStep=()=>plan().find(s=>!s.done);
 /* 每個練習結束都用同一個收尾畫面 */
-const finish=({t,big,sub='',body='',back,backT})=>{hush();const n=nextStep(),left=plan().filter(s=>!s.done).length;
+const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextStep(),left=plan().filter(s=>!s.done).length;
  show(`<h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}<p class="lead">${sub}</p>${body}
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>下一步：${esc(n.t)}</button>`:`<button class="btn main big" data-a="go" data-h="today" data-primary>今天的進度完成，回首頁</button>`}
  <button class="btn" data-a="go" data-h="${back}">${backT}</button>${n?`<span class="gray small">今天還有 ${left} 步</span>`:''}</div>`)};
@@ -7159,7 +7183,7 @@ const finish=({t,big,sub='',body='',back,backT})=>{hush();const n=nextStep(),lef
 const NAV=[['today','今天'],['*','練習'],['vocab','單字'],['grammar','文法'],['listen','聽力'],['read','閱讀'],['write','寫作'],['speak','口說'],['*','複習與檢查'],['notes','重點整理'],['errors','錯題本'],['mock','模擬考'],['progress','進度'],['-'],['exam','說明'],['settings','設定']];
 const MOB=['today','vocab','listen','read'];
 const nav=()=>{const c=(location.hash.slice(1)||'today').split('/')[0].replace('how','exam'),n={vocab:dueN()||'',errors:dueErr().length||''};
- $('#nav').innerHTML=`<div class="brand">英檢中級<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':`<a href="#${h}" class="${MOB.includes(h)?'':'x'}" ${c===h?'aria-current="page"':''}>${t}${n[h]?`<span class="n" title="今天到期">${n[h]}</span>`:''}</a>`).join('')+`<button id="morebtn" data-a="more">更多</button>`;
+ $('#nav').innerHTML=`<div class="brand">英檢中級<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':`<a href="#${h}" class="${MOB.includes(h)?'':'x'}" ${c===h?'aria-current="page"':''}>${t}${n[h]?`<span class="n" title="今天到期">${n[h]}</span>`:''}</a>`).join('')+`<button id="morebtn" data-a="more" ${MOB.includes(c)?'':'class="cur"'}>更多</button>`;
  $('#nav').classList.remove('open')};
 
 /* ---------- 共用：分頁籤、中英混排、線索標記 ---------- */
@@ -7181,6 +7205,8 @@ const scoreH=(c,n)=>c==null?'<span>還沒做</span>':`<b class="${c/n>=.8?'green
 const routeH=()=>{const ph=phase(),on=ph.find(p=>p.st==='on'),t=tnum(),w0=t-(new Date().getDay()+6)%7,ds=[...Array(7)].map((_,i)=>{const d=w0+i;return{d,m:Math.round((S.d[nday(d)]?.sec||0)/60)}}),ok=ds.filter(x=>x.m>=5).length;
  return`<div class="two"><section><h2>到考試的路線</h2><ol class="route">${ph.map(p=>`<li class="${p.st}"><b>${p.st==='past'?TICK+' ':''}${p.t}</b><div class="bar"><i style="width:${p.st==='past'?100:p.st==='on'?Math.max(4,(t-p.a)/Math.max(1,p.b-p.a)*100):0}%"></i></div><small>到 ${md(nday(p.b))}</small></li>`).join('')}</ol>${on?`<p class="gray small">${on.s}。</p>`:''}</section>
  <section><h2>這週練了 ${ok} 天</h2><ol class="wk7">${ds.map((x,i)=>`<li class="${x.m>=5?'ok':''} ${x.d===t?'on':''}" title="${md(nday(x.d))}：${x.m} 分鐘"><i>${x.m>=5?TICK:''}</i><small>${'一二三四五六日'[i]}</small></li>`).join('')}</ol><p class="gray small">一天練滿 5 分鐘就打勾。這週共 ${ds.reduce((a,x)=>a+x.m,0)} 分鐘。</p></section></div>`};
+/* 這一步是不是做到一半 */
+const half=s=>{const r=rsGet({set:'s:'+s.id,mix:'mix',new:'w:new',review:'w:review',gram:'g:'+s.id+'.'+(s.k==='gram'?gNext(s.id):'')}[s.k]);return r?'<b class="orange">做到一半，會接著做</b>':''};
 const vToday=()=>{
  if(!S.init)return vWelcome();
  const p=plan(),n=nextStep(),ex=S.set.exam,left=daysTo(ex),done=p.filter(s=>s.done).length,rest=p.filter(s=>!s.done).reduce((a,s)=>a+s.m,0);
@@ -7192,7 +7218,7 @@ const vToday=()=>{
  const bk=S.backup||S.start;if(!note&&tnum()-dnum(bk)>=14)note=`<div class="notice"><b>備份進度</b> 已經 ${tnum()-dnum(bk)} 天沒備份。到<a href="#settings">設定</a>按一下「下載備份」。</div>`;
  show(`<div class="today-top"><div><h1>${n?(done?'繼續今天的練習':'今天照這個順序練'):'今天的練習做完了'}</h1><p class="gray" style="margin:0">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p></div>
  <div class="count">${left>=0?`<span class="gray">距離聽讀 ${md(ex)}</span><br><b>${left}</b> 天`:sw?`<span class="gray">距離說寫 ${md(sw.d)}</span><br><b>${daysTo(sw.d)}</b> 天`:`<span class="gray">聽讀 ${md(ex)} 已考完</span>`}</div></div>${note}
- <ol class="path">${p.map((s,i)=>`<li class="${s.done?'done':s===n?'now':''}"><span class="dot">${s.done?TICK:i+1}</span><a href="#${stepHash(s)}"><span><strong>${esc(s.t)}</strong><span class="gray">${s.done?'完成':esc(s.s)}</span></span><span class="m">${s.done?'':s.m+' 分鐘'}</span></a></li>`).join('')}</ol>
+ <ol class="path">${p.map((s,i)=>`<li class="${s.done?'done':s===n?'now':''}"><span class="dot">${s.done?TICK:i+1}</span><a href="#${stepHash(s)}"><span><strong>${esc(s.t)}</strong><span class="gray">${s.done?'完成':half(s)||esc(s.s)}</span></span><span class="m">${s.done?'':s.m+' 分鐘'}</span></a></li>`).join('')}</ol>
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>${done?'繼續':'開始'}：${esc(n.t)}</button>`:`<button class="btn main big" data-a="extra" data-primary>還想練，再排一輪</button>`}</div>${left>=0?routeH():''}`)};
 const vWelcome=()=>{const o=S.set;show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
  <div class="field"><label for="ex">聽讀考試</label><select id="ex" data-c="exam">${LR.filter(x=>x.d>today()).map(x=>`<option value="${x.d}" ${x.d===o.exam?'selected':''}>2027/${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</select><span class="gray small">不確定就選最近的一場。診斷後可以再換。</span></div>
@@ -7227,11 +7253,15 @@ const vUnit=i=>{const u=UNITS[i];if(!u)return go('vocab');const k=+(TB['u'+i]||0
  show(`${backBtn('vocab','單字')}<h1>${u.name}</h1><p class="lead">${u.ids.length} 個字。右邊的綠格愈多，代表愈熟。</p>${un.length?`<section class="row"><button class="btn main" data-a="unitnew" data-i="${i}" data-primary>學這個主題的 ${Math.min(10,un.length)} 個新字</button></section>`:''}${coverH('',[['','全部顯示'],['zh','遮中文'],['en','遮英文']],segH('u'+i,u.ids.length,k))}<div class="scroll" id="cover"><table class="wordgrid">${segCut(u.ids,k).map(vRow).join('')}</table></div>`)};
 
 let W=null; /* 單字練習階段 */
-const startNew=ids=>{ids=ids||newWords().slice(0,plan().find(s=>s.k==='new'&&!s.done)?.n||newQuota()||6);
+/* 單字做到一半：記下還沒考的題目。從主題頁開始的不記，因為重開會回到主題頁 */
+const wSave=()=>{if(!W||W.unit)return;const w=i=>V[i].w;rsSet('w:'+W.mode,{at:W.at+(W.done?1:0),q:W.q.map(x=>[x.c,w(x.i),x.learn||0,x.again||0]),ids:W.ids.map(w),miss:W.miss.map(w),right:W.right,tot:W.tot,n:W.n||0})};
+const wBack=m=>{const r=rsGet('w:'+m);if(!r)return false;const f=a=>a.map(w=>VMAP.get(w));if([...r.ids,...r.miss,...r.q.map(x=>x[1])].some(w=>!VMAP.has(w)))return false;
+ W={mode:m,ids:f(r.ids),miss:f(r.miss),right:r.right,tot:r.tot,n:r.n,known:0,at:r.at,q:r.q.map(([c,w,l,g])=>({c,i:VMAP.get(w),...(l?{learn:1}:{}),...(g?{again:1}:{})}))};if(r.at)toast('接著上次的地方繼續');wShow();return true};
+const startNew=ids=>{if(!ids&&wBack('new'))return;ids=ids||newWords().slice(0,plan().find(s=>s.k==='new'&&!s.done)?.n||newQuota()||6);
  if(!ids.length){return finish({t:`${V.length} 個字都學過了`,sub:'接下來每天複習到期的字就好。',back:'vocab',backT:'回單字'})}
  W={mode:'new',ids,q:[],n:ids.length,right:0,miss:[],known:0};for(let i=0;i<ids.length;i+=5){const g=ids.slice(i,i+5);g.forEach(x=>W.q.push({c:'card',i:x}));shuffle(g).forEach(x=>W.q.push({c:'pick',i:x,learn:1}))}
  W.tot=W.q.length;W.at=0;wShow()};
-const startReview=ids=>{ids=ids||dueWords().slice(0,rcap());
+const startReview=ids=>{if(!ids&&wBack('review'))return;ids=ids||dueWords().slice(0,rcap());
  if(!ids.length)return finish({t:'今天沒有到期的單字',sub:'明天再來，或先學新字。',back:'vocab',backT:'回單字'});
  W={mode:'review',ids,right:0,miss:[],q:shuffle(ids).map(i=>({c:vs(i)?.b<=1?'pick':vs(i)?.b>=4?'hear':'type',i}))};W.tot=W.q.length;W.at=0;wShow()};
 const gapHTML=(v,full)=>{let k=0;const ws=v.ans.split(' ');return esc(v.ex).replace(/\*(.+?)\*/g,(m,a)=>`<span class="gap">${full?esc(a):a.split(' ').map(w=>v.hintOff?'＿＿＿':w[0]+' '+'_ '.repeat(Math.max(1,w.length-1)).trim()).join('&nbsp; ')}</span>`)};
@@ -7263,8 +7293,8 @@ const wResult=(ok,typed,half)=>{const x=W.q[W.at],v=V[x.i],s=vs(x.i);if(W.done)r
  <div class="row"><div style="flex:1;min-width:240px"><p class="sent">${hl(v)}</p><p style="margin:0"><b class="en">${esc(v.w)}</b>　${esc(v.zh)} <span class="gray">${v.pos}</span></p></div>${sayBtn(v.plain,'播放例句')}</div>${v.note?`<p class="trap"><b>注意</b>　${esc(v.note)}</p>`:''}</div>
  <div class="actions"><button class="btn main big" data-a="wnext" data-primary>下一題</button><span class="keys"><kbd>Enter</kbd> 下一題</span></div>`;
  $$('form[data-f=wtype] input,form[data-f=wtype] button').forEach(e=>e.disabled=true);
- speak([{t:v.plain,v:'F'}]);const b=$('#fb');if(b.getBoundingClientRect().bottom>innerHeight)b.scrollIntoView({block:'end'})};
-const wEnd=()=>{const m=W.mode;if(!W.unit)markStep(m==='new'?'new':'review');const list=W.miss.length?`<section><h2>這幾個字還不熟，明天會再考</h2><div class="scroll"><table class="wordgrid">${W.miss.map(vRow).join('')}</table></div></section>`:'';
+ wSave();speak([{t:v.plain,v:'F'}]);const b=$('#fb');if(b.getBoundingClientRect().bottom>innerHeight)b.scrollIntoView({block:'end'})};
+const wEnd=()=>{const m=W.mode;if(!W.unit)rsEnd('w:'+m);if(!W.unit)markStep(m==='new'?'new':'review');const list=W.miss.length?`<section><h2>這幾個字還不熟，明天會再考</h2><div class="scroll"><table class="wordgrid">${W.miss.map(vRow).join('')}</table></div></section>`:'';
  finish(m==='new'?{t:`學完 ${W.n} 個新字`,sub:'明天系統會自動排複習，這時候回想一次最有效。',body:list,back:'vocab',backT:'回單字'}:{t:'複習完成',big:`${W.right}<small> / ${W.tot} 個一次答對</small>`,sub:W.miss.length?'':'全部答對，下次會隔更久再考。',body:list,back:'vocab',backT:'回單字'})};
 
 /* ---------- 文法 ---------- */
@@ -7278,7 +7308,7 @@ const vGram=(i,go_)=>{
  <section><h2>規則</h2><p class="gray small">黃底是題目裡的線索，看到就能判斷。</p><div class="rules">${g.R.map(ruleH).join('')}</div></section>
  <section><h2>例句</h2>${g.X.map(x=>`<div class="row" style="margin-bottom:12px;flex-wrap:nowrap">${sayBtn(x[0].replace(/["“”]/g,''))}<div><span class="en">${esc(x[0])}</span><br><span class="gray">${esc(x[1])}</span></div></div>`).join('')}</section>
  <section><h2>最常寫錯</h2>${g.W.map(w=>`<div class="wr"><b class="red">${CROSS} 錯</b><span class="en">${esc(w[0])}</span><b class="green">${TICK} 對</b><span class="en">${esc(w[1])}</span></div><p class="gray" style="margin-top:8px">${enH(w[2])}</p>`).join('')}</section>
- <div class="actions"><button class="btn main big" data-a="gquiz" data-i="${g.i}" data-k="${nx}" data-primary>做第 ${nx+1} 組 6 題</button><button class="btn" data-a="gquiz" data-i="${g.i}" data-k="${1-nx}">做第 ${2-nx} 組</button><span class="gray small">第 1 組 ${sc[0]==null?'還沒做':sc[0]+' / 6'}　第 2 組 ${sc[1]==null?'還沒做':sc[1]+' / 6'}</span></div>`)};
+ <div class="actions"><button class="btn main big" data-a="gquiz" data-i="${g.i}" data-k="${nx}" data-primary>${rsGet('g:'+g.i+'.'+nx)?`接著做第 ${nx+1} 組`:`做第 ${nx+1} 組 6 題`}</button><button class="btn" data-a="gquiz" data-i="${g.i}" data-k="${1-nx}">做第 ${2-nx} 組</button><span class="gray small">第 1 組 ${sc[0]==null?'還沒做':sc[0]+' / 6'}　第 2 組 ${sc[1]==null?'還沒做':sc[1]+' / 6'}</span></div>`)};
 /* 每課兩組題目。舊紀錄只有 s（最近一次），那一定是第 1 組 */
 const gScore=i=>{const r=S.g[i];return r?r.a||[r.s,null]:[null,null]};
 const gNext=i=>{const a=gScore(i);return a[0]==null?0:a[1]==null?1:(S.g[i].k===1?0:1)};
@@ -7313,8 +7343,11 @@ const stage=(names,i)=>`<ol class="stage">${names.map((n,k)=>`<li class="${k<i?'
 
 /* ---------- 一次一題 ---------- */
 let Q=null;
-const startQ=(items,o)=>{Q={items:items.map(q=>({q,ord:shuffle([0,1,2,3]),a:null})),i:0,ok:0,...o};qShow()};
-const qShow=()=>{const x=Q.items[Q.i];if(!x)return Q.end(Q);const q=x.q,L=isL(q),s=q.set&&SETS[q.set];
+const startQ=(items,o)=>{const r=o.key&&rsGet(o.key),old=r&&r.q.every(x=>QX[x[0]]);
+ const it=old?r.q.map(([id,ord,a])=>({q:QX[id],ord,a})):items.map(q=>({q,ord:shuffle([0,1,2,3]),a:null})),k=it.findIndex(x=>x.a==null);
+ Q={items:it,i:k<0?it.length:k,ok:it.filter(x=>x.a!=null&&x.ord[x.a]===0).length,...o};if(old&&k>0)toast(`接著上次，從第 ${k+1} 題繼續`);qShow()};
+const qSave=()=>{if(Q.key)rsSet(Q.key,{q:Q.items.map(x=>[x.q.id,x.ord,x.a])})};
+const qShow=()=>{const x=Q.items[Q.i];if(!x){if(Q.key)rsEnd(Q.key);return Q.end(Q)}const q=x.q,L=isL(q),s=q.set&&SETS[q.set];
  const bar=`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="${Q.back}">${IC.back}離開</button><div class="bar"><i style="width:${Q.i/Q.items.length*100}%"></i></div><span>${Q.i+1} / ${Q.items.length}</span></div>`;
  x.t=0;let h=bar;
  if(L){h+=`<div id="stg">${stage(['盲聽','作答','看稿找線索','跟讀'],0)}</div>${ctxH(q)}
@@ -7323,7 +7356,7 @@ const qShow=()=>{const x=Q.items[Q.i];if(!x)return Q.end(Q);const q=x.q,L=isL(q)
  else{const ctx=s&&s.P.length?passageH(s):'';h+=ctx+(Q.tag?`<p class="gray">${PART[q.part]}</p>`:'')+`<p class="stem en">${s&&s.part==='clz'?`第 (${q.q}) 格該填哪一個？`:esc(q.q).replace(/_{3}/g,'<span class="blank">　　</span>')}</p><div id="ob">${optsH(q,x.ord,null)}</div><div id="fb"></div>`}
  show(h);if(L)qPlay()};
 const qPlay=r=>{const x=Q.items[Q.i],p=$('#pst');if(p)p.textContent='播放中';x.t++;speak(audioOf(x.q,x.ord),{rate:r,end:()=>{const e=$('#pst');if(e)e.textContent='播放完畢';if(x.a==null){const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],1)}}})};
-const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,ok=x.ord[k]===0;if(ok)Q.ok++;record(q,ok,{err:Q.err});
+const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,ok=x.ord[k]===0;if(ok)Q.ok++;record(q,ok,{err:Q.err});qSave();
  if(isL(q))hush();
  /* 作答後，選項和題目裡的字也可以點開看中文 */
  $('#ob').innerHTML=optsH(q,x.ord,k,{shown:1});if(!isL(q)&&!SETS[q.set]?.P.length){const st=$('.stem');if(st)st.innerHTML=q.q.split('___').map(glossH).join(`<span class="blank fill">${esc(q.o[0])}</span>`)}const p=$('#pst');if(p)p.textContent=isL(q)?'看著稿再聽一次，然後跟著唸':'';const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],2);
@@ -7338,20 +7371,22 @@ const wrongBody=items=>{const w=items.filter(x=>x.a!=null&&x.ord[x.a]!==0);retur
 const setDone=(id,c,n)=>{const r=S.s[id]||(S.s[id]={n:0});r.n++;r.c=c;r.t=n;r.d=tnum();save();markStep('set',id)};
 const runSet=id=>{const s=SETS[id];if(!s||s.use!=='drill')return go('today');const b=isL(s)?'listen':'read';
  if(s.part==='clz'||s.part==='rc')return gStart(s);
- startQ(s.q,{back:b,end:x=>{setDone(id,x.ok,s.q.length);finish({t:s.t,big:`${x.ok}<small> / ${s.q.length} 題答對</small>`,sub:x.ok/s.q.length>=.8?'已達練習目標 80%。':'練習目標是答對 80%，之後會再排到這一組。',body:wrongBody(x.items),back:b,backT:b==='listen'?'回聽力':'回閱讀'})}})};
-const startG=(i,k)=>{const g=G[i];startQ(g.q.slice(k*6,k*6+6),{back:'grammar/'+i,end:x=>{const a=gScore(i),r=S.g[i]||(S.g[i]={n:0});a[k]=x.ok;r.a=a;r.k=k;r.n++;r.s=x.ok;r.d=tnum();save();markStep('gram',i);finish({t:`${g.t}，第 ${k+1} 組`,big:`${x.ok}<small> / 6 題答對</small>`,sub:x.ok>=5?'這一組過關。':'建議再看一次規則和「最常寫錯」。',body:wrongBody(x.items),back:'grammar/'+i,backT:'回這一課'})}})};
+ startQ(s.q,{key:'s:'+id,back:b,end:x=>{setDone(id,x.ok,s.q.length);finish({t:s.t,big:`${x.ok}<small> / ${s.q.length} 題答對</small>`,sub:x.ok/s.q.length>=.8?'已達練習目標 80%。':'練習目標是答對 80%，之後會再排到這一組。',body:wrongBody(x.items),back:b,backT:b==='listen'?'回聽力':'回閱讀'})}})};
+const startG=(i,k)=>{const g=G[i];startQ(g.q.slice(k*6,k*6+6),{key:`g:${i}.${k}`,back:'grammar/'+i,end:x=>{const a=gScore(i),r=S.g[i]||(S.g[i]={n:0});a[k]=x.ok;r.a=a;r.k=k;r.n++;r.s=x.ok;r.d=tnum();save();markStep('gram',i);finish({t:`${g.t}，第 ${k+1} 組`,big:`${x.ok}<small> / 6 題答對</small>`,sub:x.ok>=5?'這一組過關。':'建議再看一次規則和「最常寫錯」。',body:wrongBody(x.items),back:'grammar/'+i,backT:'回這一課'})}})};
 /* 混合練習：從學過的課各抽一題，上次答錯的優先，再來是沒做過的 */
 const startMix=()=>{const ls=G.filter(g=>S.g[g.i]),pool=ls.length>=4?ls:G,w=q=>{const r=S.q[q.id];return(!r?1:r.ok?2+r.n*.1+r.d/1e6:0)+Math.random()*.5};
  let qs=[];for(let r=0;qs.length<10&&r<4;r++)shuffle(pool).forEach(g=>{const q=[...g.q].filter(q=>!qs.includes(q)).sort((a,b)=>w(a)-w(b))[0];if(q&&qs.length<10)qs.push(q)});
- startQ(shuffle(qs),{back:'grammar',lesson:1,end:x=>{const r=S.s.mix||(S.s.mix={n:0});r.n++;r.d=tnum();save();markStep('mix');const bad=[...new Set(x.items.filter(y=>y.ord[y.a]!==0).map(y=>y.q.g))];
+ startQ(shuffle(qs),{key:'mix',back:'grammar',lesson:1,end:x=>{const r=S.s.mix||(S.s.mix={n:0});r.n++;r.d=tnum();save();markStep('mix');const bad=[...new Set(x.items.filter(y=>y.ord[y.a]!==0).map(y=>y.q.g))];
   finish({t:'混合練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,sub:'答錯的題目已放進錯題本，明天會再考。',body:bad.length?`<section><h2>該回去看的課</h2><ul class="list">${bad.map(g=>`<li><a href="#grammar/${g}"><span class="t">${g+1}. ${G[g].t}<small>${enH(G[g].s)}</small></span></a></li>`).join('')}</ul></section>`:'',back:'grammar',backT:'回文法'})}})};
 
 /* ---------- 一篇文章多題 ---------- */
 let P=null;
-const gStart=s=>{P={s,ord:s.q.map(()=>shuffle([0,1,2,3])),a:s.q.map(()=>null),shown:false,cur:0};gShow()};
+const gStart=s=>{const r=rsGet('s:'+s.id),old=r?.ord?.length===s.q.length;P={s,ord:old?r.ord:s.q.map(()=>shuffle([0,1,2,3])),a:old?[...r.a]:s.q.map(()=>null),shown:false,cur:0};
+ if(old){P.cur=Math.max(0,P.a.indexOf(null));toast('上次選的答案還在，接著做')}gShow()};
+const gSave=()=>rsSet('s:'+P.s.id,{ord:P.ord,a:P.a});
 /* 段落填空：文章在左邊，右邊只放目前這一格的選項。選了就填進文章，跳到下一個空格 */
 const czPass=()=>`<div class="passage">${P.s.P.map(p=>`<p>${esc(p).replace(/\[(\d)\]/g,(m,n)=>{const i=n-1,a=P.a[i];return`<button class="cz ${i===P.cur?'on':''}" data-a="czgo" data-i="${i}" aria-label="第 ${n} 格${a==null?'，還沒填':''}">(${n})${a==null?'':' '+esc(P.s.q[i].o[P.ord[i][a]])}</button>`})}</p>`).join('')}</div>`;
-const czPick=k=>{P.a[P.cur]=k;const n=P.a.length;for(let j=1;j<n;j++){const i=(P.cur+j)%n;if(P.a[i]==null){P.cur=i;break}}gShow(true)};
+const czPick=k=>{P.a[P.cur]=k;gSave();const n=P.a.length;for(let j=1;j<n;j++){const i=(P.cur+j)%n;if(P.a[i]==null){P.cur=i;break}}gShow(true)};
 const czShow=keep=>{const s=P.s,i=P.cur,q=s.q[i],left=P.a.filter(a=>a==null).length;
  show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">先把整篇讀過一遍，再一格一格選。想改哪一格，就按文章裡的那一格。</p><div class="split"><div class="lft">${czPass()}</div><div class="czo"><p class="stem"><b>第 (${i+1}) 格</b></p><div id="ob" class="${g2(q)}">${optsH(q,P.ord[i],P.a[i],{act:'czpick'})}</div></div></div>
  <div class="actions"><button class="btn big ${left?'':'main'}" data-a="gcheck" data-primary>對答案</button><span class="gray">${left?`還有 ${left} 格沒填`:'都填好了'}</span><span class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選答案</span></div>`,keep);
@@ -7363,7 +7398,7 @@ const gShow=keep=>{const s=P.s,sh=P.shown;if(s.part==='clz')return sh?czDone():c
  ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?'':whyH(q.id)}`:''}</section>`).join('')}</div></div>
  <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
 const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}$('#q'+m).scrollIntoView({block:'center'});return}
- P.shown=true;P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
+ P.shown=true;rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
 
 /* ---------- 聽力、閱讀清單 ---------- */
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */
@@ -7654,7 +7689,32 @@ const vHow=()=>show(`${helpH('how')}<p class="lead">你只要每天打開「今�
  <tr><td>同一種題型一直錯</td><td><a href="#errors">錯題本</a>：看最常見的錯誤原因和補救方法</td></tr></table></section>
  <section><h2>到考試前的三個階段</h2><table class="tbl"><tr><th>階段</th><th>重點</th></tr>${(()=>{const m=mockDates();return`<tr><td>現在到 ${md(m.mock1)}</td><td><b>打底</b><br>每天新字、文法一課或閱讀一組、聽力一組</td></tr><tr><td>${md(m.mock1)} 到 ${md(m.mock2)}</td><td><b>補弱</b><br>做第 1 回模擬考，之後優先練最弱的題型</td></tr><tr><td>${md(m.mock2)} 到 ${md(S.set.exam)}</td><td><b>衝刺</b><br>做第 2 回模擬考，不再學新字，只複習和清錯題</td></tr>`})()}</table></section>
  <section><h2>顏色的意思</h2><dl class="legend"><dt><span class="sw" style="background:var(--blue);color:var(--blue-ink)">藍</span></dt><dd>可以按的按鈕、你現在的位置</dd><dt><mark class="sw">黃底</mark></dt><dd>要記住的字或數字</dd><dt><b class="green">綠字</b></dt><dd>答對、已完成、熟悉度</dd><dt><b class="red">紅字</b></dt><dd>答錯</dd><dt><b class="orange">橘字</b></dt><dd>容易錯的地方、要注意的期限</dd><dt><span class="gray">灰字</span></dt><dd>中文翻譯和補充說明</dd></dl></section>
- <section><h2>鍵盤操作</h2><p><kbd>1</kbd>–<kbd>4</kbd> 選答案　<kbd>Enter</kbd> 下一題　<kbd>空白鍵</kbd> 再聽一次　<kbd>/</kbd> 查單字</p></section>`);
+ ${PHONE?`<section id="home"><h2>放到手機主畫面</h2><ul class="ruleset"><li><b>iPhone：</b>用 Safari 開，按分享鈕，選「加入主畫面」。</li><li><b>Android：</b>用 Chrome 開，按右上角選單，選「加到主畫面」或「安裝應用程式」。</li><li>從主畫面打開是全螢幕，開過一次之後沒有網路也能練。</li><li><b class="orange">iPhone 要注意：</b>主畫面和 Safari 的進度是分開的。先放到主畫面再開始練。已經練過的話，用「設定」的備份搬過去。</li></ul></section>`:''}
+ ${PHONE?'':`<section><h2>鍵盤操作</h2><p><kbd>1</kbd>–<kbd>4</kbd> 選答案　<kbd>Enter</kbd> 下一題　<kbd>空白鍵</kbd> 再聽一次　<kbd>/</kbd> 查單字</p></section>`}`);
+
+/* ---------- 合併兩台的進度 ---------- */
+/* 同一個字或同一題，留練得比較多次的那一筆；次數一樣就留比較新的 */
+const mergeS=(a,b)=>{const o={...a},pick=(x,y,n,t)=>!x?y:!y?x:n(y)>n(x)||(n(y)===n(x)&&t(y)>t(x))?y:x,
+ all=(k,n,t)=>{const r={};new Set([...Object.keys(a[k]),...Object.keys(b[k])]).forEach(i=>r[i]=pick(a[k][i],b[k][i],n,t));return r},n=x=>x.n||0,t=x=>x.d||0;
+ o.v=all('v',x=>(x.r||0)+(x.w||0),x=>x.b*1e6+x.d);
+ ['q','g','s','sp','sm'].forEach(k=>o[k]=all(k,n,t));
+ o.w=all('w',n,t);Object.keys(o.w).forEach(i=>{const x=[a.w[i]?.x,b.w[i]?.x].filter(Boolean).sort((p,q)=>q.length-p.length)[0];if(x)o.w[i]={...o.w[i],x}});
+ o.p={};new Set([...Object.keys(a.p),...Object.keys(b.p)]).forEach(k=>{const c=s=>Object.keys(s.q).filter(i=>QX[i]?.part===k).reduce((m,i)=>m+s.q[i].n,0);o.p[k]=!a.p[k]?b.p[k]:!b.p[k]?a.p[k]:c(b)>c(a)?b.p[k]:a.p[k]});
+ /* 錯題跟著作答紀錄走：練得比較多的那一台已經移除，就算移除 */
+ o.e={};new Set([...Object.keys(a.e),...Object.keys(b.e)]).forEach(i=>{const x=a.q[i],y=b.q[i],e=!x?b.e[i]:!y?a.e[i]:pick(x,y,n,t)===y&&(y.n!==x.n||y.d!==x.d)?b.e[i]:a.e[i]||b.e[i];if(e)o.e[i]=e});
+ o.gone=Math.max(a.gone||0,b.gone||0);
+ o.nt={};[b,a].forEach(s=>Object.entries(s.nt).forEach(([k,x])=>o.nt[k]={...o.nt[k],...x}));
+ o.my=[...a.my,...b.my.filter(m=>!a.my.some(x=>x.w===m.w))];
+ const id=m=>JSON.stringify([m.id,m.d,m.L,m.R]);o.m=[...a.m,...b.m.filter(m=>!a.m.some(x=>id(x)===id(m)))].sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
+ o.d={};new Set([...Object.keys(a.d),...Object.keys(b.d)]).forEach(k=>{const x=a.d[k],y=b.d[k];o.d[k]=!x?y:!y?x:{...x,sec:Math.max(x.sec,y.sec),plan:x.plan?x.plan.map(p=>p.done||!(y.plan||[]).some(z=>z.done&&z.k===p.k&&(['new','review','err'].includes(p.k)||z.id===p.id))?p:{...p,done:1}):y.plan}});
+ o.diag=a.diag||b.diag;o.cur=a.cur||b.cur;o.cw=a.cw||b.cw;o.start=a.init&&b.init?(a.start<b.start?a.start:b.start):a.init?a.start:b.start;o.init=a.init||b.init;
+ return JSON.parse(JSON.stringify(o))};
+const fillS=j=>{if(!j||j.ver!==1||typeof j.v!=='object'||!j.v)throw 0;const b=blank();return{...b,...j,set:{...b.set,...j.set}}};
+let BK=null;
+const sumS=s=>`學過 ${Object.keys(s.v).length} 個字，做過 ${Object.keys(s.q).length} 題`;
+const useS=(s,t)=>{BK=null;S=s;loadMy();if(S.init&&S.d[today()])replan();save();theme();toast(t);go('today')};
+const bkName=x=>`英檢進度備份_${today()}.${x}`;
+const canShare=()=>{try{return PHONE&&!window.claude&&!!navigator.canShare?.({files:[new File(['{}'],'a.txt',{type:'text/plain'})]})}catch(e){return false}};
 
 /* ---------- 設定 ---------- */
 const REG={'en-US':'美式','en-CA':'加拿大','en-GB':'英式','en-AU':'澳洲'};
@@ -7665,8 +7725,8 @@ const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]
  <div class="field"><label>每天練習時間</label>${segMins()}</div>
  <div class="field"><label>畫面</label><div class="seg">${[['auto','跟裝置一樣'],['dark','深色'],['light','淺色']].map(([k,t])=>`<button data-a="theme" data-v="${k}" aria-pressed="${o.theme===k}">${t}</button>`).join('')}</div></div></section>
  <section><h2>英文語音</h2><div class="field"><label>女聲</label>${vo('vf',o.vf)}</div><div class="field"><label>男聲</label>${vo('vm',o.vm)}</div><div class="field"><label>速度</label><div class="seg">${[[.8,'慢'],[.95,'正常'],[1.1,'快']].map(([v,t])=>`<button data-a="rate" data-v="${v}" aria-pressed="${o.rate===v}">${t}</button>`).join('')}</div></div>
- <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
- <section><h2>備份</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。清除瀏覽資料或換裝置前，請先下載備份。</p><div class="row"><button class="btn main" data-a="backup">下載備份</button><button class="btn" data-a="restore">從備份還原</button><input type="file" id="bf" accept=".json" hidden></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
+ <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':PHONE?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
+ <section id="bk"><h2>備份、換裝置</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。兩台都有練的話，把一台的備份拿到另一台，可以合在一起。</p><div class="row">${canShare()?'<button class="btn main" data-a="shareb">傳到另一台裝置</button><button class="btn" data-a="backup">下載備份</button>':'<button class="btn main" data-a="backup">下載備份</button>'}<button class="btn" data-a="restore">讀取備份</button><input type="file" id="bf" accept=".json,.txt,application/json,text/plain" hidden></div><div id="bres"></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
  <section><h2>重新開始</h2><button class="btn" data-a="reset">清除所有進度</button></section>`)};
 const theme=()=>{const t=S.set.theme;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t};
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
@@ -7688,8 +7748,8 @@ const A={
  begin:()=>{S.init=true;S.start=today();day().plan=null;save();route()},
  mins:e=>{S.set.mins=+e.dataset.m;if(S.init)replan();save();$$('[data-a=mins]').forEach(b=>b.setAttribute('aria-pressed',b===e));if(S.init)toast('已更新，今天的進度也重新排好了')},
  extra:()=>{const d=day();const o=d.plan.length;const t=tnum()-dnum(S.start);d.plan.push(listenStep(0),o%2?gramStep():readStep(),outStep());save();vToday()},
- wnext:()=>{if(!W)return;W.at++;wShow()},
- wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;toast('16 天後會考一次，確認真的會');wShow()},
+ wnext:()=>{if(!W)return;W.at++;W.done=false;wSave();wShow()},
+ wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;wSave();toast('16 天後會考一次，確認真的會');wShow()},
  wpick:e=>{if(W.done)return;const x=W.q[W.at],k=+e.dataset.k,ok=x.o[k].i===x.i;$$('.opt').forEach((b,j)=>{b.disabled=true;if(x.o[j].i===x.i){b.classList.add('ok');b.insertAdjacentHTML('beforeend',`<span class="st">${TICK} 正解</span>`)}else if(j===k){b.classList.add('no');b.insertAdjacentHTML('beforeend',`<span class="st">${CROSS} ${esc(x.o[k].zh.split(/[；;]/)[0])}</span>`)}});wResult(ok)},
  wgive:()=>wResult(false),
  unitnew:e=>{const ids=UNITS[+e.dataset.i].ids.filter(x=>!vs(x)).slice(0,10);if(ids.length){startNew(ids);W.unit=1}},
@@ -7707,7 +7767,7 @@ const A={
  czgo:e=>{P.cur=+e.dataset.i;gShow(true)},czpick:e=>czPick(+e.dataset.k),
  qplay:e=>qPlay(+e.dataset.r||1),pick:e=>qPick(+e.dataset.k),qnext:()=>{Q.i++;qShow()},shadow,
  why:e=>{const x=S.e[e.dataset.q];if(!x)return;x.y=x.y===e.dataset.w?'':e.dataset.w;save();$$('button',e.parentNode).forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===x.y))},
- gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了'},
+ gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;gSave();$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了'},
  gcheck:()=>gCheck(),gend:()=>{const s=P.s,c=P.c;finish({t:s.t,big:`${c}<small> / ${s.q.length} 題答對</small>`,sub:c===s.q.length?'全部答對。':'答錯的題目已放進錯題本，明天會再考。',back:'read',backT:'回閱讀'})},
  gloss:e=>{const v=V[+e.dataset.i],p=$('#pop'),r=e.getBoundingClientRect();p.innerHTML=`<div class="row between" style="flex-wrap:nowrap"><b class="en" style="font-size:var(--s3)">${esc(v.w)}</b>${sayBtn(v.w)}</div><p style="margin:4px 0 0"><b>${esc(v.zh)}</b> <span class="gray">${v.pos}</span></p>${v.note?`<p class="small gray" style="margin:6px 0 0">${esc(v.note)}</p>`:''}<div class="row" style="margin-top:10px">${vs(v.i)?`${boxes(vs(v.i).b)}<span class="gray small">${vs(v.i).d<=tnum()?'今天要複習':vs(v.i).d-tnum()+' 天後複習'}</span>${vs(v.i).d-tnum()>1?`<button class="btn sm" data-a="addrev" data-i="${v.i}">忘了，明天就考</button>`:''}`:`<button class="btn sm" data-a="addrev" data-i="${v.i}">加入複習</button>`}</div>`;p.hidden=false;p.style.left=Math.max(8,Math.min(r.left+scrollX,innerWidth-316))+'px';p.style.top=(r.bottom+scrollY+8)+'px'},
  dcheck:()=>dCheck(),dnext:()=>{D.i++;dShow()},
@@ -7722,13 +7782,17 @@ const A={
  backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份')};
   if(window.claude?.use){try{const dl=await DL;if(!dl)throw 0;await dl.save({filename:nm,data:new Blob([tx],{type:'application/json'})});ok()}catch(e){toast('這裡沒有存成備份，請再試一次，或改用瀏覽器開這個網頁')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([tx],{type:'application/json'}));a.download=nm;a.click();ok()},
+ shareb:async()=>{try{await navigator.share({files:[new File([JSON.stringify({...S,backup:today()})],bkName('txt'),{type:'text/plain'})]});S.backup=today();save();toast('傳過去後，在另一台按「讀取備份」')}catch(e){if(e.name!=='AbortError')toast('傳不出去，請改按「下載備份」')}},
  restore:()=>$('#bf').click(),
+ bmerge:()=>{if(BK)useS(mergeS(S,BK),'兩邊的進度已經合在一起')},
+ breplace:e=>{if(!BK)return;if(!e.dataset.sure){e.dataset.sure=1;e.textContent='確定？這台的進度會不見';e.classList.add('red');return}useS(BK,'已換成備份的進度')},
  reset:e=>{if(e.dataset.sure){localStorage.removeItem(KEY);S=blank();loadMy();go('today');route()}else{e.dataset.sure=1;e.textContent='確定清除？按下去就無法復原';e.classList.add('red')}}
 };
 document.addEventListener('click',ev=>{const e=ev.target.closest('[data-a]');if(!ev.target.closest('#pop')&&e?.dataset.a!=='gloss')$('#pop').hidden=true;if(!e||e.disabled)return;if(e.tagName==='A')ev.preventDefault();A[e.dataset.a]?.(e)});
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f==='my')return mySave();if(ev.target.dataset.f==='wtype'){const t=$('#ti').value,x=V[W.q[W.at].i];if(!t.trim()){toast('先寫寫看，想不起來就按右邊的按鈕');return}const h=s=>norm(s).replace(/-/g,' '),n=h(t),a=h(x.ans),base=h(x.w);wResult(n===a||n===base,t,n!==a&&n===base)}});
 document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){replan();toast('已更新考試日期');nav()}if(k==='vf'||k==='vm')voices()}
- if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=JSON.parse(t);if(j.ver!==1||!j.v)throw 0;const bl=blank();S={...bl,...j,set:{...bl.set,...j.set}};loadMy();save();toast('已還原');go('today')}).catch(()=>toast('這個檔案不是本系統的備份'))}});
+ if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=fillS(JSON.parse(t));e.value='';if(!Object.keys(S.v).length&&!Object.keys(S.q).length)return useS(j,'已讀取備份');BK=j;
+  $('#bres').innerHTML=`<div class="panel" style="margin-top:16px"><p><b>這台</b>　${sumS(S)}<br><b>備份</b>　${sumS(j)}</p><div class="row"><button class="btn main" data-a="bmerge">合在一起（建議）</button><button class="btn" data-a="breplace">整份換成備份</button></div></div>`;$('#bres').scrollIntoView({block:'center'})}).catch(()=>toast('這個檔案不是本系統的備份'))}});
 document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;vSearch()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?'（目標約 120 字、8 至 12 句）':'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
 document.addEventListener('keydown',ev=>{if(ev.isComposing||ev.ctrlKey||ev.metaKey||ev.altKey)return;const t=ev.target,ty=/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
  if(ev.key==='Escape'){$('#pop').hidden=true;$('#nav').classList.remove('open');return}
@@ -7747,6 +7811,11 @@ addEventListener('hashchange',route);
 addEventListener('pagehide',()=>{hush();save()});
 /* 跨過午夜回到「今天」時重新排 */
 let dd=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dd!==today()){dd=today();if(cx==='today')route()}});
+/* iPhone 要先在手指按下時出過聲，之後才會自動播放 */
+if(PHONE&&'speechSynthesis'in window)document.addEventListener('click',()=>{if(TTS.on)return;const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)},{once:true,capture:true});
+/* 只有公開網址用得到：放到主畫面、沒有網路也能開。電腦上的檔案不會執行這一段 */
+if(/\.github\.io$|^localhost$/.test(location.hostname)){[['manifest','app.webmanifest'],['apple-touch-icon','icon-192.png']].forEach(([r,h])=>{const l=document.createElement('link');l.rel=r;l.href=h;document.head.append(l)});
+ navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
 theme();route();
 </script>
 </body>
