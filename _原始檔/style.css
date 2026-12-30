@@ -419,3 +419,5 @@ details.panel summary{color:inherit}
  .nt-conf td::before,.nt-irr td::before{content:none!important}
  .nt-gram td:not(:first-child)::before,.nt-types td:nth-child(n+3)::before{display:block!important}
 }
+/* 手機：按鈕文字太長就換行，不要撐出畫面 */
+@media(max-width:820px){.btn{white-space:normal;max-width:100%;text-align:left}}

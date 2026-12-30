@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>英檢中級學習系統</title>
+<meta name="claude:search" content="全民英檢中級的學習網頁。每天排好單字、文法、聽力、閱讀、寫作和口說練習，另有重點整理、錯題本、模擬考和進度。有深色和淺色畫面。英檢準備、GEPT 練習、背單字。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5bd0'/%3E%3Cpath d='M9 8h14v4H13.500v2.500H21v4h-7.500V21H23v4H9z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -427,6 +428,8 @@ details.panel summary{color:inherit}
  .nt-conf td::before,.nt-irr td::before{content:none!important}
  .nt-gram td:not(:first-child)::before,.nt-types td:nth-child(n+3)::before{display:block!important}
 }
+/* 手機：按鈕文字太長就換行，不要撐出畫面 */
+@media(max-width:820px){.btn{white-space:normal;max-width:100%;text-align:left}}
 </style>
 </head>
 <body>
@@ -7660,10 +7663,10 @@ const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]
  show(`<h1>設定</h1>
  <section><div class="field"><label for="ex">聽讀考試日期</label><select id="ex" data-c="exam">${LR.filter(x=>x.d>=today()).map(x=>`<option value="${x.d}" ${x.d===o.exam?'selected':''}>2027/${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</select></div>
  <div class="field"><label>每天練習時間</label>${segMins()}</div>
- <div class="field"><label>畫面</label><div class="seg">${[['auto','跟電腦一樣'],['dark','深色'],['light','淺色']].map(([k,t])=>`<button data-a="theme" data-v="${k}" aria-pressed="${o.theme===k}">${t}</button>`).join('')}</div></div></section>
+ <div class="field"><label>畫面</label><div class="seg">${[['auto','跟裝置一樣'],['dark','深色'],['light','淺色']].map(([k,t])=>`<button data-a="theme" data-v="${k}" aria-pressed="${o.theme===k}">${t}</button>`).join('')}</div></div></section>
  <section><h2>英文語音</h2><div class="field"><label>女聲</label>${vo('vf',o.vf)}</div><div class="field"><label>男聲</label>${vo('vm',o.vm)}</div><div class="field"><label>速度</label><div class="seg">${[[.8,'慢'],[.95,'正常'],[1.1,'快']].map(([v,t])=>`<button data-a="rate" data-v="${v}" aria-pressed="${o.rate===v}">${t}</button>`).join('')}</div></div>
  <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
- <section><h2>備份</h2><p class="gray">進度存在這台電腦的瀏覽器裡。清除瀏覽資料或換電腦前，請先下載備份。</p><div class="row"><button class="btn main" data-a="backup">下載備份</button><button class="btn" data-a="restore">從備份還原</button><input type="file" id="bf" accept=".json" hidden></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
+ <section><h2>備份</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。清除瀏覽資料或換裝置前，請先下載備份。</p><div class="row"><button class="btn main" data-a="backup">下載備份</button><button class="btn" data-a="restore">從備份還原</button><input type="file" id="bf" accept=".json" hidden></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
  <section><h2>重新開始</h2><button class="btn" data-a="reset">清除所有進度</button></section>`)};
 const theme=()=>{const t=S.set.theme;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t};
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
@@ -7677,6 +7680,8 @@ const route=()=>{const[a,b,c]=(location.hash.slice(1)||'today').split('/');hush(
  document.title=(a==='how'?'說明':NAV.find(n=>n[0]===a)?.[1]||'今天')+'|英檢中級學習系統'};
 
 /* ---------- 操作 ---------- */
+/* 放在 claude.ai 的手機版網頁不能直接下載，要透過它提供的功能；電腦上的檔案沒有 window.claude，照舊 */
+const DL=window.claude?.use?window.claude.use('downloads').catch(()=>null):null;
 const A={
  go:e=>go(e.dataset.h),more:e=>{e.textContent=$('#nav').classList.toggle('open')?'關閉':'更多'},
  say:e=>speak([{t:e.dataset.t,v:e.dataset.v||'F'}],{rate:+e.dataset.r||1}),
@@ -7714,7 +7719,9 @@ const A={
  exgo:()=>$('[data-a=exstart]')?.click(),exstart:e=>exStart(e.dataset.id),exreset:e=>{S.cur=null;save();exStart(e.dataset.id)},expick:e=>exPick(+e.dataset.k,e.dataset.q),exnext:()=>exNext(),exsubmit:()=>exSubmit(),jump:e=>$('#'+e.dataset.n).scrollIntoView({block:'center'}),
  theme:e=>{S.set.theme=e.dataset.v;save();theme();vSet()},rate:e=>{S.set.rate=+e.dataset.v;save();vSet()},
  vtest:()=>speak([{t:'Hello. Would you like to join us for dinner tonight?',v:'F'},{t:"I'd love to, but I have to work late.",v:'M'}]),
- backup:()=>{S.backup=today();save();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download=`英檢進度備份_${today()}.json`;a.click();toast('已下載備份')},
+ backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份')};
+  if(window.claude?.use){try{const dl=await DL;if(!dl)throw 0;await dl.save({filename:nm,data:new Blob([tx],{type:'application/json'})});ok()}catch(e){toast('這裡沒有存成備份，請再試一次，或改用瀏覽器開這個網頁')}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([tx],{type:'application/json'}));a.download=nm;a.click();ok()},
  restore:()=>$('#bf').click(),
  reset:e=>{if(e.dataset.sure){localStorage.removeItem(KEY);S=blank();loadMy();go('today');route()}else{e.dataset.sure=1;e.textContent='確定清除？按下去就無法復原';e.classList.add('red')}}
 };
