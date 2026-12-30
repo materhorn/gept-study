@@ -1,0 +1,1943 @@
+@@ d-voc|voc|診斷：詞彙|diag
+Q: The flight was ___ for two hours because of the heavy fog.
++ delayed
+- refused
+- borrowed
+- repaired
+E: 班機因大霧「延誤」。delay 延誤，refuse 拒絕，repair 修理。
+Q: You should keep the ___ in case you want to return the shoes.
++ receipt
+- recipe
+- resident
+- reason
+E: 退貨需要「收據」。receipt 收據、recipe 食譜，拼字很像。
+Q: My grandfather is in his eighties, but he is still very ___. He walks five kilometers a day.
++ energetic
+- anxious
+- fragile
+- temporary
+E: 每天走五公里＝「精力充沛」。用後一句的線索判斷。
+Q: The company decided to ___ the meeting until all the members could attend.
++ postpone
+- persuade
+- produce
+- participate
+E: until 大家都能出席 → 「延期」。
+Q: I couldn't ___ on my book because my neighbors were singing loudly.
++ concentrate
+- depend
+- insist
+- complain
+E: concentrate on 專心於。depend on 依靠、insist on 堅持，語意不合。
+Q: Although the two brothers look alike, their ___ are completely different.
++ personalities
+- appearances
+- relatives
+- positions
+E: Although 帶出對比：長得像，但「個性」不同。appearance 是外表，和前半句矛盾。
+@@ d-clz|clz|診斷：段落填空|diag
+P: Last summer, I worked at a small café near my house. At first, I made a lot of mistakes. [1], I once gave a customer salt instead of sugar. My boss was very patient, [2]. She told me that everyone needs time [3]. After a month, I could make ten kinds of coffee and remember what our regular customers liked. [4] I only worked there for eight weeks, I learned more than I had expected. I now have great respect for people who [5] others every day.
+Q: 1
++ For example
+- However
+- Therefore
+- Otherwise
+E: 前句說「犯很多錯」，後面舉一個例子 → For example。
+Q: 2
++ though
+- also
+- so
+- too
+E: 前面犯錯，老闆卻很有耐心，是轉折。though 放句尾＝「不過」。
+Q: 3
++ to learn
+- learned
+- learns
+- for learn
+E: need time to V：需要時間去做某事。
+Q: 4
++ Although
+- Because
+- Unless
+- If
+E: 只做八週 ↔ 學到很多，語意相反。
+Q: 5
++ serve
+- serves
+- are served
+- to serve
+E: who 指 people（複數），動詞用原形；「服務他人」是主動。
+@@ d-rc|rc|診斷：閱讀理解|diag
+H: Notice
+P: To all residents:
+P: The water supply to our building will be shut off on Thursday, March 12, from 9 a.m. to 4 p.m. because the pipes on the third floor need to be replaced. Please store enough water for cooking and washing before 9 a.m.
+P: The elevator will work as usual, but the parking lot will be closed until noon so that the workers can unload their equipment. If you need to use your car that morning, please park on the street the night before.
+P: We are sorry for the inconvenience. If you have any questions, please call Mr. Ho at 2555-0134.
+Q: What is the main purpose of this notice?
++ To tell people that there will be no water for several hours
+- To ask people to use less water in their homes during the summer
+- To explain how people can repair a broken pipe by themselves
+- To invite people to a meeting
+E: 主旨在第一句：water supply will be shut off。
+Q: What should people do if they need to drive on Thursday morning?
++ Park on the street on Wednesday night
+- Call Mr. Ho before 9 a.m.
+- Leave the parking lot at noon
+- Use the elevator
+E: park on the street the night before，週四的前一晚＝週三晚上。
+Q: What does the word "store" mean in this notice?
++ keep
+- shop
+- sell
+- waste
+E: store enough water ＝存放足夠的水。這裡是動詞，不是「商店」。
+@@ r-voc1|voc|詞彙練習 1|drill
+Q: Could you ___ me to call the dentist this afternoon? I always forget.
++ remind
+- remember
+- remain
+- repeat
+E: remind 人 to V 提醒某人。remember 是自己記得。
+Q: Taiwan is ___ for its night markets and delicious street food.
++ famous
+- curious
+- anxious
+- serious
+E: be famous for 以…聞名。
+Q: The boy ___ to his teacher for breaking the window.
++ apologized
+- applied
+- appeared
+- approached
+E: apologize to 人 for 事。看到 to 和 for 就想到這個搭配。
+Q: We had to stay at the hotel because all the outdoor ___ were canceled.
++ activities
+- addresses
+- attitudes
+- abilities
+E: 戶外「活動」被取消。
+Q: This medicine may make you feel sleepy, so you should ___ driving after taking it.
++ avoid
+- enjoy
+- practice
+- continue
+E: 會想睡，所以「避免」開車。四個都接 V-ing，要看語意。
+Q: The instructions were so ___ that nobody could understand them.
++ complicated
+- convenient
+- comfortable
+- common
+E: so … that 沒人看懂 → 「複雜」。
+Q: More than two hundred people ___ for the job, but only one was hired.
++ applied
+- replied
+- supplied
+- relied
+E: apply for 應徵。reply to 回覆、supply 供應、rely on 依賴。
+Q: The restaurant is so popular that you need to make a ___ a week in advance.
++ reservation
+- destination
+- situation
+- conversation
+E: make a reservation 訂位。in advance 事先，是線索。
+Q: Smoking is not ___ inside the hospital.
++ permitted
+- prevented
+- pretended
+- provided
+E: 醫院內不「允許」吸菸。not prevented 意思相反。
+Q: He has a good ___ of the city because he drove a taxi there for ten years.
++ knowledge
+- experience
+- information
+- education
+E: have a good knowledge of 對…很了解。experience 後面接 in / of doing。
+@@ r-voc2|voc|詞彙練習 2|drill
+Q: The doctor said the patient would ___ completely within two weeks.
++ recover
+- discover
+- uncover
+- cover
+E: 病人「康復」。字尾都是 cover，看語意。
+Q: Please ___ the form and return it to the front desk.
++ fill out
+- find out
+- work out
+- hand out
+E: fill out the form 填表格。
+Q: It was very ___ of you to carry the bag for that old lady.
++ considerate
+- considerable
+- competitive
+- complete
+E: considerate 體貼的；considerable 相當多的。字尾不同，意思完全不同。
+Q: The price of vegetables ___ rises after a typhoon.
++ usually
+- hardly
+- recently
+- lately
+E: 颱風後菜價「通常」上漲。recently / lately 不和一般現在式的習慣連用。
+Q: The museum ___ over a thousand visitors every day.
++ attracts
+- attacks
+- attends
+- attaches
+E: attract 吸引。attack 攻擊、attend 參加、attach 附上。
+Q: You can't enter the building without the manager's ___.
++ permission
+- promotion
+- profession
+- possession
+E: without permission 未經許可。
+Q: The two companies have finally ___ an agreement after months of talks.
++ reached
+- arrived
+- achieved to
+- come
+E: reach an agreement 達成協議，是固定搭配。
+Q: I have been trying to call him all day, but his phone is always ___.
++ busy
+- late
+- absent
+- narrow
+E: 電話「忙線中」用 busy。
+Q: Paper and glass bottles should be ___ instead of being thrown away.
++ recycled
+- recorded
+- recognized
+- recommended
+E: 不丟掉而是「回收」。
+Q: The new law will have a great ___ on small businesses.
++ effect
+- affect
+- effort
+- event
+E: have an effect on 對…有影響。冠詞後需要名詞；affect 是動詞。
+@@ r-clz1|clz|段落填空 1：咖啡渣|drill
+P: Most people throw away coffee grounds after making coffee. In fact, they are [1] in many ways. If you put them in a small bowl in the refrigerator, they can [2] bad smells. You can also mix them with soil to help plants [3]. [4], some companies have started to turn used coffee grounds into cups and clothes. Next time you finish your coffee, think twice before you [5].
+Q: 1
++ useful
+- useless
+- harmful
+- painful
+E: In fact 推翻「丟掉」的做法，後面都在講用途 → useful。
+Q: 2
++ remove
+- cause
+- produce
+- enjoy
+E: 放冰箱可「去除」臭味。
+Q: 3
++ grow
+- growing
+- grew
+- growth
+E: help ＋ 受詞 ＋ 原形。
+Q: 4
++ In addition
+- However
+- On the other hand
+- For this reason
+E: 又多一項用途，是「補充」關係。
+Q: 5
++ put the coffee grounds in the trash
+- buy more coffee for your friends
+- drink coffee in the afternoon
+- plant flowers in the garden
+E: 呼應第一句 throw away。長選項要看整段主旨。
+@@ r-clz2|clz|段落填空 2：遲到的包裹|drill
+P: Dear Customer Service,
+P: I ordered a pair of running shoes from your website on June 3. According to the website, they [1] arrive within five days. However, two weeks [2] passed, and I still have not received them. I tried to call your office several times, but nobody [3] the phone. I need the shoes [4] a race on June 25. If they cannot arrive before that date, [5].
+P: Yours truly, Daniel Kao
+Q: 1
++ should
+- must have
+- can't
+- needn't
+E: 依網站說明「應該」五天內到。
+Q: 2
++ have
+- has
+- are
+- had been
+E: two weeks 當複數主詞，現在完成式 have passed。
+Q: 3
++ answered
+- answers
+- answering
+- was answered
+E: 前面 tried 是過去式；nobody 主動「接」電話。
+Q: 4
++ for
+- by
+- since
+- during
+E: need A for B：為了某用途需要。
+Q: 5
++ please cancel the order and return my money
+- I will be happy to buy another pair
+- the race will start at eight in the morning
+- the shoes were very comfortable
+E: 如果來不及送到，合理要求是取消並退款。
+@@ r-clz3|clz|段落填空 3：睡眠|drill
+P: Do you find it hard to get up in the morning? You are not alone. Doctors say that adults need seven to nine hours of sleep, but one [1] three people does not get enough. Using a phone in bed is one of the main [2]. The blue light from the screen makes your brain [3] that it is still daytime. To sleep better, you should turn off your phone an hour before bed. It also helps to go to bed at the same time every night, [4] on weekends. [5], and you will feel the difference.
+Q: 1
++ in
+- on
+- at
+- by
+E: one in three 三分之一，固定用法。
+Q: 2
++ reasons
+- results
+- rewards
+- rules
+E: 用手機是睡不夠的「原因」。
+Q: 3
++ believe
+- to believe
+- believing
+- believed
+E: make ＋ 受詞 ＋ 原形。
+Q: 4
++ even
+- ever
+- never
+- yet
+E: 「甚至」週末也一樣。
+Q: 5
++ Try these simple steps for two weeks
+- Your phone will be out of power
+- Doctors work long hours
+- Buy a new phone with a bigger screen
+E: 祈使句 ＋ and ＋ you will …：「做…，你就會…」。
+@@ r-clz4|clz|段落填空 4：舊書店|drill
+P: On the corner of my street, there is a bookstore [1] has been open for fifty years. The owner, Mr. Tsai, knows almost every book on the shelves. A few years ago, many customers began [2] their books online, and the store nearly closed. Mr. Tsai did not give up. He [3] half of the store into a reading room and served tea for free. Soon, students came to study there, and parents brought their children to story time. Today, the store is [4] than ever. "People can buy books anywhere," Mr. Tsai says, "but [5]."
+Q: 1
++ that
+- where
+- who
+- whose
+E: 先行詞是物，後面缺主詞 → that / which。
+Q: 2
++ buying
+- bought
+- buy
+- to buying
+E: begin ＋ V-ing 或 to V。
+Q: 3
++ turned
+- took
+- put
+- made it
+E: turn A into B 把 A 變成 B。
+Q: 4
++ busier
+- busy
+- busiest
+- as busy
+E: than ever 前用比較級。
+Q: 5
++ they come here to meet other people who love reading
+- they don't like to read in the evening
+- books are getting more and more expensive
+- the Internet is faster than walking
+E: but 帶出對比：哪裡都買得到書，「但」來這裡是為了認識愛書人。
+@@ r-clz5|clz|段落填空 5：走錯教室|drill
+P: On my first day of college, I got up early because I didn't want to be late. I found the classroom, sat down in the front row, and [1] my notebook. When the professor began to speak, I realized that something was [2]. He was speaking French! I was too [3] to stand up and leave, so I stayed there for two hours and pretended to understand. After class, the professor came up to me and said something. I had no idea [4], so I just smiled and nodded. Later, a classmate told me that I [5] to give a speech the following week.
+Q: 1
++ took out
+- took off
+- took after
+- took place
+E: take out 拿出。take off 脫掉／起飛；take after 長得像；take place 發生。
+Q: 2
++ wrong
+- wrongly
+- better
+- boring
+E: something is wrong 不對勁。be 動詞後接形容詞。
+Q: 3
++ embarrassed
+- embarrassing
+- excited
+- exciting
+E: 人「感到」尷尬用 -ed；too … to 太…而不能。
+Q: 4
++ what he was saying
+- what was he saying
+- how did he say
+- that he was saying
+E: 間接問句用直述語序；say 缺受詞，用 what。
+Q: 5
++ had agreed
+- have agreed
+- agree
+- will agree
+E: 「答應」比「同學告訴我」更早 → had p.p.。
+@@ r-clz6|clz|段落填空 6：城市養蜂|drill
+P: When we think of bees, we usually imagine farms and flowers in the countryside. [1], more and more people are keeping bees in cities. On the roofs of hotels and offices, bees make honey from the flowers in nearby parks. City bees are often [2] than those in the countryside because farmers use more chemicals. Keeping bees also helps the environment, [3] many plants cannot produce fruit without them. Of course, [4]. Beekeepers must take classes and make sure that their neighbors are [5] in danger.
+Q: 1
++ However
+- Therefore
+- For example
+- As a result
+E: 一般印象是鄉下，實際城市也有 → 轉折。
+Q: 2
++ healthier
+- more healthily
+- healthiest
+- health
+E: be 動詞後用形容詞；有 than 用比較級。
+Q: 3
++ since
+- although
+- unless
+- until
+E: since 在此＝因為，說明幫助環境的原因。
+Q: 4
++ not everyone can keep bees on a roof
+- honey is sweeter than sugar
+- there are no flowers in the city
+- bees sleep during the winter
+E: 後句說必須上課、注意鄰居 → 不是人人都能養。
+Q: 5
++ not
+- no
+- none
+- nothing
+E: 否定 be 動詞用 not。
+@@ r-rc1|rc|閱讀理解 1：廣告傳單|drill
+H: 廣告
+P: SUNSHINE SUMMER CAMP
+P: For children aged 8 to 12 · July 6 to July 17 (Monday to Friday)
+P: Every day begins with an English class at 9 a.m., followed by swimming, cooking, or art in the afternoon. On the last day, parents are invited to a show given by the children.
+P: Fee: NT$12,000 (lunch and all materials included). Sign up before May 31 and save 10 percent. Brothers and sisters who join together save 15 percent, but only one discount can be used.
+P: Children who cannot swim are welcome. For their safety, they will be in a separate group. Please bring a swimsuit, a towel, and a water bottle.
+Q: What do the children do every morning?
++ They have an English class.
+- They go swimming.
+- They cook lunch.
+- They practice for a show.
+E: Every day begins with an English class at 9 a.m.
+Q: How much will Mrs. Lin pay for each child if she signs up her two sons together on May 20?
++ NT$10,200
+- NT$10,800
+- NT$12,000
+- NT$9,000
+E: 兄弟一起 15% off，且只能用一種折扣：12,000 × 0.85 ＝ 10,200。
+Q: What is NOT included in the fee?
++ A swimsuit
+- Lunch
+- Materials for art class
+- English lessons
+E: 泳衣要自己帶（Please bring a swimsuit）。
+@@ r-rc2|rc|閱讀理解 2：電子郵件往返|drill
+H: 雙篇：電子郵件
+P: From: Grace Liu  To: Blue Bay Hotel
+P: I booked a room with a sea view for August 8 and 9. I have just learned that my parents will be joining me, so I would like to change to a family room if possible. We will arrive quite late, at around 10 p.m. Will the front desk still be open? Also, my father can't walk up stairs easily. Is there an elevator?
+P: From: Blue Bay Hotel  To: Grace Liu
+P: Thank you for your message. We have one family room left for those two nights. It is on the first floor, so your father won't need to use the stairs. Unfortunately, it faces the garden, not the sea. The price is the same as that of your present room. Our front desk closes at 9 p.m., but if you call us when you arrive, someone will open the door for you. Please let us know by Friday if you would like to change rooms.
+Q: Why does Grace want to change her room?
++ More people are coming with her.
+- She wants to pay less.
+- She doesn't like the sea.
+- She will arrive a day later.
+E: my parents will be joining me。
+Q: What is true about the family room?
++ It doesn't have a view of the sea.
+- It costs more than the first room.
+- It is on the top floor.
+- It is only free on August 8.
+E: it faces the garden, not the sea。價格相同、在一樓、兩晚都有。
+Q: What should Grace do when she gets to the hotel?
++ Make a phone call
+- Go to the garden
+- Wait until morning
+- Use the elevator
+E: 10 點到時櫃台已關（9 點），要打電話。需要合併兩封信的資訊。
+@@ r-rc3|rc|閱讀理解 3：人物故事|drill
+H: 故事
+P: When Ben Lo was ten, his teacher asked the class to write about their dreams. Ben wrote that he wanted to be a pilot. The other children laughed because Ben was afraid of heights. He would not even climb a ladder.
+P: Ben did not forget his dream. In high school, he started to climb a little higher each week: first the stairs of his school, then a hill, and finally a mountain. "I was still scared," he says, "but I learned that being scared doesn't have to stop you."
+P: At thirty, Ben became a pilot. He now flies small planes that carry medicine to villages in the mountains, where there are no good roads. Every year, he returns to his old school and tells students his story. He always ends with the same sentence: "Don't wait until you are brave. Start, and you will become brave."
+Q: Why did Ben's classmates laugh at him?
++ His dream did not seem possible.
+- He could not write well.
+- He fell from a ladder.
+- He told them a joke.
+E: 怕高卻想當飛行員，看似不可能。
+Q: What does Ben do in his job?
++ He takes medicine to places that are hard to reach.
+- He teaches students how to fly planes in the mountains.
+- He builds roads to villages that are difficult to reach.
+- He works as a doctor in a village.
+E: carry medicine to villages where there are no good roads。
+Q: What is the main idea of the story?
++ People can overcome fear by taking action.
+- People should choose easy dreams.
+- Brave people are never scared.
+- Teachers should not ask about dreams.
+E: 最後一句就是主旨：Start, and you will become brave。
+@@ r-rc4|rc|閱讀理解 4：說明文|drill
+H: 說明文
+P: Have you ever wondered why yawning seems to spread from person to person? You see someone yawn, and a few seconds later, you do the same. Scientists have studied this for many years, but they still do not agree on the answer.
+P: Some believe that yawning cools the brain. This may explain why people yawn more often in warm rooms. Others think that it is a way of showing that we understand other people's feelings. In one study, people were more likely to yawn when they saw a family member yawn than when they saw a stranger do it. Children under four, who are still learning to understand others, rarely "catch" a yawn.
+P: Even dogs can catch yawns from their owners. So the next time your dog yawns after you, don't think it is bored. It may simply be telling you that you are friends.
+Q: What is this article mainly about?
++ Possible reasons why yawns spread
+- How to stop yawning
+- Why people get tired in warm rooms
+- How to train a dog
+E: 開頭問句就是主題：why yawning seems to spread。
+Q: According to the study, whose yawn are you most likely to catch?
++ Your brother's
+- A stranger's
+- A small child's
+- An actor's on TV
+E: family member 比 stranger 更容易傳染。
+Q: What does the writer say about children under four?
++ They don't often yawn because others do.
+- They yawn more than adults.
+- They understand others very well.
+- They like to yawn at dogs.
+E: rarely catch a yawn＝很少被傳染。rarely 是否定。
+@@ r-rc5|rc|閱讀理解 5：公告與訊息|drill
+H: 雙篇：課程表與訊息
+P: COMMUNITY CENTER EVENING CLASSES (March–May)
+P: Monday: Yoga, 7:00–8:00, $1,500
+P: Tuesday: Guitar, 7:30–9:00, $2,400
+P: Wednesday: Photography, 6:30–8:00, $2,000
+P: Thursday: Cooking, 6:00–8:00, $2,800 (materials included)
+P: Classes with fewer than eight students will be canceled, and the money will be returned. You may miss up to two classes. No refunds after the second week.
+P: Message from Jill to Tina: Hi, Tina! Do you want to take a class with me? I get off work at 6:30, and it takes me half an hour to get to the center. I can spend up to 2,000 dollars. I have a Japanese lesson on Tuesdays. Let me know!
+Q: Which class can Jill take?
++ Yoga
+- Guitar
+- Photography
+- Cooking
+E: 6:30 下班＋30 分鐘＝7:00 後；預算 2,000 內；週二沒空 → 只有 Yoga。
+Q: When will students get their money back?
++ When there aren't enough students
+- When they miss three classes
+- When they stop coming in the third week
+- When the teacher is late
+E: fewer than eight students → 取消並退費。
+Q: What is true about the cooking class?
++ Students don't have to pay extra for the food they use.
+- It is the cheapest of all the classes at the center.
+- It is the shortest class.
+- It starts at 7:30.
+E: materials included＝材料費已包含。
+@@ r-rc6|rc|閱讀理解 6：環境議題|drill
+H: 報導
+P: Every year, people around the world throw away millions of old mobile phones. Most of them end up in drawers or in the trash. This is a waste, because phones contain valuable metals, such as gold and copper. In fact, one ton of old phones holds much more gold than one ton of rock from a gold mine.
+P: Old phones can also be dangerous. When they are buried in the ground, chemicals from the batteries may leak into the soil and water. For this reason, some countries now require phone companies to take back used phones.
+P: What can you do? First, use your phone for as long as you can. Changing the battery is much cheaper than buying a new phone. Second, if your phone still works, give it to someone who needs it. Finally, when it can no longer be used, take it to a store that recycles phones. Don't forget to remove your personal information first.
+Q: Why does the writer mention a gold mine?
++ To show that old phones are valuable
+- To explain how gold is found
+- To warn people about dangerous work
+- To suggest a place to visit
+E: 作者用金礦來比較，強調舊手機含金量高。
+Q: According to the article, what may happen if phones are buried?
++ The water may become polluted.
+- The batteries may be recharged.
+- The phones may be stolen.
+- The price of gold may fall.
+E: chemicals may leak into the soil and water＝污染。
+Q: What does the writer suggest doing first?
++ Keeping the phone longer
+- Buying a cheaper phone
+- Selling the phone online
+- Taking the phone to a store
+E: First, use your phone for as long as you can.
+@@ r-rc7|rc|閱讀理解 7：使用說明|drill
+H: 說明書
+P: QUICK RICE COOKER — HOW TO USE
+P: 1. Wash the rice and put it in the inner pot. Add one cup of water for each cup of rice.
+P: 2. Dry the outside of the inner pot before you place it in the cooker. A wet pot may damage the machine.
+P: 3. Close the lid and press START. The red light means the rice is cooking. When it is done, the light turns green.
+P: 4. Leave the lid closed for ten more minutes for the best taste.
+P: WARNING: Never put the cooker itself in water. Clean the outside with a damp cloth after it has cooled down. Keep children away from the steam.
+P: PROBLEM? If no light comes on, check that the cooker is plugged in. If the rice is too hard, add a little more water next time.
+Q: What should you do right after the light turns green?
++ Wait for ten minutes
+- Open the lid
+- Add more water
+- Clean the cooker
+E: green＝煮好，第 4 步：再悶十分鐘。
+Q: How should you clean the outside of the cooker?
++ Wipe it with a wet cloth when it is cool
+- Wash it under running water as soon as you finish cooking
+- Put it in hot water
+- Dry it in the sun
+E: damp cloth＝濕布；after it has cooled down。
+Q: What does "damp" most likely mean?
++ slightly wet
+- very hot
+- quite dirty
+- soft and dry
+E: 用來清潔又不能泡水，所以是「微濕的」。
+@@ r-rc8|rc|閱讀理解 8：文化|drill
+H: 文化短文
+P: In many countries, people give gifts to show their thanks or love. But a gift that makes someone happy in one place may cause trouble in another.
+P: In Taiwan, people avoid giving clocks because the words for "give a clock" sound like "attend a funeral." In some European countries, an even number of flowers is only for funerals, so guests bring five or seven roses, not six. In Japan, how a gift is wrapped is just as important as what is inside, and people usually do not open it in front of the giver. In the United States, on the other hand, people often open a gift right away and say how much they like it.
+P: If you are not sure what to give, ask a friend who knows the culture well. After all, a good gift shows that you have thought about the other person.
+Q: How many flowers would be a good gift for a dinner in some European countries?
++ Seven
+- Four
+- Six
+- Eight
+E: even number（偶數）只用在喪禮，所以選奇數。
+Q: What do people in Japan usually do when they get a gift?
++ They wait until later to open it.
+- They open it at once.
+- They give it back.
+- They ask what is inside.
+E: do not open it in front of the giver。
+Q: What is the best title for this article?
++ Think Before You Give
+- The History of Clocks
+- How to Wrap a Gift
+- The Best Flowers for a Party
+E: 標題要涵蓋全文：送禮要考慮文化。其他選項只提到細節。
+@@ m1-voc|voc|第一部分　詞彙|mock1
+Q: The hotel ___ free breakfast to all of its guests.
++ offers
+- orders
+- owns
+- opens
+E: offer 提供。offer 物 to 人。
+Q: Please turn off the lights when you leave the room so that we can save ___.
++ energy
+- emergency
+- entrance
+- exercise
+E: 關燈是節省「能源」。
+Q: Mr. Wang is a very ___ person. He never changes his mind, even when he is wrong.
++ stubborn
+- generous
+- honest
+- humorous
+E: 錯了也不改變主意＝固執。後句是解釋。
+Q: The movie is based on a true story that ___ in a small town in 1965.
++ happened
+- invented
+- discovered
+- arranged
+E: 事情「發生」。其他動詞主詞不合。
+Q: I'm sorry, but the manager is not ___ now. Would you like to leave a message?
++ available
+- valuable
+- enjoyable
+- comfortable
+E: available 有空的。valuable 是有價值的。
+Q: The police asked the witness to ___ the man who had stolen the car.
++ describe
+- subscribe
+- decide
+- destroy
+E: 請目擊者「描述」。
+Q: We were stuck in heavy ___ for almost two hours.
++ traffic
+- transportation
+- vehicle
+- highway
+E: heavy traffic 塞車，固定搭配。
+Q: Her parents don't ___ of her marrying at such a young age.
++ approve
+- accept
+- agree
+- allow
+E: 只有 approve 後面接 of。agree with / to；accept、allow 直接接受詞。
+Q: The team worked hard for months, and ___ they finished the project before the deadline.
++ eventually
+- rarely
+- hardly
+- unfortunately
+E: 努力數月「終於」完成。
+Q: If you have any trouble with the machine, please ___ the instructions first.
++ refer to
+- look after
+- give up
+- turn down
+E: refer to 查閱。look after 照顧；turn down 拒絕。
+@@ m1-clz1|clz|第二部分　段落填空（一）|mock1
+P: My uncle used to drive to work every day. It took him more than an hour, and he often arrived in a bad mood. Last year, he decided [1] a change. He sold his car and bought a bicycle. In the beginning, his legs hurt so [2] that he almost gave up. After a few weeks, however, he noticed that he was sleeping better and [3] weight. He also started to see things [4] he had never noticed before, such as a small bakery and an old temple. Now he tells everyone, "[5]."
+Q: 1
++ to make
+- making
+- made
+- make
+E: decide to V。make a change 做改變。
+Q: 2
++ much
+- many
+- very
+- more
+E: hurt so much 痛得厲害，修飾動詞用 much。
+Q: 3
++ losing
+- lost
+- lose
+- loses
+E: was sleeping … and losing，and 前後結構對稱。
+Q: 4
++ that
+- where
+- what
+- whose
+E: things that …，noticed 缺受詞。
+Q: 5
++ Selling my car was the best decision I've ever made
+- I wish I had never bought a bicycle
+- The traffic in the city is getting worse
+- You should learn how to drive as soon as you can
+E: 全文都是騎車的好處，結論要正面。
+@@ m1-clz2|clz|第二部分　段落填空（二）|mock1
+P: Chocolate is one of the most popular sweets in the world, but it was not always something to eat. More than two thousand years ago, people in Central America [1] a drink from cacao beans. It was not sweet at all. [2], it was bitter and spicy. The beans were so valuable that they were even used [3] money. When chocolate was brought to Europe, people added sugar and milk to it. For a long time, only the rich [4] it. It was not until the 1800s that machines made it possible to produce chocolate cheaply. Since then, [5].
+Q: 1
++ made
+- have made
+- make
+- were made
+E: ago 用過去式；people 主動製作。
+Q: 2
++ Instead
+- Therefore
+- Besides
+- Otherwise
+E: 「不甜，反而是又苦又辣」。
+Q: 3
++ as
+- by
+- to
+- of
+E: be used as 被當作…使用。
+Q: 4
++ could afford
+- could be afforded
+- couldn't afford
+- have afforded
+E: only the rich ＋ 買得起。only 已限制，不再用否定。
+Q: 5
++ people from all walks of life have been able to enjoy it
+- nobody has been interested in sweets
+- cacao beans have been used to buy food
+- it has become a drink for kings only
+E: 便宜量產後，一般人都能享用。since then 配完成式。
+@@ m1-rc1|rc|第三部分　閱讀理解（一）|mock1
+H: Questions 21–23
+P: LOST CAT
+P: Our gray cat, Momo, has been missing since Sunday evening, April 4. She was last seen near the playground in Lake Park. She is three years old, has a white spot on her left ear, and is wearing a red collar with a small bell.
+P: Momo is afraid of strangers. If you see her, please do not try to catch her. Take a photo and call us at once at 0912-000-345. She may come closer if you put out some fish.
+P: We are offering a reward of NT$3,000 to anyone who helps us bring her home.
+Q: What should people do if they see the cat?
++ Contact the owners immediately
+- Catch her and take her home
+- Take her to the playground
+- Ring a bell to call her
+E: call us at once＝contact immediately。明說不要抓。
+Q: What is true about Momo?
++ She has a mark on one of her ears.
+- She likes to meet new people and play with them.
+- She is a white cat.
+- She was lost in the morning.
+E: a white spot on her left ear＝mark。
+Q: How can people get the money?
++ By helping the owners get Momo back
+- By giving Momo some fish
+- By buying a new collar
+- By putting up the notice
+E: a reward to anyone who helps us bring her home。
+@@ m1-rc2|rc|第三部分　閱讀理解（二）|mock1
+H: Questions 24–26
+P: From: Peter Yang  To: All sales staff
+P: As you know, our office will move to the Lakeside Building on Monday, June 14. Please pack your personal things in the boxes provided before 5 p.m. on Friday, June 11. Write your name and new desk number on each box. The movers will come on Saturday morning.
+P: Do not pack your computer. Our computer staff will take care of it. If you have plants or anything that breaks easily, please take it home yourself, because the moving company will not pay for any damage.
+P: On Monday, please come at 10 a.m. instead of 9. There will be a short tour of the building, followed by lunch on the roof garden.
+Q: When should the staff finish packing?
++ On Friday
+- On Saturday
+- On Sunday
+- On Monday
+E: before 5 p.m. on Friday, June 11。
+Q: What should the staff do with a glass vase on their desk?
++ Carry it home themselves
+- Put it in a box
+- Give it to the computer staff
+- Leave it on the desk
+E: anything that breaks easily, please take it home yourself。花瓶是易碎品。
+Q: What will happen first on June 14?
++ The staff will be shown around the building.
+- The movers will come.
+- The staff will have lunch.
+- The staff will pack their boxes.
+E: a short tour, followed by lunch：先參觀後午餐。A followed by B＝先 A 後 B。
+@@ m1-rc3|rc|第三部分　閱讀理解（三）|mock1
+H: Questions 27–29
+P: ## ARTICLE
+P: Walking through a supermarket may seem simple, but almost everything you see has been planned carefully. Fresh fruit and flowers are often placed near the entrance because their bright colors put shoppers in a good mood. Milk and eggs, which most people need, are usually at the back. To reach them, you have to walk past hundreds of other products.
+P: The position on the shelf matters, too. The most expensive brands are placed at eye level, while cheaper ones are often near the floor. Products for children are put lower, where children can see them and ask their parents to buy them. Even the slow music has a purpose: people who walk slowly tend to buy more.
+P: If you want to save money, make a list, eat something before you go, and don't forget to look down.
+P: ## READER'S COMMENT
+P: I tried the writer's advice last week, and it worked. I usually shop after work, when I'm tired and hungry, and I go home with cookies and ice cream that I never planned to buy. This time, I had dinner first and took a list of eight things. I found cheaper rice and oil near the floor, just as the article said. I was in the store for only fifteen minutes, and I spent almost four hundred dollars less than usual.
+P: There was only one problem. My six-year-old son was with me, and he saw a toy car on a low shelf. You can guess what happened next. Next time, I'll leave him at home with his grandmother. — Joan
+Q: Why are milk and eggs placed at the back?
++ So that shoppers will see more products on the way
+- So that they will stay cool and fresh for longer
+- Because few people buy them compared with other products
+- Because they are heavy
+E: 必需品放後面，讓人經過更多商品。
+Q: What does the writer mean by "don't forget to look down"?
++ Cheaper products are often on the lower shelves.
+- The floor near the shelves may be wet and dirty.
+- Children may be lost.
+- Shoppers often drop their money.
+E: 呼應前文 cheaper ones are often near the floor。
+Q: What probably happened to Joan at the store?
++ She bought a toy for her son.
+- She forgot to bring her list with her.
+- She spent more money than usual.
+- She couldn't find the rice and oil.
+E: 兩篇對照：文章說兒童商品放低處，讓小孩看到就要爸媽買。Joan 的兒子看到低處的玩具車，You can guess what happened next＝她買了。
+@@ m1-rc4|rc|第三部分　閱讀理解（四）|mock1
+H: Questions 30–32
+P: ARTICLE — Riverside City will stop selling plastic bottles of water in all parks and government buildings from next January. Instead, the city will build two hundred water stations where people can fill their own bottles for free. The mayor hopes that this will reduce plastic waste by half in three years.
+P: LETTER TO THE EDITOR — I agree that we need to cut plastic waste, but I'm worried about the plan. My parents, who are in their seventies, walk in the park every morning. The nearest water station on the map is more than a kilometer from the main gate. What will they do on a hot day if they forget to bring a bottle? I suggest that the city build more stations first and stop selling bottled water later. — Helen Su
+Q: What will the city do from next January?
++ Stop selling bottled water in some places
+- Stop people from bringing bottles to parks
+- Charge people for using water stations
+- Close half of its parks
+E: stop selling … in all parks and government buildings。
+Q: What is Helen worried about?
++ There may not be enough water stations.
+- The water may not be clean.
+- The plan will cost too much money.
+- People will throw away more plastic.
+E: 最近的飲水站超過一公里，建議先多蓋。
+Q: What do the mayor and Helen agree on?
++ Plastic waste should be reduced.
+- The plan should start right away.
+- Old people should stay home on hot days.
+- Bottled water should be free.
+E: 雙篇題找共同點：I agree that we need to cut plastic waste。
+@@ m1-rc5|rc|第三部分　閱讀理解（五）|mock1
+H: Questions 33–35
+P: In 1968, a scientist named Spencer Silver was trying to make a very strong glue. He failed. What he got was a glue so weak that two pieces of paper could be pulled apart easily. No one at his company could think of a use for it.
+P: Six years later, his colleague Art Fry had a small problem. He sang in a church group, and the pieces of paper he used to mark pages kept falling out of his song book. Suddenly, he remembered Silver's glue. He put some on the paper, and it worked perfectly. The paper stayed in place, but it could be removed without damaging the book.
+P: The company was not sure that people would buy sticky paper, so it gave away free samples. More than ninety percent of the people who tried it wanted more. Today, these small yellow notes can be found in offices all over the world. Sometimes, a failure is just an answer waiting for the right question.
+Q: What was wrong with Silver's glue at first?
++ It was not strong.
+- It was too expensive.
+- It damaged paper.
+- It smelled bad.
+E: a glue so weak that …。原本目標是 very strong glue。
+Q: What problem did Art Fry have?
++ He couldn't keep his place in a book.
+- He couldn't sing well enough to join the group.
+- He lost his song book.
+- He couldn't sell his products.
+E: 標記頁面的紙一直掉。keep one's place＝記住讀到哪裡。
+Q: What does the last sentence mean?
++ Something that fails may turn out to be useful.
+- People should ask more questions at work.
+- It is better not to make mistakes.
+- Every question has only one answer.
+E: 「失敗只是在等待對的問題的答案」＝失敗品可能有別的用途。
+@@ m2-voc|voc|第一部分　詞彙|mock2
+Q: It's going to be cold tonight. Don't forget to take a ___ with you.
++ jacket
+- ticket
+- basket
+- pocket
+E: 天冷要帶外套。
+Q: She has worked so hard that she really ___ a long vacation.
++ deserves
+- reserves
+- preserves
+- observes
+E: deserve 值得、應得。字尾都是 -serve：reserve 預訂、preserve 保存、observe 觀察。
+Q: The teacher gave us a clear ___ of how the machine works.
++ explanation
+- examination
+- expectation
+- exhibition
+E: 清楚的「解釋」。
+Q: The boy was so ___ about the trip that he couldn't sleep the night before.
++ excited
+- exhausted
+- ashamed
+- satisfied
+E: 興奮到睡不著。exhausted 累壞了會睡著。
+Q: The number of people living in the village has ___ from 900 to 300 in ten years.
++ decreased
+- developed
+- divided
+- increased
+E: 900 → 300 是「減少」。
+Q: You must show your student ID card to get a ___ on the ticket.
++ discount
+- discovery
+- disease
+- distance
+E: 出示學生證可得「折扣」。
+Q: ___ of staying home on Sunday, why don't we go for a picnic?
++ Instead
+- Because
+- In spite
+- Out
+E: instead of ＋ V-ing 「而不是」。
+Q: The baby is asleep. Please ___ your voice.
++ lower
+- raise
+- lift
+- lose
+E: lower one's voice 放低聲音。lose one's voice 失聲。
+Q: Many people were ___ in the accident, and they were taken to the hospital at once.
++ injured
+- ignored
+- informed
+- invited
+E: 送醫 → 「受傷」。
+Q: I'm not sure if I can go. It ___ on whether my boss gives me the day off.
++ depends
+- insists
+- focuses
+- concentrates
+E: It depends on 要看…而定。
+@@ m2-clz1|clz|第二部分　段落填空（一）|mock2
+P: Hi Emma,
+P: Thank you for [1] me to stay with your family last week. I had a wonderful time. Your mother's apple pie was the best I have ever [2]! I also enjoyed walking by the lake with your dog. It was so quiet there that I forgot all about my work. By the way, I think I left my blue scarf in the guest room. If you find it, could you please keep it for me? [3] send it by mail. I will be in your city again next month, so I can pick it up [4]. [5]. I would love to show you around Tainan.
+P: Love, Vicky
+Q: 1
++ inviting
+- invite
+- to invite
+- invited
+E: thank you for ＋ V-ing。
+Q: 2
++ tasted
+- taste
+- tasting
+- to taste
+E: have ever ＋ p.p.。最高級常配「have ever p.p.」。
+Q: 3
++ You don't have to
+- You must not
+- You should have
+- You used to
+E: 下個月會自己去拿，所以「不必」寄。
+Q: 4
++ then
+- there's
+- since
+- ago
+E: then＝到那時候（下個月）。
+Q: 5
++ I hope you can visit me someday, too
+- I'm sorry you couldn't find my house
+- Please tell me how to get to the lake
+- My scarf was a birthday present
+E: 後句說想帶你逛台南 → 希望你也來玩。
+@@ m2-clz2|clz|第二部分　段落填空（二）|mock2
+P: Learning a new language can make your brain stronger, no matter [1] old you are. In one study, a group of people in their sixties took English classes for four months. When they were tested [2], their memory was better than before. Scientists believe that this is because learning a language makes many parts of the brain [3] together. It is not necessary to become perfect. [4] matters most is practicing a little every day. So if you think that you are too old to learn, [5].
+Q: 1
++ how
+- what
+- so
+- too
+E: no matter how ＋ 形容詞：無論多…。
+Q: 2
++ afterward
+- before
+- ago
+- forward
+E: 四個月課程「之後」測試。
+Q: 3
++ work
+- to work
+- works
+- worked
+E: make ＋ 受詞 ＋ 原形。
+Q: 4
++ What
+- That
+- Which
+- It
+E: What matters most＝最重要的事。名詞子句當主詞。
+Q: 5
++ think again
+- you are probably right
+- go to see a doctor
+- wait until you are sixty
+E: 全文主張年齡不是問題 → think again（再想想，你錯了）。
+@@ m2-rc1|rc|第三部分　閱讀理解（一）|mock2
+H: Questions 21–23
+P: GREEN VALLEY ZOO — VISITOR INFORMATION
+P: Hours: 9:00 a.m.–5:00 p.m. (last entry 4:00 p.m.). Closed on the first Monday of each month.
+P: Tickets: Adults $200 · Students $120 · Children under 6 and people over 65 free
+P: Animal Talks: Penguins 10:30 · Elephants 1:30 · Monkeys 3:00 (weekends only)
+P: Please do not feed the animals. Food may be eaten only in the picnic area. Bicycles and pets are not allowed. Wheelchairs may be borrowed at the main gate for free.
+Q: Mr. Chou, 70, visits the zoo with his daughter, 40, and his grandson, 5. How much do they pay?
++ $200
+- $320
+- $400
+- $520
+E: 70 歲免費、5 歲免費，只付一張成人票 200。
+Q: Which talk can visitors NOT hear on a Wednesday?
++ The one about monkeys
+- The one about penguins
+- The one about elephants
+- All of them
+E: Monkeys 標示 weekends only。
+Q: What is true about the zoo?
++ Visitors cannot enter after four o'clock.
+- It is closed every Monday.
+- Visitors can ride bicycles there.
+- Wheelchairs cost extra money.
+E: last entry 4:00 p.m.。只有每月第一個星期一休。
+@@ m2-rc2|rc|第三部分　閱讀理解（二）|mock2
+H: Questions 24–26
+P: Dear Amy,
+P: I moved into my new apartment two months ago, and I like almost everything about it. The problem is my roommate, Jenny. She is friendly and funny, but she never cleans the kitchen. I have washed her dishes at least twenty times. I don't want to hurt her feelings, but I'm getting angry. What should I do? — Tired of Washing
+P: Dear Tired,
+P: Jenny may not even know that you are upset. If you keep washing her dishes, she will think that you don't mind. Choose a time when you are both relaxed, and tell her how you feel. Don't say, "You are lazy." Say, "I feel stressed when the kitchen is dirty." Then make a simple plan together. For example, one person cooks, and the other cleans. If nothing changes after a month, it may be time to look for a new roommate. — Amy
+Q: What is the first writer's problem?
++ Her roommate doesn't do her share of the housework.
+- Her roommate is unfriendly and never talks to her.
+- She can't cook in the kitchen.
+- She can't find an apartment close to her office.
+E: she never cleans the kitchen。
+Q: What does Amy suggest doing first?
++ Talking to Jenny about the problem
+- Finding another roommate
+- Leaving the dishes in Jenny's room
+- Cooking for Jenny
+E: tell her how you feel。找新室友是最後一步。
+Q: Which sentence would Amy probably like best?
++ "I worry when the bills are not paid on time."
+- "You never pay the bills on time, and it's annoying."
+- "You are so careless with money."
+- "Why don't you ever pay the bills?"
+E: Amy 建議用 I feel … 而不是 You are …。推論題：找相同原則的句子。
+@@ m2-rc3|rc|第三部分　閱讀理解（三）|mock2
+H: Questions 27–29
+P: ## ARTICLE
+P: In the north of Norway, there is a town where the sun does not rise for about two months every winter. You might expect the people there to be sad and tired. When a researcher from the United States went to live there for a year, however, she found something surprising. Most people were actually looking forward to the winter.
+P: They enjoyed skiing under the stars, lighting candles, and drinking hot chocolate with friends. To them, winter was not something to get through, but something to enjoy. The researcher came to believe that the way people think about winter changes how they feel.
+P: Before her trip, she had hated the cold. Now she lives in a place with long winters and has learned to say, "There is no bad weather, only the wrong clothes."
+P: ## EMAIL
+P: Hi, Mom. It's my third week in Norway, and I still haven't seen the sun. At first, I stayed in my room after class, and I felt so tired that I went to bed at seven. Then my roommate, Ingrid, lent me a thick coat and took me skiing. The sky was full of green lights! Now we light candles every evening and drink hot chocolate, and I've even joined a swimming club.
+P: My teacher gave us an article about how people here think about winter. I didn't believe it at first, but now I do. Please send me some tea, but don't send the special lamp. I don't need it anymore. Love, Vicky
+Q: What surprised the researcher?
++ People in the town liked the winter.
+- The sun never set in winter.
+- The town was larger than she thought.
+- People there never went outside.
+E: however 後面是重點：looking forward to the winter。
+Q: According to the researcher, what affects people's feelings about winter?
++ Their attitude
+- The temperature
+- Their age
+- The food they eat
+E: the way people think＝attitude 態度。
+Q: What would the researcher probably say about Vicky?
++ She has a new way of thinking about winter.
+- She should stay in her room until the sun comes back.
+- She needs a special lamp to feel better.
+- She should go to bed earlier.
+E: 兩篇對照：研究者認為「怎麼想冬天，會改變感受」。Vicky 從整天待在房間，變成享受冬天，正是想法改變了。
+@@ m2-rc4|rc|第三部分　閱讀理解（四）|mock2
+H: Questions 30–32
+P: JOB AD — Weekend helper wanted at Happy Farm. Duties: showing visitors around, selling fruit, and feeding small animals. You must be over 18, able to speak basic English, and free on both Saturday and Sunday. Experience is helpful but not necessary. Pay: $220 an hour, lunch included. Send a short letter to Ms. Kuo by April 20.
+P: LETTER — Dear Ms. Kuo, I am a nineteen-year-old college student, and I would like to apply for the job of weekend helper. I grew up on my grandparents' farm, so I am used to working outdoors. I have never worked with foreign visitors, but I have passed the intermediate level of an English test. I am free every weekend except the last Sunday of each month, when I volunteer at a hospital. I hope this will not be a problem. — Jason Fan
+Q: What will the helper NOT need to do?
++ Cook lunch for visitors
+- Sell fruit
+- Give food to animals
+- Guide visitors
+E: lunch included 是員工供餐，不是要煮午餐。
+Q: Which of the job's requirements does Jason NOT completely meet?
++ Being free every weekend
+- Being over 18
+- Speaking some English
+- Having experience on a farm
+E: 每月最後一個週日不行，但工作要求週六日都有空。農場經驗本來就非必要。
+Q: What does "used to working outdoors" mean?
++ familiar with working outside
+- tired of working outside
+- no longer working outside
+- working outside in the past
+E: be used to V-ing＝習慣於。used to V 才是「過去常」。
+@@ m2-rc5|rc|第三部分　閱讀理解（五）|mock2
+H: Questions 33–35
+P: For many people, a map is something on a phone. But two hundred years ago, sailors in the Marshall Islands used maps made of sticks. These maps did not show roads or cities. They showed the ocean.
+P: The curved sticks stood for the way waves move around islands, and small shells showed where the islands were. A sailor would study the map for a long time before a trip, but he would not take it with him. Once he was at sea, he lay down in his boat and felt the movement of the waves with his body. In this way, he could tell where land was, even when he could not see it.
+P: The skill was kept secret, and only a few people were taught to read the maps. Today, most sailors in the islands use modern tools. However, some young people have started to learn the old way from their grandfathers, because they do not want this knowledge to disappear.
+Q: What did the shells on the maps show?
++ The positions of islands
+- The direction of the wind
+- The depth of the water
+- The places to catch fish
+E: small shells showed where the islands were。
+Q: How did the sailors find their way at sea?
++ By feeling how the waves moved
+- By reading the map in the boat
+- By following the birds
+- By asking other sailors
+E: 不帶地圖上船，靠身體感覺海浪。
+Q: Why do some young people learn the old way?
++ To keep the tradition alive
+- To find new islands
+- To sell the maps to tourists
+- To become rich sailors
+E: do not want this knowledge to disappear＝讓傳統延續。
+@@ r-voc3|voc|詞彙練習 3|drill
+Q: The doctor told him to take one ___ after every meal.
++ pill
+- skill
+- bill
+- hill
+E: 飯後吃一顆「藥丸」。take a pill 是固定搭配。
+Q: My uncle speaks English with a strong Scottish ___.
++ accent
+- accident
+- account
+- access
+E: with a … accent：帶有某地「口音」。四個字開頭都是 ac-，要分清楚。
+Q: Nobody could ___ the result of the game because both teams were so strong.
++ predict
+- prevent
+- produce
+- protect
+E: 兩隊都很強，沒人能「預測」結果。
+Q: We took a ___ through the park, so we got there ten minutes early.
++ shortcut
+- shortage
+- shower
+- shelter
+E: take a shortcut：抄「捷徑」，所以早到。shortage 是短缺。
+Q: She ___ for a moment before she answered the difficult question.
++ hesitated
+- separated
+- imitated
+- decorated
+E: 題目難，回答前「猶豫」了一下。
+Q: The hotel has a free ___ that takes guests to the airport every hour.
++ shuttle
+- lobby
+- terminal
+- escalator
+E: 能載客人到機場的是「接駁車」。terminal 是航廈。
+Q: It is ___ to wear a seat belt, even in the back seat.
++ necessary
+- temporary
+- ordinary
+- imaginary
+E: 後座也「必須」繫安全帶。四個字都以 -ary 結尾，要靠意思選。
+Q: Please ___ the table before you put the food on it.
++ wipe
+- wrap
+- whip
+- whisper
+E: 放食物前先「擦」桌子。wrap 是包，whisper 是小聲說。
+Q: The old bridge is not strong enough to ___ heavy trucks.
++ support
+- export
+- report
+- transport
+E: 橋不夠堅固，無法「支撐」重型卡車。
+Q: He felt ___ when he called his teacher "Mom" in front of the whole class.
++ embarrassed
+- impressed
+- satisfied
+- organized
+E: 當全班的面叫錯，覺得「尷尬」。人的感受用 -ed。
+@@ r-voc4|voc|詞彙練習 4：片語|drill
+Q: The plane is about to ___. Please fasten your seat belts.
++ take off
+- take over
+- take part
+- take turns
+E: 飛機「起飛」是 take off。take over 接管，take part 參加，take turns 輪流。
+Q: Our car ___ on the freeway, so we had to call for help.
++ broke down
+- broke up
+- broke in
+- broke out
+E: 車子「拋錨」是 break down。break up 分手，break in 闖入，break out 爆發。
+Q: My brother and I ___ washing the dishes. I do it on weekdays, and he does it on weekends.
++ take turns
+- take place
+- take notes
+- take steps
+E: 平日我洗、週末他洗＝「輪流」。take turns ＋ V-ing。
+Q: We have ___ of milk. Could you buy some on your way home?
++ run out
+- worn out
+- gone out
+- left out
+E: run out of：用完了，所以要買。
+Q: The outdoor concert was ___ because a typhoon was coming.
++ called off
+- called on
+- called back
+- called in
+E: 颱風要來，演唱會「取消」。call off＝cancel。
+Q: Everyone says that my sister ___ our mother. They have the same eyes and the same smile.
++ takes after
+- takes off
+- takes out
+- takes in
+E: take after：（因血緣）長得像。後一句「同樣的眼睛和笑容」是線索。
+Q: ___ the heavy rain, hundreds of people came to the parade.
++ In spite of
+- Because of
+- Instead of
+- In case of
+E: 下大雨和很多人來是相反的關係，用「儘管」。
+Q: That man ___ me of my grandfather. They both laugh loudly.
++ reminds
+- remembers
+- recalls
+- returns
+E: remind 人 of …：使人想起。remember 的主詞是「想起的人」，不能接 me of。
+Q: Could you ___ an eye on my bag while I go to the restroom?
++ keep
+- take
+- put
+- bring
+E: keep an eye on：幫忙看著。固定片語。
+Q: I'm afraid this size is out of ___ at the moment. We will get more next week.
++ stock
+- order
+- control
+- date
+E: out of stock：缺貨。out of order 故障，out of date 過期。
+@@ r-voc5|voc|詞彙練習 5|drill
+Q: This medicine may make you feel ___, so do not drive after taking it.
++ sleepy
+- steady
+- sticky
+- speedy
+E: 吃了不能開車，因為會「想睡」。
+Q: The museum ___ visitors to take photos, but they must not use a flash.
++ allows
+- avoids
+- admires
+- amuses
+E: allow 人 to V：允許。avoid 後面要接 V-ing。
+Q: The twins look so much alike that it is hard to ___ one from the other.
++ tell
+- say
+- speak
+- talk
+E: tell A from B：分辨。只有 tell 有這個用法。
+Q: After the earthquake, people from all over the world ___ food and clothes.
++ donated
+- demanded
+- deleted
+- divided
+E: 地震後各地的人「捐贈」物資。
+Q: The company will ___ a new phone next month, and fans can't wait to buy it.
++ launch
+- lend
+- lower
+- lock
+E: launch：推出（新產品），也可以指發射火箭。
+Q: There is no ___ that he stole the money, so the police let him go.
++ evidence
+- experience
+- influence
+- audience
+E: 沒有「證據」，所以警方放人。evidence 不可數。
+Q: The instructions were so ___ that nobody could put the table together.
++ confusing
+- convincing
+- exciting
+- relaxing
+E: 沒人組裝得起來，因為說明「令人困惑」。事物用 -ing。
+Q: It is important to ___ clear goals before you make a plan.
++ set
+- sit
+- serve
+- save
+E: set a goal：設定目標。固定搭配。
+Q: My grandparents live in a ___ area, far from any big city.
++ rural
+- royal
+- urban
+- central
+E: 離大城市很遠＝「鄉村的」。urban 是相反字。
+Q: The price ___ breakfast and a ticket to the hot spring.
++ includes
+- increases
+- introduces
+- invites
+E: 價格「包含」早餐和門票。
+@@ r-voc6|voc|詞彙練習 6|drill
+Q: The ___ between the two countries has improved since the new leaders met.
++ relationship
+- membership
+- scholarship
+- championship
+E: 兩國的「關係」改善。membership 會員資格，scholarship 獎學金，championship 錦標賽。
+Q: Regular exercise can ___ the risk of heart disease.
++ reduce
+- refuse
+- repeat
+- replace
+E: 規律運動能「降低」風險。reduce the risk of 是常考搭配。
+Q: He is so ___ that he never admits he is wrong.
++ stubborn
+- modest
+- generous
+- flexible
+E: 從不認錯＝「固執」。so … that 後面就是線索。
+Q: The train was so ___ that I had to stand all the way to Taichung.
++ crowded
+- empty
+- comfortable
+- convenient
+E: 一路站到台中，因為車上很「擠」。
+Q: The seller ___ that the bag was made of real leather, but it was not.
++ claimed
+- cleared
+- climbed
+- clapped
+E: claim：「聲稱」，常暗示不一定是真的。後面 but it was not 是線索。
+Q: There was a long ___ outside the new bakery this morning.
++ line
+- lane
+- load
+- lack
+E: a long line：排很長的隊。lane 是車道。
+Q: She spent the whole weekend ___ for the final exam.
++ preparing
+- preventing
+- presenting
+- preserving
+E: prepare for：準備。spend 時間 ＋ V-ing。
+Q: The city plans to ___ the old factory into a museum.
++ turn
+- take
+- bring
+- put
+E: turn A into B：把 A 變成 B。看到後面的 into，就選 turn。
+Q: Thank you for your ___. We will answer your letter as soon as possible.
++ patience
+- pollution
+- permission
+- profession
+E: 感謝您的「耐心」等候，客服信常用句。
+Q: My new neighbor is very ___. He smiles and says hello to everyone.
++ friendly
+- lonely
+- daily
+- costly
+E: 對每個人微笑打招呼＝「友善的」。四個字尾是 -ly，但都是形容詞。
+@@ r-clz7|clz|段落填空 7：第一次下廚|drill
+P: Last Mother's Day, my sister and I decided to cook dinner for our mom. We had never cooked [1], so we watched some videos on the Internet first. Everything seemed easy. [2], when we started, nothing went as planned. My sister cut her finger, and I put sugar in the soup instead of [3]. By the time Mom got home, the kitchen was a mess and the fish was [4]. We thought she would be angry, but she burst out laughing. In the end, we ordered a pizza, and Mom said it was [5] Mother's Day she had ever had.
+Q: 1
++ before
+- ago
+- yet
+- since
+E: 過去完成式 had never … before：「以前從沒…過」。ago 要接在一段時間後面。
+Q: 2
++ However
+- Therefore
+- For example
+- In addition
+E: 前面說看起來簡單，後面說沒一件順利，語意相反 → However。
+Q: 3
++ salt
+- water
+- rice
+- meat
+E: 該放「鹽」卻放成糖，兩樣長得像才會弄錯。
+Q: 4
++ burned
+- borrowed
+- brushed
+- buried
+E: 廚房一團亂，魚也「燒焦」了。
+Q: 5
++ the best
+- better
+- as good as
+- well
+E: 後面有 she had ever had（她有過的），用最高級。
+@@ r-clz8|clz|段落填空 8：健身房通知|drill
+P: Dear members,
+P: The swimming pool at Star Gym will be closed [1] cleaning from May 10 to May 14. During this time, the gym on the second floor will be open [2] usual. To thank you for your patience, we will [3] your membership by one week for free. Members [4] have signed up for swimming classes will get an e-mail about the new class times. If you do not receive it by May 8, please [5] us at the front desk.
+Q: 1
++ for
+- with
+- by
+- at
+E: be closed for ＋ 原因：因…而關閉。
+Q: 2
++ as
+- than
+- so
+- such
+E: as usual：照常。固定片語。
+Q: 3
++ extend
+- expect
+- export
+- explain
+E: 把會員資格「延長」一週。
+Q: 4
++ who
+- which
+- whose
+- whom
+E: 先行詞 Members 是人，後面缺主詞 → who。
+Q: 5
++ contact
+- connect
+- collect
+- consist
+E: contact 人：聯絡，直接接受詞，不加 to。
+@@ r-clz9|clz|段落填空 9：貓與紙箱|drill
+P: Why do cats love boxes? If you leave an empty box on the floor, your cat will probably jump into it [1] a few minutes. Scientists have found that boxes make cats feel [2]. In nature, cats hide in small places so that larger animals cannot find them. A box is also warm. Cats like to stay in places [3] the temperature is over thirty degrees, and paper boxes keep the heat in. One study looked at cats that had just arrived at an animal shelter. The cats that [4] boxes got used to their new home much faster than those without them. So [5] you buy your cat an expensive toy, try giving it a box first.
+Q: 1
++ within
+- until
+- since
+- while
+E: within ＋ 一段時間：在…之內。
+Q: 2
++ safe
+- lonely
+- hungry
+- nervous
+E: 後一句說躲在小地方，大動物就找不到，所以覺得「安全」。
+Q: 3
++ where
+- which
+- what
+- who
+E: 先行詞是 places，後面句子完整，不缺主詞或受詞 → where。
+Q: 4
++ were given
+- gave
+- were giving
+- have given
+E: 貓是「被給」箱子的，用被動。
+Q: 5
++ before
+- unless
+- although
+- whether
+E: 買昂貴玩具「之前」，先試試給箱子。後面的 first 是線索。
+@@ r-clz10|clz|段落填空 10：共享單車|drill
+P: Ten years ago, few people in my town rode bicycles to work. The roads were narrow, and drivers did not pay attention [1] cyclists. Things began to change when the city government built bicycle lanes and set up a bike-sharing system. Now, anyone with a smartphone can rent a bike in seconds and [2] it to any station in town. The number of cars on the road has [3] by fifteen percent, and the air is cleaner than it [4] to be. [5] there are still problems, such as bikes being left on the sidewalk, most people agree that the plan has been a success.
+Q: 1
++ to
+- for
+- at
+- with
+E: pay attention to：注意。
+Q: 2
++ return
+- repair
+- remind
+- replace
+E: 租車後可以「還」到任何一站。
+Q: 3
++ dropped
+- risen
+- grown
+- added
+E: 空氣變乾淨，表示汽車數量「下降」。
+Q: 4
++ used
+- has
+- was
+- did
+E: than it used to be：比以前。
+Q: 5
++ Although
+- Because
+- If
+- Unless
+E: 「雖然」還有問題，多數人仍認為成功。兩句語意相反。
+@@ r-clz11|clz|段落填空 11：感謝信|drill
+P: Dear Mr. Chou,
+P: I am writing to thank you for [1] me find my grandfather last Saturday. He is eighty-five and sometimes forgets the way home. When we found that he was missing, we were [2] worried that we could hardly think. You not only noticed that he was lost [3] also stayed with him until we arrived. You even bought him something hot to drink because it was raining. My grandfather doesn't remember [4], but he keeps saying that he met a very kind young man. We would like to invite you to dinner sometime next week. Please let us know [5] you are free.
+P: Sincerely, Peggy Lai
+Q: 1
++ helping
+- help
+- helped
+- to help
+E: 介系詞 for 後面接 V-ing。
+Q: 2
++ so
+- such
+- too
+- very
+E: so ＋ 形容詞 ＋ that：如此…以致於。
+Q: 3
++ but
+- and
+- or
+- so
+E: not only … but also：不但…而且。
+Q: 4
++ much
+- many
+- few
+- a lot of
+E: 動詞 remember 後面單獨用 much 當受詞，「記得不多」。a lot of 後面要接名詞。
+Q: 5
++ when
+- what
+- which
+- who
+E: 告訴我們你「什麼時候」有空。
+@@ r-clz12|clz|段落填空 12：為什麼會暈車|drill
+P: Have you ever felt sick while reading in a car? It happens because your eyes and your ears are telling your brain [1] things. Your eyes look at the book and say that you are not moving, [2] your inner ears can feel the car turning and stopping. Your brain gets confused, and you begin to feel [3]. To feel better, put away your book or phone and look out the window at something far away. Opening the window to let in some [4] air may also help. If you often get sick in cars, try to sit in the front seat and avoid [5] a heavy meal before the trip.
+Q: 1
++ different
+- similar
+- correct
+- funny
+E: 眼睛說沒動、耳朵說在動，訊息「不同」。
+Q: 2
++ while
+- so
+- because
+- if
+E: while 在這裡表示對比：「而」。
+Q: 3
++ ill
+- well
+- calm
+- full
+E: 大腦混亂，開始「不舒服」。ill＝sick。
+Q: 4
++ fresh
+- dirty
+- heavy
+- empty
+E: fresh air：新鮮空氣。
+Q: 5
++ eating
+- to eat
+- eat
+- eaten
+E: avoid ＋ V-ing。
+@@ r-rc9|rc|閱讀理解 9：圖書館公告|drill
+P: CITY LIBRARY — CHANGES FROM MARCH 1
+P: Opening hours: Tuesday to Saturday, 9 a.m.–8 p.m.; Sunday, 9 a.m.–5 p.m. Closed on Mondays.
+P: Borrowing: You may now borrow up to 15 books (it used to be 10) for 28 days. If nobody else is waiting for a book, you may keep it for another 14 days, but only once. You can do this online.
+P: Late books: You no longer have to pay a fine. However, you cannot borrow more books until the late ones are returned.
+P: Lost books: Please buy a new copy of the same book, or pay the full price at the front desk.
+Q: What is different after March 1?
++ People can borrow more books.
+- The library will open on Mondays.
+- People must pay for late books.
+- Books can be kept for only 14 days.
+E: 15 本（以前 10 本）。used to be 是「以前是」。
+Q: What happens if someone returns a book late?
++ The person can't borrow more books until it is returned.
+- The person has to pay a fine.
+- The person has to buy a new copy.
+- The person can no longer use the library.
+E: 不用罰款了（no longer），但還書前不能再借。買新書是弄丟才要。
+Q: What is the longest time a person can keep a book?
++ Forty-two days
+- Twenty-eight days
+- Fourteen days
+- Fifteen days
+E: 28 天加上可延長一次 14 天＝42 天。這種題目要自己加。
+@@ r-rc10|rc|閱讀理解 10：兩則住宿評論|drill
+H: 雙篇：網路評論
+P: REVIEW 1 — by Kelly, April 3
+P: We stayed at Green Hill Guesthouse for two nights. The room was small but very clean, and the view of the mountains was amazing. The owner, Mrs. Tsai, made us a wonderful breakfast with eggs from her own chickens. The only problem was getting there. The bus runs just three times a day, so I suggest that you rent a car. We will definitely go back.
+P: REVIEW 2 — by Martin, April 20
+P: I read the good reviews, so I expected a lot. The breakfast was as good as everyone says. However, the walls are thin, and I could hear the people in the next room talking until midnight. Then the chickens woke me up at five. If you are a light sleeper, this is not the place for you.
+Q: What do both writers like about the guesthouse?
++ The breakfast
+- The view
+- The quiet rooms
+- The bus service
+E: Kelly 說 wonderful breakfast，Martin 說 as good as everyone says。雙篇題要兩篇都有才算。
+Q: What does Kelly suggest?
++ Renting a car
+- Taking the bus
+- Bringing some eggs
+- Booking a larger room
+E: 公車一天只有三班，所以建議租車。
+Q: In Martin's review, what is "a light sleeper"?
++ Someone who wakes up easily
+- Someone who sleeps with the lights on
+- Someone who does not weigh much
+- Someone who sleeps for a long time
+E: 前面都在說被聲音吵醒，所以是「容易醒來的人」。猜字義要看前後文。
+Q: What is Martin's main complaint?
++ The noise
+- The price
+- The food
+- The size of the room
+E: 隔壁講話到半夜、雞五點叫，都是噪音。房間小是 Kelly 說的。
+@@ r-rc11|rc|閱讀理解 11：五十歲重新開始|drill
+P: When Mei-hua Lin lost her job at the age of fifty, she did not know what to do. She had worked in the same factory for twenty-six years, and no company wanted to hire someone her age. To save money, she began to bake her own bread. Her neighbors liked the smell so much that they knocked on her door to ask what she was making.
+P: Soon she was selling thirty loaves a day from her kitchen. A year later, she rented a small shop near the train station. What made the shop special was not only the bread. Mei-hua hired four women who had also lost their jobs, and she taught them everything she knew.
+P: Today, the shop sells more than five hundred loaves a day. A large company once offered to buy it for a lot of money, but Mei-hua said no. "If I sell the shop, what will happen to my sisters?" she said. That is what she calls the women who work with her.
+Q: Why did Mei-hua start to bake bread?
++ She wanted to spend less money.
+- Her neighbors asked her to do it.
+- She wanted to open a shop.
+- She had learned it in the factory.
+E: To save money, she began to bake：一開始只是為了省錢。
+Q: Who are the "sisters" in the last paragraph?
++ The women who work in the shop
+- The members of her family
+- Her neighbors who often come to the shop
+- Her customers
+E: 最後一句說明 sisters 是她對一起工作的女性的稱呼。
+Q: Why didn't Mei-hua sell the shop?
++ She cared about her workers.
+- The price was too low.
+- She planned to open more shops.
+- She did not trust the company.
+E: 她問「我的姊妹們怎麼辦？」表示關心員工。文中說對方出價很高。
+Q: What is the best title for this passage?
++ A New Start at Fifty
+- How to Bake Bread at Home
+- Life in a Factory
+- The Rising Price of Bread
+E: 標題要涵蓋全文：五十歲失業後重新開始。
+@@ r-rc12|rc|閱讀理解 12：手寫筆記|drill
+P: Do you take notes by hand or on a computer? Most college students today type their notes because it is faster. However, several studies suggest that writing by hand may be better for learning.
+P: When students type, they often write down every word the teacher says without thinking about it. People who write by hand cannot keep up with the teacher, so they have to decide what is important and put it in their own words. This extra work helps the brain remember the information.
+P: This does not mean that you should throw away your computer. Typing is useful when you need a complete record or want to share your notes with others. The best way may be to type in class and then write a short summary by hand afterward.
+Q: Why do most college students type their notes?
++ It takes less time.
+- It helps them think.
+- Their teachers ask them to.
+- It is easier to remember.
+E: because it is faster＝takes less time。
+Q: According to the passage, why does writing by hand help people learn?
++ They have to think about the main ideas.
+- They can write down every word.
+- They can write faster than they type.
+- They can share their notes easily.
+E: 手寫跟不上，必須決定什麼重要並用自己的話寫。其他選項說的是打字的特點。
+Q: What does the writer suggest?
++ Using both ways of taking notes
+- Not using computers in class
+- Recording what the teacher says
+- Asking classmates for their notes
+E: 最後一句：上課打字，課後手寫摘要，兩種並用。
+@@ r-rc13|rc|閱讀理解 13：一日遊與簡訊|drill
+H: 雙篇：行程表與簡訊
+P: ONE-DAY TOUR: GREEN ISLAND
+P: 7:30 Meet at the harbor
+P: 8:00 Boat leaves
+P: 9:00 Bike ride around the island
+P: 12:00 Seafood lunch
+P: 1:30 Snorkeling, or a visit to the Sea Turtle Center
+P: 4:00 Boat returns
+P: Price: $2,200 per person, including lunch and a bike. Snorkeling costs $500 more. In bad weather, the tour will be canceled, and you will get all your money back.
+P: MESSAGE — Hi, Leo! I've booked the tour for both of us this Saturday. I know you can't swim, so I chose the turtles for you and snorkeling for me. And don't worry about lunch. I told them that you don't eat seafood, and they will make you fried rice. The boat won't wait, so please don't be late this time! — Nina
+Q: How much does Nina's own trip cost?
++ $2,700
+- $2,200
+- $500
+- $4,900
+E: Nina 選浮潛（snorkeling），2,200 ＋ 500＝2,700。4,900 是兩個人的總額。
+Q: What will Leo do at 1:30?
++ Visit the Sea Turtle Center
+- Go snorkeling
+- Have lunch
+- Take the boat back
+E: I chose the turtles for you：Leo 不會游泳，所以去看海龜。
+Q: What can we guess about Leo?
++ He has been late before.
+- He is a good swimmer.
+- He loves seafood.
+- He has been to the island before.
+E: please don't be late this time：「這次」別遲到，暗示以前遲到過。
+@@ r-rc14|rc|閱讀理解 14：擔心的媽媽|drill
+H: 雙篇：讀者來信與回覆
+P: Dear Doctor May,
+P: My son is fifteen. He used to tell me everything, but now he goes straight to his room after school and closes the door. When I ask about his day, he just says, "Fine." I looked at his phone while he was asleep because I was worried, and last night he found out. He is furious. What should I do? — Worried Mom
+P: Dear Worried Mom,
+P: It is normal for teenagers to want more privacy. I understand why you looked at his phone, but it has hurt his trust in you. Start by saying sorry. Then, instead of asking questions, find something you can do together, such as cooking or taking a walk. Teenagers often talk more when they don't have to look you in the eye. Be patient. It may take some time before he opens up again. — Doctor May
+Q: Why is the son angry?
++ His mother looked at his phone.
+- His mother asked too many questions.
+- His mother took his phone away.
+- His mother went into his room.
+E: 媽媽偷看手機被發現，所以他 furious（非常生氣）。
+Q: What does Doctor May tell the mother to do first?
++ Apologize to her son
+- Take a walk alone
+- Ask about his school life
+- Buy him a new phone
+E: Start by saying sorry：先道歉。saying sorry＝apologize。
+Q: In the second letter, what does "opens up" mean?
++ Talks freely
+- Unlocks his door
+- Wakes up early
+- Turns on his phone
+E: 整段在談如何讓孩子願意說話，所以 open up 是「敞開心房說話」。
+@@ r-rc15|rc|閱讀理解 15：泡麵的發明|drill
+P: Instant noodles are eaten all over the world, but few people know the man who invented them. After World War II, food was hard to find in Japan. Momofuku Ando saw people standing in a long line on a cold night just to buy a bowl of hot noodles. He thought, "What if people could make noodles at home with only hot water?"
+P: Ando worked alone in a small wooden house in his backyard. For a whole year, he tried to find a way to dry the noodles, but he failed again and again. One day, he watched his wife frying food in hot oil. He put some noodles in the oil and discovered that the water in them quickly disappeared. In 1958, the first instant noodles were sold.
+P: At first, they were more expensive than fresh noodles, but people loved them because they were so convenient. In 1971, Ando put the noodles in a cup so that people could eat them anywhere.
+Q: What gave Ando the idea of making instant noodles?
++ Seeing people wait in line for noodles
+- Watching his wife cook dinner in hot oil
+- Eating expensive noodles
+- Working in a restaurant
+E: 第一段：看到寒夜排隊買麵的人才有這個想法。看太太炸東西，是想到「乾燥方法」。
+Q: How did Ando finally dry the noodles?
++ By frying them in oil
+- By leaving them in the sun
+- By putting them in a cup
+- By adding hot water
+E: 放進油裡，水分很快就消失。
+Q: Which is true about the first instant noodles?
++ They cost more than fresh noodles.
+- They were sold in cups.
+- Few people liked them.
+- They were invented during the war.
+E: At first, they were more expensive than fresh noodles。杯裝是 1971 年才有。
+@@ r-rc16|rc|閱讀理解 16：飯後散步|drill
+P: What do you do after dinner? Many people sit on the sofa and watch TV. But studies show that even a short walk after a meal can be good for you. When we eat, the amount of sugar in our blood goes up. Walking helps our muscles use that sugar, so it does not stay in the blood for too long.
+P: You don't have to walk fast or far. One report found that people who walked for only two to five minutes after eating did better than those who sat down. Standing was also better than sitting, but it was not as good as walking.
+P: However, do not exercise too hard right after you eat, or you may get a stomachache. An easy walk with your family or your dog is enough.
+Q: What is the main idea of this passage?
++ A short walk after a meal is good for you.
+- People should eat less sugar at dinner.
+- Watching TV after dinner is bad for your eyes.
+- Hard exercise helps people sleep well.
+E: 第一段第三句就是主旨，後面都在說明原因和方法。
+Q: According to the report, which is the best thing to do after eating?
++ Walk for a few minutes
+- Stand for a while
+- Sit down and rest
+- Run as fast as possible
+E: 走路最好，站著次之，坐著最差。
+Q: What may happen if you exercise too hard right after a meal?
++ Your stomach may hurt.
+- You may want to eat more.
+- You may fall asleep.
+- Your muscles may stop using sugar.
+E: get a stomachache＝stomach may hurt。
+@@ r-rc17|rc|閱讀理解 17：雙篇長文，每週上班四天|drill
+H: 雙篇長文：雜誌文章與電子郵件（正式考試的長度）
+P: ## MAGAZINE — A Shorter Week
+P: More and more companies around the world are trying a four-day work week. Workers do the same job for the same pay, but they only come in from Monday to Thursday. Many bosses were worried at first. They thought that less work would be done. However, when about sixty companies in the UK tried it for six months, most of them found that people worked faster, took fewer sick days, and were less likely to quit.
+P: The secret is not working harder but wasting less time. Companies cut long meetings, and workers turned off their phones for part of the day. Still, the plan does not fit everyone. Hospitals, shops, and restaurants need people every day, so some of them let workers take turns having the extra day off.
+P: ## EMAIL — A new idea for our shop
+P: Dear Mark,
+P: I read an article about the four-day work week in this month's magazine, and I think that it could help our bookstore. Two of our best workers left last year because they were too tired, and it took us three months to find new people.
+P: I know that we cannot close on Fridays, because that is one of our busiest days. But we have eight workers. If they rest on different days, there will always be enough people in the store. We could also stop having a meeting every morning. A short message would be enough.
+P: Why don't we try it for two months this spring, before the summer holiday begins? If sales go down, we can always go back to the old way. I would be happy to talk about it when you return from Japan.
+P: Best wishes, Diane
+Q: What did the companies in the UK find?
++ Workers got things done more quickly.
+- Workers wanted to be paid more for their work.
+- Meetings became longer than before.
+- More people left their jobs.
+E: people worked faster＝got things done more quickly。took fewer sick days、less likely to quit 都是好結果。
+Q: Which idea from the article does Diane want to use?
++ Letting workers rest on different days
+- Closing the store every Friday
+- Turning off phones for part of the day
+- Asking everyone to work longer hours in the spring
+E: 兩篇對照：文章說商店可以讓員工輪流休假，Diane 說 rest on different days。關手機是文章寫的，但她沒提。
+Q: What problem did the bookstore have last year?
++ Some good workers quit.
+- Sales went down in the summer.
+- There were not enough customers on Fridays.
+- The store had to close for three months.
+E: Two of our best workers left＝quit。三個月是找新人的時間，不是關店。
+Q: What can we guess about Mark?
++ He can decide how the store is run.
+- He wrote the article in the magazine.
+- He was too tired and left the store.
+- He is looking for a new job in Japan.
+E: Diane 寫信向他提議、等他回來討論，所以他是能做決定的人。推論題看「誰對誰說什麼」。
+@@ r-rc18|rc|閱讀理解 18：雙篇長文，暑期交換學生|drill
+H: 雙篇長文：學校公告與部落格（正式考試的長度）
+P: ## ANNOUNCEMENT — Summer in Canada
+P: Would you like to spend three weeks in Canada this summer? Our school will send twenty students to Vancouver from July 5 to July 26. You will study English in the morning and visit interesting places in the afternoon. On weekends, you will spend time with your host family.
+P: Who can join: second-year students who have passed the elementary level of an English test.
+P: Cost: NT$95,000. This includes plane tickets, classes, and breakfast and dinner with your host family. You will need to pay for your own lunches.
+P: How to apply: Write a short letter in English to say why you want to go, and give it to Ms. Pan by March 20. She will talk with each student in English. The list of students who can go will be on the school website on April 10.
+P: ## BLOG — My three weeks in Vancouver
+P: I almost didn't apply. I had never been abroad, and I was afraid that nobody would understand my English. When Ms. Pan talked with me, I was so nervous that I forgot the word "weather." I couldn't believe it when I saw my name on the list.
+P: The first week was hard. My host mother spoke very fast, and I just smiled and nodded. Then one night, I decided to cook dinner for the family. I made fried rice and dumplings, and we talked for two hours about food. After that, I was no longer afraid of making mistakes.
+P: I learned a lot in class, but I learned even more in that kitchen. If you are thinking about joining next year, don't wait until your English is perfect. — Peggy Yu
+Q: What do students have to pay extra for?
++ Lunch in Canada
+- Plane tickets to Vancouver
+- The English classes in the morning
+- Dinner with the host family
+E: You will need to pay for your own lunches。其他三項都包含在 95,000 元裡（includes）。
+Q: When did Peggy find out that she could go?
++ On April 10
+- On March 20
+- On July 5
+- On July 26
+E: 兩篇對照：Peggy 說 saw my name on the list，公告說名單 4 月 10 日公布。
+Q: What helped Peggy feel less afraid of speaking English?
++ Cooking for her host family
+- Studying hard before the trip
+- Talking with Ms. Pan at school
+- Visiting interesting places in the afternoon
+E: After that 指的是煮飯、聊了兩小時之後。和 Ms. Pan 說話時她很緊張。
+Q: What must be true about Peggy?
++ She had passed an English test.
+- She was a first-year student.
+- She had traveled to Canada before.
+- She paid nothing for the three weeks in Vancouver.
+E: 兩篇對照：公告規定要通過英文檢定初級的二年級學生才能參加，她能去，就代表她有通過。
+@@ r-rc19|rc|閱讀理解 19：雙篇長文，買二手衣|drill
+H: 雙篇長文：雜誌文章與讀者來信（正式考試的長度）
+P: ## MAGAZINE — Four good reasons to buy second-hand clothes
+P: Save money: In a second-hand shop, a warm winter coat can cost less than two movie tickets.
+P: Protect the earth: It takes about 2,700 liters of water to make just one cotton T-shirt. When you buy a used one, no new water is needed.
+P: Have fun: You never know what you will find. Some shoppers have found famous brands that look completely new.
+P: Help others: Many second-hand shops use the money they make to help people in need.
+P: For a list of the best second-hand shops in your city, please turn to page 14.
+P: ## LETTER TO THE EDITOR
+P: Dear Editor,
+P: I enjoyed your article about second-hand clothes, but I would like to add something. I have worked in a second-hand shop for eight years, and I have seen a problem that you did not talk about.
+P: Because used clothes are so cheap, some people buy much more than they need. One customer comes in every week and leaves with two full bags. A few months later, she gives most of the clothes back to us, and many of them have never been worn. We cannot sell everything we receive, so a lot of it is thrown away in the end.
+P: My advice is simple. Before you go to any shop, look in your own closet first. Repair the shirt that has lost a button. Trade clothes with your friends. The best clothes for the earth are the ones that you already have.
+P: Sincerely, Frank Tung
+Q: Which reason is NOT given in the magazine?
++ Used clothes last longer.
+- Used clothes are cheaper.
+- It is exciting to look for used clothes.
+- The money may be used to help other people.
+E: 四個粗體理由是省錢、保護地球、好玩、幫助別人。沒有提到耐不耐穿。題目問 NOT。
+Q: What problem does Frank talk about?
++ People buy too many clothes.
+- The clothes in his shop are not clean.
+- Famous brands have become too expensive.
+- Customers often ask for lower prices.
+E: buy much more than they need＝買太多。
+Q: What would both writers agree with?
++ We should waste less water and fewer clothes.
+- We should visit second-hand shops every week.
+- Second-hand shops should give clothes away for free.
+- It is better to buy new clothes than to repair old ones.
+E: 兩篇的共同點是保護地球：雜誌說省水，Frank 說不要浪費衣服。問「兩人都同意」，要兩篇都找得到。
+Q: What does Frank think people should do first?
++ Check the clothes they have at home
+- Turn to page 14 of the magazine
+- Give their old clothes to a shop
+- Learn how to make their own shirts
+E: look in your own closet first＝先看自己的衣櫃。
+@@ r-rc20|rc|閱讀理解 20：雙篇長文，老街藝術節|drill
+H: 雙篇長文：活動公告與新聞報導（正式考試的長度）
+P: ## NOTICE — Old Street Art Festival
+P: The Old Street Art Festival will be held on Saturday, October 16, and Sunday, October 17, from 10 a.m. to 8 p.m. More than forty artists from six countries will paint the walls of the old buildings. Visitors can watch them work and even help to paint the wall next to the post office.
+P: Cars will not be allowed on Old Street during the festival. Please take the free bus from the train station, which runs every fifteen minutes. If it rains, the outdoor music show on Saturday will be moved to the school gym. The painting will go on, because the artists will work under tents.
+P: We need thirty volunteers to guide visitors. Volunteers will receive a T-shirt and a free lunch. Please sign up at the community center by September 30.
+P: ## NEWS — Old Street comes alive
+P: Five years ago, most of the shops on Old Street were closed, and young people were leaving town. Last weekend, more than eight thousand visitors filled the street for the town's first art festival.
+P: The festival was the idea of Lu Shu-fen, a retired teacher who was born on the street. "People said that nobody would come to look at old walls," she said. "So I asked artists to give them a new face."
+P: Heavy rain on Saturday did not stop the crowd. The music show was so popular that many people had to stand. "I sold more noodles in two days than I usually sell in a month," said Mr. Kang, who owns a small restaurant near the bus stop. The town plans to hold the festival every year.
+Q: How should visitors go to the festival?
++ By taking a free bus
+- By driving to the post office
+- By walking from the community center
+- By following the volunteers in T-shirts
+E: Cars will not be allowed，要從火車站搭免費巴士。
+Q: Where was the music show held?
++ In the school gym
+- Under the artists' tents
+- Next to the post office
+- In front of Mr. Kang's restaurant
+E: 兩篇對照：新聞說週六下大雨，公告說下雨就改到學校體育館。
+Q: What does Ms. Lu mean by "give them a new face"?
++ Make the old walls look different
+- Invite young people to move into the buildings
+- Take pictures of everyone in town
+- Sell the walls to artists from other countries
+E: them 指前一句的 old walls，也就是請藝術家在牆上作畫，讓它變漂亮。
+Q: Why was Mr. Kang happy?
++ His business was very good.
+- He won a prize for his noodles.
+- He got a T-shirt and a free lunch.
+- His restaurant was moved to a better place.
+E: sold more noodles in two days than I usually sell in a month＝生意很好。
+@@ r-clz13|clz|段落填空 13：什麼都能借的圖書館|drill
+P: In some cities, you can borrow much more than books. A "library of things" [1] tools, tents, sewing machines, and even musical instruments. The idea is simple. Most people use a drill for only a few minutes in their whole lives, so there is no [2] to buy one. Members pay a small amount each year and can take home [3] they need for a week. [4], they save money and keep more space at home. There is another advantage, too. Neighbors who have never spoken to each other meet at the library and [5]. "I came here to borrow a ladder," said one member, "and I left with a new friend."
+Q: 1
++ lends
+- borrows
+- spends
+- wastes
+E: 圖書館「借出」用 lend；民眾「借入」用 borrow。
+Q: 2
++ need
+- habit
+- mistake
+- limit
+E: there is no need to V：沒有必要做某事。
+Q: 3
++ whatever
+- whoever
+- however
+- wherever
+E: whatever they need＝他們需要的任何東西。借的是東西，不是人或地方。
+Q: 4
++ As a result
+- At first
+- On the contrary
+- For example
+E: 前面是做法，後面是好處，所以是「因此」。
+Q: 5
++ start to share ideas about fixing things
+- decide never to come back again
+- forget how to use their own tools
+- ask the library to close earlier in the evening
+E: 整句選項看前後文：前面說「還有一個好處」，後面說交到新朋友，所以要選正面、和交流有關的。
+@@ r-clz14|clz|段落填空 14：飛機餐為什麼不好吃|drill
+P: Have you ever noticed that food on a plane has little taste? The cook is not always the one to [1]. High in the sky, the air in a plane is very dry, and this makes your nose work less well. [2] most of what we call "taste" actually comes from smell, the food seems boring. The loud noise of the engines makes the problem even [3]. Scientists have found that people cannot taste sweet and salty things well [4] they are in a noisy place. Tomato juice, however, tastes better in the air than on the ground, so [5]. Next time you fly, try some and see what you think.
+Q: 1
++ blame
+- praise
+- thank
+- teach
+E: 食物不好吃，所以是「怪罪」。the one to blame：該怪的人。
+Q: 2
++ Since
+- Unless
+- Although
+- Until
+E: Since 在這裡是「因為」：味道大多來自嗅覺，鼻子不靈，食物就沒味道。
+Q: 3
++ worse
+- worst
+- bad
+- badly
+E: even 後面接比較級：even worse＝更糟。
+Q: 4
++ when
+- unless
+- so
+- than
+E: 前一句說噪音讓問題更糟，所以是「當」他們在吵的地方時，嚐不太出味道。
+Q: 5
++ many passengers order it only when they fly
+- nobody wants to drink it on a plane
+- it is no longer sold in most supermarkets
+- people should eat before they get on the plane
+E: 整句選項看前後文：前面說番茄汁在空中比較好喝，so 後面是結果，所以很多人搭飛機才點。

@@ -1,0 +1,156 @@
+@@ sr1|read|朗讀 1
+P: Do you enjoy drinking tea? In Taiwan, tea is more than a drink. People like to sit down with friends, share a pot of tea, and talk for hours. If you visit the mountains near Alishan, you can see beautiful tea farms and learn how the leaves are picked by hand.
+T: Do you enjoy … 是 Yes / No 問句，句尾語調上揚。share a 要連音。picked 的 -ed 唸 /t/。
+@@ sr2|read|朗讀 2
+P: Attention, please. The store will close in ten minutes. If you would like to buy something, please go to the first floor to pay. We will open again tomorrow morning at eleven. Thank you for shopping with us, and have a wonderful evening.
+T: 公告語氣要慢而清楚。If 子句結尾語調微升，停頓一下。ten minutes 的 n 要唸清楚。
+@@ sr3|read|朗讀 3
+P: Many people say that they are too busy to exercise. However, you don't have to go to a gym to stay healthy. You can take the stairs instead of the elevator, or get off the bus one stop early and walk home. Small changes like these can make a big difference.
+T: However 後面停頓。instead of 連成 in-stea-dof。重音放在 stairs、elevator、big。
+@@ sr4|read|朗讀 4
+P: Last winter, my sister and I went to Japan. It was the first time we had ever seen snow. We made a snowman, took hundreds of photos, and drank hot chocolate by the window. On the last day, we were so sad to leave that we promised to come back every year.
+T: A, B, and C 列舉：前兩項語調上揚，最後一項下降。hundreds of 連音。
+@@ sr5|read|朗讀 5
+P: Welcome to the City Science Museum. Today, you will learn how electricity is made and why it is important to our lives. Please stay with your group and do not touch the machines. At the end of the tour, there will be a short film about energy in the future.
+T: electricity 重音在第三音節 e-lec-TRI-ci-ty。museum 重音在第二音節 mu-SE-um。
+@@ sr6|read|朗讀 6
+P: What do you do when you can't sleep at night? Some people count sheep, and others drink warm milk. Doctors suggest that you should not look at your phone in bed. If you still can't sleep after twenty minutes, get up and read a book until you feel tired.
+T: What 開頭的問句，句尾語調下降。can't 要唸得比 can 重而清楚。
+@@ sr7|read|朗讀 7
+P: Mr. Brown is a taxi driver, but he is not an ordinary one. In his car, passengers can find books, candy, and even an umbrella for rainy days. "I want people to leave my taxi happier than before," he says. It is no surprise that many customers call him again and again.
+T: 引號裡的話語氣要有變化。ordinary 重音在第一音節。again and again 連音。
+@@ sr8|read|朗讀 8
+P: If you are planning to visit the night market, here is some advice. First, go with an empty stomach because there is so much to eat. Second, bring some cash, since many sellers do not take credit cards. Finally, wear comfortable shoes, because you may walk for hours.
+T: First、Second、Finally 後面都停頓。advice 結尾是 /s/。comfortable 唸三個音節。
+@@ sq1|ans|回答問題 1：日常生活
+Q: 15|What time do you usually get up on weekdays?|I usually get up at six thirty because I have to catch the bus at seven twenty.
+Q: 15|How do you go to work or school?|I go to work by scooter. It only takes me about fifteen minutes.
+Q: 15|What did you have for dinner last night?|I had fried rice and vegetable soup. My mother cooked them, and they were delicious.
+Q: 15|Do you prefer coffee or tea? Why?|I prefer tea. Coffee keeps me awake at night, but tea helps me relax.
+Q: 15|What kind of music do you like?|I like pop music, especially Taiwanese songs. I often listen to them when I drive.
+Q: 30|What do you usually do on weekends?|I usually sleep a little later on weekends. In the morning, I clean my room and do the laundry. In the afternoon, I like to meet my friends for coffee or go hiking if the weather is nice. On Sunday evenings, I stay home and get ready for the new week.
+Q: 30|Please tell me about your best friend.|My best friend is Kevin. We have known each other since high school. He is funny and always makes me laugh. When I have a problem, he listens to me and gives me good advice. Although we live in different cities now, we still talk on the phone every week.
+Q: 30|What would you do if you won a lot of money?|If I won a lot of money, I would buy a house for my parents first, because they have worked hard all their lives. Then I would travel around the world for a year. I would also give some of the money to people who need help.
+Q: 30|Do you think it is important to learn English? Why or why not?|Yes, I think it is very important. First, English is used all over the world, so it is useful when I travel. Second, it can help me find a better job. Also, I can understand movies and songs without reading Chinese.
+Q: 30|Your friend wants to lose weight. What advice would you give him or her?|I would tell my friend to eat more vegetables and stop drinking sweet drinks. I would also suggest exercising at least three times a week. It is easier if we do it together, so I would invite my friend to go jogging with me.
+@@ sq2|ans|回答問題 2：工作與學習
+Q: 15|Are you a student, or do you work?|I work. I am an office worker, and I have been in this job for three years.
+Q: 15|What was your favorite subject in school?|My favorite subject was history because our teacher told us a lot of interesting stories.
+Q: 15|How many hours do you sleep every night?|I sleep about six hours. I know that it is not enough, but I am really busy.
+Q: 15|Do you like to read? What do you read?|Yes. I like to read detective stories. I usually read for half an hour before bed.
+Q: 15|What do you do when you feel stressed?|When I feel stressed, I go for a walk or listen to music. It helps me calm down.
+Q: 30|Please describe your dream job.|My dream job is to be a travel writer. I love visiting new places and meeting people from different cultures. If I had this job, I could travel and write about my experiences at the same time. The pay may not be high, but I think I would be very happy.
+Q: 30|Some people like to work alone, and others like to work in a group. Which do you prefer?|I prefer to work in a group. When people work together, they can share ideas and help each other. For example, my co-workers often give me good suggestions. Sometimes we don't agree, but we can usually find a better answer together.
+Q: 30|Tell me about a teacher you will never forget.|I will never forget my English teacher, Ms. Wu. She was strict, but she really cared about us. Once, I failed a test, and she stayed after school to help me. Because of her, I didn't give up learning English.
+Q: 30|If you could learn a new skill, what would it be?|If I could learn a new skill, I would learn to swim. I live on an island, but I am afraid of water. If I could swim, I would enjoy going to the beach with my friends. It is also a good way to exercise.
+Q: 30|Your friend has a job interview tomorrow and is very nervous. What would you say?|I would say, "Don't worry. You have prepared well." I would tell my friend to go to bed early and wear something comfortable but neat. I would also suggest getting there ten minutes early. Finally, I would say that I believe in him.
+@@ sq3|ans|回答問題 3：旅遊與環境
+Q: 15|What is the weather like today?|It is cloudy and a little cold today. I think it may rain later.
+Q: 15|Have you ever been to another country?|Yes. I went to Japan with my family two years ago, and we had a great time.
+Q: 15|What do you like most about your hometown?|I like the food most. There are many good restaurants, and they are not expensive.
+Q: 15|How often do you eat out?|I eat out about four times a week because I don't have time to cook.
+Q: 15|What is your favorite season? Why?|My favorite season is autumn because it is cool and dry. It is perfect for hiking.
+Q: 30|A foreign friend is visiting Taiwan. Where would you take him or her?|I would take my friend to a night market first, because the food is delicious and cheap. Then we would go to Alishan or Sun Moon Lake to enjoy the beautiful scenery. I would also take my friend to a temple to learn about our culture.
+Q: 30|What do you do to protect the environment?|I try to do small things every day. I bring my own bag and cup, so I use less plastic. I also recycle paper and bottles at home. If the place is not too far, I walk or take the bus instead of driving.
+Q: 30|Do you prefer traveling alone or with a group? Why?|I prefer traveling with one or two good friends. It is safer and cheaper than traveling alone because we can share the cost of the room. A big tour group is too tiring for me because I have to follow the schedule.
+Q: 30|Please describe a holiday you enjoy.|I enjoy the Lunar New Year the most. My relatives come back from different cities, and we have a big dinner together. Children get red envelopes, and adults talk and play cards. I like it because it is the only time when the whole family is together.
+Q: 30|Would you rather live in a big city or a small town?|I would rather live in a small town. Life there is slower, and the air is cleaner. People are friendly, and houses are not so expensive. Of course, it may be hard to find a job, but I think being healthy and relaxed is more important.
+@@ sq4|ans|回答問題 4：情境應對
+Q: 15|You are late for a meeting. What would you say?|I'm so sorry for being late. There was a car accident on the way, and the traffic was terrible.
+Q: 15|Your friend passed an exam. What would you say?|Congratulations! I'm so happy for you. You worked really hard. Let's celebrate tonight!
+Q: 15|You can't hear someone clearly on the phone. What would you say?|I'm sorry, but I can't hear you very well. Could you speak a little louder, please?
+Q: 15|A tourist asks you how to get to the station. What would you say?|Go straight for two blocks and turn left at the bank. The station is on your right.
+Q: 15|You want to return a shirt. What would you tell the clerk?|Hello. I bought this shirt yesterday, but it is too small. I'd like to return it. Here is my receipt.
+Q: 30|Your neighbor plays loud music at night. What would you do?|First, I would knock on the door and talk to my neighbor politely. Maybe he doesn't know that the music is too loud. I would ask him to turn it down after ten o'clock. If he still does it, I would call the landlord and ask for help.
+Q: 30|Your friend borrowed money from you and has not paid it back. What would you do?|I would wait for a while because my friend may be having problems. Then I would ask, "Do you remember the money I lent you?" If it is hard for my friend to pay, we could make a plan together. Next time, I would be more careful.
+Q: 30|Please tell me about a time when someone helped you.|Last year, I left my wallet on a train. I was very worried because all my cards were in it. Luckily, a student found it and gave it to the station staff. They called me the same evening. I was so grateful that I sent her a thank-you card.
+Q: 30|Do you think children should have their own mobile phones?|I don't think young children should have their own phones. They may spend too much time playing games, and it is bad for their eyes. However, when they go to junior high school, a simple phone is useful because their parents can contact them.
+Q: 30|If you could change one thing about your life, what would it be?|If I could change one thing, I would spend more time with my family. I often work late, so I only see my children for an hour a day. I want to leave the office earlier and have dinner with them. I think family is more important than money.
+@@ sp1|desc|看圖敘述 1：公園
+G: park
+N: 1. 照片可能是在哪裡拍的？｜2. 圖片中的人在做什麼？｜3. 你喜歡在這樣的地方做什麼？為什麼？｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: This picture was probably taken in a park on a sunny day. On the left, there is a big tree. Next to the tree, a man is sitting on a bench and reading a newspaper. On the right, a girl is flying a kite, and she looks very happy. There is also a small dog near her. In the sky, I can see the sun and some clouds. I like to go to parks on weekends, too. I usually go jogging or have a picnic with my friends because the fresh air makes me feel relaxed.
+@@ sp2|desc|看圖敘述 2：廚房
+G: kitchen
+N: 1. 這是什麼地方？｜2. 圖中的人在做什麼？他們可能是什麼關係？｜3. 你在家會做菜嗎？請說明。｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: This picture shows a kitchen. It may be in the evening because the people are getting ready for dinner. On the left, a man is standing in front of the stove and cooking something in a pot. On the right, a girl is setting the table. I think they are father and daughter. There is a refrigerator behind them and a clock on the wall. In my family, my mother usually cooks, but I help her wash the dishes. I can only make simple food, such as fried eggs and noodles.
+@@ sp3|desc|看圖敘述 3：雨天的公車站
+G: busstop
+N: 1. 圖中的天氣如何？｜2. 圖中的人在做什麼？｜3. 你通常怎麼去上班或上學？為什麼？｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: In this picture, it is raining, and some people are waiting at a bus stop. On the left, there is a woman holding an umbrella. Next to her, a boy is carrying a backpack. Maybe he is going to school. On the right, a bus is coming. They look a little tired of waiting. I usually go to work by bus, too, because it is cheap and I can read on the way. However, when it rains, the bus is often late, so I leave home ten minutes earlier.
+@@ sp4|desc|看圖敘述 4：客廳
+G: living
+N: 1. 這是家裡的什麼地方？｜2. 你在圖片中看到什麼？｜3. 你在家最喜歡待在哪裡？為什麼？｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: This is a picture of a living room. In the middle, there is a comfortable sofa, and a cat is sleeping on it. There is a lamp next to the sofa and a small table in front of it. There is a clock on the wall, and it is a quarter past three. Through the window, I can see the sun, so it must be in the afternoon. The room looks clean and quiet. My favorite place at home is also the living room because I can watch TV and talk with my family there.
+@@ sr9|read|朗讀 9
+P: Are you looking for a quiet place to spend the weekend? Come to Pine Lake. You can rent a boat, walk along the lake, or simply sit under a tree and read. There is no Wi-Fi here, but our guests never complain. In fact, many of them say that it is the best part of their stay.
+T: 廣告語氣要有精神。Are you 開頭的問句句尾上揚。In fact 後面停頓。rent a boat 連音成 ren-ta-boat。
+@@ sr10|read|朗讀 10
+P: My father learned to cook after he retired. At first, he burned everything, and the kitchen was full of smoke. But he didn't give up. He watched videos, wrote down recipes, and practiced every day. Last night, he made beef noodle soup for the whole family, and we asked him for more.
+T: retired、burned、watched、practiced 的 -ed 要唸出來。asked him 的 h 可以弱讀。
+@@ sr11|read|朗讀 11
+P: Good morning. This is a message for Mr. Lin. Your glasses are ready, and you can pick them up any time before Friday. We are open from ten to eight, but we are closed on Wednesday. If you have any questions, please call us at 2345-6789. Thank you, and have a nice day.
+T: 電話號碼一個一個唸，四個數字後停一下。pick them up 連成 pi-cke-mup。
+@@ sr12|read|朗讀 12
+P: Why do we feel hungry when we see pictures of food? Scientists say that our eyes send a message to the brain, and the brain tells the body to get ready to eat. That is why restaurants put so many photos on their menus. So if you are trying to lose weight, stop looking at food online!
+T: Why 開頭的問句句尾下降。That is why 是重點句，why 要加重。最後一句語氣輕鬆。
+@@ sq5|ans|回答問題 5：健康與科技
+Q: 15|How often do you exercise?|I exercise about twice a week. I usually go jogging in the park near my home.
+Q: 15|What time do you usually go to bed?|I usually go to bed at around eleven thirty. On weekends, I sometimes stay up later.
+Q: 15|How many hours a day do you use your phone?|I use my phone for about three hours a day, mostly to talk to my friends and read the news.
+Q: 15|What did you eat for breakfast this morning?|I had an egg sandwich and a cup of soy milk. I bought them near my office.
+Q: 15|Have you ever broken a bone?|No, I haven't. But I hurt my ankle once when I was playing basketball.
+Q: 30|What do you do when you have a cold?|When I have a cold, I drink a lot of warm water and go to bed early. If I still feel sick the next day, I go to see a doctor. I also wear a mask so that my family won't catch the cold from me. Usually, I get better in about a week.
+Q: 30|What do you think about people using phones while eating with friends?|I think it is not polite. When we eat with friends, we should talk to each other. If I need to answer an important call, I say sorry and leave the table for a moment. I believe that spending time with people is more important than looking at a screen.
+Q: 30|If you could not use the Internet for a week, what would you do?|At first, I would probably feel bored. Then I would read the books I bought last year but never opened. I would also visit my grandparents and go hiking with my family. Maybe I would find that life without the Internet is not so bad.
+Q: 30|What kind of food do you think is unhealthy? Do you eat it?|I think fried food and sweet drinks are unhealthy because they can make people gain weight. To be honest, I still have fried chicken once or twice a month because it is so delicious. But I have stopped buying sweet drinks, and I drink tea without sugar now.
+Q: 30|Please tell me about something you bought recently.|I bought a pair of running shoes last month. My old ones were three years old, and they hurt my feet. The new ones were on sale, so I only paid fifteen hundred dollars. They are light and comfortable. Since I got them, I have gone running more often.
+@@ sq6|ans|回答問題 6：意見與選擇
+Q: 15|Do you like to cook? Why or why not?|Yes, I do. Cooking helps me relax, and it is cheaper than eating out.
+Q: 15|Which do you like better, movies or TV shows?|I like movies better because I can finish a story in two hours.
+Q: 15|What kind of gifts do you like to receive?|I like useful gifts, such as a good pen or a warm scarf.
+Q: 15|Do you usually plan your trips before you go?|Yes, I do. I always book the hotel early and make a list of places to visit.
+Q: 15|What do you want to do this weekend?|I want to stay home and rest because I have been very busy this week.
+Q: 30|Do you think students should have a part-time job? Why or why not?|Yes, I think it is a good idea if they have time. A part-time job teaches students how to work with other people and how hard it is to make money. However, they should not work too many hours. Studying is still their most important job.
+Q: 30|Would you rather have more money or more free time? Why?|I would rather have more free time. Money is important, but I can't buy time with it. If I had more free time, I could be with my family, learn new things, and take better care of my health. As long as I have enough money to live, I am happy.
+Q: 30|Some people keep pets in small apartments. What do you think about it?|I think it depends on the pet. Cats can live happily in a small apartment, but large dogs need more space. If people walk their dogs every day and keep the place clean, I think it is all right. They should also make sure that the dog doesn't bother the neighbors.
+Q: 30|Your friend wants to quit school and start a business. What would you say?|I would ask my friend to think carefully first. Starting a business takes a lot of money and experience. I would suggest finishing school and working part-time in the same kind of business. After graduation, my friend will know more and will have a better chance to succeed.
+Q: 30|Please describe the place where you live.|I live in an apartment on the fifth floor with my family. It is not very big, but it gets a lot of sunlight. There is a park across the street, and a supermarket is just five minutes away. The only problem is the traffic noise in the morning. I like living there because it is very convenient.
+@@ sm1r1|mr|朗讀短文 1
+P: Attention, passengers. The 9:40 train to Kaohsiung will be about fifteen minutes late because of heavy rain. We are sorry for the trouble. If you need to change your ticket, please go to the service desk on the first floor. Thank you for your understanding.
+@@ sm1r2|mr|朗讀短文 2
+P: When Peter was eight, his grandmother gave him an old camera. He took pictures of everything: his dog, his breakfast, and even his shoes. Twenty years later, he is a photographer for a famous magazine. He has visited more than fifty countries, but he still keeps the old camera on his desk. "This is where my journey started," he says.
+@@ sm1a|ma|回答問題
+Q: 15|How is the weather today?|It is cloudy and a little cold today. I think it may rain tonight.
+Q: 15|How did you get here today?|I came here by MRT. It took me about half an hour.
+Q: 15|What do you usually drink in the morning?|I usually drink a glass of warm water first, and then I have a cup of coffee.
+Q: 15|Do you live with your family?|Yes, I do. I live with my parents and my younger brother.
+Q: 15|When was the last time you went to a movie?|I went to a movie two weeks ago with my friends. It was a comedy, and we laughed a lot.
+Q: 30|What do you like to do with your family?|I like to have dinner with my family on weekends. My father cooks, and we all help him in the kitchen. After dinner, we often watch a movie or play card games. We are all busy during the week, so weekend dinners are very important to us.
+Q: 30|Please tell me about a gift you will never forget.|When I turned eighteen, my grandfather gave me his old watch. It was not expensive, but he had worn it for thirty years. He told me to use my time well. He has passed away, but I still wear the watch every day. It always reminds me of him.
+Q: 30|Do you think it is better to shop online or in a store? Why?|I think it depends on what I want to buy. For books and daily goods, I shop online because it is fast and cheap. But I prefer to buy clothes in a store because I can try them on. If they don't fit, I don't have to send them back.
+Q: 30|If you could live in another country for a year, where would you go?|I would go to Australia. I have heard that the people are friendly and the beaches are beautiful. I could also improve my English there. I would like to work on a farm for a few months and then travel around the country.
+Q: 30|Your classmate was sick and missed three days of school. What would you do to help?|I would call my classmate to ask how he or she is feeling. Then I would take pictures of my notes and send them. If my classmate didn't understand something, I would explain it over the phone. I would also ask the teacher about the homework.
+@@ sm1d|md|看圖敘述
+G: office
+N: 1. 照片可能是在哪裡拍的？｜2. 圖片中的人在做什麼？｜3. 你喜歡在這樣的地方工作嗎？為什麼？｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: This picture was probably taken in an office. There are three people in the picture. On the left, a woman is sitting at her desk and talking on the phone. There is a computer in front of her. In the middle, a man is carrying a box. Maybe he is moving to a new desk. On the right, another woman is writing on the board. It says that there is a meeting at two o'clock. There is also a clock on the wall, and it is ten past ten. I would like to work in a place like this because it looks clean and bright, and the people seem to work well together.
+@@ sm2r1|mr|朗讀短文 1
+P: Welcome to City Zoo. We are open every day from nine to five. Please do not feed the animals or knock on the glass. The elephant show will begin at two o'clock near the main gate. If you lose something, you can ask for help at the information desk. We hope you enjoy your visit.
+@@ sm2r2|mr|朗讀短文 2
+P: Do you often forget where you put your keys? Here is a simple idea. Choose one place in your home, such as a small box by the door, and always put your keys there. When you do this every day, it becomes a habit, and you no longer have to think about it. The same idea works for your phone, your wallet, and your glasses, too.
+@@ sm2a|ma|回答問題
+Q: 15|What day is it today, and what are your plans for tonight?|Today is Saturday. I am going to have dinner with my friends tonight.
+Q: 15|What color do you like best?|I like blue best because it makes me think of the sea.
+Q: 15|How long does it take you to get to work or school?|It takes me about forty minutes. I take a bus first and then the MRT.
+Q: 15|Do you drink tea or coffee more often?|I drink coffee more often. I need a cup every morning to wake up.
+Q: 15|What do you do before you go to bed?|I take a shower, read for a while, and turn off my phone.
+Q: 30|Please describe a restaurant you like.|There is a small noodle shop near my home. The beef noodles are delicious, and the price is reasonable. The owner is very friendly and remembers what I like to order. It is always crowded at noon, so I usually go there after one o'clock.
+Q: 30|What was the most difficult thing you have ever learned?|For me, it was swimming. I was afraid of water when I was a child. My father took me to the pool every weekend, and it took me two years to learn. Now I can swim one kilometer. This experience taught me not to give up easily.
+Q: 30|Do you think people should work from home? Why or why not?|I think working from home two or three days a week is a good idea. People can save time and money because they don't have to commute. However, it is easier to talk about problems face to face. So I think people should still go to the office sometimes.
+Q: 30|What can people do to save energy at home?|First, people should turn off the lights when they leave a room. Second, they can use fans instead of air conditioners when it is not too hot. They can also take shorter showers. These are small things, but if everyone does them, we can save a lot of energy.
+Q: 30|You broke your friend's cup by accident. What would you say to your friend?|I would say, "I'm really sorry. I broke your cup when I was washing it. I know you liked it very much. Let me buy you a new one. If you are free this weekend, we can go shopping together, and you can choose the one you like."
+@@ sm2d|md|看圖敘述
+G: market
+N: 1. 照片可能是在哪裡拍的？｜2. 圖片中的人在做什麼？｜3. 你喜歡在這樣的地方買東西嗎？為什麼？｜4. 如果還有時間，請詳細描述圖片中的景物。
+A: This picture was probably taken at a market. There is a fruit stand with many kinds of fruit, such as apples, bananas, and watermelons. The seller is standing behind the stand, and he is smiling. In front of the stand, a woman with a basket is buying some fruit. The little boy next to her is pointing at the bananas. Maybe he wants his mother to buy some. There are signs that show the prices. I like to shop at markets because the fruit is fresh and cheaper than in supermarkets. The sellers are also very friendly, and sometimes they give me something extra for free.

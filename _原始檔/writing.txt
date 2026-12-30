@@ -1,0 +1,155 @@
+@@ ws1|sent|句型 1：時間與先後
+S: 我一到家就開始做晚餐。|I started to cook dinner as soon as I got home.|as soon as ＋ 句子
+S: 我們到車站時，火車已經開走了。|When we arrived at the station, the train had already left.|先發生的用 had ＋ p.p.
+S: 我從小就認識她。|I have known her since I was a child.|have p.p. … since ＋ 過去式
+S: 他直到半夜才睡覺。|He did not go to bed until midnight.|not … until …
+S: 我期待下個月見到你。|I am looking forward to seeing you next month.|look forward to ＋ V-ing
+@@ ws2|sent|句型 2：原因與結果
+S: 因為下大雨，比賽取消了。|The game was canceled because of the heavy rain.|because of ＋ 名詞；比賽「被取消」用被動
+S: 他累到在沙發上睡著了。|He was so tired that he fell asleep on the sofa.|so ＋ 形容詞 ＋ that
+S: 這個箱子太重，我搬不動。|This box is too heavy for me to carry.|too … (for 人) to V
+S: 她夠聰明，能自己解決問題。|She is smart enough to solve the problem by herself.|形容詞 ＋ enough to V
+S: 為了省錢，我每天帶午餐去上班。|To save money, I bring my lunch to work every day.|To V 放句首表目的
+@@ ws3|sent|句型 3：轉折與比較
+S: 雖然他很忙，他還是每天運動。|Although he is busy, he exercises every day.|Although 不和 but 同用
+S: 儘管天氣不好，我們仍玩得很開心。|Despite the bad weather, we had a good time.|despite ＋ 名詞
+S: 你練習愈多，進步愈快。|The more you practice, the faster you improve.|the 比較級，the 比較級
+S: 搭捷運比開車方便得多。|Taking the MRT is much more convenient than driving.|V-ing 當主詞；much ＋ 比較級
+S: 我寧願待在家也不想去逛街。|I would rather stay home than go shopping.|would rather V than V
+@@ ws4|sent|句型 4：花費與建議
+S: 我花了兩小時寫完報告。|It took me two hours to finish the report.|It takes 人 時間 to V
+S: 她花很多錢買衣服。|She spends a lot of money on clothes.|spend 錢 on 名詞
+S: 你最好帶把傘。|You had better take an umbrella.|had better ＋ 原形
+S: 我建議早點出發，以免塞車。|I suggest leaving early to avoid the traffic.|suggest V-ing；avoid ＋ 名詞／V-ing
+S: 你應該早點告訴我的。|You should have told me earlier.|should have p.p.
+@@ ws5|sent|句型 5：關係子句
+S: 住在隔壁的那位女士是老師。|The woman who lives next door is a teacher.|who 引導，修飾人
+S: 這是我買過最好的手機。|This is the best cell phone that I have ever bought.|最高級 ＋ that ＋ have ever p.p.
+S: 我永遠不會忘記我們相遇的那天。|I will never forget the day when we met.|the day when ＋ 完整句
+S: 他昨天買的書很有趣。|The book that he bought yesterday is interesting.|that 引導；主要動詞是 is
+S: 我出生的城市在南部。|The city where I was born is in the south.|where ＋ 完整句
+@@ ws6|sent|句型 6：假設與願望
+S: 如果明天下雨，我們就待在家。|If it rains tomorrow, we will stay home.|if 子句用現在式
+S: 如果我有更多時間，我會學彈鋼琴。|If I had more time, I would learn to play the piano.|與現在相反：過去式 ＋ would
+S: 真希望我會說日文。|I wish I could speak Japanese.|wish ＋ 過去式
+S: 除非你努力，否則不會成功。|You will not succeed unless you work hard.|unless ＝ if … not
+S: 如果當時我帶了地圖，就不會迷路了。|If I had brought a map, I would not have gotten lost.|與過去相反：had p.p. ＋ would have p.p.
+@@ ws7|sent|句型 7：被動與使役
+S: 這座橋是五十年前建的。|This bridge was built fifty years ago.|過去被動 was ＋ p.p.
+S: 英文在世界各地都有人說。|English is spoken all over the world.|現在被動 is ＋ p.p.
+S: 我昨天去修電腦。|I had my computer repaired yesterday.|have ＋ 物 ＋ p.p.
+S: 媽媽讓我自己做決定。|My mother let me make my own decision.|let ＋ 人 ＋ 原形
+S: 這部電影讓我想起我的童年。|The movie reminded me of my childhood.|remind 人 of 事
+@@ ws8|sent|句型 8：看法與名詞子句
+S: 我認為學好英文很重要。|I think it is important to learn English well.|it is ＋ 形容詞 ＋ to V
+S: 我不知道他為什麼生氣。|I do not know why he is angry.|間接問句：主詞在動詞前
+S: 最重要的是保持健康。|What matters most is staying healthy.|What 子句當主詞
+S: 大家都知道運動對健康有益。|Everyone knows that exercise is good for health.|be good for
+S: 對我來說，早起不容易。|It is not easy for me to get up early.|It is … for 人 to V
+@@ wp1|pass|中譯英 1：搬家
+C: 去年夏天，我們全家搬到了一個小鎮。起初，我不喜歡那裡，因為沒有電影院，也沒有大型商店。然而，鄰居們都很友善，常常邀請我們去吃晚餐。現在，我已經習慣安靜的生活，再也不想搬回城市了。
+A: Last summer, my family moved to a small town. At first, I did not like it because there were no movie theaters or big stores. However, the neighbors were very friendly and often invited us to dinner. Now, I am used to the quiet life, and I do not want to move back to the city anymore.
+K: 起初 at first｜然而 However, 前面用句點｜邀請 invite 人 to 名詞｜習慣於 be used to ＋ 名詞／V-ing｜再也不 not … anymore
+@@ wp2|pass|中譯英 2：手機
+C: 現在大多數的人都離不開手機。我們用它來聊天、購物，甚至付錢。但是，使用手機太久可能會傷害眼睛，也會影響睡眠。醫生建議我們睡前一小時不要看手機。如果你睡不著，可以試著看書或聽音樂。
+A: Most people today cannot live without their mobile phones. We use them to chat, shop, and even pay for things. However, using a phone for too long may hurt our eyes and affect our sleep. Doctors suggest that we not look at our phones for an hour before bed. If you cannot fall asleep, you can try reading a book or listening to music.
+K: 離不開 cannot live without｜用來 use 物 to V｜V-ing 當主詞｜影響 affect（動詞）｜試試看 try V-ing
+@@ wp3|pass|中譯英 3：難忘的老師
+C: 林老師是我遇過最好的老師。她教我們數學，總是很有耐心。有一次，我考試考得很差，她沒有責備我，反而每天放學後留下來幫我。因為她的幫助，我不再害怕數學。我希望將來能成為像她一樣的老師。
+A: Ms. Lin is the best teacher that I have ever met. She taught us math and was always patient. Once, I did very badly on a test. She did not blame me. Instead, she stayed after school every day to help me. Because of her help, I am no longer afraid of math. I hope to become a teacher like her in the future.
+K: 最高級 ＋ that ＋ have ever p.p.｜考得差 do badly on a test｜反而 Instead｜因為＋名詞 because of｜不再 no longer
+@@ wp4|pass|中譯英 4：週末市集
+C: 每個星期六早上，我家附近的公園都有市集。農夫在那裡賣新鮮的蔬菜水果，價格比超市便宜。我和媽媽通常八點以前到，因為好東西很快就賣完了。逛市集不但能省錢，還可以認識新朋友。
+A: Every Saturday morning, there is a market in the park near my home. Farmers sell fresh vegetables and fruit there, and the prices are lower than those in supermarkets. My mother and I usually get there before eight because good things are sold out quickly. Going to the market can not only save us money but also help us make new friends.
+K: 有 there is｜價格低 prices are lower（不說 cheaper）｜those 代替 prices｜賣完 be sold out｜不但…還 not only … but also
+@@ wp5|pass|中譯英 5：第一次出國
+C: 我二十歲時第一次出國旅行。當我到達機場時，發現把護照忘在家裡了。幸好，爸爸及時開車把護照送來。從那次以後，我出門前總是會再檢查一次行李。這個經驗教會我，做任何事都要事先準備好。
+A: I traveled abroad for the first time when I was twenty. When I arrived at the airport, I found that I had left my passport at home. Luckily, my father drove there to bring it to me in time. Since then, I have always checked my luggage again before I go out. This experience taught me that I should prepare everything in advance.
+K: 第一次 for the first time｜忘在家 had left … at home（不用 forget）｜及時 in time｜從那以後 Since then ＋ 完成式｜事先 in advance
+@@ wp6|pass|中譯英 6：健康習慣
+C: 我以前很少運動，而且常常吃速食。去年健康檢查後，醫生警告我要改變生活習慣。於是我開始每天走路上班，晚餐也吃更多蔬菜。三個月後，我瘦了五公斤，看起來更有精神。養成好習慣永遠不嫌晚。
+A: I used to exercise very little and often ate fast food. After a health check last year, the doctor warned me to change my lifestyle. Therefore, I started to walk to work every day and eat more vegetables for dinner. Three months later, I had lost five kilograms and looked more energetic. It is never too late to form good habits.
+K: 以前 used to V｜警告 warn 人 to V｜走路上班 walk to work｜瘦 lose weight／lose five kilograms｜永遠不嫌晚 It is never too late to V
+@@ we1|essay|作文 1：難忘的旅行
+C: 每個人都有難忘的旅行經驗。請寫一篇文章描述一次你印象最深刻的旅行，包括：你去了哪裡、和誰一起去、發生了什麼事，以及你為什麼忘不了。
+O: 開頭：什麼時候、去哪裡、和誰（1–2 句）｜經過：先做什麼、後來發生什麼（4–5 句，用過去式）｜感受：當時的心情（1–2 句）｜結尾：學到什麼、為什麼難忘（1–2 句）
+U: The most unforgettable trip I have ever taken was …｜What surprised me most was …｜I was so … that …｜From this trip, I learned that …
+A: The most unforgettable trip I have ever taken was to Hualien with my best friend two years ago. We planned to ride bicycles along the coast. On the first day, the weather was perfect, and the sea was as blue as the sky. However, on the second day, it suddenly started to rain, and my bicycle broke down. We were cold, wet, and worried. Luckily, an old farmer stopped his truck and offered us a ride. He even took us to his home and gave us hot soup. We talked and laughed all evening. Although we did not finish our trip, I was not disappointed at all. From this experience, I learned that the kindness of people is more beautiful than any scenery.
+@@ we2|essay|作文 2：智慧型手機的影響
+C: 智慧型手機已成為生活的一部分。請寫一篇文章說明手機帶來的好處和壞處，並說明你如何適當地使用手機。
+O: 開頭：手機很普及（1 句）＋ 我的看法（1 句）｜好處：兩點，各舉一例（3 句）｜壞處：兩點（3 句）｜結尾：我怎麼做（2 句）
+U: Smartphones have become an important part of our lives.｜On the one hand, … On the other hand, …｜For example, …｜In my opinion, …
+A: Smartphones have become an important part of our lives. On the one hand, they bring us many benefits. For example, we can find information quickly and keep in touch with friends who live far away. I also use my phone to learn English words on the bus. On the other hand, smartphones may cause problems. Some people spend so much time on their phones that they seldom talk to their families. Using a phone in bed is also bad for our eyes and sleep. In my opinion, a phone is a good tool only when we can control it. Therefore, I never use my phone during meals, and I turn it off an hour before I go to bed. In this way, I can enjoy both technology and real life.
+@@ we3|essay|作文 3：我的興趣
+C: 請寫一篇文章介紹你最喜歡的一項休閒活動，包括：你什麼時候開始、多久做一次、為什麼喜歡，以及它帶給你什麼好處。
+O: 開頭：點出活動（1 句）｜如何開始（2 句，過去式）｜現在的習慣（2 句，現在式）｜兩個好處（3–4 句）｜結尾（1 句）
+U: In my free time, I enjoy ＋ V-ing …｜I first became interested in … when …｜It not only … but also …｜I hope to …
+A: In my free time, I enjoy cooking more than anything else. I first became interested in it when I was in high school. My parents often worked late, so I had to make dinner for my younger brother. In the beginning, I burned almost everything, but my brother always finished his food and told me to keep trying. Now I cook at least three times a week. Cooking not only saves me money but also helps me stay healthy because I know what is in my food. Besides, when I am cutting vegetables or stirring soup, I forget all my worries. The best part is seeing my family enjoy the meal together. I hope to learn how to make Japanese food next year.
+@@ we4|essay|作文 4：給朋友的信
+C: 你的外國朋友 Chris 下個月要來台灣玩三天，寫信問你該去哪裡、吃什麼、要注意什麼。請寫一封回信給他。
+O: 開頭：問候、很高興你要來（1–2 句）｜建議地點（3 句，說明理由）｜建議美食（2 句）｜提醒天氣或交通（2 句）｜結尾：期待見面（1 句）
+U: I am so glad to hear that …｜If I were you, I would …｜Don't miss …｜Remember to …｜I am looking forward to ＋ V-ing
+A: Dear Chris, I am so glad to hear that you are coming to Taiwan next month. Since you only have three days, I suggest staying in Taipei. On the first day, we can visit the National Palace Museum, which has many beautiful works of art. If the weather is good, we can also take a train to Jiufen, an old town in the mountains by the sea. In the evening, don't miss the night markets. You should try beef noodles and bubble tea, which are famous all over the world. It often rains here, so remember to bring an umbrella and comfortable shoes. The MRT is cheap and convenient, so you don't have to rent a car. I am looking forward to showing you around. Your friend, Mei
+@@ we5|essay|作文 5：住城市還是鄉下
+C: 有些人喜歡住在城市，有些人喜歡住在鄉下。請寫一篇文章說明你比較喜歡住在哪裡，並提出至少兩個理由。
+O: 開頭：兩種人 ＋ 我的選擇（2 句）｜理由一 ＋ 例子（3 句）｜理由二 ＋ 例子（3 句）｜承認另一方優點（1 句）｜結尾重申（1 句）
+U: Some people prefer …, while others …｜I would rather … than …｜First of all, …｜Second, …｜For these reasons, …
+A: Some people prefer living in the city, while others enjoy the peaceful life in the countryside. As for me, I would rather live in the city. First of all, the city is more convenient. I can take the MRT to almost anywhere, and there are hospitals, banks, and stores near my home. When my father was sick last year, it took us only ten minutes to get to the hospital. Second, the city offers more opportunities. It is easier to find a good job or take classes after work. I can also go to concerts and exhibitions on weekends. Of course, the air in the countryside is cleaner, and life there is less stressful. However, I can still visit the mountains on holidays. For these reasons, the city is the best place for me.
+@@ we6|essay|作文 6：一次失敗的經驗
+C: 失敗是成功之母。請寫一篇文章描述一次你失敗的經驗，包括：發生了什麼事、你如何面對，以及你從中學到什麼。
+O: 開頭：什麼失敗（1–2 句）｜原因（2 句）｜如何面對（3–4 句）｜結果（1–2 句）｜學到什麼（1 句）
+U: I will never forget the day when …｜I realized that …｜Instead of giving up, I …｜If I had …, I would have …
+A: I will never forget the day when I failed my driving test. I thought it would be easy, so I practiced only twice. During the test, I was so nervous that I forgot to stop at a red light. The test was over in three minutes. I was very embarrassed because all my friends had passed. At first, I blamed the car and the weather. Later, I realized that I had not prepared well enough. Instead of giving up, I asked my uncle to practice with me every weekend. He was strict, but he taught me how to stay calm. A month later, I took the test again and passed it. This experience taught me that failing is not the end. If I had passed the first time, I might not have become such a careful driver.
+@@ ws9|sent|句型 9：方式與目的
+S: 他聽著音樂寫功課。|He did his homework while listening to music.|while ＋ V-ing：一邊…一邊…
+S: 我提早到，以便找到好座位。|I arrived early so that I could find a good seat.|so that ＋ 句子
+S: 她沒說再見就離開了。|She left without saying goodbye.|without ＋ V-ing
+S: 你可以按這個按鈕來開燈。|You can turn on the light by pressing this button.|by ＋ V-ing 表方法
+S: 與其抱怨，不如想辦法解決問題。|Instead of complaining, you should try to solve the problem.|instead of ＋ V-ing
+@@ ws10|sent|句型 10：強調與範圍
+S: 他不但聰明，而且很努力。|He is not only smart but also hardworking.|not only … but also …
+S: 我和我妹妹都不喜歡辣的食物。|Neither my sister nor I like spicy food.|neither A nor B，動詞跟 B 一致
+S: 這部電影既有趣又感人。|The movie is both funny and moving.|both A and B
+S: 直到昨天我才知道這件事。|I did not know about it until yesterday.|not … until …
+S: 只要你努力，就會成功。|As long as you work hard, you will succeed.|as long as：只要
+@@ wp7|pass|中譯英 7：養狗
+C: 三年前，我們在路上發現一隻受傷的小狗。我們帶牠去看獸醫，並決定把牠留下來。一開始，牠很怕人，總是躲在桌子底下。漸漸地，牠開始信任我們。現在，每當我下班回家，牠總是第一個來迎接我的。
+A: Three years ago, we found an injured puppy on the road. We took it to the vet and decided to keep it. At first, it was afraid of people and always hid under the table. Gradually, it began to trust us. Now, whenever I come home from work, it is always the first to welcome me.
+K: 受傷的 injured（被動，用 p.p. 當形容詞）｜獸醫 vet｜躲 hide-hid-hidden｜漸漸地 gradually，放句首加逗號｜每當 whenever ＋ 句子
+@@ wp8|pass|中譯英 8：圖書館打工
+C: 我每個週末都在學校的圖書館打工。我的工作是把書放回書架，並協助學生找他們需要的書。雖然薪水不高，但是我學到了很多。最棒的是，我可以比別人先看到新書。這份工作讓我更喜歡閱讀了。
+A: I work part-time in the school library every weekend. My job is to put books back on the shelves and help students find the books they need. Although the pay is not high, I have learned a lot. The best part is that I can see the new books before anyone else. This job has made me like reading even more.
+K: 打工 work part-time｜放回書架 put … back on the shelves｜help 人 ＋ 原形動詞｜Although 不和 but 同用｜最棒的是 The best part is that …
+@@ wp9|pass|中譯英 9：停電的晚上
+C: 昨天晚上颱風來襲，我們家停電了三個小時。沒有電視和網路，我們不知道該做什麼。後來，爸爸點了幾根蠟燭，開始說他小時候的故事。我們一邊聽一邊笑。我忽然發現，我們已經很久沒有這樣聊天了。
+A: Last night, a typhoon hit our area, and our home was without electricity for three hours. Without TV or the Internet, we did not know what to do. Later, my father lit some candles and started to tell us stories about his childhood. We laughed as we listened. Suddenly, I realized that we had not talked like this for a long time.
+K: 颱風來襲 a typhoon hit …｜停電 be without electricity｜不知道該做什麼 did not know what to do｜點蠟燭 light-lit candles｜發現之前就很久沒聊 → had not talked
+@@ we7|essay|作文 7：網路購物
+C: 現在很多人喜歡在網路上買東西。請寫一篇文章，說明網路購物有什麼好處、可能有什麼問題，以及你自己比較喜歡在網路上還是在商店買東西，為什麼。
+O: 開頭：現象和立場（1–2 句）｜好處：兩點加例子（3 句）｜問題：一到兩點（2–3 句）｜結尾：自己的選擇和理由（2 句）
+U: Nowadays, more and more people …｜One advantage of … is that …｜However, there are also some problems.｜As for me, I prefer … because …
+A: Nowadays, more and more people shop on the Internet. One advantage of online shopping is that it saves time. You can buy almost anything at home, even at midnight. Another advantage is that it is easy to compare prices. However, there are also some problems. You cannot touch or try on the things you want to buy, so they may look different from the pictures. Also, some people buy too much because it is so easy to pay. As for me, I buy books and daily goods online, but I prefer to buy clothes and shoes in stores. I like to try them on first, and I also enjoy spending time with my friends while shopping.
+@@ we8|essay|作文 8：最想感謝的人
+C: 每個人都曾經得到別人的幫助。請寫一篇文章，介紹一位你最想感謝的人，包括：他是誰、他曾經怎麼幫助你，以及你想對他說什麼。
+O: 開頭：這個人是誰（1–2 句）｜事情：當時遇到什麼困難（2–3 句）｜幫助：他做了什麼、結果如何（3 句）｜結尾：想說的話（2 句）
+U: The person I want to thank most is …｜When I was …, I had trouble …｜If it had not been for him / her, I would not have …｜I want to say that …
+A: The person I want to thank most is my older sister. When I was in junior high school, I had trouble with math. I failed almost every test, and I wanted to give up. My sister was busy with her own schoolwork, but she spent an hour helping me every night. She never got angry, even when I asked the same question three times. After half a year, I finally passed a test, and she was happier than I was. If it had not been for her, I would not have gone to college. I have never told her how grateful I am. I want to say that she is not only a good sister but also the best teacher I have ever had.
+@@ we9|essay|作文 9：如果有一個月的假期
+C: 如果你有一個月的假期，而且不必擔心錢的問題，你會做什麼？請寫一篇文章說明你的計畫，以及為什麼想這樣做。
+O: 開頭：直接回答想做什麼（1–2 句）｜計畫：前半個月做什麼（3 句）｜計畫：後半個月做什麼（3 句）｜結尾：為什麼重要（1–2 句）
+U: If I had …, I would …｜For the first two weeks, I would …｜After that, I would …｜The reason I want to do this is that …
+A: If I had a month off and did not have to worry about money, I would travel around Japan by train. For the first two weeks, I would visit small towns in the north. I would stay in old inns, take hot spring baths, and try the local food. After that, I would take a cooking class in Osaka because I have always wanted to learn how to make sushi. I would also try to talk to people in Japanese every day. On the last few days, I would invite my parents to join me. The reason I want to do this is that I have been working hard for years, and I hardly have time for my family. A trip like this would give us memories that last forever.
+@@ wm1p|mp|中譯英
+C: 上個週末，我和家人去參加一場免費的戶外音樂會。雖然天空突然下起雨來，但是沒有人想離開。大家撐著傘，跟著樂團一起唱歌。回家的路上，弟弟說那是他聽過最棒的音樂會。我們決定明年還要再去。
+A: Last weekend, my family and I went to a free outdoor concert. Although it suddenly started to rain, nobody wanted to leave. Everyone held an umbrella and sang along with the band. On the way home, my little brother said that it was the best concert he had ever been to. We decided to go again next year.
+K: 雖然…但是…：Although 不和 but 同用｜全篇用過去式｜最棒的…：the best … he had ever been to｜在回家的路上 on the way home｜決定 decide to V
+@@ wm1e|me|英文作文
+C: 運動對健康很重要，但是很多人沒有運動的習慣。請寫一篇文章，說明：(1) 為什麼有些人不運動；(2) 你自己多久運動一次、做什麼運動；(3) 你會怎麼鼓勵朋友開始運動。
+A: Everyone knows that exercise is good for health, but many people do not do it. Some people say that they are too busy, and others think that it is boring. I used to be one of them. Two years ago, my doctor told me that I was overweight, so I decided to change. At first, I only walked for twenty minutes after dinner. Now I go jogging three times a week and go hiking once a month. I sleep better, and I seldom get sick. If my friends want to start exercising, I would tell them to begin with something easy. I would also invite them to join me, because exercising with a friend is much more fun. It is never too late to start.
+@@ wm2p|mp|中譯英
+C: 我的鄰居王太太今年七十五歲，但是她看起來比實際年齡年輕得多。她每天早上五點半起床，到公園走路一個小時。她告訴我，保持健康的祕訣是多運動、少生氣。自從聽了她的話以後，我也開始每天運動了。
+A: My neighbor, Mrs. Wang, is seventy-five years old, but she looks much younger than she really is. She gets up at five thirty every morning and walks in the park for an hour. She told me that the secret to staying healthy is to exercise more and get angry less. Since I took her advice, I have started to exercise every day, too.
+K: 年輕得多 much younger（用 much 修飾比較級）｜習慣用現在簡單式，主詞 she 動詞加 s｜…的祕訣 the secret to ＋ V-ing｜自從 Since ＋ 過去式，主要子句用完成式｜聽從建議 take one's advice
+@@ wm2e|me|英文作文
+C: 你的外國筆友 Emily 寫信問你：台灣有哪一個節日最特別？請回一封信給她，內容包括：(1) 這個節日在什麼時候；(2) 大家會做什麼、吃什麼；(3) 你為什麼喜歡這個節日。
+A: Dear Emily, Thank you for your letter. You asked me about a special holiday in Taiwan, so let me tell you about the Moon Festival. It is usually in September, when the moon is the biggest and brightest. On that day, families get together and eat moon cakes, which are sweet and round like the moon. Many people also have a barbecue outside with their neighbors, so you can smell delicious food everywhere. My cousins and I always eat too much and talk until late at night. I like this holiday because everyone in my family lives in a different city, and we do not have many chances to see one another. I hope that you can visit Taiwan and celebrate it with us someday. Best wishes, Amy

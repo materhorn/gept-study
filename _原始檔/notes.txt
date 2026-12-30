@@ -1,0 +1,226 @@
+@@ types|題型攻略|每種題型一行：先做什麼、小心什麼。|題型|題數|*先做這件事|*小心
+看圖辨義|5|播放前先看圖：幾個人、在做什麼、位置、數字|選項常常只錯一個字，例如 on 和 under
+問答|10|抓住開頭的疑問詞，再聽整句意思|發音很像的字多半是錯的，例如 copy 和 coffee
+簡短對話|10|有表格就先看表格。聽到最後的決定才選；but、actually 後面是重點|先說出來的時間和價錢多半是陷阱
+簡短談話|10|有表格就先看表格。第一句聽主題；however、instead 後面聽重點|題目問 now、usually、last year 時，要對準時間。表格上的字錄音常換說法
+詞彙|10|看空格前後的搭配字，再讀整句確認。5 分鐘做完|四個選項長得很像，先想意思再選
+段落填空|10|讀完整句再選；連接詞要看前後兩句的關係。10 分鐘|動詞題先找時間字，再看主動或被動。整句選項留到最後做
+閱讀理解|15|先看題目，再回文章找。25 分鐘，留 5 分鐘檢查|正確答案常換了說法；雙篇題兩篇都要看
+中譯英|1|先找主詞和動詞，再加時間和地點。15 分鐘|不會的字換簡單說法，不要空著
+英文作文|1|先花 3 分鐘列大綱，寫 8 到 12 句，最後檢查動詞|題目列的每一點都要寫到
+朗讀短文|2|先看 1 分鐘，找停頓的地方和重音|字尾的 -s、-ed 要唸出來
+回答問題|10|第一句直接回答，再加理由或例子|不要停住；沒聽清楚也要說相關的內容
+看圖敘述|1|地點 → 人物 → 動作 → 物品 → 自己的經驗|動作用 is / are ＋ V-ing
+@@ para|換句話說|聽力和閱讀的正確選項，很少和原文一模一樣。|聽到、看到|*選項會換成|*意思
+be in charge of|be responsible for|負責
+be sold out|have none left|賣完了
+call off|cancel|取消
+put off|postpone|延期
+can't make it|be unable to come|不能來
+take over his job|do his job after he leaves|接手他的工作
+for free|without paying|免費
+at half price|50 percent off|半價
+fix|repair|修理
+It's due Friday.|You must hand it in by Friday.|星期五要交
+run out of milk|have no milk left|牛奶用完了
+be allergic to nuts|can't eat nuts|對堅果過敏
+no longer|not … anymore|不再
+used to be a school|was a school before|以前是學校
+at eleven instead of nine|at eleven, not nine|十一點，不是九點
+get rid of|throw away|丟掉
+keep an eye on|watch|看著、留意
+be under construction|be being built|施工中
+stay up late|go to bed late|熬夜
+oversleep|get up too late|睡過頭
+purchase|buy|購買
+approximately|about|大約
+make a reservation|book a table or a room|預約
+annual|once a year|每年一次
+every other day|once every two days|每隔一天
+go up|increase, rise|上升
+drop|decrease, fall|下降
+stay the same|not change|不變
+a physician|a doctor|醫師
+be closed for repairs|be being fixed|維修中暫停使用
+accompany him|go with him|陪他去
+be full|have no rooms or seats left|客滿
+be out of order|not work|故障
+quit his job|leave his job|辭職
+break down on the way|stop working on the way|半路拋錨
+drop by|visit for a short time|順道拜訪
+@@ prep|介系詞搭配|看中文，想出英文和後面的介系詞。|中文|*英文搭配
+害怕|be afraid of
+意識到、知道|be aware of
+有能力做|be capable of
+以…聞名|be famous for
+負責|be responsible for
+遲到|be late for
+缺席|be absent from
+和…不同|be different from
+和…相似|be similar to
+習慣於（接 V-ing）|be used to
+對…過敏|be allergic to
+和…結婚|be married to
+擅長|be good at
+對…感興趣|be interested in
+對…滿意|be satisfied with
+熟悉某件事|be familiar with
+布滿、覆蓋著|be covered with
+取決於、依賴|depend on
+專心於|concentrate on
+堅持|insist on
+為某事向人道歉|apologize to 人 for 事
+向人抱怨某事|complain to 人 about 事
+為某事責怪人|blame 人 for 事
+防止人做某事|prevent 人 from V-ing
+保護 A 不受 B 傷害|protect A from B
+受…之苦|suffer from
+畢業於|graduate from
+由…組成|consist of
+使人想起|remind 人 of
+指控人做某事|accuse 人 of
+參加|participate in
+成功做到|succeed in
+相信（存在或價值）|believe in
+申請、應徵|apply for
+期待（接 V-ing）|look forward to
+反對（接 V-ing）|object to
+@@ verb|動詞後面接什麼|文法題和寫作最常錯的地方。|*後面接|動詞|例句
+V-ing|enjoy, finish, mind, avoid, practice, suggest, consider, quit, keep, give up|I enjoy cooking for my family.
+to V|decide, plan, hope, promise, refuse, agree, afford, expect, manage, offer, pretend|She refused to answer the question.
+人 ＋ to V|ask, tell, want, allow, encourage, enable, persuade, remind, warn|He asked me to wait outside.
+人 ＋ 原形|make, let, have|My boss let me go home early.
+人 ＋ 原形或 V-ing|see, hear, watch, feel, notice|I heard someone singing.
+直接接原形|had better, would rather, can't but|You had better see a doctor.
+to ＋ V-ing|look forward to, be used to, object to, devote oneself to|I look forward to seeing you.
+stop|to V：停下來去做　V-ing：停止做|He stopped to rest. / He stopped smoking.
+remember, forget|to V：記得、忘記要做　V-ing：記得、忘記做過|Remember to lock the door. / I remember locking it.
+try|to V：努力去做　V-ing：試試看|I tried to open it. / Try adding some salt.
+@@ conf|易混淆字|成對記，只記差在哪裡。|A|*意思|B|*意思
+affect|影響（動詞）|effect|影響（名詞）
+borrow|向別人借|lend|借給別人
+rise|上升（沒有受詞）|raise|舉起、提高（有受詞）
+lie|躺（lay, lain）|lay|放置（laid, laid）
+quiet|安靜的|quite|相當
+desert|沙漠|dessert|甜點
+principal|校長|principle|原則
+custom|習俗|customs|海關
+economic|經濟的|economical|省錢的
+historic|有歷史意義的|historical|與歷史有關的
+sensible|明智的|sensitive|敏感的
+considerate|體貼的|considerable|相當多的
+hard|努力地|hardly|幾乎不
+late|遲、晚|lately|最近
+near|在…附近|nearly|幾乎
+adapt|適應|adopt|採用、領養
+advice|建議（名詞）|advise|建議（動詞）
+lose|遺失、輸|loose|鬆的
+accept|接受|except|除了…以外
+beside|在…旁邊|besides|除了…還有
+sometimes|有時候|sometime|某個時候
+wander|閒逛|wonder|想知道
+receipt|收據|recipe|食譜
+on time|準時|in time|及時
+personal|個人的|personnel|人事部門、全體人員
+succeed|成功（動詞）|success|成功（名詞）
+@@ wsent|寫作句型|背起來，換掉內容就能用在任何題目。|用在哪裡|*句型|意思
+開頭：現象|Nowadays, more and more people …|現在愈來愈多人…
+開頭：經驗|The most unforgettable … I have ever had was …|我最難忘的…是…
+開頭：看法|When it comes to …, I think that …|說到…，我認為…
+列點|First, … Second, … Finally, …|首先…其次…最後…
+優點|One advantage of … is that …|…的優點之一是…
+舉例|For example, …|例如…
+補充|In addition, … / Besides, …|此外…
+轉折|However, … / On the other hand, …|然而… / 另一方面…
+讓步|Although …, …|雖然…（後面不加 but）
+原因|This is because …|這是因為…
+結果|As a result, … / Therefore, …|因此…
+程度|I was so … that …|我…到…
+比較|… is much more … than …|…比…更…得多
+假設|If it had not been for …, I would not have …|要不是有…，我就不會…
+建議|It would be a good idea to …|…會是個好主意
+結尾：學到|From this experience, I learned that …|從這次經驗，我學到…
+結尾：立場|For these reasons, I believe that …|基於這些理由，我相信…
+結尾：期望|I hope that I can … someday.|希望有一天我能…
+@@ ssent|口說句型|開口不要停。先用這些句子撐住，再接內容。|用在哪裡|*句型|意思
+看圖：地點|This picture was probably taken in a …|這張照片可能是在…拍的
+看圖：位置|On the left, … In the middle, … On the right, …|左邊…中間…右邊…
+看圖：動作|A man is …-ing, and a woman is …-ing.|一個男人正在…，一個女人正在…
+看圖：推測|It looks like … / Maybe he is …|看起來像… / 也許他正在…
+看圖：經驗|This picture reminds me of …|這張照片讓我想起…
+爭取時間|That's a good question. Let me think.|好問題，讓我想想。
+說理由|The main reason is that …|主要原因是…
+再加一點|Another reason is that …|另一個原因是…
+說頻率|I … about twice a week.|我大約一週…兩次
+說喜好|I prefer … to … because …|我喜歡…勝過…，因為…
+說看法|In my opinion, …|依我看，…
+看情況|It depends on …|要看…而定
+給建議|If I were you, I would …|如果我是你，我會…
+提議|Why don't you …?|你何不…？
+安慰|Don't worry. I'm sure you will …|別擔心，我相信你會…
+道歉|I'm really sorry. Let me …|真的很抱歉，讓我…
+結尾|That's why I …|這就是為什麼我…
+@@ irr|不規則動詞|寫作和文法題都要用。三格都要會。|原形|*過去式|*過去分詞|意思
+become|became|become|變成
+begin|began|begun|開始
+break|broke|broken|打破
+bring|brought|brought|帶來
+build|built|built|建造
+buy|bought|bought|買
+catch|caught|caught|抓住、趕上
+choose|chose|chosen|選擇
+come|came|come|來
+cost|cost|cost|花費
+cut|cut|cut|切
+draw|drew|drawn|畫
+drink|drank|drunk|喝
+drive|drove|driven|開車
+eat|ate|eaten|吃
+fall|fell|fallen|掉落、跌倒
+feel|felt|felt|感覺
+find|found|found|找到
+fly|flew|flown|飛
+forget|forgot|forgotten|忘記
+forgive|forgave|forgiven|原諒
+freeze|froze|frozen|結冰
+get|got|got / gotten|得到
+give|gave|given|給
+grow|grew|grown|成長
+hide|hid|hidden|躲藏
+hold|held|held|握住、舉辦
+hurt|hurt|hurt|傷害
+keep|kept|kept|保持
+know|knew|known|知道
+lay|laid|laid|放置
+lead|led|led|帶領
+leave|left|left|離開
+lend|lent|lent|借出
+lie|lay|lain|躺
+lose|lost|lost|遺失、輸
+meet|met|met|遇見
+pay|paid|paid|付錢
+put|put|put|放
+quit|quit|quit|戒除、辭職
+ride|rode|ridden|騎
+ring|rang|rung|鈴響
+rise|rose|risen|上升
+run|ran|run|跑
+see|saw|seen|看見
+sell|sold|sold|賣
+send|sent|sent|寄送
+shake|shook|shaken|搖動
+sing|sang|sung|唱
+speak|spoke|spoken|說
+spend|spent|spent|花費
+steal|stole|stolen|偷
+swim|swam|swum|游泳
+take|took|taken|拿、搭乘
+teach|taught|taught|教
+tell|told|told|告訴
+think|thought|thought|想
+throw|threw|thrown|丟
+understand|understood|understood|了解
+wake|woke|woken|醒來
+wear|wore|worn|穿、戴
+win|won|won|贏
+write|wrote|written|寫
