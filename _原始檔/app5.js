@@ -17,7 +17,7 @@ const nShow=()=>{const x=N.q[N.i];if(!x)return nEnd();const{n,say}=N;N.open=fals
  <p class="gray">${n.t}：先自己想出答案，再打開對</p><div class="panel nq ${n.r[0].some(c=>c.length>16)?'nq-long':''}" id="nq">${n.h.map((h,i)=>n.cv[i]?`<div class="q"><small>${h}</small><p>?</p></div>`:`<div><small>${h}</small><p>${enH(x.r[i])}</p></div>`).join('')}</div>
  <div class="actions" id="na"><button class="btn main big" data-a="nopen" data-primary>看答案</button><span class="keys"><kbd>Enter</kbd> 看答案</span></div>`)};
 const nOpen=()=>{if(!N||N.open)return;N.open=true;const x=N.q[N.i],{n,say}=N;$$('#nq>div').forEach((d,i)=>{if(!n.cv[i])return;d.className='a';$('p',d).innerHTML=n.cv[i]&&enH(x.r[i])});
- if(say){const t=say(x.r).join('. ');$('#nq').insertAdjacentHTML('beforeend',`<div class="s">${sayBtn(t)}</div>`);speak([{t,v:'F'}])}
+ if(say){const t=say(x.r).join('. ');$('#nq').insertAdjacentHTML('beforeend',`<div class="s">${sayBtn(t)}</div>`);auto([{t,v:'F'}])}
  $('#na').innerHTML=`<button class="btn main big" data-a="nans" data-v="1" data-key="1" data-primary>想對了</button><button class="btn big" data-a="nans" data-v="0" data-key="2">忘了，等一下再考</button><span class="keys"><kbd>1</kbd> 想對了　<kbd>2</kbd> 忘了</span>`};
 const nAns=ok=>{const x=N.q[N.i],id=N.n.id,st=S.nt[id]||(S.nt[id]={});if(!x.again){st[x.r[0]]=ok?1:0;if(ok)N.ok++;else N.miss.push(x.r)}if(!ok)N.q.push({r:x.r,again:1});save();N.i++;nShow()};
 const nEnd=()=>{const{n,k,w,ok,tot,miss}=N,more=!w&&k+1<segN(n.r.length);hush();N=null;if(more)TB['n-'+n.id]=k+1;

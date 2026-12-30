@@ -133,7 +133,7 @@ section{margin:0 0 36px}
 .stem.en{font-size:var(--s3)}
 .opts{display:grid;gap:10px;margin:0 0 16px}
 .opt{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:11px 16px;min-height:52px;line-height:1.6}
-.opt:hover:not(:disabled){border-color:var(--blue)}
+button.opt:hover:not(:disabled){border-color:var(--blue)}
 .opt .k{font-weight:700;color:var(--gray);flex:none;width:1.2em}
 .opt .tx{font-family:var(--en);font-size:var(--s3);min-width:0}
 .opt .st{margin-left:auto;font-weight:700;white-space:nowrap}
@@ -172,6 +172,9 @@ h1+.panel,h1+.player,h1+.pic,h1+.passage,h1+.split,h1+section{margin-top:14px}
 .blank{display:inline-block;min-width:3.2em;text-align:center;border-bottom:2px solid var(--blue);font-weight:700;color:var(--blue)}
 .gl{all:unset;cursor:pointer;border-bottom:2px dotted var(--gray)}
 .gl:hover,.gl:focus-visible{border-bottom-color:var(--blue);color:var(--blue)}
+.tw{cursor:pointer;border-radius:3px}
+.tw:hover{background:var(--sunk)}
+.tw.on,.gl.on{background:var(--blue);color:var(--blue-ink);border-radius:3px;box-shadow:0 0 0 2px var(--blue)}
 .pic{background:#fff;border-radius:10px;border:1px solid var(--line);display:block;width:100%;max-width:600px;margin:0 0 18px;overflow:hidden}
 .pic svg{display:block;width:100%;height:auto}
 /* 印在題本上的表格 */
@@ -232,7 +235,7 @@ textarea.tall{min-height:320px}
 .seg button{border:0;background:var(--panel);padding:9px 20px;min-height:46px}
 .seg button+button{border-left:1px solid var(--line)}
 .seg button[aria-pressed=true]{background:var(--blue);color:var(--blue-ink);font-weight:700}
-#pop{position:absolute;z-index:20;background:var(--panel);border:1px solid var(--gray);border-radius:10px;padding:12px 16px;max-width:300px;box-shadow:0 8px 28px rgba(0,0,0,.28)}
+#pop{position:absolute;z-index:20;background:var(--panel);border:1px solid var(--gray);border-radius:10px;padding:14px 18px;width:340px;max-width:calc(100vw - 16px);box-shadow:0 8px 28px rgba(0,0,0,.28)}
 #pop[hidden]{display:none}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:9px;z-index:30;max-width:90vw}
 #toast[hidden]{display:none}
@@ -495,4 +498,45 @@ details.panel summary{color:inherit}
  .sch td:nth-child(5){grid-column:3;grid-row:1}
  .sch td[data-h]{grid-column:1/-1}
  .sch td[data-h]::before{content:attr(data-h);display:inline-block;width:5em;color:var(--gray)}
+}
+
+/* 點單字跳出來的說明 */
+#pop p{margin:4px 0 0}
+#pop .row{margin-top:10px}
+#pop .ph{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+@media(max-width:820px){
+ #pop{position:fixed;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom));width:auto;max-width:none;border-radius:16px;padding:16px 18px}
+ .doing #pop{bottom:calc(8px + env(safe-area-inset-bottom))}
+}
+/* 打字題：輸入框和「檢查」同一排，手機鍵盤才不會蓋住 */
+.tf{display:grid;gap:10px;justify-items:start}
+.tr_{display:flex;gap:8px;width:100%;max-width:520px}
+.tr_ .typein{flex:1;min-width:0}
+.tf p{margin:0;font-weight:700}
+.tf.done button,.tf.done p{display:none}
+.spl{font-size:var(--s3);letter-spacing:.04em}
+.opt .st.z{font-weight:400;color:var(--gray)}
+.tog[aria-pressed=true]{border-color:var(--blue);color:var(--blue);font-weight:700}
+.notice.plain{border-color:var(--line)}
+.notice.plain b{color:inherit}
+.notice.plain p{margin:0 0 10px}
+.qt_{margin:4px 0 0}
+.lnk{padding:6px 0}
+/* 邊聽邊記 */
+.lsp{min-height:290px}
+.lsp .sent{margin-top:20px}
+.lsa .btn.main{min-width:220px}
+.flip{display:inline-grid;transform:scaleX(-1)}
+/* 字的大小：大 */
+:root[data-size=l]{--s1:18px;--s2:20px;--s3:23px;--s4:27px;--s5:31px;--s6:50px}
+@media(max-width:820px){
+ :root[data-size=l]{--s1:18px;--s2:20px;--s3:22px;--s4:26px;--s5:29px;--s6:42px}
+ .player.slim{padding:8px 10px;margin:0 0 12px}
+ .doing .actions{bottom:var(--kb,0px)}
+ #dt,#st{min-height:92px}
+ /* 鍵盤打開時畫面只剩一半，先收起進度條和說明 */
+ .kb .prog,.kb .lead{display:none}
+ .lsp{min-height:300px}
+ .lsa .btn.big:not(.main){flex:0 0 60px;padding:12px 0}
+ .lsa .btn.main{min-width:0}
 }

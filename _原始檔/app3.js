@@ -1,7 +1,9 @@
 /* ---------- 共用:題目 ---------- */
 const AB='ABCD';
 const isL=q=>LP.includes(q.part);
-const glossH=t=>esc(t).replace(/[A-Za-z][A-Za-z'-]*/g,(w,off,all)=>{if(/^&?(amp|lt|gt|quot)$/.test(w)&&all[off-1]==='&')return w;const i=FORM.get(w.toLowerCase());return i==null?w:`<button class="gl" data-a="gloss" data-i="${i}">${w}</button>`});
+/* 單字表裡的字有虛線；其他字沒有虛線，但一樣點得開 */
+const wordH=w=>{const v=look(w);if(!v&&w.includes('-'))return w.split('-').map(x=>x?wordH(x):x).join('-');return v?.i!=null?`<button class="gl" data-a="gloss">${w}</button>`:`<span class="tw" data-a="gloss">${w}</span>`};
+const glossH=t=>esc(t).replace(/&(?:amp|lt|gt|quot);|\b[ap]\.m\.|[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F'’-]*/g,m=>m[0]==='&'?m:wordH(m));
 /* 選項都很短就排成兩欄，不用往下捲 */
 const g2=(q,n=14)=>q.o.every(o=>o.length<=n)?'g2':'';
 /* 聽力題印在題本上的東西：圖片或表格 */
@@ -26,10 +28,12 @@ const qFull=(q,a)=>`${ctxH(q)}${isL(q)?scriptH(q):`<p class="en"><b>${SETS[q.set
 const fillH=q=>{const a=q.o[0].split(' … ');let i=0;return q.q.split('___').map(glossH).reduce((x,y)=>`${x}<span class="blank fill">${esc(a[i++]??a[0])}</span>${y}`)};
 const tzH=q=>!isL(q)&&q.tz?`<p class="gray">${esc(q.tz)}</p>`:'';
 const optsH=(q,ord,a,{shown,letters,act='pick',id=''}={})=>`<div class="opts ${letters?'letters':''}" role="group">${ord.map((o,k)=>{const cls=shown?(o===0?'ok':a===k?'no':''):(a===k?'sel':'');
- return`<button class="opt ${cls}" data-a="${act}" data-k="${k}" ${id!==""?`data-q="${id}"`:''} ${shown?'disabled':''} ${!shown?`aria-pressed="${a===k}"`:''}><span class="k">${AB[k]}</span>${letters?'':`<span class="tx">${esc(q.o[o])}</span>`}${shown&&(o===0||a===k)?`<span class="st">${o===0?TICK+' 正解':CROSS+' 你選的'}</span>`:''}</button>`}).join('')}</div>`;
+ return`${shown?`<div class="opt ${cls}">`:`<button class="opt ${cls}" data-a="${act}" data-k="${k}" ${id!==""?`data-q="${id}"`:''} aria-pressed="${a===k}">`}<span class="k">${AB[k]}</span>${letters?'':`<span class="tx">${shown?glossH(q.o[o]):esc(q.o[o])}</span>`}${shown&&(o===0||a===k)?`<span class="st">${o===0?TICK+' 正解':CROSS+' 你選的'}</span>`:''}${shown?'</div>':'</button>'}`}).join('')}</div>`;
 const WHY=['單字不懂','文法不會','沒聽清楚','看太快','用猜的'];
 const whyH=id=>`<div class="why" data-why="${id}"><span class="gray small">為什麼錯？</span>${WHY.filter(w=>w!=='沒聽清楚'||isL(QX[id])).map(w=>`<button data-a="why" data-q="${id}" data-w="${w}" aria-pressed="${S.e[id]?.y===w}">${w}</button>`).join('')}</div>`;
 /* zh：作答後才給，文章每段下面有中文，按「看中文」才打開 */
+/* 猜對的題目不會自己進錯題本，讓使用者收進去 */
+const guessH=id=>S.e[id]&&S.e[id].y!=='用猜的'?'':`<div class="why"><button data-a="guess" data-q="${id}" aria-pressed="${!!S.e[id]}">${S.e[id]?'已放進錯題本':'其實是猜的，明天再考'}</button></div>`;
 const passageH=(s,{fill,gloss,zh}={})=>{const f=gloss?glossH:esc,z=zh&&s.C?.length===s.P.length;return`<div class="passage">${z?'<button class="btn sm pzb" data-a="pz" aria-pressed="false">看中文</button>':''}${s.H?`<p class="hd">${esc(s.H)}</p>`:''}${s.P.map((p,i)=>(p.startsWith('## ')?`<h3 class="doc">${esc(p.slice(3))}</h3>`:`<p>${f(p).replace(/\[(\d)\]/g,(m,n)=>{const q=s.q[n-1];return fill?`<span class="blank fill">(${n}) ${esc(q.o[0])}</span>`:`<span class="blank">(${n})</span>`})}</p>`)+(z?`<p class="pz">${esc(s.C[i])}</p>`:'')).join('')}</div>`};
 const stage=(names,i)=>`<ol class="stage">${names.map((n,k)=>`<li class="${k<i?'past':k===i?'on':''}">${k<i?TICK+' ':''}${n}</li>`).join('')}</ol>`;
 
@@ -52,7 +56,7 @@ const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,o
  if(isL(q))hush();
  /* 作答後，選項和題目裡的字也可以點開看中文 */
  $('#ob').innerHTML=optsH(q,x.ord,k,{shown:1});if(!isL(q)&&!SETS[q.set]?.P.length){const st=$('.stem');if(st)st.innerHTML=fillH(q)}const pg=$('.passage');if(pg&&SETS[q.set]?.P.length)pg.outerHTML=passageH(SETS[q.set],{gloss:1,zh:1});const p=$('#pst');if(p)p.textContent=isL(q)?'看著稿再聽一次，然後跟著唸':'';const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],2);
- $('#fb').innerHTML=`<div class="fb"><p class="verdict ${ok?'green':'red'}">${ok?'答對':'答錯'}</p><p>${esc(q.e)}</p>${tzH(q)}${Q.lesson?`<p class="gray small">這題考的是第 ${q.g+1} 課「${G[q.g].t}」</p>`:''}${isL(q)?scriptH(q):''}${ok?'':whyH(q.id)}</div>
+ $('#fb').innerHTML=`<div class="fb"><p class="verdict ${ok?'green':'red'}">${ok?'答對':'答錯'}</p><p>${esc(q.e)}</p>${tzH(q)}${Q.lesson?`<p class="gray small">這題考的是第 ${q.g+1} 課「${G[q.g].t}」</p>`:''}${isL(q)?scriptH(q):''}${ok?(Q.err?'':guessH(q.id)):whyH(q.id)}</div>
  <div class="actions"><button class="btn main big" data-a="qnext" data-primary>${Q.i+1<Q.items.length?'下一題':'看結果'}</button>${isL(q)?`<button class="btn" data-a="shadow">跟讀一遍</button>`:''}<span class="keys"><kbd>Enter</kbd> 下一題${isL(q)?'　<kbd>空白鍵</kbd> 再聽':''}</span></div>`;
  /* 捲到解說都看得到，但「答對／答錯」不能跑出畫面上緣 */
  const f=$('#fb .fb').getBoundingClientRect(),n=f.bottom+$('#fb .actions').offsetHeight-innerHeight;if(n>0)scrollBy(0,Math.min(n,f.top-12))};
@@ -75,7 +79,10 @@ const startMix=()=>{const ls=G.filter(g=>S.g[g.i]),pool=ls.length>=4?ls:G,w=q=>{
 /* ---------- 一篇文章多題 ---------- */
 let P=null;
 const gStart=s=>{const r=rsGet('s:'+s.id),old=r?.ord?.length===s.q.length;P={s,ord:old?r.ord:s.q.map(()=>shuffle([0,1,2,3])),a:old?[...r.a]:s.q.map(()=>null),shown:false,cur:0};
- if(old){P.cur=Math.max(0,P.a.indexOf(null));toast('上次選的答案還在，接著做')}gShow()};
+ if(old){P.cur=Math.max(0,P.a.indexOf(null));toast('上次選的答案還在，接著做')}else P.t0=Date.now();gShow()};
+/* 從打開到對答案的時間。接著上次做的不算 */
+const gLim=s=>s.part==='clz'?4:s.H.includes('長文')?7:5;
+const gTime=()=>P.sec!=null&&P.sec<1800?`<span class="gray">用了 <b class="${P.sec<=gLim(P.s)*60?'green':'orange'}">${mmss(P.sec)}</b>，建議 ${gLim(P.s)} 分鐘內</span>`:'';
 const gSave=()=>rsSet('s:'+P.s.id,{ord:P.ord,a:P.a});
 /* 段落填空：文章在左邊，右邊只放目前這一格的選項。選了就填進文章，跳到下一個空格 */
 const czPass=()=>`<div class="passage">${P.s.P.map(p=>`<p>${esc(p).replace(/\[(\d)\]/g,(m,n)=>{const i=n-1,a=P.a[i];return`<button class="cz ${i===P.cur?'on':''}" data-a="czgo" data-i="${i}" aria-label="第 ${n} 格${a==null?'，還沒填':''}">(${n})${a==null?'':' '+esc(P.s.q[i].o[P.ord[i][a]])}</button>`})}</p>`).join('')}</div>`;
@@ -84,14 +91,14 @@ const czShow=keep=>{const s=P.s,i=P.cur,q=s.q[i],left=P.a.filter(a=>a==null).len
  show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">先把整篇讀過一遍，再一格一格選。想改哪一格，就按文章裡的那一格。</p><div class="split"><div class="lft">${czPass()}</div><div class="czo"><p class="stem"><b>第 (${i+1}) 格</b></p><div id="ob" class="${g2(q)}">${optsH(q,P.ord[i],P.a[i],{act:'czpick'})}</div></div></div>
  <div class="actions"><button class="btn big ${left?'':'main'}" data-a="gcheck" data-primary>對答案</button><span class="gray">${left?`還有 ${left} 格沒填`:'都填好了'}</span><span class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選答案</span></div>`,keep);
  if(keep&&innerWidth<1080){const r=$('.cz.on').getBoundingClientRect();if(r.top<0||r.bottom>$('.czo').getBoundingClientRect().top-8)scrollBy(0,r.top-90)}};
-const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">有虛線的字可以點開看意思，看不懂整句就按「看中文」。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1,zh:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):''}</section>`}).join('')}</div></div>
- <div class="actions"><button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.c} / ${s.q.length} 題答對</b></div>`,true)};
+const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">每個英文字都可以點開看意思，看不懂整句就按「看中文」。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1,zh:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):guessH(q.id)}</section>`}).join('')}</div></div>
+ <div class="actions"><button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.c} / ${s.q.length} 題答對</b>${gTime()}</div>`,true)};
 const gShow=keep=>{const s=P.s,sh=P.shown;if(s.part==='clz')return sh?czDone():czShow(keep);
- show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'有虛線的字可以點開看意思，看不懂整句就按「看中文」。':`先看題目再讀文章，建議 ${s.H.includes('長文')?7:5} 分鐘內完成。`}</p><div class="split"><div class="lft">${passageH(s,{gloss:sh,zh:sh})}</div><div>
- ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?'':whyH(q.id)}`:''}</section>`).join('')}</div></div>
- <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
+ show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'每個英文字都可以點開看意思，看不懂整句就按「看中文」。':`先看題目再讀文章，建議 ${gLim(s)} 分鐘內完成。`}</p><div class="split"><div class="lft">${passageH(s,{gloss:sh,zh:sh})}</div><div>
+ ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${sh?glossH(q.q):esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?guessH(q.id):whyH(q.id)}`:''}</section>`).join('')}</div></div>
+ <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>${gTime()}`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
 const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}$('#q'+m).scrollIntoView({block:'center'});return}
- P.shown=true;rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
+ P.shown=true;if(P.t0)P.sec=Math.round((Date.now()-P.t0)/1000);rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
 
 /* ---------- 聽力、閱讀清單 ---------- */
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */
