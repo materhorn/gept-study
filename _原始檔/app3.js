@@ -106,16 +106,15 @@ const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} �
 
 /* ---------- 聽力、閱讀清單 ---------- */
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */
-const setList=(key,parts,rec,h)=>{const p=parts.includes(TB[key])?TB[key]:rec.part,a=acc(p+(h?'2':'')),ss=drill(p,h),r=tipOf(PART[p],h);
- return`${tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]}))}
- <section><div class="row between"><h2>${PART[p]}<span class="gray small" style="font-weight:400">　正式考 ${r[1]} 題</span></h2><span class="small ${a.n?'':'gray'}">${a.n?`最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:'還沒做過'}</span></div>${tipH(PART[p],h)}
- <ul class="list">${ss.map(s=>{const r=S.s[s.id];return`<li><a href="#${key}/${s.id}"><span class="t">${s.t.replace(/^中高級/,'')}${s.id===rec.id?' <span class="nowtag">建議先做</span>':''}</span><span class="r">${r?scoreH(r.c,r.t):`${s.q.length} 題，還沒做`}</span></a></li>`}).join('')}</ul></section>`};
+const setList=(key,parts,rec,h)=>{const p=parts.includes(TB[key])?TB[key]:rec.part,a=acc(p+(h?'2':'')),ss=drill(p,h),r=tipOf(PART[p],h),s=p===rec.part?rec:weakFirst(ss);
+ return sideH(tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]})),`<div class="row between" style="margin:0 0 12px"><h2 style="margin:0">${PART[p]}<span class="gray small" style="font-weight:400">　正式考 ${r[1]} 題${a.n?`，最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:''}</span></h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${s.t.replace(/^中高級/,'')}</button>${key==='listen'?'<button class="btn" data-a="go" data-h="listen/dict">聽寫 5 句</button>':''}</div></div>${tipH(PART[p],h)}
+ <ul class="list">${ss.map(s=>{const r=S.s[s.id];return`<li><a href="#${key}/${s.id}"><span class="t">${s.t.replace(/^中高級/,'')}</span><span class="r">${r?scoreH(r.c,r.t):`${s.q.length} 題`}</span></a></li>`}).join('')}</ul>`)};
 const opened=(key,id)=>{const s=SETS[id];if(s){TB[key]=s.part;setH(s.h)}return runSet(id)};
 const vListen=(id)=>{if(id==='dict')return startDict();if(id)return opened('listen',id);
  const h=curH(),ps=h?LP2:LP,s=weakFirst(ps.flatMap(p=>drill(p,h)));
- show(`${hdH('聽力')}<p class="lead">${h?'正式考試 40 題。同一段錄音常問兩到三題，每題只播一次。':'四步驟：先盲聽、作答、看稿找線索、最後跟讀。正式考試每題只播一次。'}</p><section class="row"><button class="btn main big" data-a="go" data-h="listen/${s.id}" data-primary>開始：${s.t.replace(/^中高級/,'')}</button><button class="btn big" data-a="go" data-h="listen/dict">聽寫 5 句</button></section>${setList('listen',ps,s,h)}`)};
+ show(`${ph(1)}${setList('listen',ps,s,h)}`)};
 const vRead=(id)=>{if(id)return opened('read',id);const h=curH(),s=weakFirst(RP.flatMap(p=>drill(p,h)));
- show(`${hdH('閱讀')}<p class="lead">正式考試 ${h?'40 題、50':'35 題、45'} 分鐘。先看題目，再回文章找線索。</p><section class="row"><button class="btn main big" data-a="go" data-h="read/${s.id}" data-primary>開始：${s.t.replace(/^中高級/,'')}</button></section>${setList('read',RP,s,h)}`)};
+ show(`${ph(1)}${setList('read',RP,s,h)}`)};
 
 /* ---------- 對照(逐字比對) ---------- */
 const expand=s=>norm(s).replace(/\bcan't\b/g,'can not').replace(/\bcannot\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/-/g,' ').replace(/(^|\s)'|'(\s|$)/g,' ').split(/\s+/).filter(Boolean);
@@ -142,14 +141,14 @@ const dCheck=()=>{if(D.done)return;const v=D.q[D.i],u=$('#dt').value;if(!u.trim(
 const nextOf=(all,st)=>all.find(x=>!st[x.id]?.n)||[...all].sort((a,b)=>st[a.id].d-st[b.id].d)[0];
 /* 寫作和口說的清單頁。ks：[代號, 名稱, 說明, 對應的題型攻略] */
 const outList=(key,ks,all_,st,right,sub=()=>'')=>{const h=curH(),all=all_.filter(w=>w.h===h),cur=ks.some(x=>x[0]===TB[key])?TB[key]:ks[0][0],k=ks.find(x=>x[0]===cur),ls=all.filter(w=>w.k===cur),s=nextOf(ls,st),nt=t=>t.replace(/^中高級/,'');
- return`${tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]}))}<section><h2>${k[1]}</h2><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h):''}<p style="margin-bottom:22px"><button class="btn main big" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${nt(s.t)}</button></p>
- <ul class="list">${ls.map(w=>`<li><a href="#${key}/${w.id}"><span class="t">${nt(w.t)}${sub(w)}</span><span class="r">${right(st[w.id])}</span></a></li>`).join('')}</ul></section>`};
+ return sideH(tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]})),`<div class="row between" style="margin:0 0 6px"><h2 style="margin:0">${k[1]}</h2><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${nt(s.t)}</button></div><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h):''}
+ <ul class="list">${ls.map(w=>`<li><a href="#${key}/${w.id}"><span class="t">${nt(w.t)}${sub(w)}</span><span class="r">${right(st[w.id])}</span></a></li>`).join('')}</ul>`)};
 
 /* ---------- 寫作 ---------- */
 let WS=null;
 const doneW=(id,x={})=>{const r=S.w[id]||(S.w[id]={n:0});r.n++;r.d=tnum();Object.assign(r,x);save();markStep('write',id)};
 const vWrite=id=>{
- if(!id){const h=curH();return show(`${hdH('寫作')}<p class="lead">正式考試 ${h?50:40} 分鐘、2 題，80 分通過。${h?'':'先練句子，再練段落，最後寫作文。'}<a href="#notes/${h?'wsent2':'wsent'}">萬用句型</a></p>${outList('write',h?[['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','引導寫作','考試第二部分，佔 60%，150 到 180 字。題目給兩個重點，兩點都要回答。','引導寫作']]:[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','英文作文','考試第二部分，佔 60%，約 120 字（8 至 12 句）。','英文作文']],WR,S.w,r=>r?.n?`練過 ${r.n} 次`:r?.x?'有草稿':'還沒做')}`)}
+ if(!id){const h=curH();return show(`${ph(1)}<p class="lead">正式考試 ${h?50:40} 分鐘、2 題，80 分通過。${h?'':'先練句子，再練段落，最後寫作文。'}<a href="#notes/${h?'wsent2':'wsent'}">萬用句型</a></p>${outList('write',h?[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','引導寫作','考試第二部分，佔 60%，150 到 180 字。題目給兩個重點，兩點都要回答。','引導寫作']]:[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','英文作文','考試第二部分，佔 60%，約 120 字（8 至 12 句）。','英文作文']],WR,S.w,r=>r?.n?`練過 ${r.n} 次`:r?.x?'有草稿':'還沒做')}`)}
  const w=byId(WR,id);if(!w||!['sent','pass','essay'].includes(w.k))return go('write');TB.write=w.k;setH(w.h);
  if(w.k==='sent'){WS={w,i:0,ok:0};return wsShow()}
  const r=S.w[id]||{},es=w.k==='essay';
@@ -187,7 +186,7 @@ let CD=null;const countdown=(sec,el,end)=>{clearInterval(CD);const t=Date.now()+
 const doneS=id=>{const r=S.sp[id]||(S.sp[id]={n:0});r.n++;r.d=tnum();save();markStep('speak',id)};
 let K=null;
 const vSpeak=id=>{
- if(!id){const h=curH();return show(`${hdH('口說')}<p class="lead">正式考試約 15 分鐘、${h?10:13} 題，對著麥克風錄音，80 分通過。錄音只留在這個畫面，離開就清除。<a href="#notes/${h?'ssent2':'ssent'}">萬用句型</a></p>${outList('speak',h?[['ans','回答問題','考試第一部分，8 題。前 4 題各 15 秒，後 4 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第二部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述'],['disc','申述','考試第三部分，1 題。準備 90 秒，說出看法和理由 90 秒，準備時可以寫筆記。','申述']]:[['read','朗讀短文','考試第一部分，2 篇。看 1 分鐘，2 分鐘內唸完。','朗讀短文'],['ans','回答問題','考試第二部分，10 題。題目播兩次，第 1–5 題各 15 秒，第 6–10 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第三部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述']],SP,S.sp,r=>r?`練過 ${r.n} 次`:'還沒做',w=>w.k==='read'?`<small class="en">${esc(w.P.split(' ').slice(0,7).join(' '))} …</small>`:w.k==='disc'?`<small>${esc(w.Z)}</small>`:'')}`)}
+ if(!id){const h=curH();return show(`${ph(1)}<p class="lead">正式考試約 15 分鐘、${h?10:13} 題，對著麥克風錄音，80 分通過。錄音只留在這個畫面，離開就清除。<a href="#notes/${h?'ssent2':'ssent'}">萬用句型</a></p>${outList('speak',h?[['ans','回答問題','考試第一部分，8 題。前 4 題各 15 秒，後 4 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第二部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述'],['disc','申述','考試第三部分，1 題。準備 90 秒，說出看法和理由 90 秒，準備時可以寫筆記。','申述']]:[['read','朗讀短文','考試第一部分，2 篇。看 1 分鐘，2 分鐘內唸完。','朗讀短文'],['ans','回答問題','考試第二部分，10 題。題目播兩次，第 1–5 題各 15 秒，第 6–10 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第三部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述']],SP,S.sp,r=>r?`練過 ${r.n} 次`:'還沒做',w=>w.k==='read'?`<small class="en">${esc(w.P.split(' ').slice(0,7).join(' '))} …</small>`:w.k==='disc'?`<small>${esc(w.Z)}</small>`:'')}`)}
  const s=byId(SP,id);if(!s||!['read','ans','desc','disc'].includes(s.k))return go('speak');TB.speak=s.k;setH(s.h);K={s,i:0};
  if(s.k==='read')return show(`${backBtn('speak','口說',1)}<h1>${s.t}</h1>${stage(['聽示範','錄自己的','比較'],0)}
   <div class="player top"><button class="btn" data-a="say" data-t="${esc(s.P)}">${IC.play}聽示範</button><button class="btn" data-a="say" data-t="${esc(s.P)}" data-r=".75">慢速</button><button class="btn" data-a="rrec">${IC.rec}<span>開始錄音</span></button><span class="clock" id="rt"></span></div><div id="mine" style="margin-bottom:16px"></div><div class="passage big">${glossH(s.P)}</div><p class="trap" style="border:0;padding:0"><b>發音重點</b>　${esc(s.T)}</p><div id="asr"></div>

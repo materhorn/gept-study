@@ -4361,3 +4361,1275 @@ Q: Who can get a free flu shot?
 - A sixty-year-old woman
 E: 65 歲以上或 12 歲以下才免費；六十歲還不到。
 Z: 冬天到了，流感也來了。下週一到五，市立醫院提供免費流感疫苗，對象是六十五歲以上和十二歲以下。其他人六百元。請帶健保卡，發燒的人請不要來。
+
+@@ hl-qa7|qa|中高級問答 7：客氣的拒絕|drill
+Q: Would you be able to cover my shift this Saturday?
++ I wish I could, but it's my son's birthday.
+- Sure, I'll put a cover on the sofa.
+- My shirt is a little too big for me.
+- I covered ten kilometers last weekend.
+E: cover my shift ＝ 幫我代班。I wish I could, but… 是客氣的拒絕。
+Q: We were hoping you might say a few words at the dinner.
++ Oh, I'm really not much of a speaker.
+- Dinner will be served at seven o'clock.
+- I hope the food isn't too spicy for you.
+- There are too many words on this page.
+E: say a few words ＝ 上台講幾句話。not much of a speaker ＝ 不太會演講。
+Q: Could you possibly lend me a hand with these boxes?
++ Can you give me two minutes to finish this?
+- I hurt my hand in the box factory, thanks.
+- Yes, I lent him some money last month.
+- They're made of thick brown paper.
+E: lend me a hand ＝ 幫忙。對方說等兩分鐘，表示願意但要晚一點。
+Q: Why don't you stay for dessert? I made apple pie.
++ It smells wonderful, but I'm stuffed.
+- Because the desert is far too hot.
+- I stayed there for three nights.
+- An apple a day keeps the doctor away.
+E: I'm stuffed ＝ 我吃得很飽。dessert（甜點）和 desert（沙漠）聲音很像。
+Q: Do you think we could settle this over the phone?
++ I'd feel better if we met in person.
+- The phone is on the table by the window.
+- They settled in Canada ten years ago.
+- Sorry, I forgot to charge the battery.
+E: settle ＝ 解決。想當面談，等於婉拒用電話。
+Q: I was wondering if you'd look over my report before I hand it in.
++ I'm tied up today. Would tomorrow be too late?
+- Look over there, next to the post office.
+- It's wonderful that you got such a high grade.
+- The report was on the evening news.
+E: look over ＝ 看一遍、檢查。tied up ＝ 忙得走不開。
+Q: You're welcome to use my car while yours is being repaired.
++ That's kind of you, but I'll take the bus.
+- You're welcome. It was no trouble at all.
+- My car was made in Germany.
+- The mechanic has already gone home.
+E: 對方好意借車，先道謝再拒絕。You're welcome to… ＝ 儘管…，不是「不客氣」。
+Q: Is it all right if I bring my dog to your place?
++ I'm afraid my wife's allergic to animals.
+- Yes, turn right at the next corner.
+- My place in the line was taken.
+- I'd rather bring you some coffee.
+E: 說太太對動物過敏，就是不行的意思。
+
+@@ hl-qa8|qa|中高級問答 8：抱怨與道歉|drill
+Q: I've been on hold for twenty minutes!
++ I'm sorry about that. How can I help you?
+- Please hold it with both hands.
+- It only takes ten minutes by bus.
+- The store holds two hundred people.
+E: on hold ＝ 電話中等候。客服先道歉再幫忙。
+Q: The soup tastes fine, but it's hardly even warm.
++ Let me have the kitchen heat it up for you.
+- I'm glad to hear it isn't too hard.
+- It's getting warmer every day, isn't it?
+- Would you like to try our soap as well?
+E: hardly warm ＝ 幾乎不熱。hardly 是「幾乎不」，不是 hard（硬）。
+Q: You could have told me the party was formal!
++ I'm sorry. It completely slipped my mind.
+- He used to be a farmer, too.
+- The former owner moved to Tainan.
+- Yes, I could hear you very clearly.
+E: could have told me ＝ 你當時該告訴我的（抱怨）。slipped my mind ＝ 忘了。
+Q: Whose idea was it to come here on a holiday weekend?
++ OK, I didn't expect such a crowd.
+- I have no idea whose jacket it is.
+- It was the best holiday I've ever had.
+- We usually close early on weekends.
+E: 這句是抱怨人太多，回答的人承認沒想到。
+Q: This is the third time the printer has broken down this month.
++ Isn't it about time we bought a new one?
+- Print three copies for me, please.
+- We should break for lunch at noon.
+- I'll be back on the third of the month.
+E: 一直壞，合理的回應是「該買新的了」。It's about time ＋過去式。
+Q: I don't mean to complain, but your music's been on since six.
++ Oh, I had no idea you could hear it.
+- That's right. The concert started at six.
+- What do you mean by a "complete" set?
+- I've been learning music since I was six.
+E: 鄰居抱怨音樂太吵，回答表示沒發現，帶有歉意。
+Q: You promised to have this done by Monday, and it's already Wednesday.
++ I know, and I have no excuse.
+- We promised to meet on Wednesday.
+- Monday is a national holiday.
+- That's very good news for all of us.
+E: I have no excuse ＝ 我沒有藉口，是認錯。
+Q: Did you really have to bring that up in front of everyone?
++ I didn't realize it was a secret.
+- Yes, I brought it up to the third floor.
+- Everyone is waiting at the front door.
+- No, my parents brought me up in Hualien.
+E: bring up ＝ 提起（話題）。對方怪他在大家面前講出來。
+
+@@ hl-qa9|qa|中高級問答 9：反應快一點|drill
+Q: Not a bad turnout for a rainy night, is it?
++ No, I expected half this many people.
+- Turn it off before you leave the room.
+- I turned left instead of right by mistake.
+- It has been raining since last night.
+E: turnout ＝ 到場人數。對方說人來得不少。
+Q: What do you say we call it a day?
++ Good idea. I can hardly keep my eyes open.
+- I'd say it's called "daylight saving."
+- You can call me at any time of day.
+- I said it was Thursday, not Tuesday.
+E: call it a day ＝ 今天到此為止。眼睛快睜不開，所以贊成。
+Q: Guess who I ran into at the airport this morning.
++ Who? Someone from our old school?
+- Did you hurt yourself when you ran?
+- You should never run in the airport.
+- I guess the plane will land at nine.
+E: run into ＝ 巧遇，不是撞到或跑。
+Q: If it were up to me, we'd hire both of them.
++ Too bad the budget only allows for one.
+- Yes, go up the stairs and turn right.
+- The higher shelf is empty as well.
+- I don't think either of them is on fire.
+E: If it were up to me ＝ 如果由我決定。預算只夠請一個人。
+Q: There's no point in waiting any longer, is there?
++ I suppose not. The last bus must have left.
+- You should never point at people.
+- It's two meters longer than the old one.
+- Three points are enough to win the game.
+E: There's no point in V-ing ＝ 沒有必要。I suppose not 表示同意不用等了。
+Q: How on earth did you get tickets? They sold out in minutes.
++ My cousin works at the box office.
+- The earth goes around the sun once a year.
+- I put them on sale last Monday.
+- It took me twenty minutes on foot.
+E: How on earth ＝ 到底怎麼。box office ＝ 售票處，有親戚在裡面工作。
+Q: So, are we still on for Friday?
++ Actually, could we make it Saturday instead?
+- No, I turned it off on Friday.
+- It's still raining on the east coast.
+- We've been on this road for hours.
+E: Are we still on? ＝ 約定還算數嗎？make it Saturday ＝ 改成星期六。
+Q: I'd take an umbrella if I were you.
++ Really? The sky looks perfectly clear to me.
+- I'm not you, so please ask someone else.
+- Thank you, I'll take the blue one, please.
+- It was taken by the woman at the desk.
+E: if I were you 是給建議。回答的人覺得天氣很好，有點懷疑。
+
+@@ hm3-qa|qa|第一部分　問答|hm3
+Q: You haven't by any chance seen my glasses, have you?
++ Aren't those them on top of your head?
+- I'd like two glasses of water, please.
+- Yes, there's a good chance of rain.
+- I saw the movie last night with my wife.
+E: by any chance ＝ 會不會剛好。眼鏡就在頭上。
+Q: I'm thinking of asking for a transfer to the Taichung office.
++ What's wrong with working here?
+- The train to Taichung leaves at noon.
+- You can transfer money at that machine.
+- They thought about it for a long time.
+E: transfer 這裡是調職。反問這裡哪裡不好。
+Q: How soon will the results be out?
++ They said within ten working days.
+- I'll be out of the office until Monday.
+- As soon as I got home, I called her.
+- We had better results than last year.
+E: How soon ＝ 多快。within ten working days ＝ 十個工作天內。
+Q: Mind if I turn the air conditioner down a bit?
++ Go ahead. I'm a little cold myself.
+- I turned down the job offer last week.
+- Yes, the rooms are in good condition.
+- I'll keep that in mind next time.
+E: Mind if…? 同意時說 Go ahead。
+Q: Wasn't Kevin supposed to be giving the presentation?
++ He came down with something this morning.
+- He gave me a very nice present.
+- I suppose you're right about that.
+- Kevin came downstairs a minute ago.
+E: come down with something ＝ 生病。說明為什麼沒來。
+Q: I could really use a cup of coffee right now.
++ There's a fresh pot in the kitchen.
+- You can use it to clean the floor.
+- I used to live near a coffee farm.
+- The cup fell on the floor and broke.
+E: could really use… ＝ 很想要…。告訴他廚房有剛煮好的。
+Q: The movie wasn't nearly as good as the book, was it?
++ No, they left out all the best parts.
+- Yes, the bookstore is quite nearby.
+- I booked two seats near the front.
+- It was the best movie I've ever seen.
+E: not nearly as good as ＝ 差遠了。說最好的部分都刪了，是同意。
+Q: Who's going to break the news to the staff?
++ I guess that'll have to be me.
+- It was on the news at ten o'clock.
+- The staff room is on the second floor.
+- We'll take a short break at three.
+E: break the news ＝ 告知（壞）消息。
+Q: Shouldn't we have heard from the lawyer by now?
++ He did say it could take a while.
+- I've never heard that song before.
+- My sister studied law in England.
+- You should speak a little louder.
+E: 對方擔心還沒消息，回答說律師有說過要一段時間。
+Q: I can't make heads or tails of these instructions.
++ Let me see. Maybe they're online in Chinese.
+- Mine has a white tail and black ears.
+- I made it myself in art class.
+- The instructor starts at nine every day.
+E: can't make heads or tails of ＝ 完全看不懂。
+
+@@ hm4-qa|qa|第一部分　問答|hm4
+Q: How did your talk with the landlord go?
++ He finally agreed to fix the heater.
+- We went by train, not by car.
+- He talks on the phone all the time.
+- The land behind the house is for sale.
+E: How did … go? ＝ 談得怎樣。landlord ＝ 房東。
+Q: You must be exhausted after such a long flight.
++ I slept most of the way, actually.
+- You must show your ticket at the gate.
+- The exhaust from the bus is terrible.
+- There are three flights of stairs.
+E: must be ＝ 一定很…（推測）。其實一路都在睡。
+Q: Is there anything I can do to change your mind?
++ I'm afraid it's already been decided.
+- I don't have any change on me.
+- Yes, you can change in that room.
+- I don't mind waiting outside.
+E: change your mind ＝ 改變心意。已經決定了，改不了。
+Q: Why bother calling them? They never pick up.
++ It can't hurt to try one more time.
+- My brother will pick you up at six.
+- They called the baby Emily.
+- Sorry, I didn't mean to bother you.
+E: Why bother V-ing ＝ 何必。It can't hurt ＝ 試試無妨。pick up ＝ 接電話。
+Q: I heard the new guy used to be a chef.
++ That explains why his lunch looks so good.
+- I'm not used to getting up this early.
+- He used a chair to reach the shelf.
+- The chief of police spoke on the radio.
+E: used to be ＝ 以前是。chef（廚師）和 chief（首長）發音不同。
+Q: Any idea when the elevator will be working again?
++ The sign says not before Thursday.
+- I work on the eleventh floor.
+- That's the best idea I've heard today.
+- It goes up faster than the old one.
+E: Any idea…? ＝ 你知道…嗎？告示寫星期四以前不會好。
+Q: She took the bad news rather well, don't you think?
++ On the outside, yes. I'm still worried.
+- She took it from the newspaper stand.
+- The well is behind the farmhouse.
+- I'd rather take the later train.
+E: take the news well ＝ 平靜接受。外表是這樣，但還是擔心。
+Q: What if we can't find a parking space?
++ Then we'll drop you off and drive around.
+- The spaceship landed on Mars in 2021.
+- We went to the park every weekend.
+- I found it under the front seat.
+E: What if…? ＝ 萬一…怎麼辦。
+Q: Let's split the bill, shall we?
++ Put your wallet away. It's my treat.
+- Bill split up with his girlfriend.
+- I spilled some coffee on the table.
+- They treated him at the hospital.
+E: split the bill ＝ 平分帳單。It's my treat ＝ 我請客。
+Q: You wouldn't happen to know a good dentist, would you?
++ I do, but he's booked up for weeks.
+- It happened about two weeks ago.
+- The dentist bought a new book.
+- I didn't know it was so dangerous.
+E: happen to know ＝ 剛好知道。booked up ＝ 預約滿了。
+
+@@ hl-conv7|conv|中高級對話 7：協調與決定|drill
+W: The caterer just called. They can't do the outdoor lunch if it rains.
+M: The forecast says sixty percent. Should we move everything inside?
+W: The hall only holds eighty, and we've invited a hundred and ten.
+M: What about renting a big tent? My brother's wedding had one, and it poured the whole day.
+W: That might work. Find out what it would cost, and I'll tell the caterer to wait.
+Q: Why can't the speakers simply use the hall?
++ It is too small for all the guests.
+- It has been booked for a wedding.
+- It costs more than a tent does.
+- It cannot be used for serving food.
+E: 大廳只能容納 80 人，邀請了 110 人。
+Z: 女：外燴業者剛打來，下雨的話他們沒辦法辦戶外午餐。男：預報說六成會下雨，要不要全部移到室內？女：大廳只能容納八十人，我們邀了一百一十人。男：租個大帳篷呢？我弟的婚禮就有，那天下了整天大雨。女：或許可行。你去問價錢，我請外燴業者先等等。
+Q: What will the man probably do next?
++ Ask about the price of a tent
+- Call the caterer back at once
+- Send out more invitations
+- Check the weather forecast again
+E: Find out what it would cost ＝ 去問租帳篷多少錢。
+Z: 女：外燴業者剛打來，下雨的話他們沒辦法辦戶外午餐。男：預報說六成會下雨，要不要全部移到室內？女：大廳只能容納八十人，我們邀了一百一十人。男：租個大帳篷呢？我弟的婚禮就有，那天下了整天大雨。女：或許可行。你去問價錢，我請外燴業者先等等。
+M: I've been offered the job in Singapore.
+W: Congratulations! You don't look very excited, though.
+M: The pay is great, but it's a two-year contract, and my daughter would have to change schools in the middle of the year.
+W: Could you ask them to let you start in the summer?
+M: I hadn't thought of that. The worst they can say is no.
+Q: What worries the man about the job?
++ The timing is bad for his child.
+- The salary is lower than he hoped.
+- He does not want to live abroad.
+- The contract is much too short.
+E: 女兒要在學年中間轉學，時間點不好。
+Z: 男：新加坡那份工作錄取我了。女：恭喜！可是你看起來不太興奮。男：薪水很好，但要簽兩年約，我女兒得在學年中間轉學。女：能不能請他們讓你夏天再開始？男：我沒想到這點。最糟也就是被拒絕。
+Q: What does the man mean at the end?
++ He is going to try the woman's idea.
+- He expects the company to say no.
+- He has decided to turn the job down.
+- He thinks her question was impolite.
+E: The worst they can say is no ＝ 最糟就是被拒絕，所以試試看。
+Z: 男：新加坡那份工作錄取我了。女：恭喜！可是你看起來不太興奮。男：薪水很好，但要簽兩年約，我女兒得在學年中間轉學。女：能不能請他們讓你夏天再開始？男：我沒想到這點。最糟也就是被拒絕。
+W: Did you finish the slides for tomorrow?
+M: Almost. I still need the sales figures from Karen, but she's been out since Tuesday.
+W: She's on leave until next week. Didn't you see the notice?
+M: Oh no. Then how am I supposed to finish?
+W: Everything she does is on the shared drive. Look in the folder marked "Monthly."
+Q: What problem does the man have?
++ He is missing some information.
+- He forgot about the presentation.
+- He cannot open a file on his computer.
+- He has not started on the slides yet.
+E: 缺 Karen 手上的銷售數字。
+Z: 女：明天的投影片做好了嗎？男：快好了，還缺 Karen 的銷售數字，但她從星期二就不在。女：她請假到下週，你沒看到公告嗎？男：慘了，那我要怎麼做完？女：她做的東西都在共用硬碟，看標著「Monthly」的資料夾。
+Q: What does the woman suggest?
++ Looking for the numbers himself
+- Calling Karen while she is on leave
+- Putting off the meeting for a week
+- Asking someone else to do the slides
+E: 數字在共用硬碟，自己去找就有。
+Z: 女：明天的投影片做好了嗎？男：快好了，還缺 Karen 的銷售數字，但她從星期二就不在。女：她請假到下週，你沒看到公告嗎？男：慘了，那我要怎麼做完？女：她做的東西都在共用硬碟，看標著「Monthly」的資料夾。
+M: You're taking the stairs? We're on the ninth floor!
+W: My doctor said I needed more exercise. It was either this or getting up at six to run.
+M: I think I'd choose the running.
+W: That's because you've never seen me at six in the morning.
+Q: Why is the woman taking the stairs?
++ To follow her doctor's advice
+- To avoid the crowded elevator
+- To get ready for a race
+- To arrive before the man does
+E: 醫生說要多運動。
+Z: 男：你要走樓梯？我們在九樓耶！女：醫生說我需要多運動，不是走樓梯就是六點起床跑步。男：我應該會選跑步。女：那是因為你沒看過我早上六點的樣子。
+Q: What does the woman imply about herself?
++ She is not a morning person.
+- She has always enjoyed running.
+- She gets to work before six.
+- She is in better shape than the man.
+E: 最後一句是在開玩笑：早上六點的自己很糟，表示不擅長早起。
+Z: 男：你要走樓梯？我們在九樓耶！女：醫生說我需要多運動，不是走樓梯就是六點起床跑步。男：我應該會選跑步。女：那是因為你沒看過我早上六點的樣子。
+
+@@ hl-conv8|conv|中高級對話 8：看表格二|drill
+D: =Meeting Rooms
+D: Room|Seats|Projector
+D: Maple|6|Yes
+D: Oak|12|No
+D: Pine|16|Yes
+D: Cedar|30|Yes
+W: I need a room for Thursday's training. There'll be fourteen of us, and I'm showing a video.
+M: Let me see. The biggest one is taken all day Thursday.
+W: That's all right. We don't need that much space.
+M: Then there's only one left that will do. Shall I put your name down?
+Q: Look at the table. Which room will the woman probably use?
++ Pine
+- Maple
+- Oak
+- Cedar
+E: 14 人要放影片：Maple 太小、Oak 沒有投影機也太小、Cedar 被借走，剩 Pine。
+Z: 女：我需要一間會議室辦星期四的訓練，共十四個人，而且要放影片。男：我看看，最大的那間星期四整天有人用。女：沒關係，我們不需要那麼大。男：那只剩一間合適，要幫你登記嗎？
+Q: What does the man offer to do?
++ Reserve the room for her
+- Set up the projector
+- Lead the training himself
+- Find a bigger room
+E: put your name down ＝ 幫你登記。
+Z: 女：我需要一間會議室辦星期四的訓練，共十四個人，而且要放影片。男：我看看，最大的那間星期四整天有人用。女：沒關係，我們不需要那麼大。男：那只剩一間合適，要幫你登記嗎？
+D: =Phone Plans
+D: Plan|Data|Monthly fee
+D: Basic|5 GB|$299
+D: Plus|20 GB|$499
+D: Max|60 GB|$799
+D: Family|100 GB, 4 phones|$1,399
+M: I'm on the Basic plan now, but I always run out of data by the middle of the month.
+W: How much do you usually use?
+M: About twelve gigabytes. My wife uses about the same, and she's on Basic, too.
+W: You could each move up one step, or share the family plan. The family plan would cost you more, though, unless you have children with phones.
+M: Our son is only five. We'll each move up, then.
+Q: Look at the table. How much will the man and his wife pay in total each month?
++ $998
+- $598
+- $1,399
+- $1,598
+E: 各升一級到 Plus，499 × 2 ＝ 998。
+Z: 男：我現在用 Basic 方案，可是每到月中流量就用完。女：你通常用多少？男：大約 12GB。我太太也差不多，她也是 Basic。女：你們可以各升一級，或共用家庭方案。不過除非孩子也有手機，不然家庭方案比較貴。男：我們兒子才五歲，那就各升一級吧。
+Q: Why does the man decide against the family plan?
++ His family doesn't need four phones.
+- It doesn't have enough data.
+- His wife uses a different company.
+- It cannot be used overseas.
+E: 兒子才五歲沒有手機，兩個人用家庭方案不划算。
+Z: 男：我現在用 Basic 方案，可是每到月中流量就用完。女：你通常用多少？男：大約 12GB。我太太也差不多，她也是 Basic。女：你們可以各升一級，或共用家庭方案。不過除非孩子也有手機，不然家庭方案比較貴。男：我們兒子才五歲，那就各升一級吧。
+D: =Museum Tours
+D: Tour|Language|Starts
+D: Highlights|English|10:30
+D: Highlights|Chinese|11:00
+D: Ancient Art|Chinese|13:30
+D: Behind the Scenes|English|15:00
+W: My parents don't speak English, so the ten-thirty one is out.
+M: And they'll want lunch at noon, so we can't start at eleven. Those tours take ninety minutes.
+W: The afternoon one, then? It's about ancient art. Mom will love it.
+M: Dad might fall asleep, but at least he'll be full.
+Q: Look at the table. What time will the tour they choose begin?
++ 13:30
+- 10:30
+- 11:00
+- 15:00
+E: 要中文、又要避開午餐，只剩 13:30。
+Z: 女：我爸媽不會說英語，所以十點半那場不行。男：他們中午要吃飯，十一點開始也不行，導覽要九十分鐘。女：那下午那場？講古代藝術，媽會很喜歡。男：爸可能會睡著，不過至少他吃飽了。
+Q: What does the man suggest about the woman's father?
++ He may not be interested in the tour.
+- He has already visited the museum.
+- He speaks English better than her mother.
+- He would rather skip lunch.
+E: Dad might fall asleep ＝ 可能覺得無聊。
+Z: 女：我爸媽不會說英語，所以十點半那場不行。男：他們中午要吃飯，十一點開始也不行，導覽要九十分鐘。女：那下午那場？講古代藝術，媽會很喜歡。男：爸可能會睡著，不過至少他吃飽了。
+D: =Train to Hualien
+D: Train|Departs|Arrives
+D: 208|07:30|09:40
+D: 212|08:10|10:50
+D: 218|09:20|11:25
+D: 222|10:00|13:05
+M: The conference starts at eleven, and it's ten minutes from the station.
+W: Then the last two are too late.
+M: Right. I'd rather not get there too early either. There's nowhere to sit and wait.
+W: But if anything goes wrong with the later one, you'll miss the opening.
+M: You're right. Better safe than sorry.
+Q: Look at the table. Which train will the man most likely take?
++ 208
+- 212
+- 218
+- 222
+E: 218、222 太晚；212 到站 10:50 剛好但有風險。Better safe than sorry ＝ 寧可保險，所以選 208。
+Z: 男：會議十一點開始，從車站過去要十分鐘。女：那後面兩班太晚了。男：對。我也不想太早到，那裡沒地方坐著等。女：可是晚的那班如果出狀況，你就趕不上開幕了。男：你說得對，小心一點比較好。
+Q: What did the man dislike about arriving early?
++ There is no good place to wait.
+- The ticket is more expensive.
+- He would have to skip breakfast.
+- The conference room would be locked.
+E: There's nowhere to sit and wait。
+Z: 男：會議十一點開始，從車站過去要十分鐘。女：那後面兩班太晚了。男：對。我也不想太早到，那裡沒地方坐著等。女：可是晚的那班如果出狀況，你就趕不上開幕了。男：你說得對，小心一點比較好。
+
+@@ hl-conv9|conv|中高級對話 9：意見不同|drill
+W: I read that the city may close Main Street to cars on Sundays.
+M: It's about time. The air there is awful.
+W: Easy for you to say. My uncle runs a furniture store on that street. How will people carry a sofa home?
+M: Hmm. I suppose they could allow delivery trucks in the morning.
+W: Now that's a rule he could live with.
+Q: Why does the woman worry about the plan?
++ It could hurt a relative's business.
+- It would make her drive to work longer.
+- She buys her furniture on that street.
+- She thinks the air is clean enough.
+E: 叔叔在那條街開家具店。
+Z: 女：我讀到市府可能在星期天禁止車輛進入中央街。男：早該這樣了，那裡空氣很糟。女：你說得容易，我叔叔在那條街開家具店，客人怎麼把沙發搬回家？男：嗯，也許早上可以讓送貨卡車進去。女：這種規定他就能接受了。
+Q: What do the speakers finally agree on?
++ Trucks should be let in at certain hours.
+- The street should stay open to all cars.
+- The store should move to another place.
+- The rule should start on Saturdays.
+E: 早上讓送貨卡車進來，女方說叔叔能接受。
+Z: 女：我讀到市府可能在星期天禁止車輛進入中央街。男：早該這樣了，那裡空氣很糟。女：你說得容易，我叔叔在那條街開家具店，客人怎麼把沙發搬回家？男：嗯，也許早上可以讓送貨卡車進去。女：這種規定他就能接受了。
+M: How was the new Thai place? The reviews are amazing.
+W: I read them, too. Every one of them was written in the same week.
+M: Oh. So you think they were paid for?
+W: Let's just say I had to make myself a sandwich when I got home.
+Q: What does the woman suggest about the reviews?
++ They may not be honest.
+- They were written by her friends.
+- They are too old to be useful.
+- They made her change her mind.
+E: 全部同一週寫的，暗示是假評論。
+Z: 男：新開的泰國餐廳怎樣？評價超好。女：我也看了，每一則都是同一週寫的。男：喔，所以你覺得是花錢買的？女：這麼說吧，我回家還得自己做個三明治。
+Q: How did the woman feel about the meal?
++ It did not satisfy her.
+- It was too spicy for her.
+- It was worth the high price.
+- It reminded her of home cooking.
+E: 回家還得再做三明治，表示沒吃飽或不好吃。
+Z: 男：新開的泰國餐廳怎樣？評價超好。女：我也看了，每一則都是同一週寫的。男：喔，所以你覺得是花錢買的？女：這麼說吧，我回家還得自己做個三明治。
+W: I'm thinking of letting Danny quit the piano. We fight about it every night.
+M: My parents let me quit at ten. I was thrilled then, and I've regretted it ever since.
+W: So you think I should make him go on?
+M: Not every day. Maybe let him choose the music. Nobody ever asked me what I wanted to play.
+Q: How does the man feel about giving up the piano?
++ He wishes he had continued.
+- He is grateful to his parents.
+- He thinks he was too old to learn.
+- He believes it saved him a lot of time.
+E: I've regretted it ever since ＝ 之後一直後悔。
+Z: 女：我在想要不要讓 Danny 別學鋼琴了，我們每晚都為這個吵架。男：我爸媽在我十歲時讓我不學，當時我很開心，後來一直後悔。女：所以你覺得我該逼他繼續？男：不用每天。也許讓他自己選曲子。以前從來沒人問我想彈什麼。
+Q: What advice does the man give?
++ Let the boy pick his own songs
+- Find a stricter piano teacher
+- Make the boy practice every night
+- Allow the boy to stop right away
+E: Maybe let him choose the music。
+Z: 女：我在想要不要讓 Danny 別學鋼琴了，我們每晚都為這個吵架。男：我爸媽在我十歲時讓我不學，當時我很開心，後來一直後悔。女：所以你覺得我該逼他繼續？男：不用每天。也許讓他自己選曲子。以前從來沒人問我想彈什麼。
+M: I've found a used car for eighty thousand. It's only four years old.
+W: That's half of what they usually cost. Did you ask why?
+M: The owner said he was moving abroad and needed to sell it fast.
+W: Did he also mention that it might have been in last summer's flood? Have a mechanic look at it first.
+Q: What does the woman think of the price?
++ It is suspiciously low.
+- It is a little too high.
+- It is normal for an old car.
+- It should include repairs.
+E: 只有行情一半，她懷疑有問題。
+Z: 男：我找到一輛八萬元的二手車，才四年。女：那只有行情的一半，你有問原因嗎？男：車主說他要搬到國外，得趕快賣掉。女：他有沒有說這車去年夏天可能泡過水？先請師傅檢查吧。
+Q: What does the woman tell the man to do?
++ Have the car checked
+- Ask for a bigger discount
+- Wait until next summer
+- Meet the owner's family
+E: Have a mechanic look at it first。
+Z: 男：我找到一輛八萬元的二手車，才四年。女：那只有行情的一半，你有問原因嗎？男：車主說他要搬到國外，得趕快賣掉。女：他有沒有說這車去年夏天可能泡過水？先請師傅檢查吧。
+
+@@ hm3-conv|conv|第二部分　簡短對話|hm3
+M: I thought your flight wasn't until tonight.
+W: It isn't, but they've changed the rules. You have to be there three hours early now.
+M: Three hours? For a one-hour flight?
+W: I know. I could almost drive there in that time.
+Q: How does the woman feel about the new rule?
++ She thinks it wastes time.
+- She thinks it makes flying safer.
+- She is glad to have time to shop.
+- She does not understand it.
+E: 說那時間都能開車到了，是抱怨浪費時間。
+Z: 男：我以為你的班機是今晚。女：是啊，但規定改了，現在要提早三小時到。男：三小時？飛一個小時而已耶。女：就是啊，那時間我差不多都能開車到了。
+Q: What is true about the woman's trip?
++ Her flight takes about an hour.
+- Her flight leaves in the morning.
+- She has decided to drive instead.
+- She arrived at the airport too late.
+E: 男方說 For a one-hour flight?。
+Z: 男：我以為你的班機是今晚。女：是啊，但規定改了，現在要提早三小時到。男：三小時？飛一個小時而已耶。女：就是啊，那時間我差不多都能開車到了。
+W: Excuse me. I bought this coat here last week, and the zipper is already broken.
+M: I'm sorry to hear that. Do you have the receipt?
+W: No, but I paid with my member card.
+M: Then we can look it up. Would you like a new one or your money back?
+W: Do you still have it in dark green? If not, I'll take the refund.
+Q: Why does the woman mention her member card?
++ To show that she bought the coat there
+- To ask for a special discount
+- To pay for another coat
+- To get points for her purchase
+E: 沒有收據，用會員卡證明在這裡買的。
+Z: 女：不好意思，我上週在這裡買的外套，拉鍊已經壞了。男：真抱歉，有收據嗎？女：沒有，但我是用會員卡付的。男：那我們可以查。您要換新的還是退款？女：還有深綠色的嗎？沒有的話我就退款。
+Q: What will happen if there are no green coats left?
++ She will get her money back.
+- She will choose another color.
+- She will have the zipper repaired.
+- She will come back next week.
+E: If not, I'll take the refund。
+Z: 女：不好意思，我上週在這裡買的外套，拉鍊已經壞了。男：真抱歉，有收據嗎？女：沒有，但我是用會員卡付的。男：那我們可以查。您要換新的還是退款？女：還有深綠色的嗎？沒有的話我就退款。
+M: Did you hear that Mr. Lin is leaving? He's been running this department for eleven years.
+W: I did. I'm happy for him, but I can't imagine who'll replace him.
+M: Rumor has it they're bringing in someone from the head office.
+W: That would be a shame. Susan knows this place better than anyone.
+Q: What does the woman imply?
++ Susan should get the position.
+- Mr. Lin should not leave.
+- She wants to be the new manager.
+- She knows the person from the head office.
+E: 說 Susan 最了解這裡，從外面找人很可惜，意思是該升 Susan。
+Z: 男：聽說林先生要離開了，他管這個部門十一年了。女：聽說了，替他高興，但想不出誰能接替他。男：傳言說總公司會派人來。女：那就太可惜了，Susan 比誰都了解這裡。
+D: =Weekend Volunteer Jobs
+D: Job|Day|Age
+D: Beach cleanup|Sat. morning|12 and over
+D: Animal shelter|Sat. afternoon|18 and over
+D: Library reading|Sun. morning|15 and over
+D: Tree planting|Sun. afternoon|All ages
+W: I want to do one of these with my daughter. She's fourteen.
+M: Then two of them are out. How about the one on Saturday?
+W: She has swimming on Saturday mornings.
+M: Well, that makes it easy. Don't forget your gloves.
+Q: Look at the table. Which job will the woman and her daughter do?
++ Tree planting
+- Beach cleanup
+- Animal shelter
+- Library reading
+E: 14 歲刪掉 18 歲和 15 歲以上的；星期六早上要游泳刪掉淨灘，剩種樹。
+Z: 女：我想和女兒一起做其中一項，她十四歲。男：那有兩項不行。星期六那個呢？女：她星期六早上要游泳。男：那就簡單了，別忘了帶手套。
+M: You're still up? It's half past one.
+W: I'm waiting for my sister to call. Her baby was due yesterday.
+M: She'll call when there's news. Staring at the phone won't make it ring.
+W: I know, I know. Five more minutes.
+Q: What is the woman waiting for?
++ News about a birth
+- A call from her boss
+- A ride from her sister
+- The result of a test
+E: Her baby was due yesterday ＝ 預產期是昨天。
+Z: 男：你還沒睡？一點半了。女：我在等我妹打來，她的預產期是昨天。男：有消息她就會打。盯著電話它也不會響。女：我知道啦，再五分鐘。
+Q: What does the man want the woman to do?
++ Go to bed
+- Call her sister
+- Turn off the TV
+- Buy a new phone
+E: 說盯著電話沒用，意思是叫她去睡。
+Z: 男：你還沒睡？一點半了。女：我在等我妹打來，她的預產期是昨天。男：有消息她就會打。盯著電話它也不會響。女：我知道啦，再五分鐘。
+W: The museum wants two hundred dollars a person? It used to be free.
+M: It still is, on the first Sunday of the month.
+W: That's the day after tomorrow. Let's go have some noodles and come back then.
+M: Along with half the city. I'd rather pay and be able to see the paintings.
+Q: On what day does this conversation take place?
++ Friday
+- Thursday
+- Saturday
+- Sunday
+E: 後天是星期天，所以今天是星期五。
+Z: 女：博物館一個人要兩百元？以前免費耶。男：現在每個月第一個星期天還是免費。女：就是後天，我們去吃麵，後天再來吧。男：到時候半個城市的人都會來。我寧可付錢，至少看得到畫。
+Q: Why does the man want to pay?
++ To avoid the crowds
+- To support the museum
+- To get a free meal
+- To see a special show
+E: Along with half the city ＝ 免費日人會很多。
+Z: 女：博物館一個人要兩百元？以前免費耶。男：現在每個月第一個星期天還是免費。女：就是後天，我們去吃麵，後天再來吧。男：到時候半個城市的人都會來。我寧可付錢，至少看得到畫。
+M: I've sent out sixty applications and had two interviews.
+W: Can I be honest? Your resume is four pages long. No one reads past the first.
+M: But I have a lot of experience.
+W: Then pick the parts that fit each job. A key that opens every door usually doesn't open any.
+Q: What does the woman say is wrong with the resume?
++ It is far too long.
+- It has spelling mistakes.
+- It leaves out his experience.
+- It is written for only one job.
+E: four pages long，沒人看第一頁之後的。
+Z: 男：我寄了六十份履歷，只得到兩次面試。女：我可以說實話嗎？你的履歷有四頁，沒人會看第一頁之後的。男：可是我經驗很多。女：那就挑適合每份工作的部分。號稱能開每扇門的鑰匙，通常一扇也打不開。
+Q: What does the woman mean by her last sentence?
++ The man should write for each job separately.
+- The man should ask for the office key.
+- The man has applied for too few jobs.
+- The man needs a different career.
+E: 一份履歷投所有工作沒效果，要針對每份工作改寫。
+Z: 男：我寄了六十份履歷，只得到兩次面試。女：我可以說實話嗎？你的履歷有四頁，沒人會看第一頁之後的。男：可是我經驗很多。女：那就挑適合每份工作的部分。號稱能開每扇門的鑰匙，通常一扇也打不開。
+W: Your son plays the drums, doesn't he? We live right below you.
+M: Oh dear. Is it very loud?
+W: Actually, my husband plays the guitar, and we were wondering if your son would like to join him on weekends.
+M: Really? I came down here ready to apologize!
+Q: What did the man expect the woman to do?
++ Complain about the noise
+- Ask for drum lessons
+- Invite him to a concert
+- Sell him a guitar
+E: 他以為對方是來抱怨的，所以準備道歉。
+Z: 女：你兒子在打鼓對吧？我們就住你們樓下。男：糟糕，很吵嗎？女：其實我先生會彈吉他，我們想問你兒子週末想不想和他一起玩。男：真的？我都準備好要道歉了！
+M: The company wants everyone back in the office five days a week.
+W: Even the people who live two hours away?
+M: Everyone. I've done the math. I'd spend more time on trains than with my kids.
+W: Have you talked to your manager? They made an exception for Paula.
+M: Paula brings in half of our sales. I'm not Paula.
+Q: What is the man unhappy about?
++ Having to travel to work every day
+- Losing his job to a coworker
+- Working longer hours at home
+- Earning less than Paula does
+E: 要天天進辦公室，通勤時間太長。
+Z: 男：公司要大家回辦公室，一週五天。女：連住兩小時車程外的人也是？男：每個人都是。我算過，我花在火車上的時間會比陪孩子還多。女：你跟主管談過嗎？他們有讓 Paula 例外。男：Paula 一個人就帶進一半業績，我不是 Paula。
+Q: What does the man imply about Paula?
++ The company treats her specially.
+- She lives closer to the office.
+- She has asked him to help her.
+- She is planning to leave soon.
+E: Paula 業績好，公司才給例外；他覺得自己沒那個分量。
+Z: 男：公司要大家回辦公室，一週五天。女：連住兩小時車程外的人也是？男：每個人都是。我算過，我花在火車上的時間會比陪孩子還多。女：你跟主管談過嗎？他們有讓 Paula 例外。男：Paula 一個人就帶進一半業績，我不是 Paula。
+
+@@ hm4-conv|conv|第二部分　簡短對話|hm4
+W: How's the diet going?
+M: Great. I've lost three kilos since New Year.
+W: Then what's that behind your back?
+M: This? It's a doughnut. I'm holding it for a friend.
+Q: What is the man probably doing?
++ Making up an excuse
+- Baking for his friend
+- Giving up his diet for good
+- Offering the woman some food
+E: 藏著甜甜圈又說幫朋友拿，是在找藉口。
+Z: 女：減肥進行得如何？男：很好，新年到現在瘦了三公斤。女：那你背後藏的是什麼？男：這個？是甜甜圈，我幫朋友拿的。
+M: The hotel says it has no record of our reservation.
+W: That's impossible. I have the confirmation right here. Look, November twelfth.
+M: Um, today's the twelfth of October.
+W: Oh, no. Ask them if they have anything at all for tonight.
+Q: What went wrong?
++ The woman booked the wrong month.
+- The hotel lost their information.
+- They went to the wrong hotel.
+- The man forgot to pay in advance.
+E: 訂成 11/12，今天是 10/12。
+Z: 男：飯店說沒有我們的訂房紀錄。女：不可能，我有確認信。你看，十一月十二日。男：呃，今天是十月十二日。女：糟了，問問他們今晚還有沒有任何房間。
+Q: What does the woman want the man to do?
++ Find out if any rooms are free
+- Ask the hotel for a refund
+- Print the letter for the hotel
+- Call another hotel nearby
+E: 問今晚還有沒有房間。
+Z: 男：飯店說沒有我們的訂房紀錄。女：不可能，我有確認信。你看，十一月十二日。男：呃，今天是十月十二日。女：糟了，問問他們今晚還有沒有任何房間。
+W: Professor, I'm sorry, but I don't understand why I got a C.
+M: Your writing is excellent, Amy, but you never answered the question. I asked why the policy failed, and you described what happened.
+W: I see. Is it possible to rewrite it?
+M: If you hand it in by Friday, I'll read it again. The highest I can give is a B plus, though.
+Q: What was the problem with the woman's paper?
++ It did not deal with the question.
+- It was handed in after the deadline.
+- It was full of grammar mistakes.
+- It was copied from another student.
+E: you never answered the question。
+Z: 女：教授，不好意思，我不懂為什麼我拿 C。男：你文筆很好，Amy，但你沒回答問題。我問政策為什麼失敗，你寫的是發生了什麼。女：我懂了，可以重寫嗎？男：星期五前交，我會再看一次，不過最高只能給 B+。
+Q: What is true about the second paper?
++ It cannot receive the highest grade.
+- It must be on a different topic.
+- It will be read by another teacher.
+- It has to be longer than the first.
+E: 最高只能給 B plus。
+Z: 女：教授，不好意思，我不懂為什麼我拿 C。男：你文筆很好，Amy，但你沒回答問題。我問政策為什麼失敗，你寫的是發生了什麼。女：我懂了，可以重寫嗎？男：星期五前交，我會再看一次，不過最高只能給 B+。
+D: =Apartments for Rent
+D: Address|Rent|Notes
+D: 5 Lake Rd.|$14,000|No pets
+D: 21 Hill St.|$16,500|5th floor, no elevator
+D: 8 Station Rd.|$18,000|Next to the train line
+D: 30 Park Ave.|$21,000|Pets welcome
+M: We can't go over twenty thousand a month.
+W: And we can't give up the cat, so the cheapest one is out.
+M: How about the one on Hill Street?
+W: With your bad knee? You'd never leave the house.
+M: Then I guess we'd better buy some earplugs.
+Q: Look at the table. Which apartment will the speakers probably rent?
++ 8 Station Rd.
+- 5 Lake Rd.
+- 21 Hill St.
+- 30 Park Ave.
+E: 要買耳塞，因為在鐵路旁邊很吵，就是 Station Road。
+Z: 男：我們一個月不能超過兩萬。女：我們也不能不要貓，所以最便宜的不行。男：Hill Street 那間呢？女：以你的膝蓋？你會永遠出不了門。男：那我們最好買些耳塞了。
+Q: Why doesn't the woman like the apartment on Hill Street?
++ The stairs would be hard for the man.
+- It is too expensive for them.
+- The owner does not allow cats.
+- It is too far from the station.
+E: 五樓沒電梯，男方膝蓋不好。
+Z: 男：我們一個月不能超過兩萬。女：我們也不能不要貓，所以最便宜的不行。男：Hill Street 那間呢？女：以你的膝蓋？你會永遠出不了門。男：那我們最好買些耳塞了。
+M: The guests will be here in an hour, and the oven just died.
+W: Don't panic. We still have the stove. Can you make something else with the chicken?
+M: I could fry it, I guess. But what about the cake?
+W: I'll run down to the bakery. No one has to know.
+Q: What are the speakers trying to do?
++ Prepare a meal without the oven
+- Repair the oven before dinner
+- Cancel the party politely
+- Decide which restaurant to go to
+E: 烤箱壞了，想辦法照樣做菜。
+Z: 男：客人一小時後就到，烤箱剛剛壞了。女：別慌，還有瓦斯爐。雞肉能做別的嗎？男：可以用煎的吧。那蛋糕怎麼辦？女：我去麵包店買，沒人需要知道。
+Q: What does the woman want to keep secret?
++ The cake was bought at a store.
+- The chicken was burned.
+- The oven belongs to a neighbor.
+- The guests were invited too late.
+E: 去麵包店買蛋糕，No one has to know。
+Z: 男：客人一小時後就到，烤箱剛剛壞了。女：別慌，還有瓦斯爐。雞肉能做別的嗎？男：可以用煎的吧。那蛋糕怎麼辦？女：我去麵包店買，沒人需要知道。
+W: They want to cut down the old tree in front of the school.
+M: The one we used to climb? Why?
+W: They say its roots are breaking up the sidewalk.
+M: Then fix the sidewalk! That tree was here before the school was.
+W: That's what I wrote in my letter. You're welcome to sign it.
+Q: Why might the tree be cut down?
++ It is damaging the sidewalk.
+- It is sick and could fall.
+- Children keep climbing it.
+- The school needs a new building.
+E: 樹根弄壞人行道。
+Z: 女：他們想砍掉學校前面那棵老樹。男：我們以前爬的那棵？為什麼？女：說樹根把人行道弄壞了。男：那就修人行道啊！那棵樹比學校還早在那裡。女：我信裡就是這樣寫的，歡迎你一起簽名。
+Q: What does the woman want the man to do?
++ Add his name to her letter
+- Help her repair the sidewalk
+- Climb the tree in protest
+- Write to the school himself
+E: You're welcome to sign it。
+Z: 女：他們想砍掉學校前面那棵老樹。男：我們以前爬的那棵？為什麼？女：說樹根把人行道弄壞了。男：那就修人行道啊！那棵樹比學校還早在那裡。女：我信裡就是這樣寫的，歡迎你一起簽名。
+M: I saw your brother on TV last night! He was great.
+W: You mean the cooking show? He was so nervous that he used salt instead of sugar.
+M: Really? The judges seemed to love it.
+W: That's why he's calling it "the secret recipe" now.
+Q: What happened on the show?
++ A mistake turned out well.
+- The judges complained about the salt.
+- The woman's brother forgot the recipe.
+- The man won a cooking contest.
+E: 把糖放成鹽，評審卻很喜歡。
+Z: 男：我昨晚在電視上看到你哥！他表現得真好。女：你是說料理節目？他緊張到把糖放成鹽。男：真的？評審好像很喜歡耶。女：所以他現在都說那是「祕密配方」。
+W: The gym is raising its fee again. That's the second time this year.
+M: Have you thought about quitting?
+W: I would, but I've already paid through December.
+M: Then you've got four months to find another one.
+Q: Why doesn't the woman quit the gym now?
++ She has paid in advance.
+- She likes the trainers there.
+- There is no other gym nearby.
+- She was promised a discount.
+E: I've already paid through December ＝ 已付到十二月。
+Z: 女：健身房又要漲價了，今年第二次。男：你有想過退出嗎？女：想啊，但我已經付到十二月了。男：那你有四個月可以找別家。
+Q: About when does this conversation take place?
++ At the end of August
+- In early April
+- In the middle of June
+- At the end of December
+E: 付到十二月、還有四個月，所以大約是八月底。
+Z: 女：健身房又要漲價了，今年第二次。男：你有想過退出嗎？女：想啊，但我已經付到十二月了。男：那你有四個月可以找別家。
+W: Would you like a window seat or an aisle seat?
+M: Whichever is farther from the engine. I have to sleep on this flight.
+W: Row four is the quietest, but it's right next to the kitchen.
+M: Then put me by the window, please. At least I'll have something to lean on.
+Q: What matters most to the man?
++ Being able to rest
+- Having a nice view
+- Getting off the plane early
+- Being served his meal first
+E: I have to sleep on this flight，最在意能不能睡。
+Z: 女：您要靠窗還是靠走道？男：離引擎遠一點的，我得在飛機上睡覺。女：第四排最安靜，但就在廚房旁邊。男：那給我靠窗，至少有東西可以靠。
+
+@@ hl-talk7|talk|中高級談話 7：新聞與報導|drill
+T: In local news, the Riverside Night Market will not open this weekend. The city closed it on Wednesday after inspectors found that nearly half of the stands had no fire equipment. "We gave them three warnings since spring," said a city official. The stand owners say that the equipment is too expensive for small businesses. The city has now offered to pay for half of it, and if all goes well, visitors can expect to enjoy their oyster omelets again by the end of the month.
+Q: Why was the night market closed?
++ It did not meet safety rules.
+- It was damaged in a fire.
+- The food there made people sick.
+- The stand owners went on strike.
+E: 將近一半攤位沒有消防設備，不符合安全規定。
+Z: 地方新聞。河濱夜市這個週末不會營業。檢查人員發現將近一半的攤位沒有消防設備，市府星期三下令關閉。一位市府官員說：「從春天到現在已警告三次。」攤商說設備對小生意來說太貴。市府現在願意補助一半，順利的話，遊客月底前又能吃到蚵仔煎了。
+Q: What has the city agreed to do?
++ Share the cost of the equipment
+- Give the owners a fourth warning
+- Move the market to a new place
+- Lower the rent for each stand
+E: pay for half of it ＝ 出一半的錢。
+Z: 地方新聞。河濱夜市這個週末不會營業。檢查人員發現將近一半的攤位沒有消防設備，市府星期三下令關閉。一位市府官員說：「從春天到現在已警告三次。」攤商說設備對小生意來說太貴。市府現在願意補助一半，順利的話，遊客月底前又能吃到蚵仔煎了。
+T: A twelve-year-old girl from Tainan has become the youngest person ever to swim across Sun Moon Lake alone. Chen Yu-ting finished the three-kilometer swim in just over fifty minutes on Sunday. What makes her story special is that two years ago she was afraid of water. After falling into a river on a family trip, she refused even to take a bath. Her grandfather, a former lifeguard, began by asking her to wash the vegetables. "First her hands, then her feet," he told reporters. "I never told her she was learning to swim."
+Q: Why was the girl afraid of water?
++ She had had an accident.
+- She had seen someone drown.
+- Her grandfather had warned her.
+- The lake was much too deep.
+E: 家庭旅行時掉進河裡。
+Z: 台南一位十二歲女孩成為史上獨自游過日月潭最年輕的人。陳雨婷星期天用五十多分鐘游完三公里。特別的是，兩年前她還很怕水。她在家庭旅行時掉進河裡，之後連洗澡都不肯。當過救生員的祖父一開始只請她幫忙洗菜。他告訴記者：「先是手，再來是腳。我從沒跟她說她在學游泳。」
+Q: How did her grandfather help her?
++ He got her used to water little by little.
+- He took her to a swimming school.
+- He promised her a trip to the lake.
+- He told her stories about his old job.
+E: 先洗菜碰手、再碰腳，慢慢習慣水。
+Z: 台南一位十二歲女孩成為史上獨自游過日月潭最年輕的人。陳雨婷星期天用五十多分鐘游完三公里。特別的是，兩年前她還很怕水。她在家庭旅行時掉進河裡，之後連洗澡都不肯。當過救生員的祖父一開始只請她幫忙洗菜。他告訴記者：「先是手，再來是腳。我從沒跟她說她在學游泳。」
+T: And now for something lighter. A bakery in Denmark has found a new way to sell yesterday's bread. Instead of throwing it away, the owner puts it in a glass box by the door with a sign that says "Pay what you think it's worth." To her surprise, many customers pay more than the original price. The money goes to a shelter for homeless people. "Nobody wants to look cheap," she says with a smile, "especially when the box is made of glass."
+Q: What is special about the bread in the box?
++ Customers decide the price.
+- It is made by homeless people.
+- It is baked in a glass oven.
+- It is given to children for free.
+E: Pay what you think it's worth。
+Z: 接下來是輕鬆的新聞。丹麥一家麵包店找到賣隔夜麵包的新方法。老闆娘不丟掉麵包，而是放在門口的玻璃箱，掛上牌子：「你覺得值多少就付多少。」出乎她意料，很多客人付得比原價還多。錢會捐給街友收容所。她笑著說：「沒人想看起來小氣，尤其箱子是玻璃做的。」
+Q: Why does the owner mention that the box is made of glass?
++ Other people can see how much is paid.
+- The bread stays fresh longer in it.
+- The box was more expensive than wood.
+- Customers sometimes break it.
+E: 透明的箱子別人看得到付多少，所以不好意思付太少。
+Z: 接下來是輕鬆的新聞。丹麥一家麵包店找到賣隔夜麵包的新方法。老闆娘不丟掉麵包，而是放在門口的玻璃箱，掛上牌子：「你覺得值多少就付多少。」出乎她意料，很多客人付得比原價還多。錢會捐給街友收容所。她笑著說：「沒人想看起來小氣，尤其箱子是玻璃做的。」
+T: The weather service has a warning for drivers tonight. Thick fog is expected along the coast from midnight until about eight in the morning. In some places, you may not be able to see more than thirty meters ahead. If you have to travel, turn on your low lights, not your high ones, because high lights will only make the fog look brighter. Ferries to the outer islands have already been canceled until noon.
+Q: What are drivers advised to do?
++ Use their low lights
+- Drive close to the coast
+- Leave before eight o'clock
+- Take the ferry instead
+E: turn on your low lights, not your high ones。
+Z: 氣象單位提醒今晚的駕駛。沿海從半夜到早上八點左右會有濃霧，有些地方能見度不到三十公尺。若必須出門，請開近光燈，不要開遠光燈，因為遠光燈只會讓霧看起來更亮。往外島的渡輪已全部停駛到中午。
+Q: When will ferry service start again?
++ At noon
+- At midnight
+- At eight in the morning
+- At six in the evening
+E: canceled until noon ＝ 停到中午。
+Z: 氣象單位提醒今晚的駕駛。沿海從半夜到早上八點左右會有濃霧，有些地方能見度不到三十公尺。若必須出門，請開近光燈，不要開遠光燈，因為遠光燈只會讓霧看起來更亮。往外島的渡輪已全部停駛到中午。
+
+@@ hl-talk8|talk|中高級談話 8：看表格二|drill
+D: =City Pool Classes
+D: Class|Level|Fee
+D: A|Beginner|$1,200
+D: B|Beginner|$1,800
+D: C|Middle|$1,500
+D: D|Advanced|$2,000
+T: Thank you for calling the City Pool. Summer classes begin on July fifth. If you cannot swim at all, please choose one of our two beginner classes. The cheaper one has twenty students, while the other has only eight, so you will get more help from the teacher. People who can already swim fifty meters should sign up for the middle level. Unfortunately, the advanced class is full. However, a second advanced class may open in August if at least ten people ask for it.
+Q: Look at the table. Which class is best for a beginner who wants more attention?
++ Class B
+- Class A
+- Class C
+- Class D
+E: 八個人的小班是較貴的初級班，就是 B（1,800）。
+Z: 感謝來電市立游泳池。夏季課程七月五日開始。完全不會游的人請選兩個初級班之一。便宜的那班有二十人，另一班只有八人，老師能多照顧你。已經能游五十公尺的人請報中級班。可惜進階班已額滿，不過若至少有十人要求，八月可能加開第二班。
+Q: What must happen before a new advanced class opens?
++ Enough people must request it.
+- The pool must be repaired.
+- Another teacher must be hired.
+- The July classes must be full.
+E: if at least ten people ask for it。
+Z: 感謝來電市立游泳池。夏季課程七月五日開始。完全不會游的人請選兩個初級班之一。便宜的那班有二十人，另一班只有八人，老師能多照顧你。已經能游五十公尺的人請報中級班。可惜進階班已額滿，不過若至少有十人要求，八月可能加開第二班。
+D: =Today's Ferry Times
+D: Ferry|To|Leaves
+D: 1|Green Island|09:00
+D: 2|Orchid Island|09:30
+D: 3|Green Island|11:30
+D: 4|Orchid Island|13:00
+T: Good morning, ladies and gentlemen. We have two changes to today's schedule. Because of high waves, the morning ferry to Orchid Island will not run. If you hold a ticket for that ferry, you may use it on the one o'clock ferry instead. The second change is for those going to Green Island. The nine o'clock ferry is running as planned, but the later one will leave half an hour early so that it can return before the wind picks up. Please be at Gate 3 fifteen minutes before you leave.
+Q: Look at the table. Which ferry has been canceled?
++ Ferry 2
+- Ferry 1
+- Ferry 3
+- Ferry 4
+E: 早上往蘭嶼的是 09:30 的 2 號船。
+Z: 各位早安。今天的船班有兩項變動。因浪大，早上往蘭嶼的船停駛，持票的旅客可改搭一點的船。第二項是往綠島的旅客：九點的船照常，但較晚那班會提早半小時開，好在起風前返回。請在開船前十五分鐘到三號門。
+Q: What time will Ferry 3 leave today?
++ 11:00
+- 11:30
+- 11:45
+- 12:00
+E: 原定 11:30，提早半小時，變 11:00。
+Z: 各位早安。今天的船班有兩項變動。因浪大，早上往蘭嶼的船停駛，持票的旅客可改搭一點的船。第二項是往綠島的旅客：九點的船照常，但較晚那班會提早半小時開，好在起風前返回。請在開船前十五分鐘到三號門。
+D: =Office Move
+D: Department|Floor|Moving day
+D: Sales|3F|Mon.
+D: Accounting|4F|Tue.
+D: Design|5F|Wed.
+D: Personnel|5F|Thu.
+T: Good afternoon, everyone. As you know, we're moving to the new building next week. Please have everything packed by five o'clock the day before your department moves. The movers will take your boxes and computers, but not your plants, so please carry those yourselves. There's one change to the list you received. The internet on the fifth floor won't be ready until Thursday, so the design team will move one day later, together with personnel. If you have questions, talk to Ms. Wu, not to the movers.
+Q: Look at the table. By when must the design team finish packing?
++ Wednesday at five
+- Tuesday at five
+- Thursday at five
+- Monday at five
+E: 設計部改星期四搬，前一天星期三下午五點前要打包好。
+Z: 大家午安。下週要搬到新大樓。請在你們部門搬遷的前一天下午五點前打包好。搬家公司會搬箱子和電腦，但不搬植物，請自己帶。名單有一處更改：五樓網路星期四才會好，所以設計部晚一天，和人事部一起搬。有問題請找吳小姐，不要找搬家公司。
+Q: What should employees carry by themselves?
++ Their plants
+- Their computers
+- Their desks
+- Their boxes
+E: not your plants, so please carry those yourselves。
+Z: 大家午安。下週要搬到新大樓。請在你們部門搬遷的前一天下午五點前打包好。搬家公司會搬箱子和電腦，但不搬植物，請自己帶。名單有一處更改：五樓網路星期四才會好，所以設計部晚一天，和人事部一起搬。有問題請找吳小姐，不要找搬家公司。
+T: Welcome back to Money Matters. Today's question comes from a listener who has just started her first job and wants to save, but always finds her pocket empty by the twentieth. My advice is simple. Don't save what is left after spending. Spend what is left after saving. On the day you get paid, move ten percent into a different account, one without a card. Treat it like a phone bill, something you have no choice about. After three months, most people say they don't even notice that the money is gone.
+Q: What is the listener's problem?
++ She runs out of money every month.
+- She cannot find a job she likes.
+- She forgot to pay her phone bill.
+- She lost the card for her account.
+E: 每到二十號口袋就空了。
+Z: 歡迎回到「錢的事」。今天的問題來自一位剛開始第一份工作的聽眾，她想存錢，但每到二十號口袋就空了。我的建議很簡單：不要存花剩的錢，要花存剩的錢。發薪那天就把一成轉到另一個沒有卡片的帳戶，把它當成電話費，沒得選。三個月後，大多數人都說根本沒感覺錢少了。
+Q: What does the speaker advise her to do?
++ Put money away on payday
+- Use a credit card less often
+- Ask her boss for a raise
+- Write down everything she buys
+E: On the day you get paid, move ten percent。payday ＝ 發薪日。
+Z: 歡迎回到「錢的事」。今天的問題來自一位剛開始第一份工作的聽眾，她想存錢，但每到二十號口袋就空了。我的建議很簡單：不要存花剩的錢，要花存剩的錢。發薪那天就把一成轉到另一個沒有卡片的帳戶，把它當成電話費，沒得選。三個月後，大多數人都說根本沒感覺錢少了。
+
+@@ hl-talk9|talk|中高級談話 9：課堂與演說|drill
+T: Let me start with a question. How many of you checked your phone in the first ten minutes after waking up? Almost everyone. In one experiment, students were asked to leave their phones in another room during a test. Other students kept theirs on the desk, turned off. Which group did better? The first, by a clear margin. The strange thing is that the second group believed the phones hadn't bothered them at all. In other words, even a silent phone takes up some space in your mind.
+Q: What did the experiment show?
++ A phone nearby can hurt performance.
+- Students cannot live without phones.
+- Tests should be given in the morning.
+- Phones are useful for taking notes.
+E: 手機放桌上、即使關機，成績也較差。
+Z: 先問個問題：有多少人醒來十分鐘內就看手機？幾乎每個人。一項實驗中，有些學生考試時把手機放在別的房間，有些則關機放在桌上。哪一組考得好？第一組，差距很明顯。奇怪的是，第二組認為手機完全沒影響他們。換句話說，就算是安靜的手機也會占用一點心思。
+Q: What was surprising about the second group?
++ They did not notice the effect.
+- They used their phones secretly.
+- They finished the test earlier.
+- They asked to change rooms.
+E: 他們以為手機沒有影響。
+Z: 先問個問題：有多少人醒來十分鐘內就看手機？幾乎每個人。一項實驗中，有些學生考試時把手機放在別的房間，有些則關機放在桌上。哪一組考得好？第一組，差距很明顯。奇怪的是，第二組認為手機完全沒影響他們。換句話說，就算是安靜的手機也會占用一點心思。
+T: Good evening, and thank you for this award. When I opened my first school for adults who couldn't read, I had four students and one lamp. One of them was a bus driver named Mr. Hsu. He had driven the same route for twenty years because it was the only one whose signs he could remember. After eight months, he wrote his first letter. It was to his daughter, and it had eleven words in it. She still keeps it in her wallet. People often thank me for teaching. But it was Mr. Hsu who taught me what a letter is worth.
+Q: Why did Mr. Hsu always drive the same route?
++ He could not read other signs.
+- It was close to his home.
+- His daughter lived along it.
+- The company refused to change it.
+E: 不識字，只記得那條路線的站牌。
+Z: 晚安，謝謝頒這個獎。我為不識字的成人開第一所學校時，只有四個學生和一盞燈。其中一位是公車司機徐先生。他二十年都開同一條路線，因為那是他唯一記得住站牌的路線。八個月後，他寫了第一封信，寫給女兒，只有十一個字，她至今還放在錢包裡。大家常謝我教書，但教會我一封信值多少的，是徐先生。
+Q: What does the speaker mainly want to express?
++ She has learned from her students.
+- She is tired of teaching adults.
+- She wishes she had written more letters.
+- She thinks bus drivers deserve better pay.
+E: 最後一句：是徐先生教會她一封信的價值。
+Z: 晚安，謝謝頒這個獎。我為不識字的成人開第一所學校時，只有四個學生和一盞燈。其中一位是公車司機徐先生。他二十年都開同一條路線，因為那是他唯一記得住站牌的路線。八個月後，他寫了第一封信，寫給女兒，只有十一個字，她至今還放在錢包裡。大家常謝我教書，但教會我一封信值多少的，是徐先生。
+T: Before we begin today's lab, let's talk about safety. Last week, someone poured water into acid. Remember, always add acid to water, never the other way around. Otherwise, the liquid may boil and jump out of the glass. Wear your goggles at all times, even when you're only watching. And if something gets on your skin, don't look for me first. Run it under cold water for fifteen minutes, and have your partner come and get me.
+Q: What mistake did someone make last week?
++ They mixed things in the wrong order.
+- They forgot to wear their goggles.
+- They broke a glass on the floor.
+- They left the water running all day.
+E: 應該酸加水，卻把水倒進酸。
+Z: 開始今天的實驗前，先談安全。上週有人把水倒進酸裡。記住，永遠是把酸加進水，絕不能反過來，不然液體可能沸騰噴出杯子。隨時戴護目鏡，只是在旁邊看也要戴。如果有東西沾到皮膚，不要先來找我，先用冷水沖十五分鐘，請同伴來叫我。
+Q: What should students do first if acid touches their skin?
++ Wash it with cold water
+- Go and find the teacher
+- Cover it with a cloth
+- Take off their goggles
+E: Run it under cold water for fifteen minutes，請同伴去叫老師。
+Z: 開始今天的實驗前，先談安全。上週有人把水倒進酸裡。記住，永遠是把酸加進水，絕不能反過來，不然液體可能沸騰噴出杯子。隨時戴護目鏡，只是在旁邊看也要戴。如果有東西沾到皮膚，不要先來找我，先用冷水沖十五分鐘，請同伴來叫我。
+T: We think of maps as facts, but every map is a choice. When you turn the round earth into a flat picture, something has to be wrong. On the map in most classrooms, Greenland looks as big as Africa. In fact, Africa is about fourteen times larger. The man who drew this kind of map in 1569 was not trying to fool anyone. He was making it for sailors, who cared about direction, not size. So when you look at a map, don't ask whether it is right. Ask what it was made for.
+Q: Why is Greenland mentioned?
++ To show that maps can mislead us
+- To describe a sailor's journey
+- To explain where the map was found
+- To compare the weather in two places
+E: 格陵蘭看起來和非洲一樣大，是地圖失真的例子。
+Z: 我們以為地圖是事實，但每張地圖都是一種選擇。把圓的地球變成平面圖，一定有地方會錯。大多數教室裡的地圖上，格陵蘭看起來和非洲一樣大，其實非洲大約大十四倍。1569 年畫這種地圖的人不是想騙人，他是為水手畫的，水手在乎方向，不在乎大小。所以看地圖時，別問它對不對，要問它是為了什麼而做的。
+Q: What was the map of 1569 good at showing?
++ Direction
+- Size
+- Distance
+- Population
+E: 水手在乎方向，不在乎大小。
+Z: 我們以為地圖是事實，但每張地圖都是一種選擇。把圓的地球變成平面圖，一定有地方會錯。大多數教室裡的地圖上，格陵蘭看起來和非洲一樣大，其實非洲大約大十四倍。1569 年畫這種地圖的人不是想騙人，他是為水手畫的，水手在乎方向，不在乎大小。所以看地圖時，別問它對不對，要問它是為了什麼而做的。
+
+@@ hm3-talk|talk|第三部分　簡短談話|hm3
+T: Hello, this is a message for Ms. Tsai. I'm calling from Bright Dental Clinic. You have an appointment with Dr. Lo this Thursday at three. I'm afraid Dr. Lo has hurt his hand and won't be able to see patients for two weeks. We can either move you to Dr. Kuo at the same time, or find another day for you after the twentieth. Please call us back by tomorrow noon. If we don't hear from you, we'll keep your place with Dr. Kuo.
+Q: Why is the woman calling?
++ To explain a change
+- To ask for a payment
+- To remind Ms. Tsai to brush her teeth
+- To offer Ms. Tsai a job
+E: 羅醫師受傷，預約要更動。
+Z: 蔡小姐您好，這裡是光明牙醫。您預約了這星期四三點看羅醫師。很遺憾羅醫師手受傷，兩週內無法看診。我們可以把您換給郭醫師，時間不變，或改到二十號以後。請在明天中午前回電，若沒收到回覆，就先幫您保留郭醫師的時段。
+Q: What will happen if Ms. Tsai does nothing?
++ She will see a different dentist.
+- She will lose her appointment.
+- She will be called again on Thursday.
+- She will have to wait for two weeks.
+E: 沒回電就保留郭醫師的時段。
+Z: 蔡小姐您好，這裡是光明牙醫。您預約了這星期四三點看羅醫師。很遺憾羅醫師手受傷，兩週內無法看診。我們可以把您換給郭醫師，時間不變，或改到二十號以後。請在明天中午前回電，若沒收到回覆，就先幫您保留郭醫師的時段。
+D: =Mountain Lodge Activities
+D: Time|Activity|Place
+D: 06:00|Bird walk|Front gate
+D: 09:30|Tea picking|Hillside farm
+D: 14:00|Paper making|Craft room
+D: 19:30|Star watching|Roof
+T: Good evening, and welcome to the lodge. You'll find tomorrow's program on your table. A few notes before you go to your rooms. The first activity starts early, so breakfast boxes will be ready at the front gate. For the farm visit, please wear long pants, as there are insects. The afternoon class is limited to twelve people, so sign up tonight if you're interested. Finally, clouds are expected tomorrow evening. If we can't see anything from the roof, we'll meet in the craft room for a film instead.
+Q: Look at the table. Which activity do guests need to sign up for?
++ Paper making
+- Bird walk
+- Tea picking
+- Star watching
+E: The afternoon class ＝ 14:00 的造紙課，限十二人。
+Z: 晚安，歡迎來到山莊。明天的活動表在桌上，回房前提醒幾件事。第一項活動很早，早餐盒會放在大門口。農場參觀請穿長褲，因為有蟲。下午的課限十二人，有興趣請今晚報名。最後，明晚預計有雲，如果屋頂看不到東西，就改到工藝教室看電影。
+Q: Where will guests go if the sky is cloudy at night?
++ To the craft room
+- To the roof
+- To the front gate
+- To their own rooms
+E: 改到 craft room 看電影。
+Z: 晚安，歡迎來到山莊。明天的活動表在桌上，回房前提醒幾件事。第一項活動很早，早餐盒會放在大門口。農場參觀請穿長褲，因為有蟲。下午的課限十二人，有興趣請今晚報名。最後，明晚預計有雲，如果屋頂看不到東西，就改到工藝教室看電影。
+T: This is Radio Seven, and I'm standing outside the old post office, where about two hundred people have been waiting since dawn. They're not here to mail letters. The post office is selling a new stamp today, one that shows the wrong flag. The mistake was found only last night, and officials have decided to stop selling the stamp at noon. Collectors say that one of these may be worth a hundred times its price in a few years. One man told me he drove four hours to get here. The line, I'm told, now goes around the block twice.
+Q: Why are people so eager to buy the stamp?
++ It has a printing mistake.
+- It is the oldest in the country.
+- It is being given away for free.
+- It was designed by a famous artist.
+E: 印錯旗子又快停售，所以可能很值錢。
+Z: 這裡是第七電台，我在老郵局外面，大約兩百人從清晨就在排隊。他們不是來寄信的。郵局今天發售一款新郵票，上面的旗子印錯了。昨晚才發現錯誤，官方決定中午停售。收藏家說，這種郵票幾年後可能值原價的一百倍。有位男子說他開了四小時的車來。聽說隊伍已經繞了街區兩圈。
+Q: What will happen at noon?
++ The sale will end.
+- The post office will open.
+- The price will be raised.
+- A new stamp will be shown.
+E: stop selling the stamp at noon。
+Z: 這裡是第七電台，我在老郵局外面，大約兩百人從清晨就在排隊。他們不是來寄信的。郵局今天發售一款新郵票，上面的旗子印錯了。昨晚才發現錯誤，官方決定中午停售。收藏家說，這種郵票幾年後可能值原價的一百倍。有位男子說他開了四小時的車來。聽說隊伍已經繞了街區兩圈。
+T: Are you tired of cooking after a long day? With FreshBox, a week of dinners arrives at your door every Sunday. We wash and cut the vegetables. You do the fun part. Every meal takes less than twenty minutes, and there's almost nothing to clean up. New customers get the first box at half price. There is no contract, so you can stop whenever you like. Just remember to tell us by Wednesday, or the next box will already be on its way. FreshBox. You cook. We do the rest.
+Q: What does FreshBox deliver?
++ Food that is ready to be cooked
+- Hot meals from restaurants
+- Tools for cleaning a kitchen
+- Videos of cooking lessons
+E: 菜洗好切好，客人自己煮。
+Z: 忙了一天懶得煮飯嗎？FreshBox 每星期天把一週的晚餐送到您家。菜我們洗好切好，好玩的部分留給您。每餐不到二十分鐘，幾乎不用收拾。新客戶第一箱半價，沒有合約，隨時可停，只要記得在星期三前告訴我們，不然下一箱就已經在路上了。FreshBox，您來煮，其他交給我們。
+Q: What should customers do if they want to stop?
++ Let the company know by Wednesday
+- Send back the last box on Sunday
+- Pay half the price of a box
+- Finish the contract first
+E: tell us by Wednesday。
+Z: 忙了一天懶得煮飯嗎？FreshBox 每星期天把一週的晚餐送到您家。菜我們洗好切好，好玩的部分留給您。每餐不到二十分鐘，幾乎不用收拾。新客戶第一箱半價，沒有合約，隨時可停，只要記得在星期三前告訴我們，不然下一箱就已經在路上了。FreshBox，您來煮，其他交給我們。
+T: Good morning, team. First, the good news. Our customer satisfaction score went up from seventy-eight to eighty-five. The bad news is that we still take too long to answer the phone. Customers wait six minutes on average, and one in five hangs up before we get to them. So, starting next Monday, we'll try something new. Instead of waiting, customers can leave their number, and we'll call them back within an hour. I know some of you worry that this means more work. Let's try it for a month and look at the numbers together.
+Q: What problem does the speaker talk about?
++ Callers have to wait too long.
+- Customers are less satisfied than before.
+- Workers are making fewer calls.
+- The phones have stopped working.
+E: 平均等六分鐘，五分之一的人掛斷。
+Z: 大家早。先說好消息，顧客滿意度從七十八分升到八十五分。壞消息是我們接電話還是太慢，客人平均等六分鐘，每五人就有一人在接通前掛斷。所以下週一開始試新做法：客人不用等，留下號碼，我們一小時內回電。我知道有人擔心工作變多。先試一個月，再一起看數字。
+Q: What does the speaker say to those who are worried?
++ The change will be reviewed after a month.
+- They will be paid for the extra work.
+- They can choose not to take part.
+- The company will hire more people.
+E: Let's try it for a month and look at the numbers together。
+Z: 大家早。先說好消息，顧客滿意度從七十八分升到八十五分。壞消息是我們接電話還是太慢，客人平均等六分鐘，每五人就有一人在接通前掛斷。所以下週一開始試新做法：客人不用等，留下號碼，我們一小時內回電。我知道有人擔心工作變多。先試一個月，再一起看數字。
+T: Many people believe that goldfish have a memory of only three seconds. It's a good story, but it isn't true. In one study, scientists played a sound every time they fed their fish. After a month, the fish swam to the top whenever they heard the sound. Then the scientists stopped for five months. When they played it again, the fish still remembered. So why does the story live on? Perhaps because it makes us feel better about keeping an animal in a small glass bowl. If it forgets everything, how could it ever be bored?
+Q: What did the fish learn to do in the study?
++ Connect a sound with food
+- Swim faster than before
+- Find their way out of a bowl
+- Tell scientists apart by voice
+E: 聽到聲音就游上來等吃的。
+Z: 很多人相信金魚只有三秒記憶。這故事很好聽，但不是真的。一項研究中，科學家每次餵魚都播放聲音，一個月後，魚一聽到聲音就游到水面。之後停了五個月，再播放時，魚還記得。那為什麼這說法還在流傳？也許因為它讓我們養一隻動物在小玻璃缸裡時比較心安。如果牠什麼都忘記，怎麼會無聊呢？
+Q: How long did the fish remember the sound?
++ At least five months
+- About three seconds
+- Less than one month
+- Exactly one year
+E: 停了五個月仍記得。
+Z: 很多人相信金魚只有三秒記憶。這故事很好聽，但不是真的。一項研究中，科學家每次餵魚都播放聲音，一個月後，魚一聽到聲音就游到水面。之後停了五個月，再播放時，魚還記得。那為什麼這說法還在流傳？也許因為它讓我們養一隻動物在小玻璃缸裡時比較心安。如果牠什麼都忘記，怎麼會無聊呢？
+Q: According to the speaker, why do people like the story?
++ It makes them feel less guilty.
+- It helps them train their pets.
+- It was written by a scientist.
+- It saves them money on food.
+E: 認為魚什麼都忘，就不會覺得把牠養在小缸裡很可憐。
+Z: 很多人相信金魚只有三秒記憶。這故事很好聽，但不是真的。一項研究中，科學家每次餵魚都播放聲音，一個月後，魚一聽到聲音就游到水面。之後停了五個月，再播放時，魚還記得。那為什麼這說法還在流傳？也許因為它讓我們養一隻動物在小玻璃缸裡時比較心安。如果牠什麼都忘記，怎麼會無聊呢？
+T: Good afternoon, shoppers. In ten minutes, our bakery on the ground floor will begin its evening sale. All bread and cakes made today will be half price until they're gone. Members can also pick up a free coffee on the second floor by showing the app. Please note that the escalator between the second and third floors is out of service. Use the elevator next to the bookstore instead. We close at nine thirty tonight, half an hour earlier than usual, because of the holiday.
+Q: What time does the store usually close?
++ Ten o'clock
+- Nine o'clock
+- Nine thirty
+- Ten thirty
+E: 今天 9:30，比平常早半小時，所以平常是 10:00。
+Z: 各位顧客午安。十分鐘後，一樓麵包店開始晚間特賣，今天做的麵包蛋糕全部半價，賣完為止。會員出示應用程式還能到二樓領一杯免費咖啡。請注意，二樓到三樓的手扶梯停用，請改搭書店旁的電梯。因為節日，今晚九點半打烊，比平常早半小時。
+Q: How can a shopper get from the second to the third floor now?
++ By taking the elevator
+- By using the escalator
+- By going through the bakery
+- By leaving through the bookstore
+E: 手扶梯停用，改搭書店旁的電梯。
+Z: 各位顧客午安。十分鐘後，一樓麵包店開始晚間特賣，今天做的麵包蛋糕全部半價，賣完為止。會員出示應用程式還能到二樓領一杯免費咖啡。請注意，二樓到三樓的手扶梯停用，請改搭書店旁的電梯。因為節日，今晚九點半打烊，比平常早半小時。
+
+@@ hm4-talk|talk|第三部分　簡短談話|hm4
+T: Hi, Mark, it's Julie from the design team. I'm at the printer's, and there's a problem with the poster. The date says Saturday, March ninth, but the ninth is a Sunday this year. They start printing in half an hour, and I need to know which one is correct, the day or the date. I've tried Ms. Lin, but she's in a meeting. Please don't send me an email because I left my computer at the office. Just call me on this number.
+Q: What is wrong with the poster?
++ The day and the date do not match.
+- The picture is in the wrong place.
+- The printer used the wrong color.
+- The company's name is misspelled.
+E: 九號其實是星期天，星期和日期對不上。
+Z: 嗨 Mark，我是設計部的 Julie。我在印刷廠，海報有問題。上面寫三月九日星期六，但今年九號是星期天。半小時後就要開始印了，我得知道是星期對還是日期對。我找過林小姐，但她在開會。請不要寄電子郵件，我電腦留在辦公室，直接打這支電話。
+Q: How does Julie want Mark to reply?
++ By phone
+- By email
+- In person
+- Through Ms. Lin
+E: Just call me on this number。
+Z: 嗨 Mark，我是設計部的 Julie。我在印刷廠，海報有問題。上面寫三月九日星期六，但今年九號是星期天。半小時後就要開始印了，我得知道是星期對還是日期對。我找過林小姐，但她在開會。請不要寄電子郵件，我電腦留在辦公室，直接打這支電話。
+T: Welcome to the Glass House, one of the strangest homes of the last century. As you can see, all four walls are made of glass. The owner loved the forest and said that his wallpaper changed every season. But living here was not as easy as it looks in photographs. It was freezing in winter and burning hot in summer, and birds kept flying into the walls. His wife lasted eleven months. She then had a small brick cottage built behind those trees, and that is where we'll have tea after the tour.
+Q: What did the owner mean by his "wallpaper"?
++ The view of the trees
+- The paintings on the wall
+- The photographs of his wife
+- The paper he bought each season
+E: 透過玻璃看到的森林每季變化。
+Z: 歡迎來到玻璃屋，上個世紀最奇怪的住宅之一。如您所見，四面牆都是玻璃。屋主熱愛森林，說他的壁紙每一季都會換。但住在這裡沒有照片上那麼輕鬆，冬天極冷、夏天極熱，鳥還一直撞上牆。他太太撐了十一個月，之後在樹林後面蓋了一間小磚屋，導覽後我們就在那裡喝茶。
+Q: What can be inferred about the owner's wife?
++ She did not enjoy living in the house.
+- She designed the glass walls herself.
+- She stayed there longer than her husband.
+- She was afraid of the birds in the forest.
+E: 撐了十一個月就另外蓋磚屋住。
+Z: 歡迎來到玻璃屋，上個世紀最奇怪的住宅之一。如您所見，四面牆都是玻璃。屋主熱愛森林，說他的壁紙每一季都會換。但住在這裡沒有照片上那麼輕鬆，冬天極冷、夏天極熱，鳥還一直撞上牆。他太太撐了十一個月，之後在樹林後面蓋了一間小磚屋，導覽後我們就在那裡喝茶。
+D: =Lunch Specials
+D: Day|Special|Price
+D: Mon.|Beef noodles|$150
+D: Tue.|Curry chicken|$130
+D: Wed.|Fried fish|$160
+D: Thu.|Vegetable pie|$120
+T: Hello, everyone. This is Oliver from the school cafeteria. Due to last week's typhoon, vegetable prices have gone through the roof. We won't raise our prices, but we do have to change the menu. This week, the cheapest special will be replaced by egg fried rice at the same price. Also, please note that Wednesday is Sports Day, so lunch will be served in the gym from eleven thirty, not here. Those of you who have already bought a weekly ticket don't need to do anything.
+Q: Look at the table. On which day will egg fried rice be served?
++ Thursday
+- Monday
+- Tuesday
+- Wednesday
+E: 最便宜的特餐是星期四 120 元的蔬菜派。
+Z: 大家好，我是學校餐廳的 Oliver。上週颱風讓菜價飆漲。我們不會漲價，但得改菜單。本週最便宜的特餐會換成蛋炒飯，價格不變。另外，星期三是運動會，午餐改在體育館，十一點半開始，不在這裡。已經買週票的人不用做任何事。
+Q: Why is the menu being changed?
++ Vegetables have become expensive.
+- Students did not like the pie.
+- The cafeteria was damaged by a storm.
+- The cook will be away on Sports Day.
+E: 颱風後菜價飆漲。go through the roof ＝ 暴漲。
+Z: 大家好，我是學校餐廳的 Oliver。上週颱風讓菜價飆漲。我們不會漲價，但得改菜單。本週最便宜的特餐會換成蛋炒飯，價格不變。另外，星期三是運動會，午餐改在體育館，十一點半開始，不在這裡。已經買週票的人不用做任何事。
+T: Tonight on "Second Chances," we meet Carlos Medina, who spent nine years in prison and now runs one of the most popular bakeries in the city. Every person who works for him has also been in prison. "Nobody would hire me," he says, "so I hired myself." At first, neighbors signed a paper asking him to leave. Today, the woman who started that paper comes in every morning for coffee. In the next half hour, we'll find out what changed her mind.
+Q: What is special about the workers at the bakery?
++ They have all been in prison.
+- They are all from one family.
+- They work there without pay.
+- They were trained on a TV show.
+E: Every person who works for him has also been in prison。
+Z: 今晚的「第二次機會」要認識 Carlos Medina。他坐了九年牢，現在經營全市最受歡迎的麵包店之一，員工也全都坐過牢。他說：「沒人肯用我，所以我雇用自己。」起初鄰居連署要他離開，如今發起連署的那位女士每天早上都來喝咖啡。接下來半小時，我們來看看是什麼改變了她。
+Q: What will listeners probably hear next?
++ Why a neighbor now likes the bakery
+- How to bake bread at home
+- Why Carlos was sent to prison
+- Where the new bakery will open
+E: 接下來要說什麼改變了那位女士的想法。
+Z: 今晚的「第二次機會」要認識 Carlos Medina。他坐了九年牢，現在經營全市最受歡迎的麵包店之一，員工也全都坐過牢。他說：「沒人肯用我，所以我雇用自己。」起初鄰居連署要他離開，如今發起連署的那位女士每天早上都來喝咖啡。接下來半小時，我們來看看是什麼改變了她。
+T: Good morning, class. Your essays were interesting, but I noticed one habit that I'd like you to break. Eighteen of you began with "Since the beginning of time." Unless you're writing about the stars, don't. Start with something small and real, such as a person, a place, or a number. One student wrote, "My grandfather owned two shirts." I wanted to keep reading at once. So for next week, I don't want a new essay. I want ten different first sentences for the essay you've already written.
+Q: What is the speaker's main point?
++ Good writing begins with a clear detail.
+- Essays should be about family members.
+- Students should write about the past.
+- Long sentences are better than short ones.
+E: Start with something small and real。
+Z: 同學早。你們的文章很有趣，但我注意到一個該改的習慣：有十八個人用「自古以來」開頭。除非你寫的是星星，不然別這樣。用小而真實的東西開頭，例如一個人、一個地方或一個數字。有位同學寫：「我爺爺有兩件襯衫。」我馬上想讀下去。所以下週我不要新文章，我要你為已寫好的文章寫十個不同的開頭。
+Q: What do the students have to do for next week?
++ Write several new beginnings
+- Finish a completely new essay
+- Read ten essays by classmates
+- Interview their grandparents
+E: ten different first sentences。
+Z: 同學早。你們的文章很有趣，但我注意到一個該改的習慣：有十八個人用「自古以來」開頭。除非你寫的是星星，不然別這樣。用小而真實的東西開頭，例如一個人、一個地方或一個數字。有位同學寫：「我爺爺有兩件襯衫。」我馬上想讀下去。所以下週我不要新文章，我要你為已寫好的文章寫十個不同的開頭。
+T: Passengers on Flight 306 to Tokyo, may I have your attention, please? Your plane is ready, but one of our crew members has become ill, and we are waiting for someone to replace her. We expect to begin boarding at about four fifteen, forty minutes later than planned. As an apology, we are offering everyone a drink and a snack at the café opposite Gate 12. Please show your boarding pass. The gate has not changed, so please do not go too far.
+Q: Why has the flight been delayed?
++ A member of the crew is sick.
+- The plane needs to be repaired.
+- The weather in Tokyo is bad.
+- The gate has been changed.
+E: one of our crew members has become ill。
+Z: 306 號班機往東京的旅客請注意。飛機已準備好，但一位組員身體不適，我們在等人接替。預計四點十五分左右開始登機，比原定晚四十分鐘。為表歉意，十二號登機門對面的咖啡店提供每人一份飲料點心，請出示登機證。登機門沒有更改，請不要走遠。
+Q: What was the original boarding time?
++ 3:35
+- 3:15
+- 4:15
+- 4:55
+E: 4:15 往前推 40 分鐘 ＝ 3:35。
+Z: 306 號班機往東京的旅客請注意。飛機已準備好，但一位組員身體不適，我們在等人接替。預計四點十五分左右開始登機，比原定晚四十分鐘。為表歉意，十二號登機門對面的咖啡店提供每人一份飲料點心，請出示登機證。登機門沒有更改，請不要走遠。
+T: When people ask me how I climbed the highest mountain on seven continents, they expect a story about courage. The truth is less exciting. I'm slow. On every trip, I'm usually the last to reach the camp. But slow climbers don't get sick from the height as often, and they save their strength for the day it counts. On my fourth mountain, five people passed me on the way up, laughing. I passed all five of them the next morning, sitting in the snow. I wasn't laughing. I gave them my hot tea.
+Q: What does the speaker say about being slow?
++ It can be an advantage.
+- It nearly cost him his life.
+- It made his friends angry.
+- It was caused by an illness.
+E: 慢的人較少高山症，也能保留體力。
+Z: 大家問我怎麼爬完七大洲最高峰，都以為會聽到勇氣的故事。真相沒那麼精彩：我很慢。每次我通常都是最後一個到營地。但慢的人比較不會得高山症，也能把體力留到關鍵的那天。爬第四座山時，五個人笑著超過我。隔天早上，我經過坐在雪地裡的他們五個。我沒有笑，我把熱茶給了他們。
+Q: What probably happened to the five people?
++ They were too tired or sick to go on.
+- They reached the top before him.
+- They went back to get more tea.
+- They stopped to wait for the speaker.
+E: 隔天早上坐在雪地裡，表示走不動了。
+Z: 大家問我怎麼爬完七大洲最高峰，都以為會聽到勇氣的故事。真相沒那麼精彩：我很慢。每次我通常都是最後一個到營地。但慢的人比較不會得高山症，也能把體力留到關鍵的那天。爬第四座山時，五個人笑著超過我。隔天早上，我經過坐在雪地裡的他們五個。我沒有笑，我把熱茶給了他們。
+Q: What kind of person does the speaker seem to be?
++ Kind and patient
+- Proud and noisy
+- Nervous and careless
+- Lazy and selfish
+E: 慢慢走，又把熱茶給笑過他的人。
+Z: 大家問我怎麼爬完七大洲最高峰，都以為會聽到勇氣的故事。真相沒那麼精彩：我很慢。每次我通常都是最後一個到營地。但慢的人比較不會得高山症，也能把體力留到關鍵的那天。爬第四座山時，五個人笑著超過我。隔天早上，我經過坐在雪地裡的他們五個。我沒有笑，我把熱茶給了他們。

@@ -677,3 +677,130 @@ Q: The medicine is effective. ___, it may cause sleepiness.|However|Thus|Similar
 Q: He is a vegetarian. ___, he doesn't eat meat.|In other words|In addition|Nevertheless|Meanwhile|換句話說明同一件事。
 Q: Prices have doubled in five years. ___, wages have hardly changed.|Meanwhile|Therefore|For example|Likewise|同一段時間裡的另一件事，形成對照，用 Meanwhile。
 Q: Smoking harms the smoker. ___, it affects the people nearby.|Furthermore|Instead|On the contrary|Otherwise|再補充一個壞處，用 Furthermore。
+## 時態進階：未來完成與完成進行|到某個時間點「已經做了多久」，用完成進行；到未來某時「會做完」，用 will have p.p.。
+R: 到未來某時會做完：*by ＋ 未來時間*（by next June）→ *will have p.p.*
+R: 強調一直在做：到現在 → *have been V-ing*；到過去某時 → *had been V-ing*
+R: 第幾次做：*This is the first time* → *have p.p.*；*It was the first time* → *had p.p.*
+R: *It is (high) time* ＋ S ＋ 過去式：該做卻還沒做
+X: By next June, I will have worked here for ten years.|到明年六月，我就在這裡工作滿十年了。
+X: They had been waiting for an hour when the bus finally came.|公車終於來時，他們已經等了一小時。
+W: By the time you will arrive, we will have left.|By the time you arrive, we will have left.|by the time 的子句用現在式代替未來式。
+T: 看到 by the time，先看它後面是現在式還是過去式：現在式 → 主句 will have p.p.；過去式 → 主句 had p.p.。
+Q: By the end of this month, she ___ all five of his novels.|will have read|has read|reads|had read|by ＋ 未來時間，用 will have p.p.。
+Q: He looked tired because he ___ all night.|had been driving|has been driving|will be driving|drives|看起來累是過去，開車更早就開始並持續，用 had been V-ing。
+Q: By the time the police arrived, the thief ___.|had escaped|has escaped|will have escaped|escapes|arrived 是過去式，更早發生的用 had p.p.。
+Q: This is the first time I ___ in a helicopter.|have flown|flew|had flown|will fly|This is the first time ＋ have p.p.。
+Q: It's high time you ___ your room.|cleaned|clean|have cleaned|will clean|It's high time ＋ S ＋ 過去式，表示早該做了。
+Q: How long ___ English when you moved to London?|had you been learning|have you been learning|do you learn|will you learn|when you moved 是過去，之前一直在學，用過去完成進行。
+Q: Don't call me at nine. I ___ a movie with my kids then.|will be watching|will have watched|watch|have been watching|未來某一刻「正在做」，用 will be V-ing。
+Q: Prices ___ since the beginning of the year, and they show no sign of stopping.|have been rising|had been rising|rose|were rising|since ＋ 到現在還沒停，用 have been V-ing。
+Q: By the time you ___ this letter, I will have left the country.|read|will read|have been reading|had read|by the time 子句用現在式代替未來。
+Q: It was the second time that he ___ his passport.|had lost|has lost|loses|would lose|It was the … time ＋ had p.p.。
+Q: Next Friday, my parents ___ married for thirty years.|will have been|have been|will be|had been|到下週五滿三十年，用 will have been。
+Q: We ___ dinner when the lights went out.|were having|have had|had been had|are having|停電那一刻正在吃飯，用過去進行式。
+## 介系詞進階：固定搭配|介系詞不靠翻譯，跟著前面的動詞、形容詞、名詞一起背。
+R: 動詞：*consist of, result in, result from, object to, specialize in, substitute A for B*
+R: 形容詞：*be aware of, be capable of, be subject to, be independent of, be familiar with*
+R: 名詞：*a solution to, a demand for, an increase in, an exception to, access to*
+R: to 是介系詞，後面接 V-ing：*object to, be used to, devote oneself to, in addition to*
+X: There has been a sharp increase in the demand for clean energy.|對乾淨能源的需求大幅增加。
+X: She devoted her life to helping the poor.|她一生致力於幫助窮人。
+W: He objected to be treated like a child.|He objected to being treated like a child.|object to 的 to 是介系詞，後面用 V-ing。
+T: result in 後面是「結果」，result from 後面是「原因」。先看空格後面是哪一個。
+Q: The accident resulted ___ the driver's carelessness.|from|in|to|of|後面是原因，用 result from。
+Q: Many residents objected to ___ a new road through the park.|building|build|be built|having build|object to 的 to 是介系詞，接 V-ing。
+Q: There is no simple solution ___ this problem.|to|of|for|with|a solution to ＝ …的解決辦法。
+Q: Only members have access ___ the online library.|to|for|with|of|have access to ＝ 可以使用。
+Q: She is quite capable ___ running the office on her own.|of|to|for|in|be capable of ＋ V-ing。
+Q: The team consists ___ five doctors and two nurses.|of|in|by|with|consist of ＝ 由…組成，沒有被動。
+Q: You can substitute honey ___ sugar in this recipe.|for|to|with|by|substitute A for B ＝ 用 A 代替 B。
+Q: The flight schedule is subject ___ change without notice.|to|for|of|with|be subject to ＝ 可能會有…。
+Q: The number of tourists has increased ___ twenty percent since last year.|by|to|in|with|by ＝ 增加的幅度；to ＝ 增加到。
+Q: He insisted ___ paying for the meal himself.|on|to|in|for|insist on ＋ V-ing。
+Q: In addition to ___ English, she speaks fluent French.|teaching|teach|taught|be teaching|in addition to 後面接 V-ing。
+Q: My opinion differs ___ yours on this matter.|from|to|with|of|differ from ＝ 和…不同。
+## 虛主詞與虛受詞 it|真正的主詞太長，就先放一個 it 佔位，把長的移到後面。
+R: 虛主詞：*It is ＋ 形容詞 ＋ (for / of 人) ＋ to V*；*It is ＋ 形容詞 ＋ that…*
+R: 形容「人的個性」用 of：*It is kind of you to help.*；形容「事情」用 for
+R: 虛受詞：*find / make / think / consider ＋ it ＋ 形容詞 ＋ to V*
+R: 整句背：*It takes ＋ 人 ＋ 時間 ＋ to V*；*It occurs to 人 that…*；*It is no use V-ing*
+X: The noise made it impossible to sleep.|噪音讓人無法入睡。
+X: It never occurred to me that she was lying.|我從沒想到她在說謊。
+W: I found difficult to believe his story.|I found it difficult to believe his story.|find ＋ it ＋ 形容詞 ＋ to V，it 不能漏掉。
+T: 看到 make、find、think 後面直接是形容詞，再接 to V，就是少了 it。
+Q: The heavy rain made ___ difficult to see the road.|it|this|that|us|虛受詞 it 代替後面的 to see the road。
+Q: It was careless ___ you to leave the door open.|of|for|to|with|careless 形容人的個性，用 of。
+Q: It is no use ___ about something you can't change.|worrying|to worry|worry|worried|It is no use ＋ V-ing。
+Q: It never ___ to him that someone might be living there.|occurred|happened|reminded|thought|It occurs to 人 that… ＝ 某人想到。
+Q: She ___ it a rule to walk for thirty minutes every day.|makes|does|takes|has|make it a rule to V ＝ 養成…的習慣。
+Q: It is essential that every passenger ___ a life jacket.|wear|wears|wore|is wearing|It is essential that ＋ S ＋ 原形動詞。
+Q: ___ took me three days to put the shelf together.|It|That|This|What|It takes ＋ 人 ＋ 時間 ＋ to V。
+Q: I think ___ necessary to tell him the truth.|it|that|this|what|think it ＋ 形容詞 ＋ to V。
+Q: It is important ___ children to get enough sleep.|for|of|to|by|事情重要，不是形容孩子的個性，用 for。
+Q: ___ is no point in arguing with him.|There|It|That|What|There is no point in ＋ V-ing，這句用 There。
+Q: He took it for ___ that I would lend him the money.|granted|grant|granting|to grant|take it for granted that ＝ 視為理所當然。
+Q: It goes without ___ that safety comes first.|saying|to say|said|say|It goes without saying ＝ 不用說。
+## 指代與省略：that, those, so, do|後面不重複同樣的字，用一個短的字代替。先找它代替誰。
+R: 代替「the ＋ 前面的名詞」：單數用 *that*，複數用 *those*
+R: 代替整句：*I think so.*（我想是）；*I hope not.*（希望不是）
+R: 代替動詞：*do / does / did* 代替前面的動詞；*do so* 代替整個動作
+R: 前面有的字可以省略：*She can sing, but I can't (sing).*；*when (you are) asked*
+X: The population of Taipei is larger than that of Tainan.|台北的人口比台南多。
+X: Few people know him as well as she does.|很少人像她那麼了解他。
+W: The weather here is better than Taipei.|The weather here is better than that in Taipei.|要拿「天氣」比「天氣」，不能拿天氣比城市。
+T: 看到 than 或 as，先問「比的是同一種東西嗎」。不是，就要加 that 或 those。
+Q: The rooms on this floor are smaller than ___ upstairs.|those|that|them|ones|代替 the rooms（複數），用 those。
+Q: The climate of Spain is milder than ___ of Norway.|that|those|it|one|代替 the climate（單數），用 that of。
+Q: "Will it rain tomorrow?" "I hope ___. We're going hiking."|not|so|no|it|希望不要下雨：I hope not。
+Q: Nobody works harder than Emma ___.|does|is|do|has|代替 works，用 does。
+Q: He was told to apologize, but he refused to ___.|do so|do it so|so do|doing so|do so 代替 apologize，to 後面接原形。
+Q: When ___ for his advice, he only smiled.|asked|asking|he asks|to ask|省略 he was：When (he was) asked。
+Q: Don't speak until ___ to.|spoken|speaking|speak|you spoke|省略 you are：until (you are) spoken to。
+Q: If ___, please return the form by Friday.|possible|possibly|it possible|be possible|省略 it is：If (it is) possible。
+Q: I'd like to help, but I don't know ___.|how|how to|to how|how do|省略 to help，只留 how。單獨留 how to 不完整。
+Q: Those ___ in the front row could hear every word.|seated|seating|sit|were seated|省略 who were：Those (who were) seated。
+Q: The two bags look similar, but the blue one costs twice as much as ___.|the other|another|other|others|兩個中剩下的那一個，用 the other。
+Q: "I've never been to Japan." "___ have I."|Neither|So|Either|Nor do|附和否定：Neither have I。
+## 動詞句型：搶、告知、阻止、提供|同樣的中文，英文的「人」和「東西」位置不同，要整組背。
+R: 搶、偷、奪走：*rob 人 of 東西*；*steal 東西 from 人*；*deprive 人 of 東西*
+R: 告知、提供：*inform / remind / notify 人 of 事*；*provide 人 with 東西 ＝ provide 東西 for 人*
+R: 阻止、責怪：*prevent / keep / stop 人 from V-ing*；*blame 人 for 事*；*accuse 人 of 事*
+R: 先說東西，再用 to 帶人：*explain / suggest / introduce 東西 to 人*（不能說 explain me）
+X: Nothing can prevent her from achieving her goal.|沒有什麼能阻止她達成目標。
+X: The letter informed us of the change in plans.|這封信通知我們計畫有變。
+W: He explained me the rules.|He explained the rules to me.|explain 後面直接接「事情」，人用 to 帶出來。
+T: 空格在 of、from、with 前面時，先看這個介系詞配哪個動詞，比看中文快。
+Q: Two men ___ the old lady of her necklace.|robbed|stole|took|lost|rob 人 of 東西。steal 後面要先接東西。
+Q: This photo always reminds me ___ my first trip abroad.|of|for|with|to|remind 人 of 事。
+Q: The noise kept me from ___ on my work.|concentrating|concentrate|to concentrate|concentrated|keep 人 from ＋ V-ing。
+Q: The school provides every student ___ a laptop.|with|for|to|of|provide 人 with 東西。
+Q: Could you ___ how this machine works to me?|explain|tell|teach|show me|explain 事情 to 人。tell、teach 後面直接接人。
+Q: He was accused ___ stealing company secrets.|of|for|with|from|accuse 人 of，被動是 be accused of。
+Q: The storm deprived thousands of families ___ electricity.|of|from|with|for|deprive 人 of 東西 ＝ 使失去。
+Q: She blamed the traffic ___ her being late.|for|of|on|to|blame A for B ＝ 把 B 怪在 A 身上。
+Q: Please ___ us of any change in your address.|notify|say|mention|explain|notify 人 of 事。say、mention 後面不直接接人。
+Q: The doctor advised him ___ so much coffee.|not to drink|to not drinking|don't drink|not drink|advise 人 (not) to V。
+Q: I'd appreciate ___ if you could reply by Friday.|it|you|that|this|I'd appreciate it if… 固定用法。
+Q: The heavy snow made the climbers ___ back.|turn|to turn|turning|turned|make 人 ＋ 原形。
+## 綜合判斷：一眼看出考點|先看四個選項差在哪裡，就知道這題考什麼。
+R: 選項是同一個動詞的不同形式：考「時態、語態、V-ing 或 to V」
+R: 選項是連接詞和介系詞混在一起：先看後面是句子還是名詞
+R: 選項字尾不同：考「詞性」
+R: 選項是 who / which / where：考「後面缺什麼」
+R: 句子開頭是否定詞或 Only：考「倒裝」
+X: Having lost his key, he had to climb in through the window.|他弄丟鑰匙，只好爬窗進去。
+X: However hard he tried, he could not open the box.|不管他多努力，都打不開盒子。
+W: Despite it was late, they kept working.|Although it was late, they kept working.|Despite 後面接名詞；後面是句子用 Although。
+T: 先花三秒看選項，再回頭讀題目。考點不同，要看的地方就不同。
+Q: ___ the bad weather, the game went on as planned.|Despite|Although|Even|However|後面是名詞 the bad weather，用 Despite。
+Q: The book, ___ was written in 1950, is still popular today.|which|that|what|where|逗號後補充說明，缺主詞，用 which，不能用 that。
+Q: ___ in 1890, the bridge is the oldest in the city.|Built|Building|To build|Having built|橋是「被蓋」的，用 p.p. 開頭。
+Q: ___ expensive it may be, I am going to buy it.|However|Whatever|How|Whenever|However ＋ 形容詞 ＝ 不管多…。
+Q: The manager demanded that the report ___ finished by noon.|be|is|was|will be|demand that ＋ S ＋ 原形，被動用 be p.p.。
+Q: Seldom ___ late for work.|is she|she is|does she|she does|Seldom 放句首要倒裝；late 是形容詞，用 is。
+Q: If I ___ about the traffic jam, I would have taken the train.|had known|knew|have known|would know|和過去事實相反：If ＋ had p.p.。
+Q: The city is known for its ___ of old and new buildings.|mixture|mix up|mixed|mixing up|its 後面要名詞：mixture。
+Q: Not only the students but also the teacher ___ excited about the trip.|was|were|are|be|not only A but also B，動詞跟著 B（the teacher）。
+Q: The more you practice, ___ you will feel.|the more confident|more confident|the most confident|confidently|the ＋ 比較級，the ＋ 比較級。
+Q: He must ___ the message, or he would have come.|not have seen|not see|have not see|not be seeing|對過去的推測：must (not) have p.p.。
+Q: ___ surprised everyone was that he refused the prize.|What|That|Which|It|What ＝ the thing that，當主詞又當 surprised 的主詞。

@@ -369,3 +369,76 @@ desert|沙漠；拋棄|dessert|甜點
 請人幫忙|Would you mind ＋ V-ing?|你介意…嗎？
 給建議|If I were you, I would …|如果我是你，我會…
 收尾|To sum up, …|總而言之，…
+@@ colo2|常用搭配|哪個動詞配哪個名詞，不能照中文翻。詞彙題、寫作、口說都用得到。|中文|*英文搭配|例句
+做決定|make a decision|We must make a decision today.
+採取行動|take action|The city took action at once.
+扮演角色、發揮作用|play a role in|Sleep plays a role in memory.
+付出代價|pay a price for|He paid a high price for the mistake.
+達成協議|reach an agreement|The two sides reached an agreement.
+造成損害|cause damage to|The storm caused damage to the roof.
+引起注意|attract attention|Her red hat attracted attention.
+提高意識|raise awareness of|The film raised awareness of the problem.
+遵守規定|follow the rules|Everyone must follow the rules.
+違反法律|break the law|He did not know he was breaking the law.
+面臨挑戰|face a challenge|Small shops face many challenges.
+克服困難|overcome a difficulty|We overcame the difficulty together.
+養成習慣|develop a habit|It takes weeks to develop a habit.
+戒掉習慣|break a habit|It is hard to break a bad habit.
+節省時間|save time|This app saves a lot of time.
+浪費時間做|waste time V-ing|Don't waste time arguing.
+花時間做|spend time V-ing|She spends an hour reading every night.
+承擔責任|take responsibility for|He took responsibility for the delay.
+滿足需求|meet a need|The new bus line meets a real need.
+有進步|make progress|You have made great progress.
+獲得經驗|gain experience|I gained experience as a volunteer.
+建立關係|build a relationship|It takes time to build a relationship.
+保持聯絡|keep in touch with|I still keep in touch with my teacher.
+下結論|draw a conclusion|It is too early to draw a conclusion.
+進行研究|conduct research|They conducted research on sleep.
+做出貢獻|make a contribution to|She made a contribution to science.
+造成影響|have an impact on|Screens have an impact on our eyes.
+冒險|take a risk|Sometimes you have to take a risk.
+記筆記|take notes|Take notes while you listen.
+解決問題|solve a problem|Shouting won't solve the problem.
+@@ tone2|聽力語氣|聽到這些句子，真正的意思常和字面不同。|聽到|*真正的意思|可以這樣回
+You could have told me.|抱怨：你早該告訴我|I'm sorry. I forgot.
+Tell me about it.|我也有同感（不是叫你說）|I know. It's awful.
+I wish I could, but …|客氣拒絕|That's all right. Maybe next time.
+I'd rather not.|不想|OK, no problem.
+You can say that again.|完全同意|I'm glad you agree.
+It's up to you.|由你決定|Then let's go on Friday.
+I couldn't agree more.|非常同意|Great. Let's do it, then.
+I couldn't care less.|一點也不在乎|Are you sure?
+That's easy for you to say.|你說得容易，做起來難|I know it's hard, but give it a try.
+Don't mention it.|不客氣|Really, you saved me.
+It slipped my mind.|我忘了|That's OK. There's still time.
+I'm tied up.|我忙得走不開|How about tomorrow?
+Let's call it a day.|今天到這裡吧|Good idea. I'm tired.
+It can't hurt to try.|試試無妨|You're right. I'll call them.
+What's the catch?|條件是什麼？哪有這麼好的事|There isn't one. It's really free.
+Suit yourself.|隨便你（有點不高興）|Don't be angry with me.
+I'll sleep on it.|讓我考慮一個晚上|Take your time.
+It's the least I can do.|這是我該做的|Thank you. That's very kind.
+We'll see.|再說吧（還沒答應）|Please think about it.
+Over my dead body!|絕對不行|OK, OK. It was just an idea.
+@@ werr2|寫作常見錯誤|改卷最常扣分的地方。看錯的句子，想出怎麼改。|錯的寫法|*改成|為什麼
+I very like it.|I like it very much.|very 不能直接修飾動詞
+There are many people like coffee.|Many people like coffee.|一句只能有一個主要動詞
+Although it rained, but we went.|Although it rained, we went.|although 和 but 只能用一個
+Because I was sick. So I stayed home.|Because I was sick, I stayed home.|because 的子句不能自己成一句
+I am agree with you.|I agree with you.|agree 是動詞，前面不加 be
+He suggested me to go.|He suggested that I go.|suggest 後面不接「人 ＋ to V」
+It is worth to try.|It is worth trying.|be worth ＋ V-ing
+I look forward to see you.|I look forward to seeing you.|look forward to 的 to 是介系詞
+Everyone have a phone.|Everyone has a phone.|everyone 當單數
+The informations are useful.|The information is useful.|information 不可數
+I have been there last year.|I went there last year.|有過去時間用過去式
+In the other hand, …|On the other hand, …|固定用 on
+More and more people likes it.|More and more people like it.|people 是複數
+According to my opinion, …|In my opinion, …|according to 用在別人的說法
+It makes me feel boring.|It makes me feel bored.|人的感受用 -ed
+The price is expensive.|The price is high.|價格用 high／low，東西才用 expensive
+I went to there by bus.|I went there by bus.|there、here、home 前面不加 to
+How to say this in English?|How do you say this in English?|問句要有主詞和動詞
+Nowadays, people's life is busy.|Nowadays, people lead busy lives.|lead a … life；多人用 lives
+I hope you can come, I will wait.|I hope you can come. I will wait.|兩個完整句子不能只用逗號連

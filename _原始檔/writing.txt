@@ -239,3 +239,107 @@ K: 動名詞當主詞，動詞用單數 Bringing … has become｜光靠… … 
 @@ hwm2e|me|引導寫作
 C: 有些公司讓員工一週只上四天班，薪水不變。請寫一篇 150 至 180 字的文章，(1) 說明這種制度對員工和公司的好處，並 (2) 說明實施時可能遇到的困難和解決方法。
 A: Imagine having a three-day weekend every week without losing any pay. Some companies have already tried it, and the results are encouraging.｜For employees, the benefits are obvious. They have more time to rest, to take care of their families, and to learn new things. Companies benefit as well. When people know that they have only four days, they cut down on long meetings and focus on what really matters. Moreover, a company that offers such a system will find it easier to attract good workers.｜Nevertheless, there are difficulties. Shops and hospitals, for instance, cannot simply close on Fridays. One solution is to divide the staff into two groups, with one resting on Friday and the other on Monday. Another problem is that some people may feel more pressure, since they have to finish the same work in less time. To avoid this, managers should review the workload first and remove tasks that are unnecessary.｜In my opinion, a four-day week is worth trying. What counts is not how long we sit at a desk but what we achieve there.
+@@ hws1|sent|中高級句型 1：倒裝與強調
+S: 直到失去健康，人們才明白它有多重要。|Not until they lose their health do people realize how important it is.|Not until 放句首，主要子句倒裝
+S: 他不但會說三種語言，還會寫程式。|Not only can he speak three languages, but he can also write computer programs.|Not only 放句首要倒裝
+S: 我一上床，電話就響了。|No sooner had I gone to bed than the phone rang.|No sooner had … than …
+S: 正是她的耐心讓這個計畫成功。|It was her patience that made this project a success.|It is／was ＋ 強調的部分 ＋ that
+S: 我們再怎麼小心也不為過。|We cannot be too careful.|cannot … too … ＝ 再…也不為過
+@@ hws2|sent|中高級句型 2：分詞構句
+S: 走在街上時，我遇到以前的老師。|Walking down the street, I ran into my former teacher.|主詞相同，主動用 V-ing 開頭
+S: 這座廟建於三百年前，每年吸引數千名遊客。|Built three hundred years ago, the temple attracts thousands of visitors every year.|被動用 p.p. 開頭
+S: 因為不知道該怎麼辦，他打電話給姊姊。|Not knowing what to do, he called his sister.|否定把 Not 放最前面
+S: 寫完報告後，她關掉電腦回家了。|Having finished the report, she turned off the computer and went home.|先完成的動作用 Having ＋ p.p.
+S: 他坐在沙發上，貓躺在他腿上。|He sat on the sofa with his cat lying on his lap.|with ＋ 名詞 ＋ V-ing 表同時的狀態
+@@ hws3|sent|中高級句型 3：假設與後悔
+S: 如果我早點出門，就不會錯過火車了。|If I had left earlier, I would not have missed the train.|和過去相反：had p.p. … would have p.p.
+S: 要不是你幫忙，我們不可能準時完成。|Without your help, we could not have finished on time.|Without ＋ 名詞 ＝ 要不是
+S: 我真希望當時有聽你的建議。|I wish I had taken your advice.|對過去後悔：wish ＋ had p.p.
+S: 你早該告訴我真相的。|You should have told me the truth.|should have p.p. ＝ 早該做卻沒做
+S: 萬一下雨，比賽會改期。|Should it rain, the game will be put off.|If it should rain 省略 If，Should 移到最前面
+@@ hws4|sent|中高級句型 4：關係子句
+S: 他終於通過考試，這讓他的父母很開心。|He finally passed the exam, which made his parents very happy.|逗號 ＋ which 代替前面整句
+S: 她有三個孩子，其中兩個住在國外。|She has three children, two of whom live abroad.|數量 ＋ of whom（人）／of which（物）
+S: 這就是他拒絕那份工作的原因。|This is the reason why he turned down the job.|the reason why ＋ 句子
+S: 你說的話和你做的事一樣重要。|What you say is as important as what you do.|What ＝ the thing that，當主詞用單數動詞
+S: 任何想參加的人都必須在週五前報名。|Anyone who wants to take part must sign up by Friday.|Anyone who ＋ 單數動詞
+@@ hws5|sent|中高級句型 5：比較與程度
+S: 這座新機場是舊機場的三倍大。|The new airport is three times as large as the old one.|倍數 ＋ as … as
+S: 我們越早開始，就能越早完成。|The sooner we start, the sooner we can finish.|the ＋ 比較級，the ＋ 比較級
+S: 這個問題太複雜，連專家都無法解決。|The problem was so complicated that even experts could not solve it.|so ＋ 形容詞 ＋ that
+S: 與其抱怨，不如試著改變現況。|Instead of complaining, we should try to change the situation.|Instead of ＋ V-ing
+S: 台北的房價遠高於其他城市。|Housing prices in Taipei are much higher than those in other cities.|those 代替 housing prices，不能省略
+@@ hws6|sent|中高級句型 6：影響與看法
+S: 睡眠不足可能導致嚴重的健康問題。|A lack of sleep may lead to serious health problems.|lead to ＋ 名詞 ＝ 導致
+S: 越來越多人意識到環境保護的重要。|More and more people are becoming aware of the importance of protecting the environment.|be aware of ＋ 名詞
+S: 科技讓我們更容易和朋友保持聯絡。|Technology makes it easier for us to keep in touch with our friends.|make it ＋ 形容詞 ＋ for 人 ＋ to V
+S: 政府應該採取行動防止這種事再次發生。|The government should take action to prevent this from happening again.|prevent … from ＋ V-ing
+S: 毫無疑問，閱讀能擴展我們的視野。|There is no doubt that reading broadens our horizons.|There is no doubt that ＋ 句子
+@@ hwp9|pass|中高級中譯英 9：共享單車
+C: 近年來，共享單車已經成為許多城市不可或缺的交通工具。它不僅方便又便宜，還能減少空氣汙染。不過，有些使用者隨意停放車輛，給行人帶來困擾。因此，市政府決定增設停車區，並對違規者處以罰款。
+A: In recent years, shared bicycles have become an indispensable means of transportation in many cities. They are not only convenient and cheap but also help to reduce air pollution. However, some users park them wherever they like, which causes trouble for pedestrians. Therefore, the city government has decided to set up more parking areas and to fine those who break the rules.
+K: 不可或缺 indispensable｜交通工具 a means of transportation｜隨意停放 park … wherever they like｜這件事造成困擾 , which causes trouble for｜處以罰款 fine 人（動詞）｜違規者 those who break the rules
+@@ hwp10|pass|中高級中譯英 10：志工旅行
+C: 有些年輕人選擇在假期到偏遠地區當志工，而不是出國旅遊。他們教孩子讀書，也幫忙修理老舊的房屋。雖然工作很辛苦，但大多數人都說，他們得到的比付出的更多。這樣的經驗往往會改變他們對人生的看法。
+A: Instead of traveling abroad, some young people choose to volunteer in remote areas during their vacations. They teach children to read and help repair old houses. Although the work is hard, most of them say that they have gained more than they have given. Such an experience often changes the way they look at life.
+K: 而不是 Instead of ＋ V-ing 放句首較順｜偏遠地區 remote areas｜幫忙修理 help (to) repair｜得到的比付出的多 gain more than they give｜對人生的看法 the way they look at life
+@@ hwp11|pass|中高級中譯英 11：睡前看手機
+C: 許多人習慣在睡前看手機，卻不知道這會影響睡眠品質。研究發現，螢幕的光會讓大腦誤以為還是白天。專家建議，睡前一小時最好把手機放在別的房間。如果真的睡不著，不如讀幾頁書或聽輕柔的音樂。
+A: Many people are used to looking at their phones before going to bed, without knowing that this can affect the quality of their sleep. Studies have found that the light from the screen makes the brain believe that it is still daytime. Experts suggest that we leave our phones in another room one hour before bedtime. If we really cannot fall asleep, we might as well read a few pages of a book or listen to soft music.
+K: 習慣 be used to ＋ V-ing｜卻不知道 without knowing that｜讓大腦誤以為 make the brain believe｜建議 suggest that ＋ S ＋ 原形｜不如 might as well ＋ 原形
+@@ hwp12|pass|中高級中譯英 12：獨立書店
+C: 儘管網路書店價格較低，仍有不少讀者喜歡逛獨立書店。對他們來說，書店不只是買書的地方，也是認識朋友和交流想法的空間。為了生存，許多老闆定期舉辦講座，並販賣咖啡。事實證明，只要有特色，小書店也能走出自己的路。
+A: Although online bookstores offer lower prices, quite a few readers still enjoy visiting independent bookstores. To them, a bookstore is not just a place to buy books but also a space where they can make friends and exchange ideas. In order to survive, many owners hold talks regularly and sell coffee. It has been proven that as long as they have something special to offer, small bookstores can find their own way.
+K: 儘管 Although ＋ 句子｜不少 quite a few｜…的空間 a space where ＋ 句子｜定期 regularly｜事實證明 It has been proven that｜只要 as long as
+@@ hwp13|pass|中高級中譯英 13：人工智慧與學習
+C: 人工智慧能在幾秒內回答問題，使學習變得更有效率。然而，如果學生完全依賴它，就可能失去獨立思考的能力。老師們認為，重要的不是禁止使用，而是教學生如何判斷答案是否正確。畢竟，工具的價值取決於使用它的人。
+A: Artificial intelligence can answer questions within seconds, which makes learning more efficient. However, if students rely on it completely, they may lose the ability to think independently. Teachers believe that what matters is not to ban it but to teach students how to judge whether an answer is correct. After all, the value of a tool depends on the person who uses it.
+K: 使學習… , which makes learning …｜完全依賴 rely on … completely｜重要的不是…而是 what matters is not to … but to …｜是否 whether｜取決於 depend on
+@@ hwp14|pass|中高級中譯英 14：夜市的改變
+C: 夜市一直是台灣文化的重要部分，也是外國遊客最想體驗的景點之一。過去，許多人抱怨夜市又擠又髒。為了改善這種情況，有些攤販開始使用可重複清洗的餐具，並提供英文菜單。這些小小的改變讓夜市變得更乾淨，也更受歡迎。
+A: Night markets have always been an important part of Taiwanese culture and one of the attractions that foreign visitors most want to experience. In the past, many people complained that night markets were crowded and dirty. To improve the situation, some vendors have started to use dishes that can be washed and used again and to provide menus in English. These small changes have made night markets cleaner and more popular.
+K: 一直是 have always been｜最…之一 one of the ＋ 複數名詞｜抱怨 complain that｜改善情況 improve the situation｜攤販 vendor｜讓…變得 make ＋ 受詞 ＋ 形容詞
+@@ hwe9|essay|引導寫作 9：城市或鄉村
+C: 有些人喜歡住在城市，有些人則嚮往鄉村生活。請寫一篇 150 至 180 字的文章，(1) 比較兩種生活的優缺點，並 (2) 說明你比較喜歡哪一種以及原因。
+O: 開頭：兩種人（1–2 句）｜第一段：城市的優缺點、鄉村的優缺點（5–6 句）｜第二段：你的選擇＋兩個理由＋例子（5 句）｜結尾（1–2 句）
+U: While some people …, others …｜The biggest advantage of … is …｜By contrast, …｜If I had to choose, I would …
+A: While some people cannot live without the energy of the city, others dream of a quiet house surrounded by rice fields. Each has its good and bad sides.｜The biggest advantage of the city is convenience. Hospitals, schools, and good jobs are all within easy reach. However, apartments are small and expensive, and the noise never seems to stop. By contrast, life in the countryside is slower and healthier. People breathe clean air and know their neighbors by name. The problem is that public transportation is poor, and young people often have trouble finding work.｜If I had to choose, I would live in a small town near a city. I grew up in a village, and what I miss most is the feeling that everyone cares about one another. On the other hand, I need to go to the office twice a week. A town that is forty minutes away by train would give me both.｜In the end, the best place to live is the one that fits your stage of life, not the one that others admire.
+@@ hwe10|essay|引導寫作 10：網路購物
+C: 網路購物越來越方便，但也帶來一些問題。請寫一篇 150 至 180 字的文章，(1) 說明網路購物受歡迎的原因和造成的問題，並 (2) 提供讀者聰明購物的建議。
+O: 開頭：現象（1–2 句）｜第一段：兩個原因、兩個問題（5–6 句）｜第二段：三個建議（5 句）｜結尾（1–2 句）
+U: With just a few clicks, we can …｜There are several reasons why …｜However, this convenience comes at a price.｜Before you pay, ask yourself whether …
+A: With just a few clicks, we can have almost anything delivered to our door. It is no wonder that online shopping has become part of our daily life.｜There are two reasons why it is so popular. First, it saves time, since we can shop at midnight without leaving the sofa. Second, it is easy to compare prices. However, this convenience comes at a price. Many of us buy things that we do not need just because they are on sale. In addition, every package leaves behind a box and layers of plastic.｜To shop wisely, we can follow three simple rules. To begin with, wait twenty-four hours before paying. In most cases, the desire will disappear. Next, read the bad reviews first because they are often more honest. Finally, put several orders together so that fewer boxes are used.｜Online shopping is a good servant but a bad master. As long as we think before we click, we can enjoy its benefits without filling our homes with regret.
+@@ hwe11|essay|引導寫作 11：社團活動的重要
+C: 有些家長認為參加社團會影響功課。請寫一篇 150 至 180 字的文章，(1) 說明參加社團對學生的好處，並 (2) 說明學生可以如何避免影響功課。
+O: 開頭：家長的擔心＋你的立場（2 句）｜第一段：兩個好處＋例子（5 句）｜第二段：兩到三個做法（4–5 句）｜結尾（1–2 句）
+U: Some parents worry that …｜Contrary to what they think, …｜For one thing, … For another, …｜With good planning, …
+A: Some parents worry that clubs take too much time away from their children's studies. Contrary to what they think, I believe that clubs are a valuable part of education.｜For one thing, students learn skills that are rarely taught in class. My cousin used to be so shy that she could not order food by herself. After two years in the drama club, she gave a speech in front of the whole school. For another, clubs teach students to work with people who are different from them. This is exactly what they will have to do in their future jobs.｜Of course, balance is necessary. Students should join only one or two clubs instead of trying everything. It is also a good idea to finish homework before practice and to take a break from club activities two weeks before important exams. If grades begin to fall, parents and children can sit down and change the schedule together.｜With good planning, clubs and schoolwork do not have to be enemies. In fact, a happy student often studies better.
+@@ hwe12|essay|引導寫作 12：道歉信
+C: 你答應朋友 Amy 上週六幫她搬家，卻臨時沒去。請寫一封 150 至 180 字的信給她，(1) 說明你沒去的原因並道歉，並 (2) 說明你打算如何彌補。（信末署名請寫 Lee）
+O: 稱呼＋道歉（1–2 句）｜第一段：發生什麼事、為什麼沒通知（5 句）｜第二段：怎麼彌補，具體時間（4–5 句）｜結尾：再次道歉（1–2 句）
+U: I owe you an apology for …｜I should have called you, but …｜To make it up to you, I would like to …｜I hope you can forgive me.
+A: Dear Amy,｜I owe you an apology for not showing up last Saturday. You were counting on me, and I let you down.｜On Saturday morning, my father slipped in the bathroom and hurt his back. I rushed him to the hospital and stayed there until evening. In my hurry, I left my phone at home, so I had no way to reach you. Still, I should have borrowed a phone and called you. When I finally read your messages that night, I felt terrible. I can only imagine how tired you were after carrying those boxes on your own.｜My father is much better now, and I would like to make it up to you. If you still have furniture to put together or walls to paint, I am free all day this Sunday. I will bring my tools and lunch from the noodle shop that you like. You will not have to lift a finger.｜I am truly sorry, and I hope you can forgive me. Please let me know what time I should come.｜Your friend,｜Lee
+@@ hwe13|essay|引導寫作 13：失敗的經驗
+C: 每個人都有失敗的經驗。請寫一篇 150 至 180 字的文章，(1) 描述一次讓你印象深刻的失敗，並 (2) 說明你從中學到什麼，以及它如何影響你。
+O: 開頭：直接進入那一刻（1–2 句）｜第一段：發生什麼事、為什麼失敗（5–6 句）｜第二段：學到什麼、後來怎麼做（4–5 句）｜結尾：現在怎麼看（1–2 句）
+U: I will never forget the day when …｜Looking back, I realize that …｜What I learned from this was that …｜If it had not been for …, I would not …
+A: I will never forget the day when I stood on a stage and could not remember a single word.｜It was an English speech contest in high school. I had written a speech full of difficult words and practiced it in my room every night. However, I never practiced in front of anyone. I was too proud to admit that I was nervous. When I saw three hundred people looking at me, my mind went blank. I said "sorry" and walked off the stage.｜Looking back, I realize that the problem was not my English. The problem was that I had been afraid to ask for help. Since then, I have always asked a friend to listen before I speak in public. I have also learned to use simple words, because people remember what they can understand. Last year, I spoke to forty coworkers, and nobody could tell that my hands were shaking.｜If it had not been for that terrible day, I would not be the speaker I am now. Failure hurts, but it is an honest teacher.
+@@ hwe14|essay|引導寫作 14：高齡社會
+C: 台灣已經進入高齡社會，老年人口快速增加。請寫一篇 150 至 180 字的文章，(1) 說明高齡社會可能面臨的問題，並 (2) 提出政府和個人可以做的事。
+O: 開頭：事實＋重要性（1–2 句）｜第一段：兩個問題，各接一個結果（4–5 句）｜第二段：政府做什麼、個人做什麼（5–6 句）｜結尾（1–2 句）
+U: As people live longer and have fewer children, …｜This puts pressure on …｜The government should … At the same time, each of us can …｜Growing old is not a problem but …
+A: As people live longer and have fewer children, Taiwan is aging faster than almost any other country. This change will affect everyone, young or old.｜The first problem is care. In many families, one couple has to look after four parents while raising their own children, which puts great pressure on them. The second problem is loneliness. Many elderly people live alone, and some of them do not speak to anyone for days.｜The government should train more care workers and offer better pay so that people will be willing to do the job. It should also build centers where older people can have lunch, exercise, and make friends. At the same time, each of us can do something small. We can greet the old man downstairs, teach our grandparents to make video calls, or simply listen to their stories. Companies can also hire experienced workers who do not want to stop working at sixty-five.｜Growing old is not a problem in itself. The real question is whether we are prepared for it, and we had better start now.
+@@ hwm3p|mp|中譯英
+C: 現代人越來越重視健康，運動產業也因此快速成長。然而，許多人加入健身房後，去了幾次就放棄了。專家指出，要養成運動習慣，最重要的不是強度，而是持續。與其一開始就設定過高的目標，不如從每天走路二十分鐘開始。
+A: People today pay more and more attention to their health, and as a result, the fitness industry has grown rapidly. However, after joining a gym, many people give up after going there only a few times. Experts point out that when it comes to developing an exercise habit, what matters most is not how hard you exercise but whether you keep doing it. Instead of setting goals that are too high at the beginning, you should start by walking for twenty minutes every day.
+K: 重視 pay attention to｜因此 as a result｜養成習慣 develop a habit｜最重要的不是…而是 what matters most is not … but …｜與其…不如 Instead of V-ing, …｜從…開始 start by V-ing
+@@ hwm3e|me|引導寫作
+C: 許多家庭吃飯時，每個人都在看手機，很少交談。請寫一篇 150 至 180 字的文章，(1) 說明這種現象對家庭關係的影響，並 (2) 提出幾個增進家人感情的具體做法。
+A: Walk into any restaurant on a Sunday evening, and you will probably see a family of four looking at four different screens. The food is hot, but the table is silent.｜This habit may seem harmless, but it slowly weakens family relationships. Children who are ignored at dinner may stop telling their parents about their problems. When something serious happens, such as being bullied at school, the parents are often the last to know. Moreover, children copy what they see. If adults cannot put down their phones, it is unfair to blame the young.｜Every family can do some simple things. First, put all phones in a basket before dinner. Anyone who takes one out has to wash the dishes. Second, let each person share one good thing and one bad thing about the day. Finally, cook together at least once a week, since people talk more easily when their hands are busy.｜A meal lasts only half an hour, but the memories may last a lifetime. The messages on our phones can wait. Our families should not have to.
+@@ hwm4p|mp|中譯英
+C: 隨著氣候變遷日益嚴重，極端天氣發生得越來越頻繁。去年夏天，這座城市經歷了四十年來最嚴重的水災，數百戶居民被迫離開家園。市長承認，排水系統早就該更新了。除了改善設施，他也呼籲市民為下一次災害做好準備。
+A: As climate change becomes more and more serious, extreme weather is happening more and more often. Last summer, the city experienced its worst flood in forty years, and hundreds of families were forced to leave their homes. The mayor admitted that the drainage system should have been replaced long ago. In addition to improving the facilities, he also called on citizens to be prepared for the next disaster.
+K: 隨著 As ＋ 句子｜四十年來最嚴重的 its worst … in forty years｜被迫 be forced to｜早就該 should have been p.p. long ago｜除了 In addition to ＋ V-ing｜呼籲 call on 人 to V
+@@ hwm4e|me|引導寫作
+C: 你的學校（或公司）附近有一座舊倉庫，市政府正在考慮如何利用。請寫一封 150 至 180 字的信給市長，(1) 說明你希望把它改成什麼，並 (2) 說明這樣做對居民的好處。（信末署名請寫 Lee）
+A: Dear Mayor,｜I have learned that the city is looking for a new use for the old warehouse on River Street. As someone who walks past it every day, I would like to suggest turning it into a "library of things."｜In such a place, residents could borrow objects that they need only once or twice a year, such as tools, tents, and sewing machines. The building is perfect because it is dry, large, and near the MRT station. Half of the space could be used for storage, and the other half could become a workshop where retired people teach repairs.｜This would benefit the neighborhood in several ways. First, families would save money and space at home. Second, less garbage would be produced, since broken things could be fixed instead of thrown away. Most importantly, it would bring together people who seldom talk to each other. A student might learn to fix a chair from a grandfather who lives next door.｜Thank you for reading my letter. I would be happy to help as a volunteer.｜Sincerely,｜Lee

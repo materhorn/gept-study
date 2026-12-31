@@ -195,7 +195,7 @@ const speak=(list,{rate,end}={})=>{
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const main=()=>$('#main');
 const popOff=()=>{$('#pop').hidden=true;$$('.tw.on,.gl.on').forEach(e=>e.classList.remove('on'))};
-const show=(html,keep)=>{main().innerHTML=html;popOff();if(!keep)scrollTo(0,0);nav();
+const show=(html,keep)=>{main().innerHTML=html;popOff();findOff();if(!keep)scrollTo(0,0);nav();
  const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);awake(on)};
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
@@ -219,7 +219,7 @@ const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(
 const goalV=()=>hi()?V:V.filter(v=>v.lv<2||vs(v.i));
 /* 下次複習會落在考試之後的字，改排到考前三週，而且分散開，不要全擠在考前兩天 */
 const setBox=(i,b)=>{const e=daysTo(S.set.exam);let g=GAP[b];if(e>23&&g>e-2)g=e-2-hash(V[i].w)%21;S.v[V[i].w]={...(vs(i)||{r:0,w:0}),k:undefined,b,d:tnum()+g};if(S.sf.includes(V[i].w))S.sf=S.sf.filter(w=>w!==V[i].w)};
-const newQuota=()=>{const n=newWords().length,d=daysTo(S.set.exam)-14;if(!n||d<=0)return 0;const a=Math.ceil(n/d);return Math.min(n,Math.max({30:5,60:8,90:12}[S.set.mins]||6,Math.min(a,(hi()?{30:8,60:14,90:22}:{30:6,60:11,90:18})[S.set.mins]||8)))};
+const newQuota=()=>{const n=newWords().length,d=daysTo(S.set.exam)-14;if(!n||d<=0)return 0;const a=Math.ceil(n/d);return Math.min(n,Math.max({30:5,60:8,90:12}[S.set.mins]||6,Math.min(a,(hi()?{30:8,60:15,90:22}:{30:6,60:11,90:18})[S.set.mins]||8)))};
 /* 一天最多複習幾個字：跟每天練習時間走，不讓複習吃掉其他練習 */
 const rcap=()=>({30:45,60:75,90:100}[S.set.mins]||60);
 const dueN=()=>Math.min(dueWords().length,rcap());
@@ -245,7 +245,8 @@ const nextIn=(list,rec)=>[...list].sort((a,b)=>(rec[a.id]?rec[a.id].n*1e6+rec[a.
 /* 目標是中高級時，每種題型先做中級：最近答對七成以上，或中級全做過，就換成中高級。中高級都做過一次後，回頭補還沒做的中級題組。中高級沒有看圖辨義 */
 const up=p=>{const a=acc(p);return hi()&&((a.n>=10&&a.v>=70)||drill(p).every(s=>S.s[s.id]))};
 const lvSets=p=>{const h=drill(p,1);return hi()&&p==='pic'?[]:!up(p)?drill(p):h.every(s=>S.s[s.id])?[...h,...drill(p)]:h};
-const OUT2=['ws1','hsq1a','hwp1','hsp1','ws2','hsd1','hsq1b','hwp2','ws3','hsd2','hsq2a','ws4','hsp2','hwp3','hsq2b','ws5','hsd3','hwp4','hsq3a','ws6','hsd4','hsp3','hwp5','hsq3b','ws7','hsd5','hwp6','hsq4a','ws8','hsd6','hsp4','hwp7','hsq4b','ws9','hsd7','hwp8','ws10','hsd8'];
+const OUT2=['ws1','hsq1a','hwp1','hsp1','ws2','hsd1','hsq1b','hwp2','ws3','hsd2','hsq2a','ws4','hsp2','hwp3','hsq2b','ws5','hsd3','hwp4','hsq3a','ws6','hsd4','hsp3','hwp5','hsq3b','ws7','hsd5','hwp6','hsq4a','ws8','hsd6','hsp4','hwp7','hsq4b','ws9','hsd7','hwp8','ws10','hsd8',
+ 'hws1','hsq5a','hwp9','hsp5','hws2','hsd9','hsq5b','hwp10','hws3','hsd10','hsq6a','hwp11','hsp6','hws4','hsq6b','hwp12','hsd11','hws5','hsq7a','hwp13','hws6','hsd12','hsq7b','hwp14'];
 const isW=id=>/^h?w/.test(id),outs=()=>hi()?OUT2:OUT,essays=()=>WR.filter(w=>w.k==='essay'&&(hi()?w.h||/^we[12]$/.test(w.id):!w.h));
 const OUT=['ws1','sr1','ws2','sq1a','ws3','sr2','wp1','sp1','ws4','sq1b','sr3','ws5','sq2a','wp2','sr4','ws6','sp2','sq2b','ws7','sr5','wp3','sq3a','ws8','sr6','sp3','wp4','sq3b','sr7','wp5','sq4a','sp4','sr8','wp6','sq4b','ws9','sq5a','wp7','sr9','sq5b','ws10','sr10','wp8','sq6a','sr11','wp9','sq6b','sr12'];
 const outItem=id=>{const w=byId(WR,id),s=byId(SP,id);
@@ -263,12 +264,14 @@ const mixStep=()=>({k:'mix',id:'mix',t:'文法：混合 10 題',s:'不同課混�
 const gramStep=()=>{const n=Object.values(S.g).reduce((a,r)=>a+(r.n||0),0);if(Math.floor(n/4)>(S.s.mix?.n||0))return mixStep();
  const g=nextIn(G.filter(g=>hi()||!g.h).map(g=>({id:g.i})),S.g);return{k:'gram',id:g.id,t:'文法：'+G[g.id].t,s:'先看規則，再做 6 題',m:12}};
 const readStep=()=>{const s=weakFirst(RP.flatMap(lvSets));return{k:'set',id:s.id,t:'閱讀：'+s.t,s:`${s.q.length} 題`,m:s.part==='voc'?8:s.h&&s.part==='rc'?10:7}};
-/* 模擬考哪天做：最後一回在考前兩週。目標是中高級時，先用中級的三回看進度，太近就不排 */
+/* 模擬考哪天做：最後一回在考前兩週。目標是中高級時，先用中級的三回看進度，再做中高級四回；時間不夠就少排幾回 */
 const mockDates=()=>{const e=dnum(S.set.exam),s=dnum(S.start),a=Math.max(s+7,e-42),b=Math.max(a+7,e-28),o={};
  if(!hi())return{mock1:nday(a),mock2:nday(b),mock3:nday(Math.max(b+7,e-14))};
- [['mock1',150],['mock2',110],['mock3',70]].forEach(([k,n])=>{if(e-n>=s+14)o[k]=nday(e-n)});return{...o,hm1:nday(a),hm2:nday(Math.max(a+7,e-14))}};
+ [['mock1',168],['mock2',133],['mock3',98]].forEach(([k,n])=>{if(e-n>=s+14)o[k]=nday(e-n)});
+ let d=[70,49,28,14].map(n=>e-n).filter(x=>x>=s+7);if(!d.length)d=[Math.max(s,Math.min(s+7,e-3))];
+ d.forEach((x,i)=>o['hm'+(i+1)]=nday(x));return o};
 /* 考試前分成幾個階段 */
-const phase=()=>{const m=mockDates(),t=tnum(),a=dnum(S.start),e=dnum(S.set.exam),D=dnum,h=hi(),b=D(m[h?'hm1':'mock1']),c=D(m[h?'hm2':'mock3']),
+const phase=()=>{const m=mockDates(),t=tnum(),a=dnum(S.start),e=dnum(S.set.exam),D=dnum,h=hi(),b=D(m[h?'hm1':'mock1']),c=D(h?m.hm4||m.hm3||m.hm2||nday(Math.max(D(m.hm1),e-14)):m.mock3),
  P0=h&&m.mock1?[{t:'打底',a,b:D(m.mock1),s:'先把中級的單字、文法和題型練穩，中高級的字一起開始學'},{t:'升級',a:D(m.mock1),b,s:'答對七成的題型換成中高級，中間用中級模擬考看進度'}]:[{t:h?'升級':'打底',a,b,s:'每天學新字，加上聽力、文法或閱讀，再寫或說一點'}];
  return[...P0,{t:'補弱',a:b,b:c,s:`做完${h?'中高級':''}第 1 回模擬考，優先練最弱的題型`},{t:'衝刺',a:c,b:e,s:'做最後一回模擬考，不學新字，只複習和清錯題'}].map(p=>({...p,st:t>=p.b?'past':t>=p.a?'on':''}))};
 const mockDone=id=>S.m.some(m=>m.id===id);
@@ -277,7 +280,7 @@ const makePlan=()=>{
  const p=[],t=tnum()-dnum(S.start),M=S.set.mins,due=dueN(),nn=newQuota(),er=dueErr().length;
  /* 聽讀考完之後，改成全力準備說寫 */
  if(daysTo(S.set.exam)<0){const wd=new Date().getDay(),rec={...S.w,...S.sp},pc=c=>outItem(nextIn([...(c==='w'?essays():[]),...outs().filter(x=>isW(x)===(c==='w')).map(id=>({id}))],rec).id);
-  if(wd===6||wd===0){const x=nextIn((wd?['w1','w2']:['s1','s2']).map(x=>({id:(hi()?'h':'')+x})),S.sm);p.push({k:'out',id:x.id,t:OX[x.id].t,s:OX[x.id].s,m:OX[x.id].m})}
+  if(wd===6||wd===0){const x=nextIn(Object.keys(OX).filter(x=>!!OX[x].h===hi()&&isW(x)===!!wd).map(id=>({id})),S.sm);p.push({k:'out',id:x.id,t:OX[x.id].t,s:OX[x.id].s,m:OX[x.id].m})}
   if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'寫作和口說也要用到這些字',m:Math.max(2,Math.ceil(due*.25))});
   const o1=p.find(x=>x.k==='out')?.id;if(!o1||!isW(o1))p.push(pc('w'));if(!o1||isW(o1))p.push(pc('s'));return quiet()?p.filter(x=>!loud(x)):p}
  if(!S.diag){p.push({k:'diag',id:'diag',t:'診斷測驗',s:'24 題，找出先補哪裡',m:20});if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});return p}
@@ -299,6 +302,6 @@ const markStep=(k,id)=>{const p=plan(),x=p.find(s=>!s.done&&s.k===k&&(id==null||
 const nextStep=()=>plan().find(s=>!s.done);
 /* 每個練習結束都用同一個收尾畫面 */
 const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextStep(),left=plan().filter(s=>!s.done).length;
- show(`<h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}<p class="lead">${sub}</p>${body}
+ show(`<section class="panel fin"><h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}<p class="gray">${sub}</p></section>${body}
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>下一步：${esc(n.t)}</button>`:`<button class="btn main big" data-a="go" data-h="today" data-primary>今天的進度完成，回首頁</button>`}
  <button class="btn" data-a="go" data-h="${back}">${backT}</button>${n?`<span class="gray small">今天還有 ${left} 步</span>`:''}</div>`)};

@@ -4012,3 +4012,1113 @@ Q: What does the man in the wheelchair mean?
 - He does not like answering questions.
 - He wants to be paid for his time.
 E: 以前沒有人問，表示大家以前不敢和他說話。
+
+@@ hr-voc9|voc|中高級詞彙 9：動詞二|drill
+Q: The manager is good at ___ tasks, so no one in her team is ever overworked.
++ delegating
+- decorating
+- dedicating
+- delaying
+E: delegate：分派工作。工作分得好，才沒有人過勞。
+Q: The museum had to ___ the painting after a visitor spilled coffee on it.
++ restore
+- reserve
+- resign
+- resemble
+E: restore：修復。reserve 預約、resign 辭職、resemble 相像。
+Q: Heavy smoking can ___ the taste of food, so ex-smokers often say meals are better now.
++ dull
+- drag
+- deny
+- dodge
+E: dull 當動詞是「使遲鈍、變淡」。戒菸後吃東西更有味道。
+Q: The witness ___ that the car had been red, although everyone else said it was blue.
++ insisted
+- consisted
+- resisted
+- persisted
+E: insist that…：堅稱。consist of 組成、resist 抵抗、persist in 堅持做。
+Q: The new law will ___ into effect on the first of January.
++ come
+- make
+- bring
+- do
+E: come into effect ＝ 生效。
+Q: After the scandal, the company spent millions trying to ___ its reputation.
++ rebuild
+- refund
+- recite
+- relocate
+E: 醜聞後花大錢「重建」名聲。refund 退款、recite 背誦、relocate 搬遷。
+Q: Volunteers ___ hot meals to people whose homes had been flooded.
++ distributed
+- contributed
+- attributed
+- substituted
+E: distribute A to B ＝ 發放。attribute 歸因、substitute 代替。
+Q: The teacher asked us to ___ the main ideas of the article in three sentences.
++ summarize
+- sympathize
+- specialize
+- symbolize
+E: 用三句話寫出重點 ＝ 摘要 summarize。
+Q: Although he tried to hide it, his shaking hands ___ how nervous he was.
++ betrayed
+- begged
+- blamed
+- borrowed
+E: betray 除了「背叛」，也有「洩漏（情緒）」的意思。
+Q: The two companies plan to ___ next year, creating the largest airline in the region.
++ merge
+- emerge
+- urge
+- submerge
+E: merge 合併；emerge 浮現、urge 催促、submerge 淹沒。
+
+@@ hr-voc10|voc|中高級詞彙 10：形容詞與名詞|drill
+Q: The instructions were so ___ that even a child could follow them.
++ straightforward
+- complicated
+- old-fashioned
+- controversial
+E: 連小孩都看得懂 ＝ 簡單明瞭 straightforward。
+Q: Because of the ___ of doctors in rural areas, patients often travel for hours.
++ scarcity
+- security
+- sincerity
+- seniority
+E: scarcity：缺乏。病人要跑很遠才看得到醫生。
+Q: He gave such a ___ explanation that everyone agreed with him at once.
++ convincing
+- confusing
+- considerate
+- conventional
+E: 大家馬上同意，因為解釋很有說服力。confusing 是令人困惑的。
+Q: The factory was fined for its ___ disregard of safety rules.
++ blatant
+- fragrant
+- vacant
+- elegant
+E: blatant：明目張膽的。公然不管安全規定，所以被罰。
+Q: The old bridge is no longer ___, so trucks must use another road.
++ stable
+- valuable
+- portable
+- notable
+E: 橋已經不穩固，卡車要改道。
+Q: Her speech was brief but ___; people were still talking about it weeks later.
++ memorable
+- forgetful
+- monotonous
+- talkative
+E: 幾週後大家還在談，表示令人難忘。forgetful 是「健忘的」。
+Q: There is a widespread ___ that reading in dim light ruins your eyes, but doctors disagree.
++ misconception
+- commitment
+- companion
+- permission
+E: misconception：錯誤觀念。後面說醫生不同意。
+Q: The two brothers are so ___ that people often mistake one for the other.
++ alike
+- likely
+- unlike
+- likable
+E: alike：相像的。likely 可能的、likable 討人喜歡的。
+Q: The study is only in its early stages, so any conclusions would be ___.
++ premature
+- mature
+- permanent
+- punctual
+E: 研究才剛開始，現在下結論太早 premature。
+Q: Breakfast is ___ for hotel guests, so you don't have to pay anything extra.
++ complimentary
+- compulsory
+- competitive
+- complicated
+E: complimentary：免費贈送的。compulsory 是強制的。
+
+@@ hr-voc11|voc|中高級詞彙 11：片語二|drill
+Q: We were about to give up when Lisa ___ with a brilliant idea.
++ came up
+- put up
+- made up
+- broke up
+E: come up with ＝ 想出。put up with 是忍受，意思不合。
+Q: The outdoor concert will go ahead tomorrow, rain or ___.
++ shine
+- snow
+- sun
+- storm
+E: rain or shine ＝ 風雨無阻。
+Q: The project is ___ behind schedule, so we may need to work this weekend.
++ falling
+- standing
+- setting
+- leaving
+E: fall behind schedule ＝ 進度落後。
+Q: ___ the whole, the residents are satisfied with the new bus system.
++ On
+- In
+- At
+- By
+E: on the whole ＝ 整體來說。
+Q: He never lets anyone speak; he's always ___ in on other people's conversations.
++ cutting
+- pulling
+- handing
+- filling
+E: cut in ＝ 插嘴。
+Q: Don't take her comments to ___. She talks like that to everyone.
++ heart
+- mind
+- soul
+- head
+E: take … to heart ＝ 太在意、放在心上。
+Q: The mayor promised to ___ down on drivers who park in bus lanes.
++ crack
+- calm
+- close
+- count
+E: crack down on ＝ 嚴格取締。
+Q: The restaurant ran ___ of rice before the last guests had been served.
++ out
+- down
+- away
+- over
+E: run out of ＝ 用完。
+Q: My grandfather's stories always bring ___ memories of life in the village.
++ back
+- off
+- down
+- under
+E: bring back memories ＝ 喚起回憶。
+Q: It took me weeks to get ___ the shock of losing my job.
++ over
+- across
+- along
+- by
+E: get over ＝ 從打擊中恢復。
+
+@@ hr-voc12|voc|中高級詞彙 12：看前後線索|drill
+Q: Unlike her outgoing sister, Mina is so ___ that she rarely speaks in class.
++ reserved
+- respected
+- reliable
+- rebellious
+E: Unlike 表示和外向相反，reserved ＝ 內向寡言。
+Q: The medicine works quickly, but its effects are ___, lasting only an hour or two.
++ temporary
+- permanent
+- harmful
+- remarkable
+E: 只有一兩小時，所以是短暫的。
+Q: The evidence against him was so weak that the judge had no choice but to ___ him.
++ release
+- arrest
+- sentence
+- accuse
+E: 證據薄弱，只能釋放。sentence 當動詞是「判刑」。
+Q: Far from being lazy, sloths move slowly to ___ energy.
++ conserve
+- waste
+- produce
+- exhaust
+E: Far from being lazy（絕不是懶），慢慢動是為了節省能量。
+Q: Sales have been flat for years, so this sudden ___ has made everyone happy.
++ surge
+- decline
+- pause
+- loss
+E: 大家都很高興，表示銷售突然「激增」。
+Q: The book is out of ___, but you may still find a used copy online.
++ print
+- press
+- paper
+- page
+E: out of print ＝ 絕版，只剩二手的。
+Q: The two reports are so similar that one of them must have been ___.
++ copied
+- published
+- corrected
+- delivered
+E: 太像了，一定有一份是抄的。
+Q: Mr. Hall is strict, but his students respect him because he is ___ to everyone.
++ fair
+- harsh
+- cold
+- indifferent
+E: but 後面要接正面理由，嚴格但公平。
+Q: Passengers must keep their seat belts ___ until the plane has come to a complete stop.
++ fastened
+- fastening
+- to fasten
+- fasten
+E: keep ＋受詞＋過去分詞：讓安全帶「被繫好」。
+Q: The committee rejected the plan, not because it was bad, ___ because it was too expensive.
++ but
+- and
+- so
+- or
+E: not because A but because B ＝ 不是因為 A，而是因為 B。
+
+@@ hm3-voc|voc|第一部分　詞彙|hm3
+Q: The city plans to ___ the old factory into an art center.
++ convert
+- convince
+- convey
+- contract
+E: convert A into B ＝ 把 A 改成 B。
+Q: Due to the storm, all ferry services have been ___ until further notice.
++ suspended
+- suspected
+- supposed
+- surrounded
+E: suspend：暫停。suspect 懷疑。
+Q: The doctor warned that the drug should not be taken in ___ with alcohol.
++ combination
+- competition
+- comparison
+- conclusion
+E: in combination with ＝ 和…一起。
+Q: She was so ___ in her book that she missed her stop.
++ absorbed
+- abandoned
+- abolished
+- abstract
+E: be absorbed in ＝ 專心沉浸在。
+Q: Employees are ___ to three days of paid leave when a family member dies.
++ entitled
+- entered
+- entertained
+- enclosed
+E: be entitled to ＝ 有權享有。
+Q: The witness's story did not ___ with the pictures from the security camera.
++ correspond
+- compete
+- communicate
+- cooperate
+E: correspond with ＝ 相符。
+Q: Few people believed in the plan at first, but it turned out to be a ___ success.
++ tremendous
+- temporary
+- tedious
+- tolerant
+E: 起初沒人看好，結果卻「非常」成功。
+Q: The company denied that it had ___ damaged the river.
++ deliberately
+- delicately
+- desperately
+- densely
+E: 否認「故意」汙染河川。
+Q: You had better leave now; ___, you will be caught in the traffic.
++ otherwise
+- therefore
+- moreover
+- meanwhile
+E: 「否則」會塞車。
+Q: The invention was ahead of its ___, and nobody bought it for thirty years.
++ time
+- year
+- date
+- age
+E: ahead of its time ＝ 超越時代。
+
+@@ hm4-voc|voc|第一部分　詞彙|hm4
+Q: The new airport will be able to ___ sixty million passengers a year.
++ accommodate
+- accompany
+- accomplish
+- accumulate
+E: accommodate：容納。
+Q: The speaker used simple examples to ___ her point.
++ illustrate
+- imitate
+- irritate
+- isolate
+E: illustrate：（舉例）說明。
+Q: The team's victory was all the more ___ because three of its best players were injured.
++ impressive
+- expensive
+- defensive
+- excessive
+E: 少了三名主力還贏，更令人佩服。
+Q: The police are asking anyone with ___ about the accident to come forward.
++ information
+- imagination
+- invitation
+- inspiration
+E: come forward ＝ 站出來提供消息。
+Q: Before signing the contract, make sure you understand all the ___ and conditions.
++ terms
+- titles
+- trends
+- traits
+E: terms and conditions ＝ 條款。
+Q: He tends to ___ his problems instead of facing them.
++ avoid
+- solve
+- admit
+- enjoy
+E: instead of facing them，和「面對」相反，就是逃避。
+Q: The price of coffee has risen ___ over the past year, from 80 to 130 dollars a cup.
++ sharply
+- slightly
+- shyly
+- strictly
+E: 從 80 到 130，漲很多，用 sharply。
+Q: The invitation says "formal dress," so jeans are ___ out of the question.
++ definitely
+- hardly
+- rarely
+- barely
+E: out of the question ＝ 不可能。hardly、barely 是「幾乎不」，意思會反過來。
+Q: The research was carried out ___ a grant from the government.
++ with the help of
+- in spite of
+- instead of
+- in case of
+E: grant ＝ 補助金。靠補助完成研究。
+Q: It was not until the lights came back on ___ we realized the painting was gone.
++ that
+- when
+- which
+- then
+E: It was not until… that… ＝ 直到…才…。
+
+@@ hr-clz11|clz|中高級段落填空 11：便宜的紅酒|drill
+P: Does expensive wine really taste better? In a well-known experiment, people were given the same wine twice. The first time, they were told that it cost five dollars; the second time, forty-five. Almost everyone [1] the second glass. What surprised the researchers most was not the answers [2] the pictures of the tasters' brains. The part that registers pleasure was truly more active when people thought the wine was expensive. [3], they were not simply trying to sound smart; they really did enjoy it more. This does not mean that quality is an illusion. It means that [4]. The next time a friend proudly opens a costly bottle, you might want to keep quiet about the experiment. After all, the price tag is part of the [5].
+Q: 1
++ preferred
+- refused
+- returned
+- ignored
+E: 後面說以為貴時更愉快，所以是「比較喜歡」第二杯。
+Q: 2
++ but
+- or
+- so
+- for
+E: not A but B ＝ 不是 A 而是 B。
+Q: 3
++ In other words
+- On the contrary
+- By the way
+- For instance
+E: 後面換個說法解釋前一句。
+Q: 4
++ what we expect changes what we feel
+- cheap wine is always bad for the brain
+- most people cannot afford good wine
+- the researchers had made a mistake
+E: 整段重點：以為貴就覺得好喝，期待影響感受。
+Q: 5
++ pleasure
+- pressure
+- problem
+- payment
+E: 前面說價格會讓人更享受，所以是樂趣的一部分。
+
+@@ hr-clz12|clz|中高級段落填空 12：為什麼排隊總覺得慢|drill
+P: You are standing in line at the supermarket, and the line next to yours is moving faster. It always is, isn't it? Mathematics offers some [1]. If there are three lines, yours has only one chance in three of being the fastest. In [2] words, two times out of three, some other line will beat you. Our memory makes matters worse. We forget the days [3] we pass through quickly, but we remember every minute behind the man with forty coupons. Some stores have solved the problem by making everyone stand in one long line that leads to several counters. Studies show that the average wait is shorter. [4], many customers dislike it, because a long line looks frightening. In the end, what bothers us may not be the waiting itself, but [5].
+Q: 1
++ comfort
+- comment
+- complaint
+- commerce
+E: 後面用機率說明「不是你倒楣」，算是一種安慰。
+Q: 2
++ other
+- another
+- others
+- the other
+E: in other words ＝ 換句話說，固定用法。
+Q: 3
++ when
+- which
+- where
+- what
+E: the days when… 關係副詞，指時間。
+Q: 4
++ Even so
+- Therefore
+- As a result
+- In addition
+E: 前面說等得比較短，後面說客人不喜歡，是轉折。
+Q: 5
++ the feeling that others are luckier
+- the price of the food in our baskets
+- the time it takes to drive to the store
+- the number of coupons we have
+E: 整段都在比較自己和別排，所以在意的是「別人比較幸運」。
+
+@@ hr-clz13|clz|中高級段落填空 13：世界上最老的樹|drill
+P: High in the mountains of California stands a tree named Methuselah. It is more than 4,800 years old, which means that it was already growing [1] the pyramids of Egypt were built. Visitors are often disappointed, [2]. The oldest trees in the area are not tall or beautiful. They are short, twisted, and half dead. In fact, their hard life is the [3] of their long one. Because the soil is poor and the wind is cold, they grow extremely slowly, and their wood becomes so thick that insects cannot get in. Trees on better land grow faster and die younger. Officials never tell visitors [4] Methuselah is, for fear that someone might cut off a piece as a souvenir. Visitors walk past it every day [5].
+Q: 1
++ before
+- since
+- until
+- as if
+E: 樹比金字塔還老，所以是在金字塔建造「之前」。
+Q: 2
++ however
+- therefore
+- otherwise
+- moreover
+E: 前面很了不起，後面卻失望，是轉折。
+Q: 3
++ secret
+- result
+- enemy
+- proof
+E: 後面解釋環境差反而長壽，所以艱苦是長壽的「祕密」。
+Q: 4
++ which tree
+- how old
+- what kind
+- whose tree
+E: 怕有人割一塊，所以不說「是哪一棵」。年紀前面已經說了。
+Q: 5
++ without knowing it
+- to measure its height
+- because of the insects
+- after climbing the pyramids
+E: 官方不說是哪一棵，所以遊客走過也不知道。
+
+@@ hr-clz14|clz|中高級段落填空 14：給客戶的道歉信|drill
+P: Dear Ms. Carter, Thank you for your letter of May 3. I was sorry to learn that the chairs you ordered for your restaurant arrived not only late [1] in the wrong color. I have looked into the matter and found that two orders were mixed up in our warehouse. This was entirely our fault, and I would like to [2] it right. The correct chairs left our factory this morning and should reach you [3] Thursday at the latest. There is no need to send the blue ones back; [4]. In addition, we have taken twenty percent off your bill. We have also changed the way we label our boxes so that this will not happen again. We value your business and hope that you will give us [5] chance. Sincerely, Daniel Wu
+Q: 1
++ but also
+- and then
+- as well
+- or else
+E: not only A but also B ＝ 不但 A 而且 B。
+Q: 2
++ make
+- do
+- take
+- have
+E: make it right ＝ 彌補、改正。
+Q: 3
++ by
+- until
+- since
+- in
+E: by ＋時間 ＝ 最晚在…之前。
+Q: 4
++ please keep them or give them away
+- they will be painted red next week
+- you must pay for them by Friday
+- our driver has already picked them up
+E: 前面說不用寄回，後面自然是「留著或送人」。
+Q: 5
++ another
+- other
+- the others
+- one another
+E: another chance ＝ 再一次機會。單數名詞前用 another。
+
+@@ hm3-clz1|clz|第二部分　段落填空（一）|hm3
+P: In 1912, a book dealer named Wilfrid Voynich bought a strange old book in Italy. It has about 240 pages, filled with drawings of unknown plants and neat lines of writing in a language that nobody can [1]. Scientists have tested the pages and found that they were made in the early 1400s, so it is not a modern joke. [2] then, language experts, computer scientists, and even code breakers from two world wars have tried to solve the puzzle, all without success. Some believe that the book is a guide to medicine written in secret code. Others suspect that [3]. Every few years, someone announces that the mystery has finally been solved, [4] to be proved wrong within weeks. The book now rests in the library of Yale University, [5] anyone can study its pages online.
+Q: 1
++ read
+- speak up
+- forget
+- afford
+E: 後面說專家都解不開，所以是沒人看得懂。
+Q: 2
++ Since
+- Until
+- By
+- For
+E: Since then ＋現在完成式（have tried）。
+Q: 3
++ it does not mean anything at all
+- it was printed by a machine
+- the plants can be eaten safely
+- Voynich never went to Italy
+E: Some believe… Others suspect… 兩種相反看法：有意義的密碼／根本沒意義。
+Q: 4
++ only
+- even
+- ever
+- so
+E: only to ＋原形 ＝ 結果卻…。
+Q: 5
++ where
+- which
+- that
+- when
+E: 地點後面用 where 補充說明。
+
+@@ hm3-clz2|clz|第二部分　段落填空（二）|hm3
+P: Most of us think that a messy desk is the sign of a messy mind. Kathleen Vohs, a professor of marketing, was not so [1]. She asked some students to work in a tidy room and others in an untidy one. When offered a snack on the way out, those from the tidy room were more [2] to choose an apple over a chocolate bar. So far, this seems to support what our parents told us. [3], when the students were asked to think of new uses for a ping-pong ball, the ones in the messy room came up with far more interesting ideas. Order, it seems, encourages us to do what is expected, while disorder [4]. The lesson is not that we should stop cleaning. It is that different [5] may call for different rooms.
+Q: 1
++ sure
+- polite
+- lazy
+- famous
+E: 她做實驗驗證，表示她「不那麼確定」。
+Q: 2
++ likely
+- alike
+- unlike
+- possible
+E: be more likely to ＋原形 ＝ 比較可能。possible 不能用人當主詞。
+Q: 3
++ However
+- Similarly
+- Therefore
+- In short
+E: 前面支持整齊，後面說凌亂也有好處，是轉折。
+Q: 4
++ helps us break away from old habits
+- makes us forget where things are
+- costs companies a lot of money
+- keeps us from having any ideas
+E: while 表對比：整齊→照規矩；凌亂→跳脫舊習慣（點子更有趣）。
+Q: 5
++ tasks
+- taxes
+- tastes
+- towns
+E: 選健康食物和想點子是不同的「任務」。
+
+@@ hm4-clz1|clz|第二部分　段落填空（一）|hm4
+P: In the 1920s, the city of Paris [1] the green metal chairs that visitors to the Luxembourg Gardens still love today. What makes these chairs special is not their color but the fact that they are not fixed to the [2]. Visitors can move them into the sun, away from a noisy group, or closer to a friend. William Whyte, who spent years watching how people use parks, noticed something funny: people almost always move a chair a few centimeters before sitting down, [3] there is no good reason to do so. The small movement, he said, is a way of saying "[4]." When New York gave one of its most dangerous parks hundreds of movable chairs in the 1990s, crime fell, visitors returned, and surprisingly [5] chairs disappeared.
+Q: 1
++ introduced
+- interrupted
+- insulted
+- inspected
+E: introduce：推出、引進。其他字意思不合。
+Q: 2
++ ground
+- price
+- visitors
+- weather
+E: 後面說可以搬來搬去，所以是沒有固定在地上。
+Q: 3
++ even when
+- as long as
+- in case
+- so that
+E: 「即使」沒有好理由也會挪。
+Q: 4
++ This place is mine
+- This chair is broken
+- Please sit next to me
+- I'm about to leave
+E: 挪一下椅子，表示「這是我的位子」。
+Q: 5
++ few
+- many
+- much
+- little
+E: surprisingly 表示和預期相反：很少椅子不見。chairs 可數，用 few。
+
+@@ hm4-clz2|clz|第二部分　段落填空（二）|hm4
+P: Honey is one of the very few foods that never go bad. Archaeologists have opened jars of honey in Egyptian tombs that were over three thousand years old, and the honey inside was [1] good to eat. How is this possible? To begin with, honey contains very little water. The tiny living things that [2] food to spoil simply dry up and die in it. Honey is also quite acidic, more or less like orange juice. [3], bees add a special substance from their stomachs that slowly produces a natural germ killer. For this reason, honey was used on wounds long before modern medicine, and some hospitals [4]. There is one condition, though. The jar must be kept closed. Honey easily takes in water from the air, and [5] it does, its magic is gone.
+Q: 1
++ still
+- never
+- hardly
+- yet
+E: 三千年後「還」能吃。
+Q: 2
++ cause
+- make
+- let
+- have
+E: cause ＋人事物＋ to ＋原形。make、let、have 後面不加 to。
+Q: 3
++ On top of that
+- On the other hand
+- As a matter of course
+- In the meantime
+E: 前面兩個原因，這裡再加一個：「除此之外」。
+Q: 4
++ continue to use it today
+- refuse to accept patients
+- grow their own orange trees
+- were built near the tombs
+E: 前面說以前用在傷口，後面說有些醫院「現在還在用」。
+Q: 5
++ once
+- unless
+- although
+- whether
+E: once ＝ 一旦。
+
+@@ hr-rc11|rc|中高級閱讀 11：一週上班四天|drill
+H: 雙篇：同一個制度，老闆和員工看到的不一樣
+P: ## TEXT 1
+P: Two years ago, our software company tried something that my friends called crazy. We gave all forty employees Fridays off without cutting their pay. The rule was simple: the same work had to be finished in four days.
+P: The first month was a disaster. Then people began to change their habits. Meetings that used to last an hour now took fifteen minutes, and some disappeared completely. After six months, sales were up eight percent, and sick days had fallen by half. The biggest surprise came when we advertised a job. We usually receive about thirty applications. This time, we got more than four hundred.
+P: ## TEXT 2
+P: My company switched to a four-day week last year, and at first I was delighted. I work in customer service. The trouble is that customers do not stop calling on Fridays. So while the designers and writers enjoy long weekends, my team takes turns covering the phones, and we get a different day off each week.
+P: My days have also become longer. To finish on time, I eat lunch at my desk and seldom chat with anyone. I don't want to go back to the old system. An extra day with my children is worth a lot. But I wish managers would admit that the new week does not feel the same for everyone, and pay a little more to those who keep the lights on.
+Q: What rule did the company in Text 1 set?
++ Employees had to do the same work in less time.
+- Employees could choose their own day off.
+- Employees had to accept lower salaries.
+- Employees could work from home on Fridays.
+E: the same work had to be finished in four days。
+Q: What surprised the writer of Text 1 the most?
++ The number of people who wanted to work there
+- The growth in sales after half a year
+- The drop in the number of sick days
+- The trouble the company had in the first month
+E: The biggest surprise 是徵才時收到四百多份應徵。
+Q: Why does the writer of Text 2 mention designers and writers?
++ To show that the system treats people differently
+- To explain who invented the new system
+- To complain that they do not work hard
+- To suggest that they should answer the phones too
+E: 他們有長週末，客服卻要輪班，說明感受不同。
+Q: What do both writers say about the four-day week?
++ It changed the way people work.
+- It increased the company's profits.
+- It made customers unhappy.
+- It should be ended as soon as possible.
+E: 文章一說會議變短；文章二說午餐在座位吃、很少聊天，兩篇都提到上班方式改變。
+Q: What does "keep the lights on" in Text 2 most likely mean?
++ Keep the business running
+- Save electricity at night
+- Stay awake until morning
+- Make the office brighter
+E: 別人放假時還在接電話，讓公司照常運作。
+
+@@ hr-rc12|rc|中高級閱讀 12：民宿規則與留言|drill
+H: 雙篇：規則和留言要對照，最後一題要自己算
+P: ## HOUSE RULES — Seaview Guesthouse
+P: 1. Check-in is from 3 p.m. to 9 p.m. If you arrive later, please tell us at least one day ahead. A late check-in without notice costs 500 dollars.
+P: 2. Check-out is at 11 a.m. You may leave your bags in the lobby until 6 p.m. for free.
+P: 3. Quiet hours are from 10 p.m. to 7 a.m. No music on the balconies during these hours.
+P: 4. Breakfast is served from 7:30 to 9:30. Guests who leave earlier can ask for a breakfast box before 8 p.m. the night before.
+P: 5. If you lose your key, we will charge 300 dollars.
+P: ## ONLINE REVIEW — three stars
+P: The room was spotless, and the view was even better than in the photos. However, two things spoiled our stay. Our train was delayed by a storm, and we reached the guesthouse at 9:40. Although we called from the train as soon as we knew, the owner still added the late fee to our bill. "Rules are rules," he said.
+P: Then, at midnight, a group on the next balcony began to sing. I went down to complain, but there was nobody at the front desk. It seems that some rules are more important than others. On the last morning, we had to leave at six. At least the breakfast box was delicious. — Wendy C.
+Q: What can guests do for free at the guesthouse?
++ Leave their bags there after check-out
+- Check in after nine o'clock
+- Get a new key if they lose theirs
+- Have their breakfast in their rooms
+E: 規則 2：行李可免費寄放到下午六點。
+Q: Why was Wendy charged 500 dollars?
++ She did not give a full day's notice.
+- She lost the key to her room.
+- She made noise after ten o'clock.
+- She left later than eleven o'clock.
+E: 規則 1 要求一天前告知，她當天才在火車上打電話。
+Q: What does Wendy mean by "some rules are more important than others"?
++ The owner did not make other guests follow the rules.
+- The guesthouse should have fewer rules.
+- Rules about noise matter less than rules about time.
+- She agrees that she should have paid the fee.
+E: 她晚到被收費，別人半夜唱歌卻沒人管，是諷刺的說法。
+Q: What must Wendy have done on her last evening?
++ Asked for a breakfast box before eight
+- Paid the late fee at the front desk
+- Left her bags in the lobby
+- Called the owner from the train
+E: 規則 4：早餐盒要前一晚八點前索取。
+Q: What did Wendy like about the guesthouse?
++ It was clean and had a good view.
+- The owner was quick to solve problems.
+- It was close to the train station.
+- The neighbors were good singers.
+E: The room was spotless, and the view was even better…。
+
+@@ hr-rc13|rc|中高級閱讀 13：圖書館不罰錢了|drill
+H: 雙篇：新聞報導和讀者投書，分清楚事實和意見
+P: ## NEWS
+P: Starting in January, the Lakeside Public Library will no longer charge fines for books that are returned late. The library has also canceled all old fines, which came to nearly 90,000 dollars. Director Paul Dean says that fines never did what they were supposed to do. "People who could afford them paid and kept bringing books back late. People who couldn't simply stopped coming."
+P: The library studied three nearby cities that had made the same change. In all of them, more books came back, not fewer, and the number of visitors rose by as much as fifteen percent. Borrowers who keep a book for more than sixty days will still have to pay for a new copy.
+P: ## LETTER TO THE EDITOR
+P: I am a retired teacher, and I have borrowed books from Lakeside for thirty years. I have paid exactly one fine: two dollars, in 1998. I was ashamed, and I was never late again. That is how rules teach us.
+P: I understand that fines may keep poor families away, and I do not want that. But why not let people pay with their time? A child who returns a book late could spend an hour putting books back on the shelves. The library would get help, and the child would learn that other people are waiting. — Ruth Ellis
+Q: According to the news, what was wrong with the fines?
++ They kept some people from using the library.
+- They cost the library more than they brought in.
+- They were too low to stop anyone.
+- They were never paid by anyone at all.
+E: People who couldn't (afford them) simply stopped coming。
+Q: What happened in the three nearby cities?
++ More people visited the libraries.
+- More books were lost.
+- The libraries had to buy new books.
+- Most borrowers returned books late.
+E: the number of visitors rose by as much as fifteen percent。
+Q: Who will still have to pay under the new system?
++ A person who keeps a book for three months
+- A person who returns a book a week late
+- A person who has an old fine from last year
+- A person who visits from another city
+E: 超過六十天要賠新書，三個月符合；舊罰款已取消。
+Q: Why does Ruth Ellis mention her fine in 1998?
++ To show that a small fine changed her behavior
+- To complain that the fine was unfair
+- To prove that the library makes mistakes
+- To explain why she became a teacher
+E: 付過一次就再也沒遲還，說明罰款有教育作用。
+Q: On which point would Ruth Ellis and Paul Dean agree?
++ Poor families should not be kept away from the library.
+- People who are late should do work for the library.
+- Fines are the best way to teach children.
+- The library needs more money to buy new books.
+E: 兩人都不希望付不起的人不敢來圖書館。
+
+@@ hr-rc14|rc|中高級閱讀 14：城市裡的蜜蜂|drill
+H: 雙篇：好意的行動，為什麼有人擔心
+P: ## TEXT 1
+P: On the roof of a hotel in the middle of London, eleven stories above the traffic, live about 300,000 honeybees. The hotel's chef uses their honey in desserts, and guests can buy a small jar at the front desk. Hundreds of companies now keep bees on their roofs.
+P: "Bees are in trouble, and we wanted to help," says the hotel's manager. City bees do surprisingly well. Parks and gardens offer flowers from early spring to late autumn, while many farms grow a single crop that blooms for only a few weeks.
+P: ## TEXT 2
+P: Saving bees by keeping honeybees is a little like saving wild birds by raising chickens. Honeybees are farm animals. There are more of them in the world today than ever before. The bees that are really disappearing are wild ones, most of which live alone and make no honey at all.
+P: In a crowded city, honeybees may even make things worse. One hive needs a huge number of flowers, and wild bees cannot compete with 50,000 hungry neighbors. If you truly want to help, plant flowers, leave a corner of your garden untidy, and stop using chemicals. It is less exciting than a jar of honey with your company's name on it, but it works.
+Q: According to Text 1, why do bees do well in cities?
++ Flowers can be found for much of the year.
+- There are no farms that use chemicals.
+- Chefs feed them with desserts.
+- The roofs are warmer than the ground.
+E: Parks and gardens offer flowers from early spring to late autumn。
+Q: Why does the writer of Text 2 mention chickens?
++ To show that the wrong animal is being helped
+- To suggest that farms should raise more birds
+- To compare the price of eggs and honey
+- To explain what honeybees like to eat
+E: 養雞救不了野鳥，養蜜蜂也救不了野生蜂。
+Q: What is true about most wild bees, according to Text 2?
++ They do not live in large groups.
+- They produce better honey.
+- Their number is growing quickly.
+- They live only in the countryside.
+E: most of which live alone and make no honey。
+Q: What would the writer of Text 2 say to the hotel manager?
++ Plant flowers on the roof instead.
+- Sell the honey at a higher price.
+- Move the bees closer to a farm.
+- Keep two kinds of honeybees together.
+E: 作者建議種花，而不是養蜜蜂。
+Q: What does the last sentence of Text 2 suggest about some companies?
++ They keep bees partly to look good.
+- They make a lot of money from honey.
+- They put too many chemicals in their gardens.
+- They are not allowed to sell honey.
+E: 印著公司名字的蜂蜜 ＝ 為了形象。
+
+@@ hm3-rc1|rc|第三部分　閱讀理解（一）|hm3
+P: ## TEXT 1
+P: When Marie Smith Jones died in Alaska in 2008, a language died with her. She was the last person who had grown up speaking Eyak. For her final fifteen years, she had no one to talk to in the words of her childhood. Of the roughly 7,000 languages in the world, nearly half may be gone by the end of this century.
+P: Every language holds knowledge that is hard to translate. Some have names for plants that science has not yet studied. Others describe the land so exactly that a traveler could find the way with words alone. When a language disappears, we lose a library that nobody has read.
+P: ## TEXT 2
+P: My grandmother speaks Ainu, but for most of her life she kept it a secret. At school she had been punished for using it. I found out only when I was nineteen and heard her singing to a neighbor's baby.
+P: I began to learn from her. Books were of little use, since the way she speaks is not written down. Now I put short videos online, in which I order coffee or complain about the weather in Ainu. Experts tell me that I make mistakes. I'm sure I do. But a language is not a butterfly to be kept under glass. If people are laughing at my videos in Ainu, it is still alive.
+Q: Why was Marie Smith Jones lonely in one sense?
++ Nobody else could speak her first language.
+- She lived far away from any town.
+- Her family had moved to another country.
+- She refused to learn English.
+E: she had no one to talk to in the words of her childhood。
+Q: What does the writer of Text 1 compare a lost language to?
++ A library whose books were never read
+- A road that travelers cannot find
+- A plant that has not been studied
+- A childhood that is soon forgotten
+E: we lose a library that nobody has read。
+Q: Why did the grandmother in Text 2 hide her language?
++ She had been punished for speaking it.
+- She thought it was difficult to teach.
+- She had forgotten most of the words.
+- She wanted her family to be surprised.
+E: At school she had been punished for using it。
+Q: What does the writer of Text 2 mean by "a butterfly to be kept under glass"?
++ Something beautiful that is no longer living
+- Something that is too small to notice
+- Something that experts have never seen
+- Something that children like to collect
+E: 標本漂亮但已經死了；語言要有人用才活著。
+Q: What do the two texts have in common?
++ Both are about languages in danger.
+- Both explain how to make videos.
+- Both describe a scientist's work.
+- Both say that schools have saved languages.
+E: 兩篇都談快消失的語言。
+
+@@ hm3-rc2|rc|第三部分　閱讀理解（二）|hm3
+P: ## NOTICE — Riverside Half Marathon, Sunday, November 14
+P: Start times: 6:30 a.m. (half marathon, 21 km), 7:30 a.m. (10 km), 8:30 a.m. (family run, 3 km)
+P: Fees: 1,200 dollars, 800 dollars, and 300 dollars. Sign up before September 30 and save twenty percent.
+P: Number cards must be picked up in person on November 12 or 13 at City Gym. Bring your ID. No cards will be given out on the day of the race.
+P: If the race is canceled because of a typhoon, runners will receive half of their fee back. Runners who change their minds after October 15 will not get their money back, but they may give their place to someone else by writing to us before November 1.
+P: ## EMAIL
+P: To: info@riversiderun.example
+P: Date: October 25
+P: Dear organizers,
+P: I signed up for the 10 km race on September 20. Unfortunately, I broke my toe last weekend, and my doctor has told me not to run until December. My sister, Mei-ling Fang, would love to run in my place. She has run the same distance several times, so there is no need to worry about her.
+P: She works in another city and will not arrive until late on the evening of the 13th. Would it be possible for me to collect her number card for her? I could bring a copy of her ID.
+P: Thank you for your help.
+P: Shu-fen Fang
+Q: How much did Shu-fen most likely pay?
++ 640 dollars
+- 800 dollars
+- 960 dollars
+- 1,200 dollars
+E: 10 公里組 800 元，9/20 早於 9/30 打八折 ＝ 640 元。
+Q: Why can't Shu-fen get her money back?
++ She is asking after October 15.
+- She signed up at a lower price.
+- She did not see a doctor.
+- She waited until November 1.
+E: 10 月 15 日後不退費，她 10 月 25 日才寫信。
+Q: Which rule does Shu-fen want the organizers to bend?
++ Cards must be picked up in person.
+- Cards are given out at City Gym.
+- Places can be given to someone else.
+- The race begins early in the morning.
+E: 規定本人親領，她想幫妹妹領。
+Q: At what time will Mei-ling start running if everything goes well?
++ 7:30 a.m.
+- 6:30 a.m.
+- 8:30 a.m.
+- 9:30 a.m.
+E: 10 公里組 7:30 起跑。
+Q: What will happen if there is a typhoon on November 14?
++ Runners will get part of their money back.
+- The race will be held one week later.
+- Runners will receive the full fee back.
+- The race will be moved to City Gym.
+E: receive half of their fee back。
+
+@@ hm3-rc3|rc|第三部分　閱讀理解（三）|hm3
+P: ## TEXT 1
+P: A doctor hands you a pill and says it will ease your pain. An hour later, you feel better. The pill, however, was nothing but sugar. This strange power is called the placebo effect, and it is far from imaginary. Brain scans show that people who believe they have received a painkiller actually produce their own natural painkillers.
+P: The details matter, too. Two pills work better than one. An injection works better than a pill. Even the way a doctor smiles can make a difference. Some researchers now think that hospitals should use this effect openly, by giving patients more time, more warmth, and more hope.
+P: ## TEXT 2
+P: As a family doctor, I am often asked why I don't simply give sugar pills to patients who have nothing serious. The answer is trust. If my patients find out that I have lied to them once, they will wonder about everything I say afterward.
+P: There is a second problem. Believing you feel better is not the same as getting better. A placebo may quiet a headache, but it will not shrink a tumor or kill a germ. A patient who feels fine may put off the treatment that could save his life. What I can do, and what I try to do every day, is listen. It costs nothing, and it is not a lie.
+Q: What do brain scans show about the placebo effect?
++ It causes real changes in the body.
+- It works only on young patients.
+- It is stronger than any real drug.
+- It disappears after about an hour.
+E: actually produce their own natural painkillers，身體真的有變化。
+Q: Which treatment would probably have the strongest placebo effect, according to Text 1?
++ An injection given by a friendly doctor
+- One pill taken alone at home
+- Two pills sent through the mail
+- A pill given by a doctor in a hurry
+E: 打針比吃藥有效，醫生親切也有差。
+Q: What is the family doctor's first reason for not giving sugar pills?
++ Patients may stop believing doctors.
+- Sugar is bad for people's health.
+- The pills are expensive to make.
+- Patients can easily taste the sugar.
+E: The answer is trust。
+Q: What danger does the family doctor mention?
++ Patients may wait too long to get real treatment.
+- Patients may take too many pills at once.
+- Doctors may spend too much time with patients.
+- Headaches may turn into something worse.
+E: may put off the treatment that could save his life。
+Q: On which point would both writers probably agree?
++ The way doctors treat people is important.
+- Doctors should be allowed to lie to patients.
+- Sugar pills can cure serious diseases.
+- Patients should ask for more injections.
+E: 文章一說給病人更多時間溫暖；文章二說傾聽，都重視態度。
+
+@@ hm3-rc4|rc|第三部分　閱讀理解（四）|hm3
+P: ## SHORT STORY
+P: Every evening at six, Mr. Harlan set two plates on the table. He had done so for forty-one years, and he saw no reason to stop just because one of the chairs had been empty since March. The neighbors whispered about it. His son called every Sunday from Chicago and asked, a little too cheerfully, whether he was eating well. "For two," said Mr. Harlan.
+P: One rainy Thursday, the doorbell rang. A girl of about nine stood there, holding a wet cat that was not hers. "Is this yours?" she asked. It was not. Mr. Harlan looked at the cat. He looked at the girl, whose shoes were full of water and whose mother, she explained, worked until eight. Then he looked back at the table. "Do you like potatoes?" he said.
+P: ## READER'S COMMENT
+P: What I admire in this story is what the author leaves out. We are never told who used to sit in the second chair, or how Mr. Harlan feels. We don't need to be. The two plates tell us everything.
+P: My only complaint is the cat. It seems to exist just to bring the girl to the door, and we never learn what happens to it. My daughter, who is ten, disagrees. "They kept it," she told me, as if it were obvious. "He set out three plates after that." Perhaps she is a better reader than I am.
+Q: What probably happened in March?
++ Mr. Harlan's wife died.
+- Mr. Harlan moved to Chicago.
+- Mr. Harlan's son got married.
+- Mr. Harlan lost his cat.
+E: 四十一年都擺兩個盤子，三月起椅子空了，暗示太太過世。
+Q: How does the son probably feel when he calls?
++ Worried about his father
+- Angry at the neighbors
+- Bored by the conversation
+- Excited about his new life
+E: a little too cheerfully：裝得很開朗，其實擔心。
+Q: What does Mr. Harlan mean by "Do you like potatoes?"
++ He is inviting the girl to dinner.
+- He wants to sell her some food.
+- He is asking what the cat eats.
+- He needs help in the kitchen.
+E: 看看餐桌再問，是要請她坐下來吃飯。
+Q: What does the writer of the comment like about the story?
++ It lets readers work out the meaning.
+- It describes every feeling in detail.
+- It has a surprising number of characters.
+- It ends with a clear explanation.
+E: 欣賞作者省略不說、讓讀者自己體會。
+Q: What does the daughter's idea about "three plates" suggest?
++ The girl and the cat became part of his life.
+- The son came back to live with him.
+- The neighbors were invited to dinner, too.
+- Mr. Harlan bought new plates.
+E: 三個盤子 ＝ Harlan 先生、女孩、貓。
+
+@@ hm4-rc1|rc|第三部分　閱讀理解（一）|hm4
+P: ## TEXT 1
+P: One in three people on earth can no longer see the Milky Way from where they live. The reason is light: street lamps, signs, and office towers that glow all night. For most of us, it is only a pity. For animals, it can be deadly. Baby sea turtles find the ocean by crawling toward the brightest horizon, which used to be the water. Now many head for hotels instead.
+P: Unlike most kinds of pollution, this one can be ended with a finger. Lamps can be covered so that they shine only downward, and warm yellow light does less harm than cold white light. Several towns have even found that dark skies attract visitors.
+P: ## TEXT 2
+P: Last month the city council turned off half of the street lamps on my road between midnight and five. They say it saves money and lets us see the stars. I am a nurse, and I walk home from the bus stop at half past twelve. I do not look at the stars. I look over my shoulder.
+P: I am not against dark skies. But a map of where the lights go off should be drawn together with those who are awake at that hour. There are lamps that grow brighter when someone passes and dim again afterward. They cost more, but so does fear.
+Q: Why do some baby sea turtles go the wrong way?
++ Buildings are brighter than the sea.
+- The water has become too warm.
+- Tourists carry them to the hotels.
+- They cannot see the Milky Way.
+E: 牠們爬向最亮的地方，現在是飯店。
+Q: What does "ended with a finger" in Text 1 mean?
++ The problem can be solved easily.
+- The problem is too small to matter.
+- People should point at the stars.
+- Every lamp should be broken.
+E: 按一下開關就能關燈，意思是很容易解決。
+Q: What does the nurse mean by "I look over my shoulder"?
++ She feels unsafe on the dark road.
+- Her shoulder hurts after work.
+- She likes to look at the houses.
+- She is waiting for the next bus.
+E: 一直回頭看，表示害怕。
+Q: What does the nurse suggest?
++ Lamps that react to people walking by
+- Free buses for people who work at night
+- Turning off all the lamps on her road
+- Moving the bus stop closer to her home
+E: lamps that grow brighter when someone passes。
+Q: Which statement would both writers accept?
++ Light at night should be used with more thought.
+- Saving money is more important than safety.
+- Street lamps should be on all night everywhere.
+- Dark skies are good only for tourists.
+E: 文章一建議改變燈的用法，文章二也不反對黑暗，但要考慮人的需要。
+
+@@ hm4-rc2|rc|第三部分　閱讀理解（二）|hm4
+P: ## SAFETY NOTICE — SunnyDay Kettle, Model K20
+P: SunnyDay has found that the handle of some K20 kettles may become loose when the water is boiling. Three customers have suffered minor burns. No other models are affected.
+P: Please turn your kettle over and check the number on the bottom. If it begins with 24A or 24B, stop using the kettle at once. If it begins with 24C or a later letter, it is safe.
+P: Owners of affected kettles may choose one of the following: (1) a new K30 kettle, or (2) a full refund of 1,290 dollars. You do not need a receipt. Take the kettle to any store that sells SunnyDay products, or call 0800-555-020 and we will collect it free of charge. This offer ends on August 31.
+P: ## MESSAGE TO A FRIEND
+P: Hi, Jo. Remember the kettle you gave me when I moved in? I saw a notice about it today, and mine starts with 24B! Don't worry, I'm fine. The handle did feel a bit strange last week, but I thought I was imagining it.
+P: I called the number, but all I got was music, so I'll take it to the store on Chung Hsiao Road after work tomorrow. I was going to ask for the money and take you out for dinner. Then I read that the new one keeps water warm for six hours. You know how much tea I drink. So, sorry, no dinner. But come over on Saturday, and I'll make you the safest cup of tea in Taipei.
+P: Peggy
+Q: What is wrong with some of the kettles?
++ Part of them may come off.
+- They take too long to boil water.
+- The number on the bottom is missing.
+- They cannot be turned off.
+E: the handle … may become loose ＝ 把手可能鬆脫。
+Q: Whose kettle is safe to use?
++ Allen's, which starts with 24D
+- Betty's, which starts with 24A
+- Peggy's, which starts with 24B
+- Carl's, which burned his hand
+E: 24C 或之後的字母安全，24D 沒問題。
+Q: What will Peggy most likely receive from the store?
++ A K30 kettle
+- 1,290 dollars
+- A new K20 kettle
+- A box of tea
+E: 她喜歡新款能保溫六小時，所以選換新的 K30。
+Q: What can be inferred about Peggy's phone call?
++ Nobody answered her.
+- She was told to wait until August.
+- She called the wrong number.
+- Someone promised to visit her home.
+E: all I got was music ＝ 一直在等候音樂，沒人接。
+Q: Why does Peggy apologize to Jo?
++ She will not buy her dinner after all.
+- She has lost Jo's present.
+- She forgot to tell her about the burn.
+- She cannot meet her on Saturday.
+E: So, sorry, no dinner。
+
+@@ hm4-rc3|rc|第三部分　閱讀理解（三）|hm4
+P: ## TEXT 1
+P: Look at the top row of your keyboard: Q, W, E, R, T, Y. The order seems to make no sense, and there is a famous story to explain it. On early typewriters in the 1870s, metal arms got stuck when people typed too fast. So, the story goes, the inventor put common letters far apart in order to slow typists down. In other words, billions of us are still using a design that was meant to be slow.
+P: In the 1930s, August Dvorak created a keyboard with the most common letters in the middle row. He claimed that it was faster and less tiring. Yet almost no one switched. Economists love this example: once everyone has learned something, even a better product may fail.
+P: ## TEXT 2
+P: The story of the "slow" keyboard is charming, but the facts are less certain. Two researchers from Kyoto University studied early typewriters and found no evidence that anyone wanted to slow typists down. Many of the first users were telegraph workers, who had to write down messages quickly. The order of the keys changed little by little as these workers complained and made suggestions.
+P: As for Dvorak's keyboard, the best-known test of its speed was run by the US Navy in the 1940s, and the man in charge was probably Dvorak himself. Later tests found little or no difference. Perhaps the real lesson is not about keyboards at all. It is that a good story travels faster than a dull fact.
+Q: According to the story in Text 1, why were the keys put in this order?
++ To keep people from typing too fast
+- To make the machines cheaper
+- To help people learn the alphabet
+- To put common letters together
+E: in order to slow typists down。
+Q: Why do economists like the example of Dvorak's keyboard?
++ It shows that the better product does not always win.
+- It proves that new products are usually too expensive.
+- It explains how to teach people to type.
+- It shows that typists were badly paid.
+E: even a better product may fail。
+Q: According to Text 2, who influenced the order of the keys?
++ People who worked with telegraph messages
+- Officers in the US Navy
+- Two professors from Kyoto
+- Writers who used the machines at home
+E: 電報人員的抱怨和建議讓順序逐漸改變。
+Q: Why does the writer of Text 2 mention who was in charge of the Navy test?
++ To suggest that the results may not be fair
+- To praise Dvorak for his hard work
+- To show that the Navy used many typewriters
+- To explain why the test took so long
+E: 發明人自己測試自己的鍵盤，結果可能不公正。
+Q: What would the writer of Text 2 say about Text 1?
++ It repeats a story that may not be true.
+- It is too dull to become popular.
+- It uses facts from the latest research.
+- It is unfair to the inventor of the keyboard.
+E: 文章二說沒有證據、好故事傳得比事實快，等於說文章一的故事不一定是真的。
+
+@@ hm4-rc4|rc|第三部分　閱讀理解（四）|hm4
+P: ## INTERVIEW — The Woman Who Fixes Dolls
+P: Lin A-mei, 71, has repaired dolls in the same small shop in Tainan for forty-six years. She learned the work from her father-in-law, who wanted his son to take over the business. "My husband fainted when he saw a box full of glass eyes," she laughs. "So it had to be me."
+P: Most of her customers are over fifty. They bring dolls that have lost an arm or most of their hair. "They always say it's for a granddaughter," she says. "I never ask. But a granddaughter doesn't come back three times to see if it's ready." She has no one to follow her. Young people have come to learn, but none has stayed longer than a month.
+P: ## LETTER
+P: Dear Mrs. Lin,
+P: I read about you in the magazine while I was waiting for my daughter at the dentist's. I have to confess that I am one of those customers. Eight years ago, I brought you a doll with a broken face and told you that it belonged to my niece. I have no niece.
+P: My mother gave me that doll the week before she left us. You must have guessed, because when I came to pick it up, you had sewn a new coat for it and would not take money for the coat. My daughter is fourteen now and good with her hands. She does not faint easily. Could she visit your shop this summer?
+P: Hsu Chia-ling
+Q: Why did Mrs. Lin take over the shop?
++ Her husband was not suited to the work.
+- Her father-in-law had no children.
+- She had always collected dolls.
+- She needed money for her family.
+E: 先生看到玻璃眼珠就昏倒，不適合做這行。
+Q: What does Mrs. Lin believe about her customers?
++ The dolls are really their own.
+- They have too many grandchildren.
+- They do not want to pay her.
+- They are too old to hold a doll.
+E: 孫女不會來三次看好了沒，暗示娃娃是客人自己的。
+Q: What did Chia-ling lie about?
++ Who the doll belonged to
+- How the doll was broken
+- How much money she had
+- When she would pick up the doll
+E: 說是姪女的，其實沒有姪女。
+Q: What does the new coat show about Mrs. Lin?
++ She understood what the doll meant to Chia-ling.
+- She wanted to earn more money from the repair.
+- She had made a mistake with the old coat.
+- She thought the doll was too cheap.
+E: You must have guessed：她猜到娃娃對客人很重要，免費做了外套。
+Q: Why does Chia-ling say that her daughter "does not faint easily"?
++ To suggest that she might be able to learn the work
+- To explain why she had to go to the dentist
+- To show that she is healthy enough to travel
+- To remind Mrs. Lin of her own daughter
+E: 呼應先生昏倒的故事，暗示女兒也許能學這門手藝、當接班人。
