@@ -162,7 +162,7 @@ const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]
  <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':PHONE?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
  <section class="panel" id="bk"><h2>備份、換裝置</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。兩台都有練的話，把一台的備份拿到另一台，可以合在一起。</p><div class="row">${canShare()?'<button class="btn main" data-a="shareb">傳到另一台裝置</button><button class="btn" data-a="backup">下載備份</button>':'<button class="btn main" data-a="backup">下載備份</button>'}<button class="btn" data-a="restore">讀取備份</button><input type="file" id="bf" accept=".json,.txt,application/json,text/plain" hidden></div><div id="bres"></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
  <section class="panel"><h2>重新開始</h2><button class="btn" data-a="reset">清除所有進度</button></section></div></div>`)};
-const theme=()=>{const t=S.set.theme;document.documentElement.dataset.size=S.set.size;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t};
+const theme=()=>{const t=S.set.theme;document.documentElement.dataset.size=S.set.size;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;$('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--head').trim()};
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
 
 /* Android 可以直接跳出安裝視窗 */

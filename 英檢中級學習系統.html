@@ -5,24 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>英檢中級學習系統</title>
 <meta name="claude:search" content="全民英檢中級、中高級的學習網頁。每天排好單字、文法、聽力、閱讀、寫作和口說練習，另有重點整理、錯題本、模擬考和進度。有深色和淺色畫面。英檢準備、GEPT 練習、背單字。">
-<meta name="theme-color" content="#2c557a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd23f'/%3E%3Cpath d='M9 8h14v4H13.500v2.200H21v4h-7.500V20H23v4H9z' fill='%231d3e5b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#fffaf0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3CclipPath id='a'%3E%3Crect width='512' height='512' rx='96'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cpath fill='%23d9756b' d='M0 0h512v512H0z'/%3E%3Cg fill='none' stroke='%23fff6e8' stroke-width='73.1'%3E%3Cpath d='M-10 110q130-34 266 0t266 0'/%3E%3Cpath d='M-10 256q130-34 266 0t266 0'/%3E%3Cpath d='M-10 402q130-34 266 0t266 0'/%3E%3C/g%3E%3Cpath fill='%23547a9b' d='M0 0h284v301q-60-22-140-22T0 289z'/%3E%3Cg fill='%23fff6e8'%3E%3Cpath d='M92 50L100 72L124 73L106 88L112 112L92 98L72 112L78 88L60 73L84 72Z'/%3E%3Cpath d='M196 50L204 72L228 73L210 88L216 112L196 98L176 112L182 88L164 73L188 72Z'/%3E%3Cpath d='M144 112L152 134L176 135L158 150L164 174L144 160L124 174L130 150L112 135L136 134Z'/%3E%3Cpath d='M92 174L100 196L124 197L106 212L112 236L92 222L72 236L78 212L60 197L84 196Z'/%3E%3Cpath d='M196 174L204 196L228 197L210 212L216 236L196 222L176 236L182 212L164 197L188 196Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
-/* 配色：牛仔褲的水洗藍＋校車黃，深藍車縫線變成黃色虛線。不用國旗的紅白藍組合。
+/* 配色：洛杉磯的沙灘色當底，深色版是黃昏後的暖黑。國旗只出現在標誌，整頁不用紅白藍。
    藍＝按鈕與目前位置；黃底黑字＝要記的重點、先做這個；綠＝答對；紅＝答錯；橘＝要小心；灰＝輔助 */
 :root{
- --bg:#f2f3f4;--panel:#fff;--sunk:#e7eaed;--line:#d2d7dc;--ink:#1a222b;--gray:#56606b;
- --blue:#2c557a;--blue-ink:#fff;--blue-soft:#dce7f0;--green:#137a3f;--red:#c22f2a;--yellow:#ffd23f;--orange:#a35200;
- --denim:#2c557a;--thread:#f6bd3b;--sh:0 1px 2px rgba(20,35,50,.07),0 6px 18px rgba(20,35,50,.06);
+ --bg:#f6ecdb;--panel:#fffdf9;--sunk:#ebdfca;--line:#dbcfba;--ink:#211d18;--gray:#5f574b;--head:#fffaf0;
+ --blue:#2c557a;--blue-ink:#fff;--blue-soft:#dce7f0;--green:#0e6b36;--red:#b52924;--yellow:#ffd23f;--orange:#a34a00;
+ --denim:#2c557a;--sh:0 1px 2px rgba(70,50,20,.08),0 6px 18px rgba(70,50,20,.07);
+ /* 洛杉磯風景：天空由上到下 k1–k4、夕陽、山、樓、樹 */
+ --k1:#bfe0e2;--k2:#e3ecdc;--k3:#fbdfb0;--k4:#f8bf85;--ks:#fff2c4;--kn:#fff6d6;--kc:#fffaf0;--k5:#dcb798;--k6:#a9a07c;--k7:#fff7ea;--kg:#fffaf0;--ka:#5f8791;--ke:#86a6aa;--kd:#f3e6cf;--kh:#fbf3e2;--kw:#fbe3b0;--k8:#7d9a75;--k9:#53795f;--kp:#2f5648;--kz:rgba(28,52,60,.2);--kl:rgba(28,52,60,.16);
  --en:Cambria,"Source Serif 4","Noto Serif",Georgia,"Microsoft JhengHei UI",serif;--zh:"Microsoft JhengHei UI","Noto Sans TC","PingFang TC",system-ui,sans-serif;
  /* 字級只有 6 種：補充、內文、英文與小標、重點字、大標、大數字 */
  --s1:16px;--s2:18px;--s3:20px;--s4:24px;--s5:30px;--s6:46px;
  color-scheme:light;
 }
 :root[data-theme=dark]{
- --bg:#12171c;--panel:#1b232b;--sunk:#28333d;--line:#3b4854;--ink:#eef1f4;--gray:#a9b3bd;
+ --bg:#191613;--panel:#25211d;--sunk:#352f29;--line:#4b443b;--ink:#f4f0e9;--gray:#bcb3a7;--head:#14110f;
  --blue:#9ac5e8;--blue-ink:#0d1a25;--blue-soft:#2b465e;--green:#63d391;--red:#ff8d84;--yellow:#ffd23f;--orange:#ffb45e;
- --denim:#26496a;--thread:#f6bd3b;--sh:none;
+ --denim:#26496a;--sh:none;
+ --k1:#122029;--k2:#2a4750;--k3:#955536;--k4:#eea45a;--ks:#ffb865;--kn:#ffd592;--kc:#c9825a;--k5:#4b3d3c;--k6:#2e2a2b;--k7:#a88469;--kg:#f0dfc2;--ka:#1b262b;--ke:#2a3336;--kd:#6d584a;--kh:#77655a;--kw:#ffd27a;--k8:#1f2423;--k9:#161a19;--kp:#0c1010;--kz:rgba(0,0,0,.28);--kl:rgba(0,0,0,.3);
  color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -42,25 +45,24 @@ mark{background:var(--yellow);color:#14171c;padding:0 .22em;border-radius:3px}
 .num{font-variant-numeric:tabular-nums}
 .ni{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
-/* 頁首：牛仔藍底，下緣一道黃色車線 */
-#top{position:sticky;top:0;z-index:15;background:var(--denim);color:#fff}
-#top::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:2px;background:repeating-linear-gradient(90deg,var(--thread) 0 14px,transparent 14px 20px);pointer-events:none}
-.tin{display:flex;align-items:center;gap:10px;max-width:1240px;margin:0 auto;padding:0 28px;height:72px;padding-bottom:6px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:var(--s3);color:#fff;text-decoration:none;white-space:nowrap;margin-right:14px}
-.brand svg{width:32px;height:32px;flex:none;border-radius:7px}
+/* 頁首：沙灘白，深色版是暖黑，國旗標誌才跳得出來 */
+#top{position:sticky;top:0;z-index:15;background:var(--head);color:var(--ink);border-bottom:1px solid var(--line)}
+.tin{display:flex;align-items:center;gap:10px;max-width:1240px;margin:0 auto;padding:0 28px;height:71px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:var(--s3);color:inherit;text-decoration:none;white-space:nowrap;margin-right:14px}
+.brand svg{width:43px;height:30px;flex:none}
 #nav{display:flex;gap:2px}
-#nav a{display:flex;align-items:center;gap:8px;padding:0 14px;height:42px;border-radius:10px;color:#fff;text-decoration:none;white-space:nowrap}
-#nav a:hover{background:rgba(255,255,255,.14)}
-#nav a[aria-current=page]{background:#fff;color:#1d3e5b;font-weight:700}
+#nav a{display:flex;align-items:center;gap:8px;padding:0 14px;height:42px;border-radius:10px;color:inherit;text-decoration:none;white-space:nowrap}
+#nav a:hover{background:var(--sunk)}
+#nav a[aria-current=page]{background:var(--blue);color:var(--blue-ink);font-weight:700}
 #nav a .n{font-size:var(--s1);font-variant-numeric:tabular-nums;opacity:.85}
-#sf{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;color:#1a222b;border-radius:10px;padding:0 12px;height:42px;flex:0 1 270px;min-width:0}
-#sf .ni{color:#56606b}
+#sf{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 12px;height:42px;flex:0 1 270px;min-width:0}
+#sf .ni{color:var(--gray)}
 #sf input{border:0;background:none;outline:none;width:100%;min-width:0;height:100%}
-#sf input::placeholder{color:#5f6973}
-#sf:focus-within{box-shadow:0 0 0 3px rgba(255,255,255,.45)}
-.hb{border:0;background:none;color:#fff;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;flex:none;text-decoration:none}
-.hb:hover{background:rgba(255,255,255,.14)}
-.hb[aria-current=page]{background:#fff;color:#1d3e5b}
+#sf input::placeholder{color:var(--gray)}
+#sf:focus-within{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.hb{border:0;background:none;color:inherit;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;flex:none;text-decoration:none}
+.hb:hover{background:var(--sunk)}
+.hb[aria-current=page]{background:var(--blue);color:var(--blue-ink)}
 #fbtn,#fx{display:none}
 /* 查單字的結果：蓋在畫面上，不用離開正在看的頁面 */
 #find{position:fixed;z-index:14;top:72px;right:max(28px,calc((100vw - 1240px)/2 + 28px));width:min(720px,calc(100vw - 56px));max-height:calc(100vh - 116px);overflow-y:auto;background:var(--panel);border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px;box-shadow:0 18px 44px rgba(10,20,30,.3);padding:12px 20px 16px}
@@ -116,11 +118,18 @@ section{margin:0 0 20px}
 .tdy .now_{padding:26px 30px}
 .now_ h2{font-size:var(--s5);line-height:1.3;margin:0 0 4px}
 .now_ .path{margin-top:18px}
-/* 倒數：牛仔褲口袋，沿邊一圈黃色車線 */
-.cnt{border-radius:16px;box-shadow:var(--sh);color:#fff;background:var(--denim);padding:8px}
-.fcn{border:2px dashed var(--thread);border-radius:10px;padding:14px 20px 16px}
-.fcn p{margin:0}
-.fcn b{font-size:var(--s6);line-height:1.1;font-variant-numeric:tabular-nums;margin-right:6px;color:var(--yellow)}
+/* 首頁背景：洛杉磯。從頁首下面開始，底部融進頁面底色 */
+#la{display:none;position:absolute;z-index:-1;top:72px;left:0;right:0;height:max(292px,20vw);overflow:hidden;background:var(--k1)}
+.home:not(.doing) #la{display:block}
+.home:not(:has(.ph)) #la{height:max(238px,20vw - 54px)}
+#la svg{display:block;width:100%;height:100%}
+.ksu{fill:var(--kn)}.kcl{fill:var(--kc);opacity:.7}.km1{fill:var(--k5)}.km2{fill:var(--k6)}.ksn{fill:var(--k7)}.kb1,.kcr,.ksp{fill:var(--ka)}.kb2{fill:var(--ke)}.kb3{fill:var(--kd)}.kch{fill:var(--kh)}.kw{fill:var(--kw)}.kt1{fill:var(--k8)}.kt2{fill:var(--k9)}.kp{fill:var(--kp)}.ksh{fill:var(--kz)}.kln{fill:none;stroke:var(--kl);stroke-width:1.4}.ksg{fill:var(--kg);font:700 24px Arial,sans-serif}
+/* 倒數：寫在天空上 */
+.cnt{margin:0 0 clamp(74px,20vw - 206px,200px)}
+.cnt p{margin:0;font-weight:700}
+.cnt b{font-size:var(--s6);line-height:1.15;font-variant-numeric:tabular-nums}
+.cnt span{margin-left:16px;font-weight:400}
+.cnt i{font-style:normal}
 .path{list-style:none;margin:0;padding:0;counter-reset:s}
 .path li{position:relative;padding:0 0 0 54px}
 .path li:not(:last-child)::before{content:"";position:absolute;left:17px;top:38px;bottom:-2px;width:2px;background:var(--line)}
@@ -627,9 +636,10 @@ details.panel summary{color:inherit}
 }
 @media(max-width:820px){
  #top{position:relative}
- .tin{height:60px;padding:0 10px 0 16px}
+ #la{top:60px}
+ .tin{height:59px;padding:0 10px 0 16px}
  .brand span{display:inline}
- .brand svg{width:28px;height:28px}
+ .brand svg{width:40px;height:28px}
  #sf{display:none}
  #fbtn{display:grid;margin-left:auto}
  .finding .brand,.finding #fbtn,.finding .set{display:none}
@@ -660,9 +670,6 @@ details.panel summary{color:inherit}
  .tdy .now_{padding:18px 16px}
  .tdy>.stk{display:contents}
  .now_ h2{font-size:var(--s4)}
- .tdy .cnt{order:-1;padding:5px}
- .fcn{padding:8px 14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 12px}
- .fcn b{font-size:var(--s5)}
  .side>.tabs{display:grid}
  .side>.tabs>*{justify-content:center;text-align:center}
  .tabs button,.tabs a{background:var(--panel);box-shadow:var(--sh)}
@@ -682,17 +689,28 @@ section>.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr))
 .g2c.w{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
 @media(max-width:820px){
  .g2c.w{grid-template-columns:minmax(0,1fr)}
- .fcn p{white-space:nowrap}
- .yr{display:none}
  .side .between>.row{width:100%}
  .side .between .btn{flex:1 1 auto;justify-content:center;text-align:center}
  .tbl.kw :is(td:first-child,td:last-child){white-space:normal}
+}
+/* 手機：倒數一行，城市在下面，兩個不重疊 */
+@media(max-width:560px){
+ #la{height:296px}
+ .home:not(:has(.ph)) #la{height:180px}
+ .kcl{display:none}
+ #la svg{position:absolute;bottom:0;left:calc(50% - 441px);width:727px;height:200px}
+ .cnt{margin:-4px 0 112px}
+ .cnt p{display:inline}
+ .cnt b{font-size:var(--s5);margin-left:8px}
+ .cnt span{margin-left:12px}
+ .yr{display:none}
 }
 </style>
 </head>
 <body>
 <header id="top"></header>
 <div id="find" hidden></div>
+<div id="la" aria-hidden="true"></div>
 <main id="main"></main>
 <div id="pop" role="dialog" hidden></div><div id="toast" role="status" hidden></div>
 <script type="text/plain" id="d-vocab">
@@ -21612,6 +21630,54 @@ P.party=()=>svg(
 const c={};
 return id=>P[id]?`<div class="pic">${c[id]||(c[id]=P[id]())}</div>`:'';
 })();
+/* 洛杉磯風景和國旗標誌：自己畫的向量圖，沒有用照片。顏色寫在 style.css 的 --k…，深色是黃昏、淺色是午後 */
+/* 柔和版美國國旗：低彩度的紅、奶油白、藍，線條帶一點飄動 */
+const FLAG=(()=>{const w=36,h=25,n=7,s=h/n,wave=y=>`M-1 ${y}q9.500-3 19 0t19 0`,
+ star=(x,y,r)=>`<path d="${[...Array(10)].map((_,i)=>{const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.42:r;return(i?'L':'M')+(x+q*Math.cos(a)).toFixed(2)+' '+(y+q*Math.sin(a)).toFixed(2)}).join('')}Z"/>`;
+ return`<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><clipPath id="fc"><rect width="${w}" height="${h}" rx="4.500"/></clipPath><g clip-path="url(#fc)"><path fill="#d9756b" d="M0 0h${w}v${h}H0z"/><g fill="none" stroke="#fff6e8" stroke-width="${s.toFixed(2)}">${[1,3,5].map(i=>`<path d="${wave((i+.5)*s)}"/>`).join('')}</g><path fill="#547a9b" d="M-1-3h17.500v${(4*s+2).toFixed(2)}q-4-1.700-8-1.100t-9.500 1.300z"/><g fill="#fff6e8">${[[3.4,3.3],[8.2,3],[13,3.4],[5.8,7],[10.6,6.8],[3.4,10.7],[8.2,10.4],[13,10.5]].map(([x,y])=>star(x,y,1.75)).join('')}</g></g><rect x=".4" y=".4" width="${w-.8}" height="${h-.8}" rx="4.200" fill="none" stroke="#5a4634" stroke-opacity=".28" stroke-width=".8"/></svg>`})();
+
+const LA=(()=>{
+ let sd=11;const rnd=()=>(sd=sd*16807%2147483647)/2147483647,f=x=>+x.toFixed(1),G=404;
+ const P=(c,d,x='')=>`<path class="${c}" d="${d}" ${x}/>`,R=(c,x,y,w,h,r=0)=>`<rect class="${c}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}"${r?` rx="${r}"`:''}/>`;
+ /* 亮著的窗：每棟樓一格一格，隨機亮幾格（每次都一樣） */
+ const win=(x,y,w,h,cw=5,ch=8,p=.34)=>{let d='';for(let j=y;j<y+h-3;j+=ch)for(let i=x;i<x+w-2;i+=cw)if(rnd()<p)d+=`M${f(i)} ${f(j)}h${cw-2.4}v${ch-4.4}h-${cw-2.4}z`;return P('kw',d)};
+ /* 大樓：右邊一條陰影 */
+ const B=(x,w,h,o={})=>{const y=G-h,c=o.c||'kb1';return(o.top||'')+R(c,x,y,w,h+10)+R('ksh',x+w*.62,y,w*.38,h+10)+(o.line?P('kln',[...Array(o.line)].map((_,i)=>`M${f(x+(i+1)*w/(o.line+1))} ${y+4}V${G}`).join('')):'')+win(x+4,y+8,w-7,h-14,o.cw,o.ch,o.p)};
+ /* 墨西哥扇葉棕櫚：洛杉磯街上那種又高又瘦的樹 */
+ const palm=(x,h,k,lean=0,c='kp')=>{const y=G+14-h,tx=x+lean,lf=[];
+  for(let i=0;i<15;i++){const a=(-198+i*15.500+(rnd()-.5)*7)*Math.PI/180,L=k*(27+rnd()*7)*(Math.sin(a)<-.5?.92:1),dr=k*(6+12*Math.abs(Math.cos(a))),ex=tx+L*Math.cos(a),ey=y+L*Math.sin(a)*.86+dr,mx=tx+L*.52*Math.cos(a),my=y+L*.62*Math.sin(a)-k*3;
+   lf.push(`M${f(tx)} ${f(y)}Q${f(mx-k*2)} ${f(my-k*3.4)} ${f(ex)} ${f(ey)}Q${f(mx+k*1.500)} ${f(my+k*5)} ${f(tx)} ${f(y+k*2.500)}Z`)}
+  return P(c,`M${f(x-k*3)} ${G+24}Q${f(x+lean*.15-k*1.600)} ${f(y+h*.5)} ${f(tx-k*1.300)} ${f(y)}L${f(tx+k*1.300)} ${f(y)}Q${f(x+lean*.15+k*1.800)} ${f(y+h*.5)} ${f(x+k*3)} ${G+24}Z`)+P(c,`M${f(tx-k*4)} ${f(y+k)}Q${f(tx-k*4.500)} ${f(y+k*9)} ${f(tx-k*1.500)} ${f(y+k*16)}L${f(tx+k*1.500)} ${f(y+k*16)}Q${f(tx+k*4.500)} ${f(y+k*9)} ${f(tx+k*4)} ${f(y+k)}Z`)+P(c,lf.join(''))};
+ /* 街上的樹和矮房子 */
+ const row=(x0,x1,c,y,a,b)=>{let d=`M${x0} ${G+40}V${y}`;for(let x=x0;x<x1;){const w=a+rnd()*b,h=w*(.35+rnd()*.35);d+=`Q${f(x+w*.12)} ${f(y-h)} ${f(x+w/2)} ${f(y-h)}T${f(x+w)} ${y}`;x+=w}return P(c,d+`V${G+40}Z`)};
+ /* 通過每一點的平滑曲線 */
+ const hill=a=>a.map(([x,y],i)=>{if(!i)return`M${x} ${y}`;const p=a[i-2]||a[i-1],q=a[i-1],n=a[i+1]||[x,y];return`C${f(q[0]+(x-p[0])/6)} ${f(q[1]+(y-p[1])/6)} ${f(x-(n[0]-q[0])/6)} ${f(y-(n[1]-q[1])/6)} ${x} ${y}`}).join('')+'V440H0Z';
+ const sign='HOLLYWOOD'.split('').map((t,i)=>`<text class="ksg" x="${f(554+i*17)}" y="${f([318,315,313.5,312.5,313,311.5,312,314,317][i])}">${t}</text>`).join('');
+ const st=(k,a)=>a.map(([o,v,p])=>`<stop offset="${o}" style="stop-color:var(${v})${p!=null?`;stop-opacity:${p}`:''}"/>`).join('');
+ return`<svg viewBox="0 0 1600 440" preserveAspectRatio="xMaxYMax slice"><defs><linearGradient id="kg1" x1="0" y1="0" x2="0" y2="1">${st(1,[[0,'--k1'],[.34,'--k2'],[.56,'--k3'],[.72,'--k4']])}</linearGradient><radialGradient id="kg2">${st(2,[[0,'--ks',.85],[.3,'--ks',.45],[1,'--ks',0]])}</radialGradient><linearGradient id="kg3" x1="0" y1="0" x2="0" y2="1">${st(3,[[0,'--bg',0],[1,'--bg',1]])}</linearGradient></defs>
+ <rect width="1600" height="440" fill="url(#kg1)"/>
+ <ellipse cx="1010" cy="318" rx="430" ry="210" fill="url(#kg2)"/><circle class="ksu" cx="1010" cy="306" r="46"/>
+ ${P('kcl','M1180 96q40-9 86-2t96-3q-30 12-90 11t-92-6zM1330 128q34-7 70-1t66-3q-20 10-66 9t-70-5zM700 150q30-7 66-1t70-3q-24 10-70 9t-66-5z')}
+ ${P('km1','M0 356L70 344 150 350 236 326 300 334 372 306 430 312 520 268 590 280 660 232 742 262 820 224 880 250 960 214 1040 246 1120 220 1200 256 1290 226 1370 262 1450 238 1530 268 1600 252V440H0Z')}
+ ${P('ksn','M660 232l-22 15 12-1 8 7 9-6 14 8 7-7 11 2zM820 224l-24 15 13-1 9 8 9-7 13 8 8-7 10 0zM960 214l-26 19 14-2 9 9 10-8 14 9 8-9 12 1zM1120 220l-24 14 14 0 8 8 10-7 13 8 8-8 12 1zM1290 226l-22 15 12-1 8 7 9-6 14 8 7-7 11 2z')}
+ ${P('km2',hill([[0,372],[120,366],[240,368],[360,354],[450,328],[540,296],[630,286],[705,298],[790,326],[920,344],[1060,348],[1200,346],[1320,340],[1395,324],[1440,318],[1520,318],[1570,328],[1600,334]]))}
+ ${sign}
+ ${/* 格里斐斯天文台 */''}${P('kb3','M1428 319v-11h10v-4a7 7 0 0 1 14 0v4h8v-9h4v-3a13 13 0 0 1 26 0v3h4v9h8v-4a7 7 0 0 1 14 0v4h10v11z')}
+ ${row(380,1600,'kt1',392,16,22)}
+ ${B(836,30,64,{c:'kb2'})}${B(872,34,92,{c:'kb2'})}${B(1236,36,86,{c:'kb2'})}${B(1276,30,58,{c:'kb2'})}
+ ${/* 威斯汀：五個玻璃圓筒 */''}${R('kb1',884,G-72,17,82,6)}${R('kb1',904,G-72,17,82,6)}${R('kb1',893,G-96,20,106,8)}${win(888,G-64,30,60,5,7,.3)}
+ ${B(926,36,150,{line:3,top:''})}
+ ${/* 威爾夏大樓：帆形屋頂和尖塔 */''}${P('kb1',`M970 ${G-196}Q990 ${G-226} 1014 ${G-232}V${G+6}H970Z`)}${P('ksh',`M1000 ${G-227}Q1006 ${G-230} 1014 ${G-232}V${G+6}H1000Z`)}${P('ksp',`M1010 ${G-230}L1012 ${G-272} 1014 ${G-230}Z`)}${win(974,G-186,38,184,6,8,.4)}
+ ${B(1022,34,126,{c:'kb2'})}
+ ${/* 美國銀行塔：圓柱、一層一層往內縮、皇冠 */''}${R('kb1',1064,G-176,52,186,3)}${R('kb1',1069,G-206,42,40,3)}${R('kb1',1074,G-226,32,30,3)}${P('kcr',`M1075 ${G-226}v-12l4 4 4-6 4 5 3-6 3 6 4-5 4 6 4-4v12z`)}${R('ksh',1096,G-176,20,186)}${R('ksh',1094,G-206,17,30)}${win(1068,G-168,45,166,5,8,.42)}${win(1073,G-200,34,24,5,8,.4)}
+ ${B(1122,32,166,{line:4,cw:6})}
+ ${/* 瓦斯公司大樓：斜切的玻璃頂 */''}${P('kb2',`M1160 ${G-120}L1172 ${G-140} 1198 ${G-140} 1198 ${G+6}H1160Z`)}${win(1164,G-112,30,108,5,7,.4)}
+ ${B(1202,30,112)}
+ ${/* 市政廳：白塔、金字塔頂 */''}${P('kch',`M1318 ${G+6}V${G-26}H1334V${G-44}H1343V${G-112}H1346V${G-124}H1350L1358 ${G-144} 1366 ${G-124}H1370V${G-112}H1373V${G-44}H1382V${G-26}H1398V${G+6}Z`)}${P('ksh',`M1358 ${G-144}L1366 ${G-124}H1370V${G-112}H1373V${G-44}H1382V${G-26}H1398V${G+6}H1361V${G-144}Z`)}${P('kln',`M1348 ${G-106}V${G-48}M1353 ${G-106}V${G-48}M1358 ${G-106}V${G-48}M1363 ${G-106}V${G-48}M1368 ${G-106}V${G-48}`)}
+ ${/* 國會唱片大樓：像疊起來的唱片 */''}${[0,1,2,3,4,5,6,7].map(i=>R('kch',741,G-60+i*8,38,5,2.5)+R('ksh',760,G-60+i*8,19,5,2.5)).join('')}${R('kb2',746,G-60,28,66)}${[0,1,2,3,4,5,6,7].map(i=>R('kch',741,G-60+i*8,38,4.5,2.2)).join('')}${P('ksp',`M758.500 ${G-60}L760 ${G-92} 761.500 ${G-60}Z`)}
+ ${row(0,1600,'kt2',408,20,30)}
+ ${palm(486,104,.72,5)}${palm(516,78,.6,-3)}${palm(812,152,.9,-8)}${palm(1292,176,.95,6)}${palm(1408,220,1.150,-8)}${palm(1548,246,1.300,10)}${palm(1590,176,1.050,-6)}${palm(60,150,.95,8)}${palm(18,206,1.150,-6)}${palm(108,110,.8,-5)}
+ <rect y="386" width="1600" height="54" fill="url(#kg3)"/></svg>`})();
 'use strict';
 /* ---------- 工具 ---------- */
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
@@ -21810,7 +21876,7 @@ let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;cl
 const main=()=>$('#main');
 const popOff=()=>{$('#pop').hidden=true;$$('.tw.on,.gl.on').forEach(e=>e.classList.remove('on'))};
 const show=(html,keep)=>{main().innerHTML=html;popOff();findOff();if(!keep)scrollTo(0,0);nav();
- const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);awake(on)};
+ const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);document.body.classList.toggle('home',cx==='today');awake(on)};
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
 const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
@@ -21931,8 +21997,8 @@ const TT={today:'今天',progress:'進度',vocab:'單字',practice:'練習',list
 const NI={today:'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',vocab:'M8 4h11a1 1 0 0 1 1 1v11M5 8h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM7.500 17l2.500-6 2.500 6M8.300 15.200h3.400',practice:'M4 20l1-4.500L16 4.500 19.500 8 8.500 19zM13.500 7L17 10.500M13 20h7',grammar:'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',listen:'M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z',read:'M12 6.500C10 5 7 4.500 3 4.500v13c4 0 7 .5 9 2 2-1.500 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.500v13',write:'M4 20l1-4.500L16 4.500 19.500 8 8.500 19zM13.500 7L17 10.500',speak:'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6',notes:'M6 4h12v16l-6-4-6 4z',errors:'M4 12a8 8 0 1 0 8-8 8.600 8.600 0 0 0-6 2.500L4 8.500M4 4v4.500h4.500',mock:'M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 9v4l2.800 1.800M9.500 2h5',settings:'M4 7h9M17 7h3M4 17h3M11 17h9M15 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',close:'M6 6l12 12M18 6L6 18',add:'M12 5v14M5 12h14',sift:'M4 5h16l-6 7.500V19l-4-2v-4.500z',find:'M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20.500 20.500'};
 const ni=k=>`<svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="${NI[k]}"/></svg>`;
 /* 標誌：牛仔布上縫一個 E */
-const LOGO='<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffd23f"/><path d="M9 8h14v4H13.500v2.200H21v4h-7.500V20H23v4H9z" fill="#1d3e5b"/></svg>';
-$('#top').innerHTML=`<div class="tin"><a class="brand" href="#today" aria-label="英檢學習，回今天">${LOGO}<span>英檢學習</span></a><nav id="nav" aria-label="主選單"></nav>
+$('#la').innerHTML=LA;
+$('#top').innerHTML=`<div class="tin"><a class="brand" href="#today" aria-label="英檢學習，回今天">${FLAG}<span>英檢學習</span></a><nav id="nav" aria-label="主選單"></nav>
  <form id="sf" data-f="find" role="search">${ni('find')}<input id="vq" placeholder="查單字，英文或中文" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="查單字"></form>
  <button class="hb" id="fbtn" data-a="find" aria-label="查單字">${ni('find')}</button><button class="hb" id="fx" data-a="findx" aria-label="關閉查單字">${ni('close')}</button><a class="hb set" href="#settings" aria-label="設定">${ni('settings')}</a></div>`;
 $('#find').innerHTML='<div id="vres" aria-live="polite"></div>';
@@ -21975,7 +22041,8 @@ const weekH=()=>{const t=tnum(),w0=t-(new Date().getDay()+6)%7,ds=[...Array(7)].
  return`<section class="panel"><h2>這週練了 ${ok} 天</h2><ol class="wk7">${ds.map((x,i)=>`<li class="${x.m>=5?'ok':''} ${x.d===t?'on':''}" title="${md(nday(x.d))}：${x.m} 分鐘"><i>${x.m>=5?TICK:''}</i><small>${'一二三四五六日'[i]}</small></li>`).join('')}</ol><p class="gray small">一天練滿 5 分鐘就打勾。這週共 ${ds.reduce((a,x)=>a+x.m,0)} 分鐘。</p></section>`};
 const routeH=()=>{const ps=phase(),on=ps.find(p=>p.st==='on'),t=tnum();
  return`<section class="panel"><h2>到考試的路線</h2><ol class="steps">${ps.map(p=>`<li class="${p.st}"><b>${p.st==='past'?TICK+' ':''}${p.t}</b><small>到 ${md(nday(p.b))}</small><div class="bar"><i style="width:${p.st==='past'?100:p.st==='on'?Math.max(4,(t-p.a)/Math.max(1,p.b-p.a)*100):0}%"></i></div></li>`).join('')}</ol>${on?`<p class="gray small">${on.s}。</p>`:''}</section>`};
-const cntH=(t,n,d)=>`<section class="cnt"><div class="fcn"><p>${t}</p><p><b>${n}</b>天</p><p><span class="yr">${d.split('-')[0]} 年 </span>${md(d)}（${wk(d)}）</p></div></section>`;
+/* 倒數：直接寫在風景的天空上 */
+const cntH=(t,n,d)=>`<div class="cnt"><p>${t}</p><p><b>${n}</b> 天<span><i class="yr">${d.split('-')[0]} 年 </i>${md(d)}（${wk(d)}）</span></p></div>`;
 /* 這一步是不是做到一半 */
 const half=s=>{const r=rsGet({set:'s:'+s.id,mix:'mix',new:'w:new',review:'w:review',gram:'g:'+s.id+'.'+(s.k==='gram'?gNext(s.id):'')}[s.k]);return r?'<b>做到一半，會接著做</b>':''};
 const vToday=()=>{
@@ -21990,10 +22057,10 @@ const vToday=()=>{
  const bk=S.backup||S.start;if(!note&&tnum()-dnum(bk)>=14)note=`<div class="notice"><b>備份進度</b> 已經 ${tnum()-dnum(bk)} 天沒備份。到<a href="#settings">設定</a>按一下「下載備份」。</div>`;
  if(!note&&PHONE&&HOSTED&&!S.nh&&!matchMedia('(display-mode:standalone)').matches&&!navigator.standalone)note=`<div class="notice plain"><p><b>放到手機主畫面</b>　點圖示就能練，沒有網路也能開。</p><div class="row"><button class="btn sm main" data-a="inst">怎麼放</button><button class="btn sm" data-a="nohome">不用了</button></div></div>`;
  const loudN=p.some(s=>!s.done&&loud(s)),tm=V.filter(v=>(vs(v.i)?.d??1e9)<=tnum()+1).length,te=Object.keys(S.e).filter(k=>QX[k]&&S.e[k].d<=tnum()+1).length;
- show(`${ph()}${note}<div class="tdy"><section class="panel now_"><p class="gray" style="margin:0 0 4px">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p><h2>${n?(done?`接著做「${esc(n.t)}」`:`從「${esc(n.t)}」開始`):'今天的練習做完了'}</h2>${n?'':doneH(tm,te)}
+ show(`${ph()}${left>=0?cntH(`距離${LVN()}聽讀`,left,ex):sw?cntH(`距離${LVN()}說寫`,daysTo(sw.d),sw.d):''}${note}<div class="tdy"><section class="panel now_"><p class="gray" style="margin:0 0 4px">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p><h2>${n?(done?`接著做「${esc(n.t)}」`:`從「${esc(n.t)}」開始`):'今天的練習做完了'}</h2>${n?'':doneH(tm,te)}
  <ol class="path">${p.map((s,i)=>`<li class="${s.done?'done':s===n?'now':''}"><span class="dot">${s.done?TICK:i+1}</span><a href="#${stepHash(s)}"><span><strong>${esc(s.t)}</strong><span class="gray">${s.done?'完成':half(s)||esc(s.s)}</span></span><span class="m">${s.done?'':s.m+' 分鐘'}</span></a></li>`).join('')}</ol>
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>${done?'繼續練習':'開始練習'}</button>`:`<button class="btn main big" data-a="extra" data-primary>還想練，再排一輪</button><button class="btn big" data-a="go" data-h="vocab/play">邊聽邊記</button>`}</div>${n&&(loudN||quiet())?`<p class="qt_"><button class="lnk" data-a="quiet">${quiet()?'可以出聲了，換回聽力和口說':'現在不方便出聲？換成安靜的練習'}</button></p>`:''}</section>
- <div class="stk">${left>=0?cntH(`距離${LVN()}聽讀`,left,ex):sw?cntH(`距離${LVN()}說寫`,daysTo(sw.d),sw.d):`<section class="panel"><h2>聽讀 ${md(ex)} 已經考完</h2><p class="gray">到設定選下一場，每天的練習會重新排。</p></section>`}${weekH()}${left>=0?routeH():''}</div></div>`)};
+ <div class="stk">${left>=0||sw?'':`<section class="panel"><h2>聽讀 ${md(ex)} 已經考完</h2><p class="gray">到設定選下一場，每天的練習會重新排。</p></section>`}${weekH()}${left>=0?routeH():''}</div></div>`)};
 /* 今天的成果：做完才出現 */
 const doneH=(tm,te)=>{const d=day(),x=[[d.n,'新學單字','個'],[d.v,'複習單字','個'],[d.q,'做題',`題，對 ${pct(d.c||0,d.q||0)}%`]].filter(y=>y[0]);
  return`${x.length?`<div class="stats">${x.map(([n,t,u])=>`<div><span class="gray">${t}</span><p class="score">${n}<small> ${u}</small></p></div>`).join('')}</div>`:''}${tm||te?`<p class="gray">明天要${[tm?`複習 ${Math.min(tm,rcap())} 個字`:'',te?`重做 ${Math.min(te,12)} 題錯題`:''].filter(Boolean).join('、')}。</p>`:''}`};
@@ -22001,7 +22068,7 @@ const doneH=(tm,te)=>{const d=day(),x=[[d.n,'新學單字','個'],[d.v,'複習�
 const goalH=left=>{const x=LRH[1],y=LR.find(z=>z.d===S.set.exam);if(hi()||!y||today()>x.b||(S.a2>=(left<0?2:1)))return'';
  return`<section class="panel goal"><h2>要不要把目標改成中高級？</h2><p>已經加入中高級的單字、文法、閱讀、聽力、寫作、口說和模擬考。練習會先從中級開始，答對七成就自動換成中高級。</p><div class="row"><button class="btn main" data-a="goal" data-d="${x.d}">目標改成中高級 ${md(x.d)}</button><button class="btn" data-a="goal">${left<0?'先準備中級說寫':`先考中級 ${md(y.d)}`}</button></div><p class="gray small">選了之後，隨時可以在「設定」更改考試日期。</p></section>`};
 const exSel=id=>`<select id="${id}" data-c="exam">${[['中級',LR],['中高級',LRH]].map(([n,l])=>{const o=l.filter(x=>x.d>=today());return o.length?`<optgroup label="${n}">${o.map(x=>`<option value="${x.d}" ${x.d===S.set.exam?'selected':''}>${n} ${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</optgroup>`:''}).join('')}</select>`;
-const vWelcome=()=>{show(`<div class="tdy"><section class="panel now_"><h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
+const vWelcome=()=>{show(`<div class="cnt"><p>全民英檢</p><p><b>中級、中高級</b></p></div><div class="tdy"><section class="panel now_"><h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
  <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">選中高級的話，練習會先從中級開始，答對率夠了再換成中高級。</span></div>
  <div class="field"><label>每天能練多久</label>${segMins()}</div>
  <div class="actions"><button class="btn main big" data-a="begin" data-primary>排好今天的練習</button></div></section>
@@ -22624,7 +22691,7 @@ const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]
  <button class="btn" data-a="vtest">${IC.play}試聽</button><p class="gray small" style="margin-top:12px">${/Natural/.test(TTS.F?.name||'')&&/Natural/.test(TTS.M?.name||'')?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':PHONE?'覺得不自然，可以換一個選項試聽。英檢以美式發音為主。':'<b class="orange">建議改用 Edge 開啟。</b>Edge 有自然的美式男聲和女聲，比較接近考試錄音。換瀏覽器前先下載備份，再到 Edge 還原。'}</p></section>
  <section class="panel" id="bk"><h2>備份、換裝置</h2><p class="gray">進度存在這台裝置的瀏覽器裡，手機和電腦各記各的。兩台都有練的話，把一台的備份拿到另一台，可以合在一起。</p><div class="row">${canShare()?'<button class="btn main" data-a="shareb">傳到另一台裝置</button><button class="btn" data-a="backup">下載備份</button>':'<button class="btn main" data-a="backup">下載備份</button>'}<button class="btn" data-a="restore">讀取備份</button><input type="file" id="bf" accept=".json,.txt,application/json,text/plain" hidden></div><div id="bres"></div>${memOnly?'<p class="red">這個瀏覽器不允許儲存，關掉後進度會消失。</p>':''}</section>
  <section class="panel"><h2>重新開始</h2><button class="btn" data-a="reset">清除所有進度</button></section></div></div>`)};
-const theme=()=>{const t=S.set.theme;document.documentElement.dataset.size=S.set.size;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t};
+const theme=()=>{const t=S.set.theme;document.documentElement.dataset.size=S.set.size;document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;$('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--head').trim()};
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
 
 /* Android 可以直接跳出安裝視窗 */

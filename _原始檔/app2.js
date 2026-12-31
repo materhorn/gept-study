@@ -10,8 +10,8 @@ const TT={today:'今天',progress:'進度',vocab:'單字',practice:'練習',list
 const NI={today:'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',vocab:'M8 4h11a1 1 0 0 1 1 1v11M5 8h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM7.500 17l2.500-6 2.500 6M8.300 15.200h3.400',practice:'M4 20l1-4.500L16 4.500 19.500 8 8.500 19zM13.500 7L17 10.500M13 20h7',grammar:'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',listen:'M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z',read:'M12 6.500C10 5 7 4.500 3 4.500v13c4 0 7 .5 9 2 2-1.500 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.500v13',write:'M4 20l1-4.500L16 4.500 19.500 8 8.500 19zM13.500 7L17 10.500',speak:'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6',notes:'M6 4h12v16l-6-4-6 4z',errors:'M4 12a8 8 0 1 0 8-8 8.600 8.600 0 0 0-6 2.500L4 8.500M4 4v4.500h4.500',mock:'M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 9v4l2.800 1.800M9.500 2h5',settings:'M4 7h9M17 7h3M4 17h3M11 17h9M15 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',close:'M6 6l12 12M18 6L6 18',add:'M12 5v14M5 12h14',sift:'M4 5h16l-6 7.500V19l-4-2v-4.500z',find:'M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20.500 20.500'};
 const ni=k=>`<svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="${NI[k]}"/></svg>`;
 /* 標誌：牛仔布上縫一個 E */
-const LOGO='<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffd23f"/><path d="M9 8h14v4H13.500v2.200H21v4h-7.500V20H23v4H9z" fill="#1d3e5b"/></svg>';
-$('#top').innerHTML=`<div class="tin"><a class="brand" href="#today" aria-label="英檢學習，回今天">${LOGO}<span>英檢學習</span></a><nav id="nav" aria-label="主選單"></nav>
+$('#la').innerHTML=LA;
+$('#top').innerHTML=`<div class="tin"><a class="brand" href="#today" aria-label="英檢學習，回今天">${FLAG}<span>英檢學習</span></a><nav id="nav" aria-label="主選單"></nav>
  <form id="sf" data-f="find" role="search">${ni('find')}<input id="vq" placeholder="查單字，英文或中文" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="查單字"></form>
  <button class="hb" id="fbtn" data-a="find" aria-label="查單字">${ni('find')}</button><button class="hb" id="fx" data-a="findx" aria-label="關閉查單字">${ni('close')}</button><a class="hb set" href="#settings" aria-label="設定">${ni('settings')}</a></div>`;
 $('#find').innerHTML='<div id="vres" aria-live="polite"></div>';
@@ -54,7 +54,8 @@ const weekH=()=>{const t=tnum(),w0=t-(new Date().getDay()+6)%7,ds=[...Array(7)].
  return`<section class="panel"><h2>這週練了 ${ok} 天</h2><ol class="wk7">${ds.map((x,i)=>`<li class="${x.m>=5?'ok':''} ${x.d===t?'on':''}" title="${md(nday(x.d))}：${x.m} 分鐘"><i>${x.m>=5?TICK:''}</i><small>${'一二三四五六日'[i]}</small></li>`).join('')}</ol><p class="gray small">一天練滿 5 分鐘就打勾。這週共 ${ds.reduce((a,x)=>a+x.m,0)} 分鐘。</p></section>`};
 const routeH=()=>{const ps=phase(),on=ps.find(p=>p.st==='on'),t=tnum();
  return`<section class="panel"><h2>到考試的路線</h2><ol class="steps">${ps.map(p=>`<li class="${p.st}"><b>${p.st==='past'?TICK+' ':''}${p.t}</b><small>到 ${md(nday(p.b))}</small><div class="bar"><i style="width:${p.st==='past'?100:p.st==='on'?Math.max(4,(t-p.a)/Math.max(1,p.b-p.a)*100):0}%"></i></div></li>`).join('')}</ol>${on?`<p class="gray small">${on.s}。</p>`:''}</section>`};
-const cntH=(t,n,d)=>`<section class="cnt"><div class="fcn"><p>${t}</p><p><b>${n}</b>天</p><p><span class="yr">${d.split('-')[0]} 年 </span>${md(d)}（${wk(d)}）</p></div></section>`;
+/* 倒數：直接寫在風景的天空上 */
+const cntH=(t,n,d)=>`<div class="cnt"><p>${t}</p><p><b>${n}</b> 天<span><i class="yr">${d.split('-')[0]} 年 </i>${md(d)}（${wk(d)}）</span></p></div>`;
 /* 這一步是不是做到一半 */
 const half=s=>{const r=rsGet({set:'s:'+s.id,mix:'mix',new:'w:new',review:'w:review',gram:'g:'+s.id+'.'+(s.k==='gram'?gNext(s.id):'')}[s.k]);return r?'<b>做到一半，會接著做</b>':''};
 const vToday=()=>{
@@ -69,10 +70,10 @@ const vToday=()=>{
  const bk=S.backup||S.start;if(!note&&tnum()-dnum(bk)>=14)note=`<div class="notice"><b>備份進度</b> 已經 ${tnum()-dnum(bk)} 天沒備份。到<a href="#settings">設定</a>按一下「下載備份」。</div>`;
  if(!note&&PHONE&&HOSTED&&!S.nh&&!matchMedia('(display-mode:standalone)').matches&&!navigator.standalone)note=`<div class="notice plain"><p><b>放到手機主畫面</b>　點圖示就能練，沒有網路也能開。</p><div class="row"><button class="btn sm main" data-a="inst">怎麼放</button><button class="btn sm" data-a="nohome">不用了</button></div></div>`;
  const loudN=p.some(s=>!s.done&&loud(s)),tm=V.filter(v=>(vs(v.i)?.d??1e9)<=tnum()+1).length,te=Object.keys(S.e).filter(k=>QX[k]&&S.e[k].d<=tnum()+1).length;
- show(`${ph()}${note}<div class="tdy"><section class="panel now_"><p class="gray" style="margin:0 0 4px">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p><h2>${n?(done?`接著做「${esc(n.t)}」`:`從「${esc(n.t)}」開始`):'今天的練習做完了'}</h2>${n?'':doneH(tm,te)}
+ show(`${ph()}${left>=0?cntH(`距離${LVN()}聽讀`,left,ex):sw?cntH(`距離${LVN()}說寫`,daysTo(sw.d),sw.d):''}${note}<div class="tdy"><section class="panel now_"><p class="gray" style="margin:0 0 4px">${md(t)}（${wk(t)}）　${n?`還有 ${p.length-done} 步，約 ${rest} 分鐘`:`已練習 ${Math.round(day().sec/60)} 分鐘`}</p><h2>${n?(done?`接著做「${esc(n.t)}」`:`從「${esc(n.t)}」開始`):'今天的練習做完了'}</h2>${n?'':doneH(tm,te)}
  <ol class="path">${p.map((s,i)=>`<li class="${s.done?'done':s===n?'now':''}"><span class="dot">${s.done?TICK:i+1}</span><a href="#${stepHash(s)}"><span><strong>${esc(s.t)}</strong><span class="gray">${s.done?'完成':half(s)||esc(s.s)}</span></span><span class="m">${s.done?'':s.m+' 分鐘'}</span></a></li>`).join('')}</ol>
  <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>${done?'繼續練習':'開始練習'}</button>`:`<button class="btn main big" data-a="extra" data-primary>還想練，再排一輪</button><button class="btn big" data-a="go" data-h="vocab/play">邊聽邊記</button>`}</div>${n&&(loudN||quiet())?`<p class="qt_"><button class="lnk" data-a="quiet">${quiet()?'可以出聲了，換回聽力和口說':'現在不方便出聲？換成安靜的練習'}</button></p>`:''}</section>
- <div class="stk">${left>=0?cntH(`距離${LVN()}聽讀`,left,ex):sw?cntH(`距離${LVN()}說寫`,daysTo(sw.d),sw.d):`<section class="panel"><h2>聽讀 ${md(ex)} 已經考完</h2><p class="gray">到設定選下一場，每天的練習會重新排。</p></section>`}${weekH()}${left>=0?routeH():''}</div></div>`)};
+ <div class="stk">${left>=0||sw?'':`<section class="panel"><h2>聽讀 ${md(ex)} 已經考完</h2><p class="gray">到設定選下一場，每天的練習會重新排。</p></section>`}${weekH()}${left>=0?routeH():''}</div></div>`)};
 /* 今天的成果：做完才出現 */
 const doneH=(tm,te)=>{const d=day(),x=[[d.n,'新學單字','個'],[d.v,'複習單字','個'],[d.q,'做題',`題，對 ${pct(d.c||0,d.q||0)}%`]].filter(y=>y[0]);
  return`${x.length?`<div class="stats">${x.map(([n,t,u])=>`<div><span class="gray">${t}</span><p class="score">${n}<small> ${u}</small></p></div>`).join('')}</div>`:''}${tm||te?`<p class="gray">明天要${[tm?`複習 ${Math.min(tm,rcap())} 個字`:'',te?`重做 ${Math.min(te,12)} 題錯題`:''].filter(Boolean).join('、')}。</p>`:''}`};
@@ -80,7 +81,7 @@ const doneH=(tm,te)=>{const d=day(),x=[[d.n,'新學單字','個'],[d.v,'複習�
 const goalH=left=>{const x=LRH[1],y=LR.find(z=>z.d===S.set.exam);if(hi()||!y||today()>x.b||(S.a2>=(left<0?2:1)))return'';
  return`<section class="panel goal"><h2>要不要把目標改成中高級？</h2><p>已經加入中高級的單字、文法、閱讀、聽力、寫作、口說和模擬考。練習會先從中級開始，答對七成就自動換成中高級。</p><div class="row"><button class="btn main" data-a="goal" data-d="${x.d}">目標改成中高級 ${md(x.d)}</button><button class="btn" data-a="goal">${left<0?'先準備中級說寫':`先考中級 ${md(y.d)}`}</button></div><p class="gray small">選了之後，隨時可以在「設定」更改考試日期。</p></section>`};
 const exSel=id=>`<select id="${id}" data-c="exam">${[['中級',LR],['中高級',LRH]].map(([n,l])=>{const o=l.filter(x=>x.d>=today());return o.length?`<optgroup label="${n}">${o.map(x=>`<option value="${x.d}" ${x.d===S.set.exam?'selected':''}>${n} ${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</optgroup>`:''}).join('')}</select>`;
-const vWelcome=()=>{show(`<div class="tdy"><section class="panel now_"><h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
+const vWelcome=()=>{show(`<div class="cnt"><p>全民英檢</p><p><b>中級、中高級</b></p></div><div class="tdy"><section class="panel now_"><h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
  <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">選中高級的話，練習會先從中級開始，答對率夠了再換成中高級。</span></div>
  <div class="field"><label>每天能練多久</label>${segMins()}</div>
  <div class="actions"><button class="btn main big" data-a="begin" data-primary>排好今天的練習</button></div></section>
