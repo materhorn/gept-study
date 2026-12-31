@@ -61,7 +61,7 @@ const goalH=left=>{const x=LRH[1],y=LR.find(z=>z.d===S.set.exam);if(hi()||!y||to
  return`<section class="panel goal"><h2>要不要把目標改成中高級？</h2><p>已經加入中高級的單字、文法、閱讀、聽力、寫作、口說和模擬考。練習會先從中級開始，答對七成就自動換成中高級。</p><div class="row"><button class="btn main" data-a="goal" data-d="${x.d}">目標改成中高級 ${md(x.d)}</button><button class="btn" data-a="goal">${left<0?'先準備中級說寫':`先考中級 ${md(y.d)}`}</button></div><p class="gray small">選了之後，隨時可以在「設定」更改考試日期。</p></section>`};
 const exSel=id=>`<select id="${id}" data-c="exam">${[['中級',LR],['中高級',LRH]].map(([n,l])=>{const o=l.filter(x=>x.d>=today());return o.length?`<optgroup label="${n}">${o.map(x=>`<option value="${x.d}" ${x.d===S.set.exam?'selected':''}>${n} ${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</optgroup>`:''}).join('')}</select>`;
 const vWelcome=()=>{show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
- <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">沒考過英檢，先選中級。想直接考中高級也可以，練習會從中級開始，再換成中高級。</span></div>
+ <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">選中高級的話，練習會先從中級開始，答對率夠了再換成中高級。</span></div>
  <div class="field"><label>每天能練多久</label>${segMins()}</div>
  <div class="actions"><button class="btn main big" data-a="begin" data-primary>排好今天的練習</button></div>`)};
 const segMins=()=>`<div class="seg" role="group">${[30,60,90].map(m=>`<button data-a="mins" data-m="${m}" aria-pressed="${S.set.mins===m}">${m} 分鐘</button>`).join('')}</div>`;

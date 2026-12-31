@@ -132,7 +132,7 @@ const SWH=[{d:'2027-07-31',a:'2027-05-31',b:'2027-06-23',r:'2027-09-01'},{d:'202
 
 /* ---------- 紀錄 ---------- */
 const KEY='gept_mid_v1';
-const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,a2:0,sf:[],init:false});
+const blank=()=>({ver:1,start:today(),set:{exam:'2027-09-25',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,a2:0,sf:[],init:false});
 let S=blank(),memOnly=false;
 const load=()=>{try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.ver===1){const b=blank();S={...b,...j,set:{...b.set,...j.set}}}}catch(e){memOnly=true}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}};

@@ -280,4 +280,6 @@ if(PHONE&&'speechSynthesis'in window)document.addEventListener('click',()=>{if(T
 /* 只有公開網址用得到：放到主畫面、沒有網路也能開。電腦上的檔案不會執行這一段 */
 if(HOSTED){[['manifest','app.webmanifest'],['apple-touch-icon','icon-192.png']].forEach(([r,h])=>{const l=document.createElement('link');l.rel=r;l.href=h;document.head.append(l)});
  navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
+/* 使用者 2026-12-31 決定目標改成中高級 9/25：還停在舊預設 5/8、也沒有自己選過的紀錄，打開時換一次 */
+if(S.init&&!S.a2&&S.set.exam===LR[0].d&&today()<=LR[0].d){S.a2=1;S.set.exam=LRH[1].d;replan();setTimeout(()=>toast('目標改成中高級 9/25，今天的進度重新排好了'),300)}
 theme();route();

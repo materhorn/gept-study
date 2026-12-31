@@ -17058,7 +17058,7 @@ const SWH=[{d:'2027-07-31',a:'2027-05-31',b:'2027-06-23',r:'2027-09-01'},{d:'202
 
 /* ---------- 紀錄 ---------- */
 const KEY='gept_mid_v1';
-const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,a2:0,sf:[],init:false});
+const blank=()=>({ver:1,start:today(),set:{exam:'2027-09-25',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,a2:0,sf:[],init:false});
 let S=blank(),memOnly=false;
 const load=()=>{try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.ver===1){const b=blank();S={...b,...j,set:{...b.set,...j.set}}}}catch(e){memOnly=true}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}};
@@ -17291,7 +17291,7 @@ const goalH=left=>{const x=LRH[1],y=LR.find(z=>z.d===S.set.exam);if(hi()||!y||to
  return`<section class="panel goal"><h2>要不要把目標改成中高級？</h2><p>已經加入中高級的單字、文法、閱讀、聽力、寫作、口說和模擬考。練習會先從中級開始，答對七成就自動換成中高級。</p><div class="row"><button class="btn main" data-a="goal" data-d="${x.d}">目標改成中高級 ${md(x.d)}</button><button class="btn" data-a="goal">${left<0?'先準備中級說寫':`先考中級 ${md(y.d)}`}</button></div><p class="gray small">選了之後，隨時可以在「設定」更改考試日期。</p></section>`};
 const exSel=id=>`<select id="${id}" data-c="exam">${[['中級',LR],['中高級',LRH]].map(([n,l])=>{const o=l.filter(x=>x.d>=today());return o.length?`<optgroup label="${n}">${o.map(x=>`<option value="${x.d}" ${x.d===S.set.exam?'selected':''}>${n} ${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</optgroup>`:''}).join('')}</select>`;
 const vWelcome=()=>{show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
- <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">沒考過英檢，先選中級。想直接考中高級也可以，練習會從中級開始，再換成中高級。</span></div>
+ <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">選中高級的話，練習會先從中級開始，答對率夠了再換成中高級。</span></div>
  <div class="field"><label>每天能練多久</label>${segMins()}</div>
  <div class="actions"><button class="btn main big" data-a="begin" data-primary>排好今天的練習</button></div>`)};
 const segMins=()=>`<div class="seg" role="group">${[30,60,90].map(m=>`<button data-a="mins" data-m="${m}" aria-pressed="${S.set.mins===m}">${m} 分鐘</button>`).join('')}</div>`;
@@ -18012,6 +18012,8 @@ if(PHONE&&'speechSynthesis'in window)document.addEventListener('click',()=>{if(T
 /* 只有公開網址用得到：放到主畫面、沒有網路也能開。電腦上的檔案不會執行這一段 */
 if(HOSTED){[['manifest','app.webmanifest'],['apple-touch-icon','icon-192.png']].forEach(([r,h])=>{const l=document.createElement('link');l.rel=r;l.href=h;document.head.append(l)});
  navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
+/* 使用者 2026-12-31 決定目標改成中高級 9/25：還停在舊預設 5/8、也沒有自己選過的紀錄，打開時換一次 */
+if(S.init&&!S.a2&&S.set.exam===LR[0].d&&today()<=LR[0].d){S.a2=1;S.set.exam=LRH[1].d;replan();setTimeout(()=>toast('目標改成中高級 9/25，今天的進度重新排好了'),300)}
 theme();route();
 </script>
 </body>
