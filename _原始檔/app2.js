@@ -8,7 +8,7 @@ const nav=()=>{const c=(location.hash.slice(1)||'today').split('/')[0].replace('
  const a=(h,t,x='',k=h)=>`<a href="#${h}" class="${x}" ${c===h?'aria-current="page"':''}>${ni(k)}<span class="t">${t}</span>${n[h]?`<span class="n" title="今天到期">${n[h]}</span>`:''}</a>`;
  /* 手機底部放不下的，分組放進「更多」 */
  const gs=[];NAV.forEach(([h,t])=>h==='*'?gs.push([t,[]]):h==='-'?gs.push(['其他',[]]):MOB.includes(h)||gs[gs.length-1][1].push([h,t]));gs[0][1].push(['vocab/play','邊聽邊記','play']);gs[2][1].push(['vocab/find','查單字','find']);
- $('#nav').innerHTML=`<div class="brand">英檢中級<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':a(h,t,MOB.includes(h)?'':'x')).join('')+`<button id="morebtn" data-a="more" ${MOB.includes(c)?'':'class="cur"'}></button><div id="more">${gs.map(([t,l])=>`<h2>${t}</h2><div class="mg">${l.map(([h,t,k])=>a(h,t,'',k)).join('')}</div>`).join('')}</div>`;
+ $('#nav').innerHTML=`<div class="brand">英檢${LVN()}<small>${daysTo(S.set.exam)>=0?`距離聽讀 ${daysTo(S.set.exam)} 天`:'準備說寫'}</small></div>`+NAV.map(([h,t])=>h==='*'?`<div class="grp">${t}</div>`:h==='-'?'<div class="gap"></div>':a(h,t,MOB.includes(h)?'':'x')).join('')+`<button id="morebtn" data-a="more" ${MOB.includes(c)?'':'class="cur"'}></button><div id="more">${gs.map(([t,l])=>`<h2>${t}</h2><div class="mg">${l.map(([h,t,k])=>a(h,t,'',k)).join('')}</div>`).join('')}</div>`;
  menu(false)};
 const menu=on=>{document.body.classList.toggle('menu',on);const b=$('#morebtn');b.innerHTML=ni(on?'close':'more')+`<span class="t">${on?'關閉':'更多'}</span>`;b.setAttribute('aria-expanded',on)};
 
@@ -23,8 +23,12 @@ const tabsH=(key,cur,items)=>`<div class="tabs" role="group">${items.map(([v,t,c
 const enH=s=>String(s).split(/([A-Za-z][^\u2e80-\u9fff\uff00-\uffef…＋：；，、（）「」]*)/).map((x,i)=>i%2?`<span class="en">${esc(x)}</span>`:esc(x)).join('');
 const clueH=s=>s.split(/\*(.+?)\*/).map((x,i)=>i%2?`<mark>${enH(x)}</mark>`:enH(x)).join('');
 const ruleH=r=>{const k=r.indexOf('：');return`<div class="rule"><b>${enH(r.slice(0,k))}</b><span>${clueH(r.slice(k+1))}</span></div>`};
-const tipOf=t=>NOTES[0].r.find(r=>r[0]===t);
-const tipH=t=>{const r=tipOf(t);return r?`<div class="tip"><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p></div>`:''};
+const tipOf=(t,h)=>NOTES.find(n=>n.id===(h?'types2':'types')).r.find(r=>r[0]===t);
+/* 中級、中高級的切換，每個清單頁共用。沒按過就照目標 */
+const LK=()=>'lv:'+cx,curH=()=>TB[LK()]?TB[LK()]==='2':hi(),setH=h=>TB[LK()]=h?'2':'1';
+const lvH=()=>`<div class="seg lvs" role="group" aria-label="等級">${[['1','中級'],['2','中高級']].map(([v,t])=>`<button data-a="tab" data-k="${LK()}" data-v="${v}" aria-pressed="${curH()===(v==='2')}">${t}</button>`).join('')}</div>`;
+const hdH=t=>`<div class="hd1"><h1>${t}</h1>${lvH()}</div>`;
+const tipH=(t,h)=>{const r=tipOf(t,h);return r?`<div class="tip"><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p></div>`:''};
 const scoreH=(c,n)=>c==null?'<span>還沒做</span>':`<b class="${c/n>=.8?'green':''}">${c} / ${n}</b>`;
 
 /* ---------- 今天 ---------- */
@@ -36,11 +40,12 @@ const half=s=>{const r=rsGet({set:'s:'+s.id,mix:'mix',new:'w:new',review:'w:revi
 const vToday=()=>{
  if(!S.init)return vWelcome();
  const p=plan(),n=nextStep(),ex=S.set.exam,left=daysTo(ex),done=p.filter(s=>s.done).length,rest=p.filter(s=>!s.done).reduce((a,s)=>a+s.m,0);
- const lr=LR.find(x=>x.d===ex),t=today(),iso=dnum(t);let note='';
- if(lr&&t>=lr.a&&t<=lr.b)note=`<div class="notice"><b>聽讀報名中</b> ${md(lr.b)} 截止，還有 ${dnum(lr.b)-iso} 天。到全民英檢網報名，費用 900 元。</div>`;
- else if(lr&&t<lr.a&&dnum(lr.a)-iso<=45)note=`<div class="notice"><b>記得報名</b> ${md(ex)} 聽讀的報名期間是 ${md(lr.a)}–${md(lr.b)}。</div>`;
- if(lr&&t>=lr.r&&lr.sw===0&&t<=SW[0].b)note=`<div class="notice"><b>趕快報說寫</b> 聽讀成績已公布，${md(SW[0].d)} 說寫報名只到 ${md(SW[0].b)}。</div>`;
- const sw=left<0&&SW.find(x=>x.d>=t);if(sw&&!note&&t<=sw.b)note=`<div class="notice"><b>記得報名說寫</b> ${md(sw.d)} 說寫的報名期間是 ${md(sw.a)}–${md(sw.b)}。沒通過聽讀的話，到<a href="#settings">設定</a>改成下一場聽讀。</div>`;
+ const lr=lrs().find(x=>x.d===ex),SW_=sws(),t=today(),iso=dnum(t);let note='';
+ if(lr&&t>=lr.a&&t<=lr.b)note=`<div class="notice"><b>聽讀報名中</b> ${md(lr.b)} 截止，還有 ${dnum(lr.b)-iso} 天。到全民英檢網報名，費用 ${hi()?'1,110':'900'} 元。</div>`;
+ else if(lr&&t<lr.a&&dnum(lr.a)-iso<=45)note=`<div class="notice"><b>記得報名</b> ${md(ex)} ${hi()?'中高級':''}聽讀的報名期間是 ${md(lr.a)}–${md(lr.b)}。</div>`;
+ if(lr&&t>=lr.r&&lr.sw===0&&t<=SW_[0].b)note=`<div class="notice"><b>趕快報說寫</b> 聽讀成績已公布，${md(SW_[0].d)} 說寫報名只到 ${md(SW_[0].b)}。</div>`;
+ const sw=left<0&&SW_.find(x=>x.d>=t);if(sw&&!note&&t<=sw.b)note=`<div class="notice"><b>記得報名說寫</b> ${md(sw.d)} 說寫的報名期間是 ${md(sw.a)}–${md(sw.b)}。沒通過聽讀的話，到<a href="#settings">設定</a>改成下一場聽讀。</div>`;
+ note+=goalH(left);
  const bk=S.backup||S.start;if(!note&&tnum()-dnum(bk)>=14)note=`<div class="notice"><b>備份進度</b> 已經 ${tnum()-dnum(bk)} 天沒備份。到<a href="#settings">設定</a>按一下「下載備份」。</div>`;
  if(!note&&PHONE&&HOSTED&&!S.nh&&!matchMedia('(display-mode:standalone)').matches&&!navigator.standalone)note=`<div class="notice plain"><p><b>放到手機主畫面</b>　點圖示就能練，沒有網路也能開。</p><div class="row"><button class="btn sm main" data-a="inst">怎麼放</button><button class="btn sm" data-a="nohome">不用了</button></div></div>`;
  const loudN=p.some(s=>!s.done&&loud(s)),tm=V.filter(v=>(vs(v.i)?.d??1e9)<=tnum()+1).length,te=Object.keys(S.e).filter(k=>QX[k]&&S.e[k].d<=tnum()+1).length;
@@ -51,29 +56,36 @@ const vToday=()=>{
 /* 今天的成果：做完才出現 */
 const doneH=(tm,te)=>{const d=day(),x=[[d.n,'新學單字','個'],[d.v,'複習單字','個'],[d.q,'做題',`題，對 ${pct(d.c||0,d.q||0)}%`]].filter(y=>y[0]);
  return`${x.length?`<div class="stats">${x.map(([n,t,u])=>`<div><span class="gray">${t}</span><p class="score">${n}<small> ${u}</small></p></div>`).join('')}</div>`:''}${tm||te?`<p class="gray">明天要${[tm?`複習 ${Math.min(tm,rcap())} 個字`:'',te?`重做 ${Math.min(te,12)} 題錯題`:''].filter(Boolean).join('、')}。</p>`:''}`};
-const vWelcome=()=>{const o=S.set;show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
- <div class="field"><label for="ex">聽讀考試</label><select id="ex" data-c="exam">${LR.filter(x=>x.d>today()).map(x=>`<option value="${x.d}" ${x.d===o.exam?'selected':''}>2027/${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</select><span class="gray small">不確定就選最近的一場。診斷後可以再換。</span></div>
+/* 目標卡片：第一次問要不要挑戰中高級，中級考完再問一次 */
+const goalH=left=>{const x=LRH[1],y=LR.find(z=>z.d===S.set.exam);if(hi()||!y||today()>x.b||(S.a2>=(left<0?2:1)))return'';
+ return`<section class="panel goal"><h2>要不要把目標改成中高級？</h2><p>已經加入中高級的單字、文法、閱讀、聽力、寫作、口說和模擬考。練習會先從中級開始，答對七成就自動換成中高級。</p><div class="row"><button class="btn main" data-a="goal" data-d="${x.d}">目標改成中高級 ${md(x.d)}</button><button class="btn" data-a="goal">${left<0?'先準備中級說寫':`先考中級 ${md(y.d)}`}</button></div><p class="gray small">選了之後，隨時可以在「設定」更改考試日期。</p></section>`};
+const exSel=id=>`<select id="${id}" data-c="exam">${[['中級',LR],['中高級',LRH]].map(([n,l])=>{const o=l.filter(x=>x.d>=today());return o.length?`<optgroup label="${n}">${o.map(x=>`<option value="${x.d}" ${x.d===S.set.exam?'selected':''}>${n} ${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</optgroup>`:''}).join('')}</select>`;
+const vWelcome=()=>{show(`<h1>先選考試日期和每天時間</h1><p class="lead">系統會依這兩項排好每天的進度。之後可以在「設定」更改。</p>
+ <div class="field"><label for="ex">2027 年聽讀考試</label>${exSel('ex')}<span class="gray small">沒考過英檢，先選中級。想直接考中高級也可以，練習會從中級開始，再換成中高級。</span></div>
  <div class="field"><label>每天能練多久</label>${segMins()}</div>
  <div class="actions"><button class="btn main big" data-a="begin" data-primary>排好今天的練習</button></div>`)};
 const segMins=()=>`<div class="seg" role="group">${[30,60,90].map(m=>`<button data-a="mins" data-m="${m}" aria-pressed="${S.set.mins===m}">${m} 分鐘</button>`).join('')}</div>`;
 
 /* ---------- 單字 ---------- */
 let VQ='';
-const UC=[['做題常見',[51,54,53,52,55,56]],['生活',[0,1,34,5,33,6,7,4,21,18,41,32]],['工作與學習',[2,3,39,13,38,14,11,30,12]],['旅行與自然',[8,9,37,36,10,15,35]],['社會與科技',[16,42,17,31,20,19,40]],['動作與想法',[22,23,43,44,45,24,26,46]],['形容與連接',[25,47,48,27]],['片語',[28,29,49,50]]];
+const UC=[['做題常見',[51,54,53,52,55,56]],['生活',[0,1,34,5,33,6,7,4,21,18,41,32]],['工作與學習',[2,3,39,13,38,14,11,30,12]],['旅行與自然',[8,9,37,36,10,15,35]],['社會與科技',[16,42,17,31,20,19,40]],['動作與想法',[22,23,43,44,45,24,26,46]],['形容與連接',[25,47,48,27]],['片語',[28,29,49,50]]].map(x=>[...x,1]);
+/* 教材裡有寫分類的主題，自動放進同等級的分類 */
+UNITS.forEach((u,i)=>{if(!u.c)return;const x=UC.find(y=>y[0]===u.c&&y[2]===u.lv);x?x[1].push(i):UC.push([u.c,[i],u.lv])});
 const swatch=(c,t,n)=>`<span><i class="${c}"></i>${t} <b>${n}</b></span>`;
 const vVocab=(sub,arg)=>{
  if(sub==='new')return startNew();
  if(sub==='review')return startReview();
  if(sub==='u')return vUnit(+arg);
  if(sub==='play')return vPlay(arg);
- const lv=[0,0,0,0];V.forEach(v=>{const s=vs(v.i);lv[!s?0:s.b<=2?1:s.b<=4?2:3]++});
+ if(sub==='sift')return vSift();
+ const h=curH(),HL=V.filter(v=>(v.lv===2)===h),lv=[0,0,0,0];HL.forEach(v=>{const s=vs(v.i);lv[!s?0:s.b<=2?1:s.b<=4?2:3]++});
  const due=dueN(),nn=newQuota()||Math.min(6,newWords().length);
- const cat=TB.voc??'0',us=cat==='my'?[]:UC[+cat][1];
- show(`<h1>單字</h1><p class="lead">共 ${V.length} 個中級核心字。答對一次就隔更久再考：1、3、7、16、35 天。</p>
+ const cs=UC.map((x,i)=>[i,x]).filter(([,x])=>(x[2]===2)===h),cat=TB.voc==='my'||cs.some(([i])=>String(i)===TB.voc)?TB.voc:String(cs[0][0]),us=cat==='my'?[]:UC[+cat][1],ns=siftIds().length;
+ show(`${hdH('單字')}<p class="lead">${h?'中高級':'中級'}共 ${HL.length} 個字。答對一次就隔更久再考：1、3、7、16、35 天。</p>
  <section class="row">${due?`<button class="btn main big" data-a="go" data-h="vocab/review" data-primary>複習 ${due} 個到期的字</button>`:''}${newWords().length?`<button class="btn big ${due?'':'main'}" data-a="go" data-h="vocab/new" ${due?'':'data-primary'}>學 ${nn} 個新字</button>`:''}<button class="btn big" data-a="go" data-h="vocab/play">邊聽邊記</button></section>
- <section><h2>目前進度</h2><div class="stackbar" role="img" aria-label="已經熟 ${lv[3]}、快熟了 ${lv[2]}、剛學 ${lv[1]}、還沒學 ${lv[0]}">${[3,2,1].map(k=>lv[k]?`<i class="l${k}" style="width:${lv[k]/V.length*100}%"></i>`:'').join('')}</div><div class="lgd">${swatch('l3','已經熟',lv[3])}${swatch('l2','快熟了',lv[2])}${swatch('l1','剛學',lv[1])}${swatch('l0','還沒學',lv[0])}</div></section>
+ <section><h2>目前進度</h2><div class="stackbar" role="img" aria-label="已經熟 ${lv[3]}、快熟了 ${lv[2]}、剛學 ${lv[1]}、還沒學 ${lv[0]}">${[3,2,1].map(k=>lv[k]?`<i class="l${k}" style="width:${lv[k]/HL.length*100}%"></i>`:'').join('')}</div><div class="lgd">${swatch('l3','已經熟',lv[3])}${swatch('l2','快熟了',lv[2])}${swatch('l1','剛學',lv[1])}${swatch('l0','還沒學',lv[0])}</div>${ns?`<p style="margin:18px 0 0"><button class="btn" data-a="go" data-h="vocab/sift">快篩：先跳過已經會的字</button></p><p class="gray small" style="margin:8px 0 0">一次看 12 個字，點出不會的。會的就不用從頭學。</p>`:''}</section>
  <section><h2>查單字</h2><input class="typein" id="vq" placeholder="輸入英文或中文" value="${esc(VQ)}" autocomplete="off" spellcheck="false" aria-label="查單字"><div id="vres" style="margin-top:10px"></div></section>
- <section><h2>依主題瀏覽</h2>${tabsH('voc',cat,[...UC.map(([t],i)=>[i,t]),['my','我的生字',S.my.length||'']])}${cat==='my'?myH():`<div class="cards">${us.map(i=>{const u=UNITS[i],n=u.ids.filter(x=>vs(x)).length;return`<a class="card" href="#vocab/u/${i}"><strong>${u.name.replace('做題常見：','')}</strong><small>學過 ${n} / ${u.ids.length}</small><div class="bar"><i class="g1" style="width:${n/u.ids.length*100}%"></i></div></a>`}).join('')}</div>`}</section>`);
+ <section><h2>依主題瀏覽</h2>${tabsH('voc',cat,[...cs.map(([i,x])=>[i,x[0]]),['my','我的生字',S.my.length||'']])}${cat==='my'?myH():`<div class="cards">${us.map(i=>{const u=UNITS[i],n=u.ids.filter(x=>vs(x)).length;return`<a class="card" href="#vocab/u/${i}"><strong>${u.name.replace('做題常見：','')}</strong><small>學過 ${n} / ${u.ids.length}</small><div class="bar"><i class="g1" style="width:${n/u.ids.length*100}%"></i></div></a>`}).join('')}</div>`}</section>`);
  vSearch();if(sub==='find'){const e=$('#vq');e.closest('section').scrollIntoView();e.focus({preventScroll:true})}};
 /* cv-en、cv-zh：可以遮起來自己考自己的部分，按一下才看得到 */
 const vRow=i=>{const v=V[i],s=vs(i);return`<tr><td style="width:52px">${sayBtn(v.w)}</td><td><span class="w cv-en" data-a="peek">${esc(v.w)}</span> <span class="gray small">${v.pos}</span><br><span class="cv-zh" data-a="peek">${esc(v.zh)}</span></td><td class="en" style="width:50%">${exH(v,' class="cv-en" data-a="peek"')}<br><span class="gray small cv-zh" data-a="peek" style="font-family:var(--zh)">${esc(v.exz)}</span></td><td style="width:78px">${boxes(s?s.b:0)}</td></tr>`};
@@ -85,7 +97,7 @@ const vSearch=()=>{const e=$('#vres');if(!e)return;const q=VQ.trim().toLowerCase
   a=[...V.filter(v=>v.i===r?.i||hit(v.w.toLowerCase(),v.zh)).map(v=>({w:v.w.toLowerCase(),i:v.i})),...[...DIC].filter(([w,z])=>!VMAP.has(w)&&!VMAP.has(CAP.get(w))&&(w===r?.w?.toLowerCase()||(en?w.startsWith(q):hit(w,z)))).map(([w,z])=>({w,z}))].map(x=>({...x,k:x.i!=null&&x.i===r?.i||x.w===r?.w?.toLowerCase()?-1:rank(x.w)+(x.i==null?.5:0)})).sort((x,y)=>x.k-y.k||x.w.length-y.w.length).slice(0,12);
  e.innerHTML=a.length?`<div class="scroll"><table class="wordgrid">${a.map(x=>x.i!=null?vRow(x.i):`<tr><td style="width:52px">${sayBtn(x.w)}</td><td><span class="w">${esc(CAP.get(x.w)||x.w)}</span><br>${esc(x.z)}</td><td></td><td style="width:78px"><button class="btn sm" data-a="addw" data-w="${esc(CAP.get(x.w)||x.w)}">加入複習</button></td></tr>`).join('')}</table></div>`:`<p class="gray">字典裡沒有。${en?`<button class="btn" data-a="myadd" data-w="${esc(q)}">加到「我的生字」</button>`:'換個寫法試試。'}</p>`};
 const coverH=(cur,opts,pre='')=>`<div class="row coverbar">${pre}<div class="seg" role="group">${opts.map(([v,t])=>`<button data-a="cover" data-v="${v}" aria-pressed="${v===cur}">${t}</button>`).join('')}</div><span class="gray small">遮住的地方按一下就會打開</span></div>`;
-const vUnit=i=>{const u=UNITS[i];if(!u)return go('vocab');const k=+(TB['u'+i]||0),un=u.ids.filter(x=>!vs(x)),c=UC.findIndex(x=>x[1].includes(i));if(c>=0)TB.voc=String(c);
+const vUnit=i=>{const u=UNITS[i];if(!u)return go('vocab');const k=+(TB['u'+i]||0),un=u.ids.filter(x=>!vs(x)),c=UC.findIndex(x=>x[1].includes(i));if(c>=0){TB.voc=String(c);setH(UC[c][2]===2)}
  show(`${backBtn('vocab','單字')}<h1>${u.name}</h1><p class="lead">${u.ids.length} 個字。右邊的綠格愈多，代表愈熟。</p>${un.length?`<section class="row"><button class="btn main" data-a="unitnew" data-i="${i}" data-primary>學這個主題的 ${Math.min(10,un.length)} 個新字</button></section>`:''}${coverH('',[['','全部顯示'],['zh','遮中文'],['en','遮英文']],segH('u'+i,u.ids.length,k))}<div class="scroll" id="cover"><table class="wordgrid">${segCut(u.ids,k).map(vRow).join('')}</table></div>`)};
 
 let W=null; /* 單字練習階段 */
@@ -94,14 +106,14 @@ const wSave=()=>{if(!W||W.unit)return;const w=i=>V[i].w;rsSet('w:'+W.mode,{at:W.
 const wBack=m=>{const r=rsGet('w:'+m);if(!r)return false;const f=a=>a.map(w=>VMAP.get(w));if([...r.ids,...r.miss,...r.q.map(x=>x[1])].some(w=>!VMAP.has(w)))return false;
  W={mode:m,ids:f(r.ids),miss:f(r.miss),right:r.right,tot:r.tot,n:r.n,known:0,at:r.at,q:r.q.map(([c,w,l,g])=>({c,i:VMAP.get(w),...(l?{learn:1}:{}),...(g?{again:1}:{})}))};if(r.at)toast('接著上次的地方繼續');wShow();return true};
 const startNew=ids=>{if(!ids&&wBack('new'))return;ids=ids||newWords().slice(0,plan().find(s=>s.k==='new'&&!s.done)?.n||newQuota()||6);
- if(!ids.length){return finish({t:`${V.length} 個字都學過了`,sub:'接下來每天複習到期的字就好。',back:'vocab',backT:'回單字'})}
+ if(!ids.length){return finish({t:`${goalV().length} 個字都學過了`,sub:'接下來每天複習到期的字就好。',back:'vocab',backT:'回單字'})}
  W={mode:'new',ids,q:[],n:ids.length,right:0,miss:[],known:0};for(let i=0;i<ids.length;i+=5){const g=ids.slice(i,i+5);g.forEach(x=>W.q.push({c:'card',i:x}));shuffle(g).forEach(x=>W.q.push({c:'pick',i:x,learn:1}))}
  W.tot=W.q.length;W.at=0;wShow()};
 const startReview=ids=>{if(!ids&&wBack('review'))return;ids=ids||dueWords().slice(0,rcap());
  if(!ids.length)return finish({t:'今天沒有到期的單字',sub:'明天再來，或先學新字。',back:'vocab',backT:'回單字'});
  W={mode:'review',ids,right:0,miss:[],q:shuffle(ids).map(i=>({c:vs(i)?.b<=1?'pick':vs(i)?.b>=4?'hear':'type',i}))};W.tot=W.q.length;W.at=0;wShow()};
 const gapHTML=(v,full)=>{let k=0;const ws=v.ans.split(' ');return esc(v.ex).replace(/\*(.+?)\*/g,(m,a)=>`<span class="gap">${full?esc(a):a.split(' ').map(w=>v.hintOff?'＿＿＿':w[0]+' '+'_ '.repeat(Math.max(1,w.length-1)).trim()).join('&nbsp; ')}</span>`)};
-const similar=v=>{const same=V.filter(x=>x.i!==v.i&&!x.my&&(v.my&&!v.phr?!x.phr:x.pos===v.pos)&&x.zh!==v.zh&&!v.zh.split(/[；;（(]/)[0].includes(x.zh.split(/[；;（(]/)[0])&&!x.zh.includes(v.zh.split(/[；;（(]/)[0]));
+const similar=v=>{const same=V.filter(x=>x.i!==v.i&&!x.my&&x.lv===v.lv&&(v.my&&!v.phr?!x.phr:x.pos===v.pos)&&x.zh!==v.zh&&!v.zh.split(/[；;（(]/)[0].includes(x.zh.split(/[；;（(]/)[0])&&!x.zh.includes(v.zh.split(/[；;（(]/)[0]));
  const end=v.ans.match(/(ing|ed|s)$/)?.[0]||'';const pool=same.filter(x=>(x.ans.match(/(ing|ed|s)$/)?.[0]||'')===end&&!x.ans.includes(' '))
  return shuffle(pool.length>=3?pool:same).slice(0,3)};
 const wShow=()=>{const x=W.q[W.at];if(!x)return wEnd();const v=V[x.i];W.done=false;W.first=true;
@@ -119,7 +131,7 @@ const wShow=()=>{const x=W.q[W.at];if(!x)return wEnd();const v=V[x.i];W.done=fal
  <p class="sent">${gapHTML(v)}</p><p class="gray" style="margin-bottom:18px">${esc(v.exz)}</p>
  <form data-f="wtype" class="tf"><div class="tr_"><input class="typein" id="ti" autocomplete="off" autocapitalize="off" autocorrect="off" enterkeyhint="go" spellcheck="false" aria-label="輸入單字"><button class="btn main" data-primary>檢查</button></div><p id="tn" class="orange" hidden></p><button type="button" class="btn sm" data-a="wgive">想不起來，看答案</button></form><div id="fb" style="margin-top:18px"></div>`);
  $('#ti').focus({preventScroll:true});if(hear)speak([{t:v.plain,v:'F'}])};
-const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[^a-z0-9' -]/g,' ').replace(/\s+/g,' ').trim();
+const norm=s=>bare(s.toLowerCase()).replace(/[’`]/g,"'").replace(/[^a-z0-9' -]/g,' ').replace(/\s+/g,' ').trim();
 /* 逐字母比對：黃底是漏掉的，紅色刪除線是多寫的 */
 const spellH=(a,b)=>lcs([...a],[...b]).reduce((o,[k,c])=>{const l=o[o.length-1];l&&l[0]===k?l[1]+=c:o.push([k,c]);return o},[]).map(([k,c])=>k==='='?esc(c):k==='-'?`<span class="miss">${esc(c)}</span>`:`<span class="extra">${esc(c)}</span>`).join('');
 /* 只差一個字母（或兩個字母寫反） */
@@ -136,6 +148,19 @@ const wResult=(ok,typed,half)=>{const x=W.q[W.at],v=V[x.i],s=vs(x.i);if(W.done)r
  wSave();const w0=W,at=W.at;auto([{t:v.plain,v:'F'}],{end:()=>{if(ok&&S.set.auto)setTimeout(()=>{if(W===w0&&W.at===at&&W.done&&!TTS.on&&$('#pop').hidden)A.wnext()},500)}});const b=$('#fb');if(b.getBoundingClientRect().bottom>innerHeight)b.scrollIntoView({block:'end'})};
 const wEnd=()=>{const m=W.mode;if(!W.unit)rsEnd('w:'+m);if(!W.unit)markStep(m==='new'?'new':'review');const list=W.miss.length?`<section><h2>這幾個字還不熟，明天會再考</h2><div class="scroll"><table class="wordgrid">${W.miss.map(vRow).join('')}</table></div></section>`:'';
  finish(m==='new'?{t:`學完 ${W.n} 個新字`,sub:'明天系統會自動排複習，這時候回想一次最有效。',body:list,back:'vocab',backT:'回單字'}:{t:'複習完成',big:`${W.right}<small> / ${W.tot} 個一次答對</small>`,sub:W.miss.length?'':'全部答對，下次會隔更久再考。',body:list,back:'vocab',backT:'回單字'})};
+
+/* ---------- 快篩：先看英文點出不會的，再看中文確認 ---------- */
+let SF=null;
+const siftIds=()=>{const h=curH(),sf=new Set(S.sf);return V.filter(v=>!v.my&&(v.lv===2)===h&&!vs(v.i)&&!sf.has(v.w)).sort((a,b)=>turn(a)-turn(b)).map(v=>v.i)};
+const vSift=()=>{const l=siftIds();SF={ids:l.slice(0,12),left:l.length,no:new Set(),open:false,ok:SF?.ok||0,bad:SF?.bad||0};sfShow()};
+const sfShow=()=>{const{ids,left,no,open,ok,bad}=SF;
+ if(!ids.length)return show(`${backBtn('vocab','單字')}<h1>${curH()?'中高級':'中級'}的字都篩過了</h1><p class="lead">會的 ${ok} 個隔一陣子會抽考，不會的會優先排進每天的新字。</p><div class="actions"><button class="btn main big" data-a="go" data-h="vocab/new" data-primary>開始學不會的字</button></div>`);
+ show(`${backBtn('vocab','單字',1)}<div class="row between"><h1>${open?'對一下中文':'哪些字你不會？'}</h1><span class="gray">還有 ${left} 個沒篩</span></div><p class="lead">${open?'以為會、其實意思不對的，也點一下。':'點出不會或不確定的字。都會就直接對答案。'}</p>
+ <div class="sift ${open?'open':''}">${ids.map(i=>{const v=V[i];return`<button data-a="sfpick" data-i="${i}" aria-pressed="${no.has(i)}"><b class="en">${esc(v.w)}</b>${open?`<span>${esc(v.zh)}</span>`:''}<small>${no.has(i)?'不會':open?'會':''}</small></button>`}).join('')}</div>
+ <div class="actions"><button class="btn main big" data-a="${open?'sfnext':'sfopen'}" data-primary>${open?(left>12?'下一批':'完成'):'對答案'}</button>${ok+bad&&!open?`<button class="btn" data-a="go" data-h="vocab">先到這裡</button><span class="gray small">這次篩過 ${ok+bad} 個，會 ${ok} 個</span>`:''}</div>`,open)};
+/* 會的字直接算熟，分散在之後兩三個月抽考；不會的排到新字的最前面 */
+const sfNext=()=>{const e=daysTo(S.set.exam),span=Math.min(75,Math.max(10,e-30));
+ SF.ids.forEach(i=>{const w=V[i].w;if(SF.no.has(i)){S.sf.push(w);SF.bad++}else{S.v[w]={b:5,r:0,w:0,k:1,d:tnum()+10+hash(w)%span};SF.ok++}});save();vSift()};
 
 /* ---------- 邊聽邊記：不用動手，自動唸英文 → 中文 → 例句 ---------- */
 let LS=null;
@@ -154,9 +179,9 @@ const lsPlay=on=>{LS.on=on;$('#lsb').textContent=on?'暫停':'繼續播放';if(o
 /* ---------- 文法 ---------- */
 const vGram=(i,go_)=>{
  if(i==='mix')return startMix();
- if(i==null||i===''){const n=gramStep(),dn=G.filter(g=>S.g[g.i]).length,k=+(TB.gram??(n.k==='gram'&&n.id>=SEG?1:0));return show(`<h1>文法</h1><p class="lead">20 課，每課先看重點，再做 6 題。每課有兩組題目，隔一段時間再做第二組。</p><section class="row"><button class="btn main big" data-a="go" data-h="grammar/${n.id}" data-primary>開始：${n.t.slice(3)}</button>${n.k==='mix'?'':'<button class="btn big" data-a="go" data-h="grammar/mix">混合 10 題</button>'}</section>
- <div class="row between"><h2>學過 ${dn} / 20 課</h2><a href="#notes/gram">20 課重點排在一起看</a></div>${segH('gram',G.length,k)}<table class="tbl gl_"><tr><th>課</th><th>第 1 組</th><th>第 2 組</th></tr>${segCut(G,k).map(g=>{const a=gScore(g.i);return`<tr data-a="go" data-h="grammar/${g.i}"><td><a href="#grammar/${g.i}">${g.i+1}. ${g.t}</a><small>${enH(g.s)}</small></td>${[0,1].map(k=>`<td class="r">${scoreH(a[k],6)}</td>`).join('')}</tr>`}).join('')}</table>`)}
- const g=G[+i];if(!g)return go('grammar');const sc=gScore(g.i),nx=gNext(g.i);
+ if(i==null||i===''){const h=curH(),ls=G.filter(g=>!!g.h===h),n=(x=>x.k==='mix'||G[x.id].h===h?x:{k:'gram',...(g=>({id:g.id,t:'文法：'+G[g.id].t}))(nextIn(ls.map(g=>({id:g.i})),S.g))})(gramStep()),dn=ls.filter(g=>S.g[g.i]).length,k=Math.min(segN(ls.length)-1,+(TB.gram??(n.k==='gram'&&n.id-ls[0].i>=SEG?1:0)));return show(`${hdH('文法')}<p class="lead">${ls.length} 課，每課先看重點，再做 6 題。每課有兩組題目，隔一段時間再做第二組。</p><section class="row"><button class="btn main big" data-a="go" data-h="grammar/${n.id}" data-primary>開始：${n.t.slice(3)}</button>${n.k==='mix'?'':'<button class="btn big" data-a="go" data-h="grammar/mix">混合 10 題</button>'}</section>
+ <div class="row between"><h2>學過 ${dn} / ${ls.length} 課</h2><a href="#notes/${h?'gram2':'gram'}">${ls.length} 課重點排在一起看</a></div>${segH('gram',ls.length,k)}<table class="tbl gl_"><tr><th>課</th><th>第 1 組</th><th>第 2 組</th></tr>${segCut(ls,k).map(g=>{const a=gScore(g.i);return`<tr data-a="go" data-h="grammar/${g.i}"><td><a href="#grammar/${g.i}">${g.i+1}. ${g.t}</a><small>${enH(g.s)}</small></td>${[0,1].map(k=>`<td class="r">${scoreH(a[k],6)}</td>`).join('')}</tr>`}).join('')}</table>`)}
+ const g=G[+i];if(!g)return go('grammar');setH(g.h);const sc=gScore(g.i),nx=gNext(g.i);
  show(`${backBtn('grammar','文法')}<h1>${g.t}</h1><p style="font-size:var(--s3);margin-bottom:16px"><mark>${enH(g.s)}</mark></p>
  <section class="tip"><p><b>考試怎麼判斷</b><span>${enH(g.T)}</span></p></section>
  <section><h2>規則</h2><p class="gray small">黃底是題目裡的線索，看到就能判斷。</p><div class="rules">${g.R.map(ruleH).join('')}</div></section>

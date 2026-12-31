@@ -263,7 +263,8 @@ main a:not([class]){color:var(--blue);text-underline-offset:3px}
 /* 首頁：路線與這週 */
 .two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 44px;margin:26px 0 0}
 .two section{margin:0 0 12px}
-.route{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px}
+.route{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+.route:not(:has(li:nth-child(4))){grid-template-columns:2fr 1fr 1fr}
 .route li{color:var(--gray)}
 .route li b{font-weight:400}
 .route li.on b{color:var(--ink);font-weight:700}
@@ -539,4 +540,29 @@ details.panel summary{color:inherit}
  .lsp{min-height:300px}
  .lsa .btn.big:not(.main){flex:0 0 60px;padding:12px 0}
  .lsa .btn.main{min-width:0}
+}
+
+/* 第七輪：中級／中高級切換、目標卡片、快篩、一段多題 */
+.hd1{display:flex;justify-content:space-between;align-items:center;gap:10px 20px;flex-wrap:wrap;margin:0 0 6px}
+.hd1 h1{margin:0}
+.lvs button{padding:6px 16px;min-height:44px}
+.goal h2{font-size:var(--s4)}
+.goal .row{margin:14px 0 8px}
+.goal p:last-child{margin:0}
+.sift{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:0 0 20px}
+.sift button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--panel);border-radius:10px;padding:10px 14px;min-height:60px;color:inherit}
+.sift button:hover{border-color:var(--gray)}
+.sift b{font-size:var(--s3);overflow-wrap:anywhere}
+.sift span{grid-column:1/-1;grid-row:2}
+.sift small{font-size:var(--s1);color:var(--gray)}
+.sift button[aria-pressed=true]{border-color:var(--orange)}
+.sift button[aria-pressed=true] small{color:var(--orange);font-weight:700}
+.exg{margin:0 0 26px}
+.exg .stem{margin:0 0 8px}
+.nt-para tr td:nth-child(2) .en{font-weight:700}
+@media(max-width:820px){
+ .sift{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .sift button{padding:8px 12px;min-height:56px}
+ .sift b{font-size:var(--s2)}
+ .lvs button{padding:5px 12px}
 }

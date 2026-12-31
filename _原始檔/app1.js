@@ -24,11 +24,12 @@ const TICK='✓',CROSS='✕';
 const raw=id=>$('#d-'+id).textContent.replace(/\r/g,'').split('\n');
 const V=[],UNITS=[],VMAP=new Map(),FORM=new Map();
 raw('vocab').forEach(l=>{
- if(l.startsWith('# ')){UNITS.push({name:l.slice(2).trim(),ids:[]});return}
+ /* 主題後面可以加「|等級|分類」。等級 1＝中級（沒寫也是），2＝中高級 */
+ if(l.startsWith('# ')){const[n,lv,c]=l.slice(2).split('|');UNITS.push({name:n.trim(),ids:[],lv:+(lv||1),c:c||''});return}
  const f=l.split('|');if(f.length<5)return;
  const [w,pos,zh,ex,exz,note]=f,i=V.length;
  const parts=[...ex.matchAll(/\*(.+?)\*/g)].map(m=>m[1]);
- V.push({i,w,pos,zh,ex,plain:ex.replace(/\*/g,''),exz,note:note||'',ans:parts.join(' '),phr:pos==='phr.',u:UNITS.length-1});
+ V.push({i,w,pos,zh,ex,plain:ex.replace(/\*/g,''),exz,note:note||'',ans:parts.join(' '),phr:pos==='phr.',u:UNITS.length-1,lv:UNITS[UNITS.length-1].lv});
  UNITS[UNITS.length-1].ids.push(i);VMAP.set(w,i);
 });
 V.forEach(v=>{if(!v.phr)FORM.set(v.w.toLowerCase(),v.i)});
@@ -43,8 +44,9 @@ FORM.delete('found');
 const DIC=new Map(),DF=new Map(),CAP=new Map();
 raw('dict').forEach(l=>{const[a,z]=l.split('|');if(!z)return;const[W0,...f]=a.split(','),w=W0.toLowerCase();DIC.set(w,z);if(w!==W0)CAP.set(w,W0);f.forEach(x=>DF.set(x,w))});
 /* 查一個字，會自動還原變化形。回傳 {i}＝單字表的第幾個字，{w,zh}＝字典裡的字，查不到是 null */
-const look=t=>{const w=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'").replace(/^['-]+|['-]+$/g,''),
- hit=x=>VMAP.has(x)&&FORM.has(x)?{i:FORM.get(x)}:DIC.has(x)?{w:CAP.get(x)||x,zh:DIC.get(x)}:DF.has(x)?{w:CAP.get(DF.get(x))||DF.get(x),zh:DIC.get(DF.get(x))}:FORM.has(x)?{i:FORM.get(x)}:null,c=[w];
+const bare=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const look=t=>{const w0=t.toLowerCase(),w=bare(w0).replace(/’/g,"'").replace(/^['-]+|['-]+$/g,''),
+ hit=x=>VMAP.has(x)&&FORM.has(x)?{i:FORM.get(x)}:DIC.has(x)?{w:CAP.get(x)||x,zh:DIC.get(x)}:DF.has(x)?{w:CAP.get(DF.get(x))||DF.get(x),zh:DIC.get(DF.get(x))}:FORM.has(x)?{i:FORM.get(x)}:null,c=[w0,w];
  if(/'(s|ll|d|re|ve|m)$/.test(w))c.push(w.replace(/'\w+$/,''));if(/n't$/.test(w))c.push(w.slice(0,-3));
  if(/s$/.test(w))c.push(w.slice(0,-1),w.slice(0,-2),w.replace(/ies$/,'y'));
  if(/ed$/.test(w))c.push(w.slice(0,-1),w.slice(0,-2),w.replace(/ied$/,'y'),w.replace(/(.)\1ed$/,'$1'));
@@ -60,26 +62,29 @@ const phrAt=(ws,n)=>{const l=ws.map(lem),ok=(a,b)=>a==='*'?/^(my|your|his|her|it
  return PHR.find(p=>{for(let s=Math.max(0,n-p.l.length+1);s<=n&&s+p.l.length<=l.length;s++)if(p.l.every((x,k)=>ok(x,l[s+k])))return true})};
 const VB=V.length,UB=UNITS.length;
 /* 做題常見的字插隊先學：每學三個一般的字，就學一個 */
-const HOT=UNITS.findIndex(u=>u.name.startsWith('做題常見')),HOT0=UNITS[HOT].ids[0],turn=v=>v.u>=HOT&&v.u<UB?(v.i-HOT0)*3+2.5:v.i;
+const HOT=UNITS.findIndex(u=>u.name.startsWith('做題常見')),HOT1=UNITS.findLastIndex(u=>u.name.startsWith('做題常見')),HOT0=UNITS[HOT].ids[0],turn=v=>v.u>=HOT&&v.u<=HOT1?(v.i-HOT0)*3+2.5:v.i;
 
 /* 重點整理。表頭前面有 * 的欄位可以遮住自己考自己 */
 const NOTES=[];
-raw('notes').forEach(l=>{if(l.startsWith('@@ ')){const[a,b,c,...h]=l.slice(3).split('|');NOTES.push({id:a,t:b,s:c,h:h.map(x=>x.replace('*','')),cv:h.map(x=>x[0]==='*'),r:[]})}else if(l.trim())NOTES[NOTES.length-1].r.push(l.split('|'))});
+raw('notes').forEach(l=>{if(l.startsWith('@@ ')){const[a,b,c,...h]=l.slice(3).split('|');NOTES.push({id:a,t:b,s:c,lv:/2$|^affix$|^link$/.test(a)?2:1,h:h.map(x=>x.replace('*','')),cv:h.map(x=>x[0]==='*'),r:[]})}else if(l.trim())NOTES[NOTES.length-1].r.push(l.split('|'))});
 
-const G=[];
+/* 前 20 課是中級，第 21 課起是中高級 */
+const G=[],G1=20;
 raw('grammar').forEach(l=>{
- if(l.startsWith('## ')){const[a,b]=l.slice(3).split('|');G.push({i:G.length,t:a,s:b,R:[],X:[],W:[],T:'',q:[]});return}
+ if(l.startsWith('## ')){const[a,b]=l.slice(3).split('|');G.push({i:G.length,h:G.length>=G1,t:a,s:b,R:[],X:[],W:[],T:'',q:[]});return}
  const g=G[G.length-1],k=l.slice(0,2),r=l.slice(3);if(!g||!r)return;
  if(k==='R:')g.R.push(r);else if(k==='X:')g.X.push(r.split('|'));else if(k==='W:')g.W.push(r.split('|'));else if(k==='T:')g.T=r;
- else if(k==='Q:'){const f=r.split('|');g.q.push({id:`g${g.i}.${g.q.length}`,part:'gram',q:f[0],o:f.slice(1,5),e:f[5],g:g.i})}
+ else if(k==='Q:'){const f=r.split('|');g.q.push({id:`g${g.i}.${g.q.length}`,part:'gram',h:g.h,q:f[0],o:f.slice(1,5),e:f[5],g:g.i})}
 });
 
 const SETS={},QX={};
 const PART={pic:'看圖辨義',qa:'問答',conv:'簡短對話',talk:'簡短談話',voc:'詞彙',clz:'段落填空',rc:'閱讀理解',gram:'文法'};
-const LP=['pic','qa','conv','talk'],RP=['voc','clz','rc'];
+const LP=['pic','qa','conv','talk'],RP=['voc','clz','rc'],LP2=LP.slice(1);
+/* 中高級的題目另外記，代號後面加 2。題組代號 h 開頭＝中高級 */
+const pk=q=>q.part+(q.h?'2':''),PN=p=>PART[p.replace('2','')];
 const parseSets=(id)=>{let s=null,q=null,ctx=null,fresh=true,tab=null;
  raw(id).forEach(l=>{
-  if(l.startsWith('@@ ')){const[a,b,c,d]=l.slice(3).split('|');s={id:a.trim(),part:b,t:c,use:d,q:[],P:[],H:''};SETS[s.id]=s;q=null;ctx=null;fresh=true;return}
+  if(l.startsWith('@@ ')){const[a,b,c,d]=l.slice(3).split('|');s={id:a.trim(),h:a[0]==='h',part:b,t:c,use:d,q:[],P:[],H:''};SETS[s.id]=s;q=null;ctx=null;fresh=true;return}
   if(!s||!l.trim())return;
   let m;
   /* D: 是印在題本上的表格，接在後面的那一題用。第一行 =標題，第二行是表頭 */
@@ -89,7 +94,7 @@ const parseSets=(id)=>{let s=null,q=null,ctx=null,fresh=true,tab=null;
   if(m=l.match(/^G: ?(.*)/)){ctx={pic:m[1].trim()};return}
   if(m=l.match(/^H: ?(.*)/)){s.H=m[1];return}
   if(m=l.match(/^P: ?(.*)/)){s.P.push(m[1]);return}
-  if(m=l.match(/^Q: ?(.*)/)){q={id:`${s.id}.${s.q.length}`,part:s.part,set:s.id,q:m[1],o:[],e:'',ctx};s.q.push(q);if(!ctx||!ctx.pic)fresh=true;return}
+  if(m=l.match(/^Q: ?(.*)/)){q={id:`${s.id}.${s.q.length}`,part:s.part,h:s.h,set:s.id,q:m[1],o:[],e:'',ctx};s.q.push(q);if(!ctx||!ctx.pic)fresh=true;return}
   if(!q)return;
   if(m=l.match(/^\+ (.*)/)){q.o.unshift(m[1]);return}
   if(m=l.match(/^- (.*)/)){q.o.push(m[1]);return}
@@ -102,38 +107,43 @@ G.forEach(g=>g.q.forEach(q=>QX[q.id]=q));
 /* 中文對照：文章一段對一段，題目一題一行。作答後才看得到 */
 {let s=null,qz=false;raw('zh').forEach(l=>{if(l.startsWith('@@ ')){const k=l.slice(3).trim();qz=k==='q';s=SETS[k];if(s)s.C=[];return}
  if(!l.trim())return;if(!qz)return s?.C.push(l);const i=l.indexOf('|'),q=QX[l.slice(0,i)];if(q)q.tz=l.slice(i+1)})}
-const drill=p=>Object.values(SETS).filter(s=>s.use==='drill'&&s.part===p);
+const drill=(p,h=false)=>Object.values(SETS).filter(s=>s.use==='drill'&&s.part===p&&s.h===!!h);
 
 const WR=[],SP=[];
 {let s=null;raw('writing').forEach(l=>{
- if(l.startsWith('@@ ')){const[a,b,c]=l.slice(3).split('|');s={id:a.trim(),k:b,t:c,S:[]};WR.push(s);return}
+ if(l.startsWith('@@ ')){const[a,b,c]=l.slice(3).split('|');s={id:a.trim(),h:a[0]==='h',k:b,t:c,S:[]};WR.push(s);return}
  if(!s||!l.trim())return;const k=l[0],r=l.slice(3);
  if(k==='S')s.S.push(r.split('|'));else s[k]=(k==='K'||k==='O'||k==='U')?r.split('｜'):r});
  s=null;raw('speaking').forEach(l=>{
- if(l.startsWith('@@ ')){const[a,b,c]=l.slice(3).split('|');s={id:a.trim(),k:b,t:c,Q:[]};SP.push(s);return}
+ if(l.startsWith('@@ ')){const[a,b,c]=l.slice(3).split('|');s={id:a.trim(),h:a[0]==='h',k:b,t:c,Q:[]};SP.push(s);return}
  if(!s||!l.trim())return;const k=l[0],r=l.slice(3);
- if(k==='Q')s.Q.push(r.split('|'));else s[k]=k==='N'?r.split('｜'):r.trim()});
+ if(k==='Q')s.Q.push(r.split('|'));else s[k]=k==='N'||k==='O'?r.split('｜'):r.trim()});
 }
-/* 口說問答一組 10 題太長,拆成前 5(15 秒)與後 5(30 秒) */
-SP.filter(s=>s.k==='ans').forEach(s=>{const i=SP.indexOf(s);SP.splice(i,1,{...s,id:s.id+'a',t:s.t+'（15 秒題）',Q:s.Q.slice(0,5)},{...s,id:s.id+'b',t:s.t+'（30 秒題）',Q:s.Q.slice(5)})});
+/* 口說問答一組太長，拆成 15 秒題和 30 秒題 */
+SP.filter(s=>s.k==='ans').forEach(s=>{const i=SP.indexOf(s);SP.splice(i,1,{...s,id:s.id+'a',t:s.t+'（15 秒題）',Q:s.Q.filter(q=>q[0]==='15')},{...s,id:s.id+'b',t:s.t+'（30 秒題）',Q:s.Q.filter(q=>q[0]==='30')})});
 const byId=(a,id)=>a.find(x=>x.id===id);
 
 /* ---------- 考試日程(LTTC 2027 報名須知) ---------- */
 const LR=[{d:'2027-05-08',a:'2027-02-01',b:'2027-03-12',r:'2027-05-25',sw:0},{d:'2027-08-14',a:'2027-05-10',b:'2027-06-14',r:'2027-09-03',sw:1},{d:'2027-11-06',a:'2027-07-26',b:'2027-09-14',r:'2027-11-26',sw:-1}];
 const SW=[{d:'2027-07-17',a:'2027-04-26',b:'2027-05-28',r:'2027-08-24'},{d:'2027-11-13',a:'2027-08-16',b:'2027-09-20',r:'2027-12-23'}];
+/* 中高級 */
+const LRH=[{d:'2027-05-22',a:'2027-02-22',b:'2027-03-29',r:'2027-06-11',sw:0},{d:'2027-09-25',a:'2027-06-01',b:'2027-07-26',r:'2027-10-22',sw:1}];
+const SWH=[{d:'2027-07-31',a:'2027-05-31',b:'2027-06-23',r:'2027-09-01'},{d:'2027-12-18',a:'2027-10-12',b:'2027-11-11',r:'2028-01-18'}];
 
 /* ---------- 紀錄 ---------- */
 const KEY='gept_mid_v1';
-const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,init:false});
+const blank=()=>({ver:1,start:today(),set:{exam:'2027-05-08',mins:60,rate:.95,theme:'auto',vf:'',vm:'',size:'m',auto:false},v:{},q:{},p:{},e:{},gone:0,g:{},s:{},w:{},sp:{},sm:{},nt:{},my:[],m:[],d:{},diag:null,cur:null,cw:null,rs:null,nh:0,a2:0,sf:[],init:false});
 let S=blank(),memOnly=false;
 const load=()=>{try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.ver===1){const b=blank();S={...b,...j,set:{...b.set,...j.set}}}}catch(e){memOnly=true}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){memOnly=true}};
 load();
+/* 目標等級：選的考試日期是中高級的場次，就是中高級 */
+const hi=()=>LRH.some(x=>x.d===S.set.exam),LVN=()=>hi()?'中高級':'中級',lrs=()=>hi()?LRH:LR,sws=()=>hi()?SWH:SW;
 /* 自己加的生字接在教材後面，複習紀錄和其他字一樣用「字」當索引 */
 const loadMy=()=>{V.slice(VB).forEach(v=>{VMAP.delete(v.w);if(FORM.get(v.w.toLowerCase())===v.i)FORM.delete(v.w.toLowerCase())});V.length=VB;UNITS.length=UB;
  if(!S.my.length)return;const u={name:'我的生字',ids:[]};UNITS.push(u);
  S.my.forEach(m=>{const i=V.length,phr=m.w.includes(' '),re=new RegExp('\\b('+(m.f||m.w).replace(/[^\w ]/g,'\\$&')+(m.f?')\\b':'[a-z]*)'),'i'),has=re.test(m.ex||''),ex=has?m.ex.replace(re,'*$1*'):`*${m.w}*`;
-  V.push({i,w:m.w,pos:phr?'phr.':'',zh:m.zh,ex,plain:ex.replace(/\*/g,''),exz:m.zh,note:'',ans:ex.match(/\*(.+?)\*/)[1],phr,u:UB,my:1});u.ids.push(i);VMAP.set(m.w,i);if(!phr)FORM.set(m.w.toLowerCase(),i)})};
+  V.push({i,w:m.w,pos:phr?'phr.':'',zh:m.zh,ex,plain:ex.replace(/\*/g,''),exz:m.zh,note:'',ans:ex.match(/\*(.+?)\*/)[1],phr,u:UB,lv:1,my:1});u.ids.push(i);VMAP.set(m.w,i);if(!phr)FORM.set(m.w.toLowerCase(),i)})};
 loadMy();
 /* 做到一半的練習。手機切走 App 時網頁可能被關掉，回來要能接著做。只記最近一組，隔天以後就不接 */
 const rsGet=k=>S.rs&&S.rs.k===k&&tnum()-S.rs.d<=1?S.rs:null;
@@ -199,11 +209,17 @@ const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">$
 /* ---------- 單字排程 ---------- */
 const GAP=[0,1,3,7,16,35,60];
 const vs=i=>S.v[V[i].w];
-const dueWords=()=>V.filter(v=>{const s=vs(v.i);return s&&s.d<=tnum()}).sort((a,b)=>vs(a.i).d-vs(b.i).d||vs(a.i).b-vs(b.i).b).map(v=>v.i);
-const newWords=()=>V.filter(v=>!vs(v.i)).sort((a,b)=>turn(a)-turn(b)).map(v=>v.i);
+/* k＝快篩時說會的字：排在最後，一天最多抽考 10 個 */
+const dueWords=()=>{const a=V.filter(v=>{const s=vs(v.i);return s&&s.d<=tnum()}).sort((a,b)=>vs(a.i).d-vs(b.i).d||vs(a.i).b-vs(b.i).b).map(v=>v.i);return[...a.filter(i=>!vs(i).k),...a.filter(i=>vs(i).k).slice(0,10)]};
+/* 還沒學的字，照要學的順序。快篩時說不會的排最前面；目標是中高級時，每兩個中級字配一個中高級字 */
+const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(v=>v.lv<2).sort((x,y)=>turn(x)-turn(y)),b=hi()?un.filter(v=>v.lv===2):[],o=[];
+ while(a.length||b.length)o.push(...a.splice(0,2),...b.splice(0,1));const i=o.map(v=>v.i);
+ return sf.size?[...i.filter(x=>sf.has(V[x].w)),...i.filter(x=>!sf.has(V[x].w))]:i};
+/* 目標範圍內的字 */
+const goalV=()=>hi()?V:V.filter(v=>v.lv<2||vs(v.i));
 /* 下次複習會落在考試之後的字，改排到考前三週，而且分散開，不要全擠在考前兩天 */
-const setBox=(i,b)=>{const e=daysTo(S.set.exam);let g=GAP[b];if(e>23&&g>e-2)g=e-2-hash(V[i].w)%21;S.v[V[i].w]={...(vs(i)||{r:0,w:0}),b,d:tnum()+g}};
-const newQuota=()=>{const n=newWords().length,d=daysTo(S.set.exam)-14;if(!n||d<=0)return 0;const a=Math.ceil(n/d);return Math.min(n,Math.max({30:5,60:8,90:12}[S.set.mins]||6,Math.min(a,{30:6,60:11,90:18}[S.set.mins]||8)))};
+const setBox=(i,b)=>{const e=daysTo(S.set.exam);let g=GAP[b];if(e>23&&g>e-2)g=e-2-hash(V[i].w)%21;S.v[V[i].w]={...(vs(i)||{r:0,w:0}),k:undefined,b,d:tnum()+g};if(S.sf.includes(V[i].w))S.sf=S.sf.filter(w=>w!==V[i].w)};
+const newQuota=()=>{const n=newWords().length,d=daysTo(S.set.exam)-14;if(!n||d<=0)return 0;const a=Math.ceil(n/d);return Math.min(n,Math.max({30:5,60:8,90:12}[S.set.mins]||6,Math.min(a,(hi()?{30:8,60:14,90:22}:{30:6,60:11,90:18})[S.set.mins]||8)))};
 /* 一天最多複習幾個字：跟每天練習時間走，不讓複習吃掉其他練習 */
 const rcap=()=>({30:45,60:75,90:100}[S.set.mins]||60);
 const dueN=()=>Math.min(dueWords().length,rcap());
@@ -212,7 +228,7 @@ const dueErr=()=>Object.keys(S.e).filter(k=>QX[k]&&S.e[k].d<=tnum());
 /* ---------- 作答紀錄 ---------- */
 const record=(q,ok,o={})=>{
  const r=S.q[q.id]||(S.q[q.id]={n:0,c:0});r.n++;if(ok)r.c++;r.d=tnum();r.ok=ok;tally('q');if(ok)tally('c');
- const p=S.p[q.part]||(S.p[q.part]={h:''});p.h=(p.h+(ok?1:0)).slice(-40);
+ const p=S.p[pk(q)]||(S.p[pk(q)]={h:''});p.h=(p.h+(ok?1:0)).slice(-40);
  if(o.err==='free'){if(!ok&&S.e[q.id]){S.e[q.id].k=0;S.e[q.id].d=tnum()+1}}
  else if(o.err){const e=S.e[q.id];if(e){if(ok){e.k++;e.d=tnum()+[1,3,7][e.k]||7;if(e.k>=3){delete S.e[q.id];S.gone++}}else{e.k=0;e.d=tnum()+1}}}
  else if(!ok)S.e[q.id]={d:tnum()+1,k:0,y:S.e[q.id]?.y||'',a:today()};
@@ -223,48 +239,58 @@ const acc=p=>{const h=S.p[p]?.h||'';return{n:h.length,v:pct([...h].filter(x=>x==
 /* 看表格、雙篇長文和整句選項是官方例題有的形式，編號在後面也提早排 */
 const EARLY={'l-conv9':2.5,'l-talk9':2.5,'l-conv10':5.5,'l-talk10':5.5,'r-rc17':2.5,'r-rc18':4.5,'r-rc19':6.5,'r-rc20':8.5,'r-clz13':3.5,'r-clz14':5.5};
 const weakFirst=(sets)=>{ /* 先沒做過的，再輪流；弱的題型優先 */
- const score=s=>{const r=S.s[s.id];const a=acc(s.part);return (r?r.n*1000+(r.d-tnum()+400)/10:0)+(a.n>=5?a.v/10:6)+(EARLY[s.id]||Number(s.id.match(/\d+$/)?.[0]||1))*2};
+ const score=s=>{const r=S.s[s.id];const a=acc(pk(s));return (r?r.n*1000+(r.d-tnum()+400)/10:0)+(a.n>=5?a.v/10:6)+(EARLY[s.id]||Number(s.id.match(/\d+$/)?.[0]||1))*2};
  return [...sets].sort((a,b)=>score(a)-score(b))[0]};
 const nextIn=(list,rec)=>[...list].sort((a,b)=>(rec[a.id]?rec[a.id].n*1e6+rec[a.id].d:0)-(rec[b.id]?rec[b.id].n*1e6+rec[b.id].d:0))[0];
+/* 目標是中高級時，每種題型先做中級：最近答對七成以上，或中級全做過，就換成中高級。中高級都做過一次後，回頭補還沒做的中級題組。中高級沒有看圖辨義 */
+const up=p=>{const a=acc(p);return hi()&&((a.n>=10&&a.v>=70)||drill(p).every(s=>S.s[s.id]))};
+const lvSets=p=>{const h=drill(p,1);return hi()&&p==='pic'?[]:!up(p)?drill(p):h.every(s=>S.s[s.id])?[...h,...drill(p)]:h};
+const OUT2=['ws1','hsq1a','hwp1','hsp1','ws2','hsd1','hsq1b','hwp2','ws3','hsd2','hsq2a','ws4','hsp2','hwp3','hsq2b','ws5','hsd3','hwp4','hsq3a','ws6','hsd4','hsp3','hwp5','hsq3b','ws7','hsd5','hwp6','hsq4a','ws8','hsd6','hsp4','hwp7','hsq4b','ws9','hsd7','hwp8','ws10','hsd8'];
+const isW=id=>/^h?w/.test(id),outs=()=>hi()?OUT2:OUT,essays=()=>WR.filter(w=>w.k==='essay'&&(hi()?w.h||/^we[12]$/.test(w.id):!w.h));
 const OUT=['ws1','sr1','ws2','sq1a','ws3','sr2','wp1','sp1','ws4','sq1b','sr3','ws5','sq2a','wp2','sr4','ws6','sp2','sq2b','ws7','sr5','wp3','sq3a','ws8','sr6','sp3','wp4','sq3b','sr7','wp5','sq4a','sp4','sr8','wp6','sq4b','ws9','sq5a','wp7','sr9','sq5b','ws10','sr10','wp8','sq6a','sr11','wp9','sq6b','sr12'];
 const outItem=id=>{const w=byId(WR,id),s=byId(SP,id);
- return w?{k:'write',id:w.id,t:'寫作：'+w.t,s:{sent:'5 句中翻英，寫完馬上對答案',pass:'一段中翻英',essay:'約 120 字，寫完對範文'}[w.k],m:{sent:8,pass:12,essay:25}[w.k]}
-  :{k:'speak',id:s.id,t:'口說：'+s.t,s:{read:'聽示範、錄音、對照',ans:'聽題目，限時回答',desc:'30 秒準備，90 秒描述'}[s.k],m:6}};
+ return w?{k:'write',id:w.id,t:'寫作：'+w.t,s:{sent:'5 句中翻英，寫完馬上對答案',pass:'一段中翻英',essay:w.h?'150 到 180 字，寫完對範文':'約 120 字，寫完對範文'}[w.k],m:{sent:8,pass:w.h?15:12,essay:w.h?35:25}[w.k]}
+  :{k:'speak',id:s.id,t:'口說：'+s.t,s:{read:'聽示範、錄音、對照',ans:'聽題目，限時回答',desc:'30 秒準備，90 秒描述',disc:'準備 90 秒，說出看法和理由 90 秒'}[s.k],m:s.k==='disc'?8:6}};
 const outStep=()=>{
- const wd=new Date().getDay(),t=tnum()-dnum(S.start),ess=nextIn(WR.filter(w=>w.k==='essay'),S.w);
+ const wd=new Date().getDay(),t=tnum()-dnum(S.start),ess=nextIn(essays(),S.w);
  if((wd===0||wd===6)&&t>=7&&(S.w[ess.id]?.d||0)<tnum()-5)return outItem(ess.id);
- return outItem(nextIn(OUT.filter(id=>!quiet()||id[0]==='w').map(id=>({id})),{...S.w,...S.sp}).id)};
-const listenStep=t=>{const all=LP.flatMap(drill),undone=all.some(s=>!S.s[s.id]);
+ return outItem(nextIn(outs().filter(id=>!quiet()||isW(id)).map(id=>({id})),{...S.w,...S.sp}).id)};
+const listenStep=t=>{const all=LP.flatMap(lvSets),undone=all.some(s=>!S.s[s.id]);
  if(t%2===1&&Object.keys(S.v).length>=5||(!undone&&t%3))return{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8};
  const s=weakFirst(all);return{k:'set',id:s.id,t:'聽力：'+s.t,s:`${s.q.length} 題，先盲聽再看稿`,m:s.q.length*2}};
 /* 每做完 4 次文法課，插一次混合練習：不知道考哪一課，才像正式考試 */
 const mixStep=()=>({k:'mix',id:'mix',t:'文法：混合 10 題',s:'不同課混在一起，先判斷考什麼',m:8});
 const gramStep=()=>{const n=Object.values(S.g).reduce((a,r)=>a+(r.n||0),0);if(Math.floor(n/4)>(S.s.mix?.n||0))return mixStep();
- const g=nextIn(G.map(g=>({id:g.i})),S.g);return{k:'gram',id:g.id,t:'文法：'+G[g.id].t,s:'先看規則，再做 6 題',m:12}};
-const readStep=()=>{const s=weakFirst(RP.flatMap(drill));return{k:'set',id:s.id,t:'閱讀：'+s.t,s:`${s.q.length} 題`,m:s.part==='voc'?8:7}};
-const mockDates=()=>{const e=dnum(S.set.exam),a=Math.max(dnum(S.start)+7,e-42);return{mock1:nday(a),mock2:nday(Math.max(a+7,e-14))}};
-/* 三個階段：到第 1 回、第 2 回模擬考、考試 */
-const phase=()=>{const m=mockDates(),t=tnum(),a=dnum(S.start),b=dnum(m.mock1),c=dnum(m.mock2),e=dnum(S.set.exam);
- return[{t:'打底',a,b,s:'每天學新字，加上聽力、文法或閱讀，再寫或說一點'},{t:'補弱',a:b,b:c,s:'做完第 1 回模擬考，優先練最弱的題型'},{t:'衝刺',a:c,b:e,s:'做完第 2 回模擬考，不學新字，只複習和清錯題'}].map(p=>({...p,st:t>=p.b?'past':t>=p.a?'on':''}))};
+ const g=nextIn(G.filter(g=>hi()||!g.h).map(g=>({id:g.i})),S.g);return{k:'gram',id:g.id,t:'文法：'+G[g.id].t,s:'先看規則，再做 6 題',m:12}};
+const readStep=()=>{const s=weakFirst(RP.flatMap(lvSets));return{k:'set',id:s.id,t:'閱讀：'+s.t,s:`${s.q.length} 題`,m:s.part==='voc'?8:s.h&&s.part==='rc'?10:7}};
+/* 模擬考哪天做：最後一回在考前兩週。目標是中高級時，先用中級的三回看進度，太近就不排 */
+const mockDates=()=>{const e=dnum(S.set.exam),s=dnum(S.start),a=Math.max(s+7,e-42),b=Math.max(a+7,e-28),o={};
+ if(!hi())return{mock1:nday(a),mock2:nday(b),mock3:nday(Math.max(b+7,e-14))};
+ [['mock1',150],['mock2',110],['mock3',70]].forEach(([k,n])=>{if(e-n>=s+14)o[k]=nday(e-n)});return{...o,hm1:nday(a),hm2:nday(Math.max(a+7,e-14))}};
+/* 考試前分成幾個階段 */
+const phase=()=>{const m=mockDates(),t=tnum(),a=dnum(S.start),e=dnum(S.set.exam),D=dnum,h=hi(),b=D(m[h?'hm1':'mock1']),c=D(m[h?'hm2':'mock3']),
+ P0=h&&m.mock1?[{t:'打底',a,b:D(m.mock1),s:'先把中級的單字、文法和題型練穩，中高級的字一起開始學'},{t:'升級',a:D(m.mock1),b,s:'答對七成的題型換成中高級，中間用中級模擬考看進度'}]:[{t:h?'升級':'打底',a,b,s:'每天學新字，加上聽力、文法或閱讀，再寫或說一點'}];
+ return[...P0,{t:'補弱',a:b,b:c,s:`做完${h?'中高級':''}第 1 回模擬考，優先練最弱的題型`},{t:'衝刺',a:c,b:e,s:'做最後一回模擬考，不學新字，只複習和清錯題'}].map(p=>({...p,st:t>=p.b?'past':t>=p.a?'on':''}))};
 const mockDone=id=>S.m.some(m=>m.id===id);
-const loud=s=>['dict','speak'].includes(s.k)||(s.k==='out'&&s.id[0]==='s')||(s.k==='set'&&LP.includes(SETS[s.id]?.part));
+const loud=s=>['dict','speak'].includes(s.k)||(s.k==='out'&&!isW(s.id))||(s.k==='set'&&LP.includes(SETS[s.id]?.part));
 const makePlan=()=>{
  const p=[],t=tnum()-dnum(S.start),M=S.set.mins,due=dueN(),nn=newQuota(),er=dueErr().length;
  /* 聽讀考完之後，改成全力準備說寫 */
- if(daysTo(S.set.exam)<0){const wd=new Date().getDay(),rec={...S.w,...S.sp},pk=c=>outItem(nextIn([...(c==='w'?WR.filter(w=>w.k==='essay'):[]),...OUT.filter(x=>x[0]===c).map(id=>({id}))],rec).id);
-  if(wd===6||wd===0){const x=nextIn(wd?[{id:'w1'},{id:'w2'}]:[{id:'s1'},{id:'s2'}],S.sm);p.push({k:'out',id:x.id,t:OX[x.id].t,s:OX[x.id].s,m:OX[x.id].m})}
+ if(daysTo(S.set.exam)<0){const wd=new Date().getDay(),rec={...S.w,...S.sp},pc=c=>outItem(nextIn([...(c==='w'?essays():[]),...outs().filter(x=>isW(x)===(c==='w')).map(id=>({id}))],rec).id);
+  if(wd===6||wd===0){const x=nextIn((wd?['w1','w2']:['s1','s2']).map(x=>({id:(hi()?'h':'')+x})),S.sm);p.push({k:'out',id:x.id,t:OX[x.id].t,s:OX[x.id].s,m:OX[x.id].m})}
   if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'寫作和口說也要用到這些字',m:Math.max(2,Math.ceil(due*.25))});
-  if(p[0]?.id[0]!=='w')p.push(pk('w'));if(p[0]?.id[0]!=='s')p.push(pk('s'));return quiet()?p.filter(x=>!loud(x)):p}
+  const o1=p.find(x=>x.k==='out')?.id;if(!o1||!isW(o1))p.push(pc('w'));if(!o1||isW(o1))p.push(pc('s'));return quiet()?p.filter(x=>!loud(x)):p}
  if(!S.diag){p.push({k:'diag',id:'diag',t:'診斷測驗',s:'24 題，找出先補哪裡',m:20});if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});return p}
  if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'到期的字，快忘記時回想最有效',m:Math.max(2,Math.ceil(due*.25))});
  if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});
  if(er)p.push({k:'err',id:'err',t:`重做 ${Math.min(er,12)} 題錯題`,s:'連續答對 3 次就移除',m:Math.min(er,12)});
- const md_=mockDates(),mk=['mock1','mock2'].find(x=>!mockDone(x)&&md_[x]<=today());
- if(mk){p.push({k:'mock',id:mk,t:`模擬考 第 ${mk.slice(-1)} 回`,s:'聽力 35 題＋閱讀 35 題，照正式時間',m:80});return p}
+ /* 剛做完一回就先休息幾天；中高級模擬考時間到了，就不再補中級的 */
+ const md_=mockDates(),dm=Object.keys(md_).filter(x=>md_[x]<=today()),mk=S.m.some(m=>m.id!=='diag'&&tnum()-dnum(m.d)<4)?null:dm.filter(x=>!dm.includes('hm1')||x[0]==='h').find(x=>!mockDone(x));
+ if(mk){const n=EX[mk].h?40:35;p.push({k:'mock',id:mk,t:EX[mk].t,s:`聽力 ${n} 題＋閱讀 ${n} 題，照正式時間`,m:EX[mk].h?90:80});return p}
  const qt=quiet(),L=()=>qt?readStep():listenStep(t),study=()=>t%2&&!qt?readStep():gramStep();
  if(M<=30){p.push([L,study,outStep][t%3]())}
  else if(M<=60||qt)p.push(L(),study(),outStep());
- else{const a=weakFirst(LP.flatMap(drill));p.push({k:'set',id:a.id,t:'聽力：'+a.t,s:`${a.q.length} 題，先盲聽再看稿`,m:a.q.length*2},{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8},gramStep(),readStep(),outStep())}
+ else{const a=weakFirst(LP.flatMap(lvSets));p.push({k:'set',id:a.id,t:'聽力：'+a.t,s:`${a.q.length} 題，先盲聽再看稿`,m:a.q.length*2},{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8},gramStep(),readStep(),outStep())}
  return p};
 const plan=()=>{const d=day();if(!d.plan){d.plan=makePlan();save()}return d.plan};
 const replan=()=>{const d=day(),done=(d.plan||[]).filter(x=>x.done);d.plan=[...done,...makePlan().filter(x=>!done.some(y=>(y.k===x.k||y.k+x.k==='mixgram'||y.k+x.k==='grammix')&&(y.id===x.id||['write','speak','set','gram','mix','dict'].includes(x.k))))];save()};

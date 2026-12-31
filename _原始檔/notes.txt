@@ -224,3 +224,148 @@ wake|woke|woken|醒來
 wear|wore|worn|穿、戴
 win|won|won|贏
 write|wrote|written|寫
+@@ types2|題型攻略|每種題型一行：先做什麼、小心什麼。|題型|題數|*先做這件事|*小心
+問答|10|先聽懂整句的用意：是問、是抱怨，還是拒絕|不一定直接回答；答案常是理由或提議
+簡短對話|15|一段可能問兩題。先看完兩題的選項再聽|語氣題很多：聽完要想「他真正的意思是什麼」
+簡短談話|15|一段問兩到三題。按順序聽：主題 → 細節 → 推論|表格上的字可能被更正，聽到 but、however、instead 要特別注意
+詞彙|10|先判斷空格要哪種意思，再看前後的搭配字。5 分鐘做完|四個選項詞性相同，只能靠意思和搭配分辨
+段落填空|10|先讀全篇抓大意，再逐格填。10 分鐘|整句選項要看前一句和後一句，代名詞和連接詞是線索
+閱讀理解|20|兩篇一組共五題。先看題目，再找兩篇的關係。30 分鐘|最後一兩題通常兩篇都要看才答得出來
+中譯英|1|先拆成短句，一句一句翻。15 分鐘|中文一長句可以寫成兩句英文；時態要前後一致
+引導寫作|1|150 到 180 字。用 5 分鐘列大綱，分成四段。30 分鐘|題目的 (1) 和 (2) 都要寫，各佔一半
+回答問題|8|四題 15 秒、四題 30 秒。先講結論，再說理由|「你會怎麼說」這種題目，直接演出來就好
+看圖敘述|1|準備 30 秒。地點和證據 → 人物 → 自己的經驗 → 看法|一半時間講圖，一半時間回答問題
+申述|1|準備 1 分半：寫下立場、兩個理由、一個例子、結論|只寫關鍵字，不要寫整句，不然來不及
+@@ para2|進階換句話說|中高級的正確選項幾乎都換了說法。|聽到、看到|*選項會換成|*意思
+be reluctant to|not want to|不願意
+run out of|have no … left|用完
+be fed up with|be tired of|受夠了
+make ends meet|have just enough money to live on|勉強維持生活
+be on the verge of|be about to|即將
+turn a blind eye to|ignore|裝作沒看見
+be taken aback|be surprised|吃了一驚
+in the long run|eventually|長遠來說
+be up to|depend on|由…決定
+get rid of|remove|除掉
+cut down on|reduce|減少
+be short of|not have enough|缺少
+come up with|think of|想出
+account for|explain; make up|說明；佔（比例）
+be entitled to|have the right to|有權利
+by no means|not at all|一點也不
+be bound to|be certain to|一定會
+at the expense of|by harming|以…為代價
+put up with|tolerate|忍受
+stand for|represent|代表
+be aware of|know about|知道
+look into|investigate|調查
+be prone to|be likely to|容易有
+let alone|and certainly not|更別說
+@@ affix|字首、字根、字尾|看到沒學過的字，先拆開猜意思。|字的一部分|*意思|例字
+re-|再、回|rebuild 重建、recall 想起
+pre-|之前|predict 預測、preview 預習
+mis-|錯誤|misunderstand 誤會、mislead 誤導
+dis-|不、相反|disagree 不同意、disappear 消失
+un- / in- / im-|不|unusual 不尋常、impatient 沒耐心
+over-|過度|overwork 工作過度、overweight 過重
+under-|不足、在下|underestimate 低估、underground 地下
+inter-|在…之間|international 國際的、interact 互動
+trans-|跨越、轉換|transport 運輸、translate 翻譯
+sub-|在下|submarine 潛水艇、subway 地鐵
+co- / com-|一起|cooperate 合作、combine 結合
+ex-|向外、以前的|export 出口、ex-wife 前妻
+bio-|生命|biology 生物學、biography 傳記
+geo-|地球、土地|geography 地理、geology 地質學
+tele-|遠|telescope 望遠鏡、telephone 電話
+port|拿、運|import 進口、portable 可攜帶的
+spect|看|inspect 檢查、spectator 觀眾
+dict|說|contradict 牴觸、dictate 口述
+scrib / script|寫|describe 描述、manuscript 手稿
+struct|建造|construct 建造、structure 結構
+vis / vid|看|visible 看得見的、evidence 證據
+ject|丟|reject 拒絕、inject 注射
+duc / duct|引導|introduce 介紹、conduct 進行
+cred|相信|credible 可信的、credit 信用
+-tion / -ment|名詞：動作、結果|pollution 污染、achievement 成就
+-ness / -ity|名詞：性質|kindness 善良、ability 能力
+-ous / -ful|形容詞：充滿|dangerous 危險的、harmful 有害的
+-less|形容詞：沒有|useless 沒用的、careless 粗心的
+-able / -ible|形容詞：可以…的|affordable 負擔得起的、flexible 有彈性的
+-ize / -en|動詞：使成為|organize 組織、strengthen 加強
+@@ link|轉折詞|段落填空、寫作、口說都用得到。看用途，想出英文。|用途|*可以用的字|小心
+再補一點|moreover / in addition / furthermore|後面加逗號，再接完整句子
+但是|however / nevertheless|不能直接連接兩個句子，前面要用句點或分號
+雖然|although / even though ＋ 句子|不和 but 一起用
+儘管|despite / in spite of ＋ 名詞|後面不接句子
+相反|on the contrary / instead|instead 指「改做另一件」
+另一方面|on the other hand / by contrast|by contrast 用來比較兩者
+因此|therefore / as a result / consequently|前面用句點或分號
+因為|because of / due to / owing to ＋ 名詞|because 後面才接句子
+舉例|for instance / such as ＋ 名詞|such as 後面不接完整句子
+換句話說|in other words / that is|後面是同一件事的另一種說法
+否則|otherwise / or else|前一句說條件，後一句說後果
+同時|meanwhile / at the same time|兩件事一起發生
+除了|besides（還有）/ except for（不算）|besides 是加進去，except 是扣掉
+以防萬一|in case ＋ 句子|用現在式，不用 will
+只要|as long as ＋ 句子|用現在式，不用 will
+總之|to sum up / in short / in conclusion|放在最後一段開頭
+@@ conf2|進階易混淆字|成對記，只記差在哪裡。|A|*意思|B|*意思
+affect|影響（動詞）|effect|影響（名詞）
+principal|校長；主要的|principle|原則
+economic|經濟上的|economical|省錢的
+considerable|相當大的|considerate|體貼的
+sensible|明智的|sensitive|敏感的
+respectful|恭敬的|respective|各自的
+industrial|工業的|industrious|勤勞的
+historic|歷史上重要的|historical|和歷史有關的
+literal|字面上的|literary|文學的
+personal|個人的|personnel|人事；員工
+stationary|不動的|stationery|文具
+moral|道德的|morale|士氣
+compliment|稱讚|complement|補足
+assure|向人保證|ensure|確保（事情）
+adapt|適應；改編|adopt|採用；領養
+imply|暗示（說的人）|infer|推論（聽的人）
+rise|上升（自己升，不接受詞）|raise|提高（把東西舉高，要接受詞）
+lie / lay / lain|躺|lay / laid / laid|放置；下蛋
+hardly|幾乎不|hard|努力地；困難的
+lately|最近|late|遲、晚
+access|使用權；通道|assess|評估
+proceed|繼續進行|precede|在…之前
+conscious|意識到的|conscience|良心
+desert|沙漠；拋棄|dessert|甜點
+@@ wsent2|寫作句型|背起來，換掉內容就能用在任何題目。|用在哪裡|*句型|意思
+開頭點出現象|In recent years, … has become increasingly common.|近年來，…愈來愈普遍。
+開頭表明立場|I am in favor of … for the following reasons.|我贊成…，理由如下。
+引出問題|This has given rise to a number of problems.|這引起了一些問題。
+第一個理由|To begin with, …|首先，…
+更重要的理由|More importantly, …|更重要的是，…
+說明結果|…, which leads to …|…，這會導致…
+比較兩邊|While some people believe that …, others argue that …|有些人認為…，有些人則主張…
+承認反方|Admittedly, … Nevertheless, …|的確，…。儘管如此，…
+強調重點|What really matters is …|真正重要的是…
+提出解決方法|One practical solution would be to …|一個實際的做法是…
+要求政府做事|The government should take measures to …|政府應該採取措施來…
+說明條件|Only when … can we …|只有當…，我們才能…
+與現在事實相反|If more people …, there would be …|如果有更多人…，就會有…
+引用調查|According to a recent survey, …|根據最近一項調查，…
+正式信件開頭|I am writing to complain about / inquire about …|我寫信是為了抱怨／詢問…
+正式信件結尾|I look forward to hearing from you.|期待您的回覆。
+收尾|In conclusion, … Only in this way can …|總之，…。只有這樣才能…
+@@ ssent2|口說句型|準備時先決定用哪幾句，再填內容。|用在哪裡|*句型|意思
+開頭表明立場|In my opinion, … Let me explain why.|我認為…，讓我說明原因。
+沒有絕對答案|It depends on …|要看…而定。
+部分同意|I agree to some extent.|我同意一部分。
+第一個理由|The main reason is that …|主要的理由是…
+第二個理由|Another point is that …|另一點是…
+舉自己的例子|Take my own experience as an example.|拿我自己的經驗來說。
+說另一面|On the other hand, there are some disadvantages.|另一方面，也有一些缺點。
+爭取時間|That's an interesting question. Let me think.|這問題很有意思，讓我想一下。
+修正自己|What I mean is that …|我的意思是…
+推測圖片|He must be … / She may be …|他一定是…／她可能是…
+說出證據|I can tell because …|我看得出來，因為…
+禮貌拒絕|I'd love to, but I'm afraid …|我很想，但恐怕…
+禮貌抱怨|I'm afraid there's a problem with …|…好像有點問題。
+請人幫忙|Would you mind ＋ V-ing?|你介意…嗎？
+給建議|If I were you, I would …|如果我是你，我會…
+收尾|To sum up, …|總而言之，…

@@ -430,3 +430,250 @@ Q: May I ___ your pen? I left mine at home.|borrow|lend|rent|owe|跟別人「借
 Q: She ___ the book on the desk and left.|laid|lay|lied|lain|lay-laid-laid 是「放置」，後面有受詞。
 Q: The bad weather ___ our plans.|affected|effected|effect|afford|affect 是動詞「影響」；effect 是名詞。
 Q: He ___ his key, so he couldn't open the door.|lost|missed|loosed|failed|「弄丟」用 lose；miss 是錯過或想念。
+## 進階假設語氣：混合、without、倒裝|先問「和什麼時候的事實相反」，if 子句和主要子句可以各算各的。
+R: 混合假設：過去的條件影響現在。*If + had p.p.，S + would + V + now*
+R: *without / but for* ＋ 名詞＝「要不是有…」。講過去用 *would have p.p.*
+R: 省略 if 就倒裝：*Had I known… / Were I you… / Should you need…*
+R: *It is (high) time* ＋ S ＋ 過去式：早該…了
+X: If I had taken that job, I would be living in Tokyo now.|如果當時接了那份工作，我現在就住在東京了。
+X: Should you have any questions, please call us.|如有任何問題，請來電。
+W: But for your help, I would fail last year.|But for your help, I would have failed last year.|last year 是過去，主要子句用 would have p.p.。
+T: 看到句首是 Had、Were、Should 又不是問句，就是省略 if 的倒裝。
+Q: If she had studied medicine, she ___ a doctor now.|would be|would have been|will be|had been|條件在過去，結果在現在（now），主要子句用 would ＋ 原形。
+Q: ___ you need any help, please press this button.|Should|Had|Were|Would|省略 if 的倒裝：Should you need ＝ If you should need。
+Q: Without your advice, I ___ the wrong decision last week.|would have made|would make|had made|will have made|last week 是過去，Without… 用 would have p.p.。
+Q: ___ I known about the traffic, I would have taken the train.|Had|If|Should|Were|Had I known ＝ If I had known。
+Q: It is high time that you ___ looking for a job.|started|start|have started|will start|It is high time that ＋ 過去式，表示早該做了。
+Q: ___ I in your position, I would accept the offer.|Were|Had|Should|Did|Were I… ＝ If I were…，和現在事實相反。
+Q: But for the heavy rain, the match ___ on time yesterday.|would have started|started|would start|had been started|But for ＝ 要不是；yesterday 是過去，用 would have p.p.。
+Q: If you had not lent me the money, I ___ in trouble now.|would be|would have been|had been|will be|過去沒借錢，現在會有麻煩：混合假設，用 would be。
+Q: I wish I ___ more attention to what the doctor said back then.|had paid|paid|have paid|would pay|wish ＋ had p.p. 表示對過去的懊悔（back then）。
+Q: He talks as if he ___ everything about computers, but he doesn't.|knew|will know|is knowing|has known|as if ＋ 過去式：和現在事實相反（其實他不懂）。
+Q: ___ the alarm not gone off, the fire would have spread.|Had|Did|If|Were|Had the alarm not gone off ＝ If the alarm had not gone off。
+Q: Supposing you ___ the lottery, what would you do first?|won|win|have won|will win|Supposing ＝ If；和現在事實相反，用過去式。
+## 分詞構句|兩句主詞相同，去掉連接詞和主詞，動詞改分詞：主動 V-ing，被動 p.p.。
+R: 主動：*V-ing …, S + V*。被動：*p.p. …, S + V*
+R: 比主要動詞更早發生：*Having p.p.*；被動用 *Having been p.p.*
+R: 否定：把 *not* 放在分詞前面
+R: 主詞不同時，分詞前保留自己的主詞：*Weather permitting, …*
+X: Seen from the air, the island looks like a turtle.|從空中看，這座島像一隻烏龜。
+X: Not knowing what to say, he kept silent.|他不知道該說什麼，就保持沉默。
+W: Walking down the street, a dog bit me.|Walking down the street, I was bitten by a dog.|走在街上的是我，不是狗。分詞的主詞要和主要子句一樣。
+T: 先看逗號後面的主詞，問自己：它是「做」那個動作，還是「被做」？
+Q: ___ in simple English, the book is easy to read.|Written|Writing|Having written|To write|書是「被寫」，用過去分詞 Written。
+Q: ___ the dishes, she sat down to watch TV.|Having washed|Washed|Being washed|Wash|先洗完碗才坐下，用 Having p.p. 表示更早發生。
+Q: ___ what to do next, he asked his teacher for help.|Not knowing|Knowing not|Not known|Don't know|分詞的否定把 not 放在前面：Not knowing。
+Q: The storm hit the coast, ___ hundreds of trees.|destroying|destroyed|destroys|was destroying|逗號後沒有連接詞，用 V-ing 表示結果。
+Q: ___ from a distance, the rock looks like a face.|Seen|Seeing|Having seen|To see|岩石是「被看」，用 Seen。
+Q: Weather ___, we will go hiking on Saturday.|permitting|permitted|permits|to permit|獨立分詞構句 weather permitting：天氣允許的話。
+Q: ___ twice by the same dog, the mail carrier refused to enter the yard.|Having been bitten|Having bitten|Biting|Being biting|郵差「被咬」又發生在前，用 Having been p.p.。
+Q: Generally ___, women live longer than men.|speaking|spoken|speak|to speaking|固定用法 Generally speaking：一般來說。
+Q: He lay on the grass with his eyes ___.|closed|closing|close|to close|with ＋ 受詞 ＋ 分詞；眼睛是「被閉上」，用 closed。
+Q: ___ to win, the team practiced every single day.|Determined|Determining|Determine|To determine|be determined to 的分詞構句，用 Determined。
+Q: The man ___ by the window is our new manager.|sitting|sat|sits|seating|名詞後面的分詞修飾語，男人主動坐著，用 sitting。
+Q: With the deadline ___, everyone is working late.|approaching|approached|approaches|to be approached|with ＋ 受詞 ＋ V-ing：期限「正在接近」，是主動。
+## 關係子句進階|先看後面缺什麼：缺主詞受詞用 who / which，什麼都不缺用 where / when，前面有介系詞用 which / whom。
+R: *whose* ＋ 名詞：表示「…的」
+R: 介系詞 ＋ *which / whom*：不能用 that。*the house in which he lives*
+R: 逗號後的 *which* 可以代替整句話；*that* 不能放在逗號後
+R: *what* ＝ the thing that，前面沒有名詞；*whoever / whatever / whichever* ＝ 任何…
+R: 數量 ＋ of ＋ *which / whom*：*two of whom, most of which*
+X: She has three sons, all of whom are doctors.|她有三個兒子，全都是醫生。
+W: He failed the test, that surprised us.|He failed the test, which surprised us.|逗號後面不能用 that；代替整句話用 which。
+T: 空格前有逗號，先刪掉 that；空格前有介系詞，只剩 which 和 whom。
+Q: The company, ___ headquarters is in Taichung, plans to expand overseas.|whose|which|that|who|後面是名詞 headquarters，「這家公司的總部」用 whose。
+Q: This is the house in ___ the writer was born.|which|that|where|what|介系詞 in 後面用 which；where 前面不加 in。
+Q: She has two brothers, both of ___ work in banks.|whom|them|who|which|兩個句子要有關係代名詞連接；both of ＋ whom（人、受格）。
+Q: ___ surprised me most was his honesty.|What|That|Which|It|前面沒有名詞，What ＝ The thing that，當主詞。
+Q: He arrived two hours late, ___ made the boss angry.|which|that|what|it|逗號後代替「遲到兩小時」這整件事，用 which。
+Q: ___ breaks the rule will be asked to leave.|Whoever|Whomever|Who|Anyone|Whoever ＝ Anyone who，在子句中當主詞。
+Q: The reason ___ he resigned is still unknown.|why|which|what|how|the reason why：…的理由，後面是完整句子。
+Q: I bought ten apples, most of ___ were bad.|which|them|that|whose|沒有連接詞，用 most of which 連接兩句。
+Q: The day ___ we met is one I will never forget.|when|which|what|where|後面 we met 是完整句子，先行詞是時間，用 when。
+Q: You may choose ___ of the two seats you prefer.|whichever|whatever|whoever|however|在有限的選項中「任何一個」，用 whichever。
+Q: The person to ___ you should speak is Ms. Lin.|whom|who|that|whose|介系詞 to 後面，人用受格 whom。
+Q: ___ hard he tried, he could not open the door.|However|Whatever|How|No matter|However ＋ 形容詞或副詞 ＝ No matter how：不管多麼…。
+## 倒裝進階|否定詞、Only、So / Such、地點放句首，後面就倒裝。
+R: 否定類放句首：*Not only, Never, Little, Rarely, Under no circumstances, Not until* ＋ 助動詞 ＋ S ＋ V
+R: *Only* ＋ 時間或方法放句首，主要子句倒裝
+R: *So* ＋ 形容詞 ＋ be ＋ S ＋ that…；*Such* ＋ be ＋ S ＋ that…
+R: 地點放句首：整個動詞搬到主詞前。*On the hill stands a temple.*
+X: Only after she left did I realize my mistake.|直到她離開後我才明白自己的錯。
+X: No sooner had we sat down than the phone rang.|我們一坐下電話就響了。
+W: Not until he called I knew the truth.|Not until he called did I know the truth.|Not until 放句首，倒裝的是「主要子句」，不是 until 子句。
+T: Not until / Only when 的子句照常寫，倒裝發生在後面那一句。
+Q: Under no circumstances ___ your password to others.|should you give|you should give|you give|do give you|否定詞組放句首要倒裝：助動詞放主詞前。
+Q: Not only ___ English, but he also teaches it.|does he speak|he speaks|speaks he|he does speak|Not only 放句首要倒裝，用助動詞 does。
+Q: Only when you lose your health ___ how important it is.|do you realize|you realize|you do realize|realize you|Only when 子句照常，主要子句倒裝。
+Q: Hardly had the game begun ___ it started to rain.|when|than|then|that|Hardly … when：一…就。No sooner 才配 than。
+Q: So ___ that nobody could answer it.|difficult was the question|the question was difficult|was the question difficult|difficult the question was|So ＋ 形容詞 ＋ be ＋ 主詞 ＋ that。
+Q: On top of the hill ___ an old temple.|stands|standing|stand|does stand|地點放句首，動詞直接搬到主詞前，主詞單數用 stands。
+Q: Little ___ that his life was about to change.|did he know|he knew|he did know|knew he|Little 放句首是否定，要倒裝：did he know。
+Q: Not until midnight ___ his homework.|did he finish|he finished|he did finish|finished he|Not until ＋ 時間 放句首，主要子句倒裝。
+Q: Rarely ___ such a beautiful sunset.|have I seen|I have seen|I saw|seen I have|Rarely（很少）是否定意味，放句首倒裝。
+Q: No sooner had she fallen asleep ___ the baby began to cry.|than|when|that|as|No sooner … than 是固定搭配。
+Q: Such ___ his anger that he left without a word.|was|did|were|had|Such ＋ be ＋ 主詞 ＋ that；主詞 his anger 單數，過去式用 was。
+Q: Tom can't swim, and ___.|neither can his brother|neither his brother can|so can't his brother|his brother can neither|附和否定句：neither ＋ 助動詞 ＋ 主詞。
+## 名詞子句與「建議、要求」的 that 子句|suggest、demand、insist 這類動詞後面的 that 子句，動詞用原形。
+R: 建議要求類：*suggest, recommend, demand, insist, request, require* ＋ that ＋ S ＋ (should) ＋ *原形*
+R: 形容詞也一樣：It is *essential / vital / necessary / important* that ＋ S ＋ 原形
+R: 否定在原形前加 not：that he *not be* late
+R: 同位語：*the fact / news / idea that* ＋ 完整句子
+X: The doctor recommended that he stay in bed.|醫生建議他臥床休息。
+W: She insisted that he pays the bill.|She insisted that he pay the bill.|insist（堅持要求）後的 that 子句省略 should，用原形 pay。
+T: 看到 suggest、demand 這類動詞，答案常是「看起來少了 -s」的那一個。
+Q: The manager demanded that the report ___ by noon.|be finished|is finished|was finished|will be finished|demand that ＋ S ＋ (should) 原形，被動用 be p.p.。
+Q: It is essential that every passenger ___ a seat belt.|wear|wears|wore|is wearing|It is essential that ＋ S ＋ 原形。
+Q: The news ___ the airline had gone bankrupt shocked everyone.|that|which|what|whether|同位語子句：消息的內容是完整句子，用 that。
+Q: I suggested that he ___ a second opinion.|get|gets|got|to get|suggest that（建議）＋ S ＋ 原形。
+Q: ___ he will accept the offer remains uncertain.|Whether|If|What|That|主詞位置的「是否」只能用 Whether，不能用 If。
+Q: The school requires that students ___ late more than twice.|not be|are not|don't be|not to be|原形的否定直接加 not：not be。
+Q: There is no doubt ___ she is the best player on the team.|that|what|which|whether|There is no doubt that：毫無疑問。
+Q: The look on his face suggested that he ___ something.|was hiding|hide|be hiding|to hide|這裡 suggest 是「顯示」，不是「建議」，照一般時態。
+Q: We haven't decided ___ to go to Japan or Korea.|whether|if|that|either|whether to V … or …；if 不能接 to V。
+Q: It is important that the medicine ___ in a cool place.|be kept|is keeping|kept|keeps|It is important that ＋ S ＋ 原形，被動 be kept。
+Q: The fact ___ he is young does not mean he is wrong.|that|which|what|why|the fact that ＋ 完整句子（同位語）。
+Q: He asked me ___ I had ever been abroad.|if|that|what|which|間接問句「是否」用 if 或 whether。
+## 不定詞與動名詞進階|「之前發生」用 to have p.p.；「被」用 to be p.p. 或 being p.p.。
+R: *to have p.p.*：比主要動詞更早。*He seems to have left.*
+R: 被動：*to be p.p.* / *being p.p.*
+R: 介系詞 to（後接 V-ing）：*look forward to, be used to, object to, be devoted to, when it comes to*
+R: *need / require ＋ V-ing* ＝ 需要「被」：The car needs washing.
+R: 固定句型：*can't help V-ing, have difficulty V-ing, It is no use V-ing, be busy V-ing*
+X: She is said to have been a singer.|據說她以前是歌手。
+W: I object to pay extra.|I object to paying extra.|object to 的 to 是介系詞，後面接 V-ing。
+T: 先判斷 to 是介系詞還是不定詞：能接名詞的 to 就是介系詞。
+Q: He seems ___ his wallet on the bus this morning.|to have lost|to lose|losing|having lost|掉錢包比「看起來」早發生，用 to have p.p.。
+Q: The children look forward to ___ by their grandparents.|being visited|be visited|visit|visiting|look forward to ＋ V-ing；孩子「被探望」用 being visited。
+Q: The house needs ___ before we move in.|painting|to paint|painted|being paint|need ＋ V-ing ＝ 需要被…（＝ to be painted）。
+Q: When it comes to ___, no one is better than my mother.|cooking|cook|cooked|be cooking|when it comes to 的 to 是介系詞，接 V-ing。
+Q: It is no use ___ about something you cannot change.|worrying|to worrying|worry|worried|It is no use ＋ V-ing：…是沒用的。
+Q: The suspect denied ___ in the store that night.|having been|to have been|to be|have been|deny ＋ V-ing；更早發生用 having p.p.。
+Q: The painting is said ___ over three hundred years ago.|to have been painted|to be painting|to paint|having painted|畫是「被畫」，而且在過去，用 to have been p.p.。
+Q: I couldn't help ___ when I saw his haircut.|laughing|to laugh|laugh|but laughing|can't help ＋ V-ing：忍不住。
+Q: Many residents object to ___ a parking lot next to the park.|building|build|be built|have built|object to ＋ V-ing。
+Q: She was the first woman ___ the prize.|to win|won|win|being won|the first ＋ 名詞 ＋ to V：第一個…的。
+Q: He is too proud ___ that he was wrong.|to admit|admitting|admits|for admit|too ＋ 形容詞 ＋ to V：太…而不能。
+Q: I regret ___ you that your application was not successful.|to inform|informing of|informed|inform|regret to V：很遺憾要（告知）；regret V-ing 是後悔做過。
+## 強調句與對等結構|It is … that 可以圈出要強調的部分；and、or、than 兩邊的形式要一樣。
+R: 強調句：*It is / was* ＋ 強調的部分 ＋ *that* ＋ 剩下的句子
+R: *It was not until … that …*：直到…才
+R: 對等：*both … and, either … or, neither … nor, not only … but also* 兩邊詞性相同
+R: *rather than, as well as* 兩邊也要對等
+X: It was in Paris that they first met.|他們第一次見面就是在巴黎。
+W: She likes swimming, hiking, and to read.|She likes swimming, hiking, and reading.|and 連接三個，形式要一致，都用 V-ing。
+T: 看到 and / or，先看前一個詞的形式，空格照抄同一種。
+Q: It was not until last week ___ I heard the news.|that|when|which|then|It was not until … that …：直到…才。
+Q: The job requires patience, creativity, and ___.|honesty|honest|honestly|to be honest|前面都是名詞，and 後面也用名詞。
+Q: She decided to stay home rather than ___ in the rain.|go out|went out|going out|to going out|rather than 兩邊對等：to stay … (to) go out。
+Q: It was my sister ___ broke the window, not me.|who|which|whom|what|強調的是人（主詞），用 who 或 that。
+Q: Neither the students nor the teacher ___ the answer.|knows|know|are knowing|have known|neither A nor B，動詞看 B：the teacher 單數。
+Q: He not only wrote the song but also ___ it himself.|sang|sing|singing|to sing|not only 後是過去式動詞，but also 後也用過去式。
+Q: ___ was because of the noise that I couldn't sleep.|It|This|What|There|強調句 It was … that …，強調的是原因 because of the noise。
+Q: The plan is practical, cheap, and ___ to carry out.|easy|easily|ease|with ease|be 動詞後三個形容詞並列。
+Q: You can pay either in cash or ___.|by credit card|credit card|using credit card|to pay a credit card|either 後是介系詞片語，or 後也用介系詞片語。
+Q: What matters is not what you say but ___ you say it.|how|which|that|what|not A but B：兩邊都是名詞子句，「怎麼說」用 how。
+Q: She does know the answer; she just ___ want to tell you.|doesn't|isn't|hasn't|won't be|does know 是強調語氣；want 的否定用 doesn't。
+Q: Learning a language takes time as well as ___.|effort|to make effort|making effort|effortless|as well as 兩邊對等：time 是名詞，effort 也是名詞。
+## 讓步、條件與目的的連接詞|先分清楚後面接「句子」還是「名詞」，再看意思。
+R: 雖然：*although, even though* ＋ 句子；*despite, in spite of* ＋ 名詞
+R: 不管：*no matter how / what / who, whether … or not*
+R: 只要、除非：*provided (that), as long as, unless, on condition that*
+R: 以免：*lest* ＋ S ＋ (should) 原形；*in case* ＋ 現在式；*for fear that*
+R: 讓步倒裝：*Tired as he was, …*（雖然他很累）
+X: Provided that it doesn't rain, we will eat outside.|只要不下雨，我們就在外面吃。
+W: Despite he was tired, he kept working.|Although he was tired, he kept working.|despite 後面不能接句子；接句子用 although。
+T: 空格後有主詞加動詞，刪掉 despite、because of、due to；只有名詞，刪掉 although、because。
+Q: ___ the high price, the tickets sold out in minutes.|Despite|Although|Even though|However|後面是名詞 the high price，用 Despite。
+Q: You may borrow the car ___ you return it by six.|provided that|unless|in case|lest|「只要六點前還」用 provided that。
+Q: Take an umbrella ___ it rains.|in case|unless|so that|provided that|以防下雨用 in case ＋ 現在式。
+Q: Young ___ he is, he has traveled to thirty countries.|as|although|despite|however|形容詞 ＋ as ＋ S ＋ be：雖然他很年輕。
+Q: ___ how busy he is, he always has dinner with his family.|No matter|However|Although|Whatever|No matter how ＋ 形容詞：不管多忙。
+Q: She whispered ___ the baby should wake up.|lest|so that|in order to|unless|lest ＋ S ＋ should ＋ 原形：以免。
+Q: ___ you like it or not, you have to finish the report.|Whether|If|Either|However|whether … or not：不管…與否。
+Q: I won't go to the party ___ you come with me.|unless|if|provided|in case|「除非你陪我，否則不去」用 unless。
+Q: ___ the bad weather, the flight was canceled.|Owing to|Because|Since|As if|後面是名詞，用 Owing to（由於）。
+Q: He spoke slowly ___ everyone could follow him.|so that|in order to|such that|lest|so that ＋ S ＋ could：以便。
+Q: ___ the museum is closed on Mondays, we'll have to go another day.|Since|Due to|Despite|Unless|since 在這裡是「既然、因為」，後接句子。
+Q: Much ___ I enjoyed the film, I thought it was too long.|as|though I|that|like|Much as ＋ S ＋ V：雖然很…。
+## 比較進階：倍數與 the more…the more|倍數放在 as … as 或比較級的前面。
+R: *The* ＋ 比較級 …, *the* ＋ 比較級 …：愈…愈…
+R: 倍數：*twice / three times* ＋ *as … as*；或 *three times the size of*
+R: 加強比較級：*much, far, even, a lot, a great deal*（不能用 very）
+R: *no more than* 只有；*no less than* 多達；*superior / inferior / prefer … to*
+X: This room is twice as large as mine.|這間房間是我的兩倍大。
+W: This bag is three times as expensive than that one.|This bag is three times as expensive as that one.|as 要配 as，不能配 than。
+T: 句首看到 The ＋ 比較級，逗號後面一定也是 the ＋ 比較級。
+Q: The more you practice, ___ you will become.|the more confident|more confident|the confident more|the most confident|The more …, the more …：愈…愈…。
+Q: The new stadium is three times ___ the old one.|the size of|as big than|bigger|the size than|倍數 ＋ the size of ＋ 名詞。
+Q: This year's test was ___ harder than last year's.|far|very|so|too|加強比較級用 far、much，不能用 very。
+Q: The population of Tokyo is larger than ___ of Taipei.|that|those|it|one|比的是「人口」，單數用 that 代替。
+Q: I prefer walking ___ taking the bus.|to|than|over than|rather|prefer A to B，兩邊都用 V-ing。
+Q: The ticket cost ___ ten dollars, so everyone could afford it.|no more than|no less than|not less than|more than|大家都買得起，表示「只要」十元，用 no more than。
+Q: She earns twice ___ her husband does.|as much as|more than|much as|as many than|倍數 ＋ as much as；薪水不可數用 much。
+Q: Of the two proposals, the second is ___ practical.|the more|most|the most|more than|兩者之中較…的那個，用 the ＋ 比較級。
+Q: The ears of a rabbit are longer than ___ of a cat.|those|that|them|ones|代替複數 ears 用 those。
+Q: No other city in the country is ___ crowded as the capital.|so|more|most|such|No other … is so / as … as：表示最高級。
+Q: The sooner we leave, ___ we will get there.|the earlier|earlier|the earliest|more early|The 比較級, the 比較級。
+Q: His latest novel is superior ___ his earlier ones.|to|than|over|from|superior to：比…好，不用 than。
+## 情態助動詞 ＋ have p.p.|對過去的推測或懊悔，一律「助動詞 ＋ have ＋ p.p.」。
+R: *must have p.p.* 當時一定…；*can't have p.p.* 當時不可能…
+R: *may / might have p.p.* 當時可能…
+R: *should have p.p.* 當時應該做卻沒做；*shouldn't have p.p.* 不該做卻做了
+R: *could have p.p.* 本來可以；*needn't have p.p.* 其實不必
+X: You should have told me earlier.|你應該早點告訴我的。（但你沒說）
+W: The ground is wet. It must rain last night.|The ground is wet. It must have rained last night.|推測過去的事，must 後面用 have p.p.。
+T: 先看時間：講過去就選有 have p.p. 的選項，再比較「一定／可能／應該」。
+Q: The lights are off. They ___ already.|must have left|must leave|should leave|can't have left|看到燈關了，推測「一定已經走了」。
+Q: You ___ me! I was waiting for your call all night.|should have called|must have called|should call|needn't have called|應該打卻沒打，用 should have p.p.。
+Q: He ___ the letter himself. He can't even write his own name.|can't have written|must have written|should have written|may write|連名字都不會寫，「不可能」寫了信。
+Q: We ___ so much food. Only three people came.|needn't have cooked|must have cooked|couldn't have cooked|shouldn't cook|其實不必煮那麼多（但煮了），用 needn't have p.p.。
+Q: I'm not sure where Amy is. She ___ the wrong bus.|may have taken|should have taken|can't have taken|must take|不確定的推測用 may have p.p.。
+Q: You ___ killed! Why did you run across the road?|could have been|must have been|should have been|would be|could have been：本來可能會（差點）。
+Q: I ___ that second cup of coffee. Now I can't sleep.|shouldn't have drunk|shouldn't drink|can't have drunk|mustn't drink|不該喝卻喝了，懊悔。
+Q: She ___ the message, because she replied to it.|must have read|must read|may read|should read|回覆了，所以「一定讀過了」。
+Q: The thief ___ through this window. It is too small.|couldn't have come|must have come|should have come|might come|窗戶太小，「不可能」從這裡進來。
+Q: I would rather you ___ anyone about this yesterday.|hadn't told|didn't tell|don't tell|haven't told|would rather ＋ S ＋ had p.p.：希望過去沒做。
+Q: By next June, she ___ here for ten years.|will have worked|will work|has worked|works|By ＋ 未來時間，到時已持續多久，用 will have p.p.。
+Q: When we were young, my father ___ us stories every night.|would tell|should tell|must tell|would have told|過去的習慣可以用 would ＋ 原形。
+## 詞性判斷：看字尾選答案|先看空格前後：冠詞後是名詞，名詞前是形容詞，動詞旁是副詞。
+R: 名詞字尾：*-tion, -ment, -ness, -ity, -ance, -ship*
+R: 形容詞字尾：*-ful, -less, -able, -ive, -ous, -al*
+R: 動詞字尾：*-ize, -ify, -en*；副詞字尾：*-ly*
+R: 連綴動詞 *be, become, seem, remain, look, sound* 後面接形容詞
+X: The success of the plan depends on careful preparation.|這計畫的成功取決於仔細的準備。
+W: He remained calmly during the storm.|He remained calm during the storm.|remain 是連綴動詞，後面接形容詞。
+T: 四個選項長得很像時，不用翻譯，先看空格在句子裡的位置。
+Q: The government has promised to ___ the old bridge.|strengthen|strength|strong|strongly|to 後面要原形動詞；-en 是動詞字尾。
+Q: Her speech was both short and ___.|persuasive|persuade|persuasion|persuasively|both A and B 對等，short 是形容詞。
+Q: There is a strong ___ that prices will rise again.|possibility|possible|possibly|possibilities|形容詞 strong 後接名詞；前面有 a，用單數。
+Q: Scientists reacted ___ to the new discovery.|enthusiastically|enthusiastic|enthusiasm|enthusiast|修飾動詞 reacted 用副詞。
+Q: The witness remained ___ throughout the trial.|silent|silence|silently|silencing|remain ＋ 形容詞。
+Q: The company takes full ___ for the error.|responsibility|responsible|responsibly|responsibilities of|take responsibility for：為…負責。
+Q: We need to ___ the process so that everyone can follow it.|simplify|simple|simply|simplicity|need to ＋ 原形動詞；-ify 是動詞字尾。
+Q: The ___ of the old theater took three years.|restoration|restore|restorative|restored|The ___ of 中間要放名詞。
+Q: His explanation was not very ___.|convincing|convinced|convince|convincingly|解釋「令人信服」用 -ing 形容詞。
+Q: The two methods are ___ different.|significantly|significant|significance|signify|修飾形容詞 different 用副詞。
+Q: The guide gave us a ___ description of the temple.|detailed|details|detail|detailing|名詞 description 前用形容詞 detailed。
+Q: It is ___ to compare the two without more information.|meaningless|meaning|meaningfully|means|It is ＋ 形容詞 ＋ to V；沒有更多資訊就「沒有意義」。
+## 句子銜接：段落填空的整句選項|看代名詞指誰、看轉折詞、看前後時間，三個線索就能選。
+R: 代名詞線索：*this, these, it, they, such* 前面一定有對應的東西
+R: 相反：*however, on the contrary, nevertheless, yet*
+R: 結果：*therefore, as a result, consequently, thus*
+R: 補充：*moreover, furthermore, in addition, what's more*
+R: 舉例或換句話說：*for instance, in other words, that is*
+X: Many people skip breakfast. This habit, however, can harm their health.|很多人不吃早餐。然而這個習慣可能有害健康。
+W: The shop is popular. However, it is always full.|The shop is popular. As a result, it is always full.|受歡迎所以客滿，是結果，不是相反。
+T: 先把空格蓋住，讀前一句和後一句，問：順著說，還是反著說？
+Q: The hotel was cheap. ___, the service was excellent.|What's more|On the contrary|In other words|Otherwise|便宜又服務好，是補充，用 What's more。
+Q: She studied for weeks. ___, she passed with a high score.|As a result|Even so|For instance|On the other hand|讀了好幾週，結果高分通過。
+Q: The road was closed for repairs. ___, we had to take a detour.|Consequently|Nevertheless|Likewise|In contrast|封路造成繞道，是結果。
+Q: Many birds sleep with one eye open. ___ helps them watch for danger.|This habit|These birds|Such eyes|That bird|代替前一句整件事（單數動詞 helps），用 This habit。
+Q: He is not lazy. ___, he works harder than anyone I know.|On the contrary|Therefore|For example|Besides that|否定前一句後說出相反的事實，用 On the contrary。
+Q: Some animals sleep through the winter. Bears, ___, may sleep for five months.|for instance|however|therefore|otherwise|熊是「冬眠動物」的例子。
+Q: Book your tickets early. ___, you may not get a seat.|Otherwise|Therefore|Moreover|For example|否則就沒位子。
+Q: The first study had only ten people. The second, ___, had over a thousand.|by contrast|as a result|in short|for instance|兩者對比，用 by contrast。
+Q: The medicine is effective. ___, it may cause sleepiness.|However|Thus|Similarly|In other words|有效但有副作用，語氣相反。
+Q: He is a vegetarian. ___, he doesn't eat meat.|In other words|In addition|Nevertheless|Meanwhile|換句話說明同一件事。
+Q: Prices have doubled in five years. ___, wages have hardly changed.|Meanwhile|Therefore|For example|Likewise|同一段時間裡的另一件事，形成對照，用 Meanwhile。
+Q: Smoking harms the smoker. ___, it affects the people nearby.|Furthermore|Instead|On the contrary|Otherwise|再補充一個壞處，用 Furthermore。

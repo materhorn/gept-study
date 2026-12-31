@@ -2,29 +2,37 @@
 const EX={
  diag:{t:'診斷測驗',L:['d-pic','d-qa','d-conv','d-talk'],R:['d-voc','d-clz','d-rc'],min:15},
  mock1:{t:'模擬考 第 1 回',L:['m1-pic','m1-qa','m1-conv','m1-talk'],R:['m1-voc','m1-clz1','m1-clz2','m1-rc1','m1-rc2','m1-rc3','m1-rc4','m1-rc5'],min:45},
- mock2:{t:'模擬考 第 2 回',L:['m2-pic','m2-qa','m2-conv','m2-talk'],R:['m2-voc','m2-clz1','m2-clz2','m2-rc1','m2-rc2','m2-rc3','m2-rc4','m2-rc5'],min:45}};
+ mock2:{t:'模擬考 第 2 回',L:['m2-pic','m2-qa','m2-conv','m2-talk'],R:['m2-voc','m2-clz1','m2-clz2','m2-rc1','m2-rc2','m2-rc3','m2-rc4','m2-rc5'],min:45},
+ mock3:{t:'模擬考 第 3 回',L:['m3-pic','m3-qa','m3-conv','m3-talk'],R:['m3-voc','m3-clz1','m3-clz2','m3-rc1','m3-rc2','m3-rc3','m3-rc4','m3-rc5'],min:45},
+ hm1:{h:1,t:'中高級模擬考 第 1 回',L:['hm1-qa','hm1-conv','hm1-talk'],R:['hm1-voc','hm1-clz1','hm1-clz2','hm1-rc1','hm1-rc2','hm1-rc3','hm1-rc4'],min:50},
+ hm2:{h:1,t:'中高級模擬考 第 2 回',L:['hm2-qa','hm2-conv','hm2-talk'],R:['hm2-voc','hm2-clz1','hm2-clz2','hm2-rc1','hm2-rc2','hm2-rc3','hm2-rc4'],min:50}};
 const exQ=(id,k)=>EX[id][k].flatMap(s=>SETS[s].q);
 const exOrd=q=>shuffle([0,1,2,3],q.id+S.cur.seed);
 let exT=null;
 const vMock=(id,sub)=>{
  if(id==='r')return vResult(+sub);
  if(OX[id])return vOut(id);
- if(!id)return show(`<h1>模擬考</h1><p class="lead">題數和時間照正式考試：聽力 35 題約 30 分鐘，閱讀 35 題 45 分鐘。兩段可以分開做。</p>
- <ul class="list">${Object.entries(EX).map(([k,x])=>{const r=[...S.m].reverse().find(m=>m.id===k),cur=S.cur?.id===k,sug=mockDates()[k];return`<li><a href="#mock/${k}"><span class="t"><strong>${x.t}</strong><small>${cur?'做到一半，可以接著做':r?`${md(r.d)} 做過：聽力 ${pct(...r.L)}%、閱讀 ${pct(...r.R)}%`:k==='diag'?'24 題，約 20 分鐘':`建議 ${md(sug)} 左右做，先不要偷看`}</small></span><span class="r">${cur?'繼續':r?'再做一次':'開始'}</span></a></li>`}).join('')}</ul>
+ const HH=curH();if(!id)return show(`${hdH('模擬考')}<p class="lead">題數照正式考試：聽力 ${HH?'40 題約 35':'35 題約 30'} 分鐘（含說明），閱讀 ${HH?'40 題 50':'35 題 45'} 分鐘。兩段可以分開做。</p>
+ <ul class="list">${Object.entries(EX).filter(([,x])=>!!x.h===HH).map(([k,x])=>{const r=[...S.m].reverse().find(m=>m.id===k),cur=S.cur?.id===k,sug=mockDates()[k];return`<li><a href="#mock/${k}"><span class="t"><strong>${x.t.replace(/^中高級/,'')}</strong><small>${cur?'做到一半，可以接著做':r?`${md(r.d)} 做過：聽力 ${pct(...r.L)}%、閱讀 ${pct(...r.R)}%`:k==='diag'?'24 題，約 20 分鐘':sug?`建議 ${md(sug)} 左右做，先不要偷看`:x.h?'目標改成中高級後，會排進每日練習':'想多練一回時再做'}</small></span><span class="r">${cur?'繼續':r?'再做一次':'開始'}</span></a></li>`}).join('')}</ul>
  ${S.m.length?`<section style="margin-top:36px"><h2>成績紀錄</h2><ul class="list">${S.m.map((m,i)=>({m,i})).reverse().map(({m,i})=>`<li><a href="#mock/r/${i}"><span class="t">${EX[m.id].t}<small>${m.d}</small></span><span class="r">聽力 ${m.L[0]}/${m.L[1]}　閱讀 ${m.R[0]}/${m.R[1]}</span></a></li>`).join('')}</ul></section>`:''}
- ${oxList()}<p class="gray" style="margin-top:28px">兩回做完後，可以到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>找官方提供的練習題。</p>`);
- const x=EX[id];if(!x)return go('mock');const c=S.cur?.id===id?S.cur:null,nl=exQ(id,'L').length,nr=exQ(id,'R').length;
+ ${oxList(HH)}<p class="gray" style="margin-top:28px">都做完後，可以到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>找官方提供的練習題。</p>`);
+ const x=EX[id];if(!x)return go('mock');setH(!!x.h);const c=S.cur?.id===id?S.cur:null,nl=exQ(id,'L').length,nr=exQ(id,'R').length;
  show(`${backBtn(id==='diag'&&!S.diag?'today':'mock',id==='diag'&&!S.diag?'今天':'模擬考')}<h1>${x.t}</h1><p class="lead">${id==='diag'?'不會的題目直接猜，不要查。目的是找出先補哪裡，分數高低不重要。':'找一段不會被打斷的時間，戴上耳機，中途不要查單字。'}</p>
  <ol class="path"><li class="${c?.sec==='R'?'done':'now'}"><span class="dot">${c?.sec==='R'?TICK:1}</span><a href="#" data-a="exgo"><span><strong>聽力 ${nl} 題</strong><span class="gray">每題只播一次，播完有 10 秒作答，會自動跳下一題</span></span><span class="m">約 ${id==='diag'?5:25} 分鐘</span></a></li><li class="${c?.sec==='R'?'now':''}"><span class="dot">2</span><a href="#" data-a="exgo"><span><strong>閱讀 ${nr} 題</strong><span class="gray">時間到自動交卷</span></span><span class="m">${x.min} 分鐘</span></a></li></ol>
  <div class="actions"><button class="btn main big" data-a="exstart" data-id="${id}" data-primary>${c?(c.sec==='R'?'開始閱讀':`從聽力第 ${c.i+1} 題繼續`):'開始聽力'}</button>${c?`<button class="btn" data-a="exreset" data-id="${id}">重新開始</button>`:''}</div>`)};
 const exStart=id=>{if(S.cur?.id!==id)S.cur={id,sec:'L',i:0,a:{},seed:Date.now()%1e6,left:EX[id].min*60};save();S.cur.sec==='L'?exL():exR()};
 const exL=()=>{const c=S.cur,qs=exQ(c.id,'L'),q=qs[c.i];clearInterval(CD);
  if(!q){c.sec='R';save();hush();return show(`<h1>聽力結束</h1><p class="lead">作答已保存。可以休息一下再做閱讀，也可以改天接著做。</p><div class="actions"><button class="btn main big" data-a="exstart" data-id="${c.id}" data-primary>開始閱讀（${EX[c.id].min} 分鐘）</button><button class="btn" data-a="go" data-h="today">先離開</button></div>`)}
- const ord=exOrd(q),first=!c.i||qs[c.i-1].part!==q.part;
- show(`<div class="exambar"><span><b>聽力</b>　第 ${c.i+1} / ${qs.length} 題　<span class="gray">${PART[q.part]}</span></span><span class="row"><span class="st gray" id="pst">播放中，只播一次</span><span class="clock" id="rt"></span></span></div>${ctxH(q)}<div id="ob" class="${q.ctx?.tab?g2(q,30):''}">${optsH(q,ord,c.a[q.id]??null,{letters:q.part==='pic',act:'expick'})}</div><div class="actions"><button class="btn" data-a="exnext" data-primary>下一題</button><button class="btn" data-a="go" data-h="mock/${c.id}">暫停離開</button></div>`);
- const intro=first?[{t:{pic:'Part one. Look at the pictures and choose the best answer.',qa:'Part two. Listen to the question or statement, and choose the best response.',conv:'Part three. Listen to the short conversations.',talk:'Part four. Listen to the short talks.'}[q.part],v:'M'},{pause:900}]:[];
- speak([...intro,{t:`Number ${c.i+1}.`,v:'M'},{pause:350},...audioOf(q,ord)],{end:()=>{const e=$('#pst');if(!e)return;e.textContent='作答';countdown(10,'#rt',exNext)}})};
-const exNext=()=>{clearInterval(CD);hush();S.cur.i++;save();exL()};
+ /* 同一段錄音的題目放在同一頁，錄音只播一次，接著一題一題問 */
+ const gr=[q];while(sameCtx(q,qs[c.i+gr.length]))gr.push(qs[c.i+gr.length]);
+ const first=!c.i||qs[c.i-1].part!==q.part,m=gr.length,no=c.i+1,h=EX[c.id].h;
+ show(`<div class="exambar"><span><b>聽力</b>　第 ${no}${m>1?`–${no+m-1}`:''} / ${qs.length} 題　<span class="gray">${PART[q.part]}</span></span><span class="row"><span class="st gray" id="pst">播放中，只播一次</span><span class="clock" id="rt"></span></span></div>${ctxH(q)}${m>1?gr.map((x,i)=>`<section class="exg"><p class="stem"><b>${no+i}.</b></p>${optsH(x,exOrd(x),c.a[x.id]??null,{act:'expick',id:x.id})}</section>`).join(''):`<div id="ob" class="${q.ctx?.tab?g2(q,30):''}">${optsH(q,exOrd(q),c.a[q.id]??null,{letters:q.part==='pic',act:'expick'})}</div>`}<div class="actions"><button class="btn" data-a="exnext" data-n="${m}" data-primary>${m>1?'下一段':'下一題'}</button><button class="btn" data-a="go" data-h="mock/${c.id}">暫停離開</button></div>`);
+ const P_=h?{qa:'Part one. Listen to the question or statement, and choose the best response.',conv:'Part two. Listen to the short conversations. You will hear one or two questions after each conversation.',talk:'Part three. Listen to the short talks. You will hear two or three questions after each talk.'}:{pic:'Part one. Look at the pictures and choose the best answer.',qa:'Part two. Listen to the question or statement, and choose the best response.',conv:'Part three. Listen to the short conversations.',talk:'Part four. Listen to the short talks.'};
+ const a=first?[{t:P_[q.part],v:'M'},{pause:900}]:[];
+ if(m>1){a.push({t:`Questions number ${no} ${m>2?'to':'and'} ${no+m-1}.`,v:'M'},{pause:500},...audioOf(q,[]).slice(0,-1));gr.forEach((x,i)=>a.push({t:`Question ${no+i}. ${x.q}`,v:'M'},...(i<m-1?[{pause:9000}]:[])))}
+ else a.push({t:`Number ${no}.`,v:'M'},{pause:350},...audioOf(q,exOrd(q)));
+ speak(a,{end:()=>{const e=$('#pst');if(!e)return;e.textContent='作答';countdown(10,'#rt',()=>exNext(m))}})};
+const exNext=(n=1)=>{clearInterval(CD);hush();S.cur.i+=n;save();exL()};
 const exR=()=>{const c=S.cur;let n=0;
  show(`<div class="exambar"><span><b>閱讀</b>　已答 <span id="exn">0</span> / ${exQ(c.id,'R').length} 題</span><span class="clock" id="rt" aria-label="剩餘時間"></span></div>
  ${EX[c.id].R.map(sid=>{const s=SETS[sid];return`<section><h2>${s.t.replace('診斷：','')}</h2>${s.P.length?`<div class="split"><div class="lft">${passageH({...s,H:s.H.replace(/^Questions.*/,'')})}</div><div>`:''}${s.q.map(q=>{n++;return`<div id="n${n}" style="margin-bottom:30px"><p class="stem ${s.part==='clz'?'':'en'}"><b>${n}.</b> ${s.part==='clz'?`第 (${q.q}) 格`:esc(q.q).replace(/_{3}/g,'<span class="blank">　　</span>')}</p>${optsH(q,exOrd(q),c.a[q.id]??null,{act:'expick',id:q.id})}</div>`}).join('')}${s.P.length?'</div></div>':''}</section>`}).join('')}
@@ -36,18 +44,18 @@ const exPick=(k,qid)=>{const c=S.cur;if(!c)return;const q=qid?QX[qid]:exQ(c.id,'
  const wrap=qid?$(`[data-a=expick][data-q="${qid}"]`).closest('.opts'):$('#ob .opts');$$('.opt',wrap).forEach((b,i)=>{b.classList.toggle('sel',i===k);b.setAttribute('aria-pressed',i===k)});
  if(qid){exCount();$(`.qnav [data-q="${qid}"]`)?.classList.add('a')}};
 const exSubmit=()=>{const m=exQ(S.cur.id,'R').findIndex(q=>S.cur.a[q.id]==null);if(m>=0&&!exSubmit.ok){exSubmit.ok=true;toast(`第 ${m+1} 題還沒答。要直接交卷就再按一次`);$('#n'+(m+1)).scrollIntoView({block:'center'});setTimeout(()=>exSubmit.ok=false,6000);return}exSubmit.ok=false;exScore()};
-const exScore=()=>{clearInterval(exT);const c=S.cur,parts={},wr=[];const f=k=>{let n=0;const qs=exQ(c.id,k);qs.forEach(q=>{const a=c.a[q.id],ok=a!=null&&exOrd(q)[a]===0;if(ok)n++;else wr.push([q.id,a==null?-1:exOrd(q)[a]]);const p=parts[q.part]||(parts[q.part]=[0,0]);p[1]++;if(ok)p[0]++;record(q,ok)});return[n,qs.length]};
+const exScore=()=>{clearInterval(exT);const c=S.cur,parts={},wr=[];const f=k=>{let n=0;const qs=exQ(c.id,k);qs.forEach(q=>{const a=c.a[q.id],ok=a!=null&&exOrd(q)[a]===0;if(ok)n++;else wr.push([q.id,a==null?-1:exOrd(q)[a]]);const p=parts[pk(q)]||(parts[pk(q)]=[0,0]);p[1]++;if(ok)p[0]++;record(q,ok)});return[n,qs.length]};
  const L=f('L'),R=f('R');S.m.push({id:c.id,d:today(),L,R,parts,wr});if(c.id==='diag')S.diag={d:today()};S.cur=null;markStep(c.id==='diag'?'diag':'mock',c.id);save();go('mock/r/'+(S.m.length-1))};
 const meter=(t,c,n)=>{const v=pct(c,n);return`<div class="meter"><span>${t}</span><div class="bar" title="${v}%"><i style="width:${v}%"></i><span class="tick" style="left:80%"></span></div><span class="v">${c} / ${n}　<b>${v}%</b></span></div>`};
-const vResult=i=>{const m=S.m[i];if(!m)return go('mock');const l=pct(...m.L),r=pct(...m.R),lo=Math.min(l,r),av=(l+r)/2,dg=m.id==='diag';
+const vResult=i=>{const m=S.m[i];if(!m)return go('mock');const l=pct(...m.L),r=pct(...m.R),lo=Math.min(l,r),av=(l+r)/2,dg=m.id==='diag',nx=LR.find(x=>x.d>S.set.exam&&x.d>today());
  const weak=Object.entries(m.parts).map(([p,[c,n]])=>({p,v:c/n})).sort((a,b)=>a.v-b.v).slice(0,2).filter(x=>x.v<.8);
- let msg;if(dg)msg=av>=65?'基礎不錯，照 5/8 的進度練就可以。':av>=45?'5/8 有機會，每天至少要練 60 分鐘。':'建議目標改成 8/14 聽讀，先把單字和文法打穩。可以到「設定」更改日期。';
+ let msg;if(dg)msg=hi()?(av>=65?'中級基礎不錯，很快就會換成中高級的題目。':av>=45?'先把中級題型練到七成，系統會自動換成中高級。':'中級的單字和文法還要打底。也可以先報中級，再考中高級。'):av>=65?`基礎不錯，照 ${md(S.set.exam)} 的進度練就可以。`:av>=45?`${md(S.set.exam)} 有機會，每天至少要練 60 分鐘。`:nx?`建議目標改成 ${md(nx.d)} 聽讀，先把單字和文法打穩。可以到「設定」更改日期。`:'先把單字和文法打穩，每天至少練 60 分鐘。';
  else msg=lo>=80?'兩項都達到練習目標，維持手感就好。':lo>=65?'接近了。把下面最弱的兩個題型補起來。':'先不要急著做下一回，回到單字、文法和分項練習。';
  const n=nextStep();
  const sets=[...new Set(m.wr.map(w=>QX[w[0]]?.set))].filter(Boolean);
  show(`${backBtn('mock','模擬考')}<h1>${EX[m.id].t}結果</h1><div class="stats"><div><span class="gray">聽力</span><p class="score" style="margin:0">${m.L[0]}<small> / ${m.L[1]}</small></p></div><div><span class="gray">閱讀</span><p class="score" style="margin:0">${m.R[0]}<small> / ${m.R[1]}</small></p></div></div>
  <p style="font-size:var(--s3)"><b>${msg}</b></p><p class="gray">${dg?'題數少，只能粗略看出方向。':'正式成績是換算過的量尺分數（每項滿分 120），不能用答對題數直接推算。這裡用答對 80% 當練習目標。'}</p>
- <section><h2>各題型答對率</h2>${Object.entries(m.parts).map(([p,[c,n]])=>meter(PART[p],c,n)).join('')}<p class="gray small">直線是 80% 目標。${weak.length?`先補：<b style="color:var(--ink)">${weak.map(w=>PART[w.p]).join('、')}</b>，之後的每日練習會優先排到。`:''}</p></section>
+ <section><h2>各題型答對率</h2>${Object.entries(m.parts).map(([p,[c,n]])=>meter(PN(p),c,n)).join('')}<p class="gray small">直線是 80% 目標。${weak.length?`先補：<b style="color:var(--ink)">${weak.map(w=>PN(w.p)).join('、')}</b>，之後的每日練習會優先排到。`:''}</p></section>
  ${m.wr.length?`<section><h2>答錯的 ${m.wr.length} 題</h2><p class="gray">已放進錯題本。想現在看解說，點開題目。</p>${sets.map(sid=>{const s=SETS[sid];return`<details class="panel" style="padding:12px 18px"><summary style="cursor:pointer;min-height:32px"><b>${s.t}</b>　<span class="gray">${m.wr.filter(w=>QX[w[0]].set===sid).length} 題</span></summary><div style="margin-top:14px">${s.P.length?passageH(s,{fill:s.part==='clz',gloss:1,zh:1}):''}${m.wr.filter(w=>QX[w[0]].set===sid).map(([id,a])=>{return`<div style="border-top:1px solid var(--line);padding:14px 0">${qFull(QX[id],a)}${whyH(id)}</div>`}).join('')}</div></details>`}).join('')}</section>`:''}
  <div class="actions"><button class="btn main big" data-a="go" data-h="${n?stepHash(n):'today'}" data-primary>${n?'下一步：'+esc(n.t):'回今天'}</button></div>`)};
 
@@ -60,35 +68,37 @@ const vErr=sub=>{const all=Object.keys(S.e).filter(k=>QX[k]),due=dueErr();
  show(`<h1>錯題本</h1><p class="lead">錯過的題目隔 1、3、7 天再考，連續答對 3 次就移除。${S.gone?`已移除 ${S.gone} 題。`:''}</p>
  ${all.length?`<section class="row">${due.length?`<button class="btn main big" data-a="go" data-h="errors/run" data-primary>重做 ${Math.min(12,due.length)} 題到期的錯題</button>`:`<button class="btn big" data-a="go" data-h="errors/free">今天沒有到期的，先隨機練 ${Math.min(12,all.length)} 題</button>`}</section>
  <section><h2>為什麼錯</h2>${Object.keys(by).length===1&&by['還沒標原因']?'<p class="gray">答錯時，順手按一下「為什麼錯」，這裡就會告訴你該怎麼補。</p>':Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([y,n])=>`<div class="meter"><span>${y}</span><div class="bar"><i style="width:${n/all.length*100}%"></i></div><span class="v">${n} 題</span></div>${tip[y]?`<p class="gray small" style="margin:-4px 0 8px">${tip[y]}</p>`:''}`).join('')}</section>
- <section><h2>全部 ${all.length} 題</h2><p class="gray">點開可以看正解和解說。</p>${segH('err',all.length,sg)}<ul class="list" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><details class="ed"><summary class="it"><span class="t"><span class="en">${esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'')).slice(0,90))}</span><small>${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></summary><div class="edx">${SETS[q.set]?.P.length?passageH(SETS[q.set],{gloss:1,zh:1}):''}${qFull(q)}</div></details></li>`}).join('')}</ul></section>`
+ <section><h2>全部 ${all.length} 題</h2><p class="gray">點開可以看正解和解說。</p>${segH('err',all.length,sg)}<ul class="list" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><details class="ed"><summary class="it"><span class="t"><span class="en">${esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'')).slice(0,90))}</span><small>${q.h?'中高級':''}${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></summary><div class="edx">${SETS[q.set]?.P.length?passageH(SETS[q.set],{gloss:1,zh:1}):''}${qFull(q)}</div></details></li>`}).join('')}</ul></section>`
  :`<p>目前沒有錯題。做完聽力、閱讀或文法後，答錯的題目會自動收進來。</p>`}`)};
 
 /* ---------- 進度 ---------- */
 /* 用最近的答對率，照正式考試的題數推算會對幾題。做不到 5 題的題型先不算 */
-const EQ={L:{pic:5,qa:10,conv:10,talk:10},R:{voc:10,clz:10,rc:15}};
-const est=k=>{let s=0;const no=[];Object.entries(EQ[k]).forEach(([p,n])=>{const a=acc(p);a.n<5?no.push(p):s+=a.v/100*n});return{v:Math.round(s),no}};
-const estH=()=>{const L=est('L'),R=est('R'),row=(t,x)=>x.no.length?`<div class="meter"><span>${t}</span><div class="bar"></div><span class="v gray">資料不夠</span></div>`:meter(t,x.v,35),no=[...L.no,...R.no],
- ws=[...LP,...RP].filter(p=>acc(p).n>=5&&acc(p).v<80).sort((a,b)=>acc(a).v-acc(b).v),p=no[0]||ws[0],s=p&&weakFirst(drill(p));
- return`<section><h2>如果今天考，大概會對幾題</h2>${row('聽力',L)}${row('閱讀',R)}<p class="gray small">${no.length?`${no.map(x=>PART[x]).join('、')}還沒做滿 5 題，做了才估得出來。`:'用最近的答對率推算，直線是 28 題（80%）的練習目標。正式成績會換算，不能直接當分數。'}</p>${s?`<button class="btn main" data-a="go" data-h="${isL(s)?'listen':'read'}/${s.id}">${no.length?'先做':'補最弱的'}：${PART[p]}</button>`:'<p><b class="green">每一種題型都達到 80%。</b></p>'}</section>`};
+const EQ={L:{pic:5,qa:10,conv:10,talk:10},R:{voc:10,clz:10,rc:15}},EQ2={L:{qa2:10,conv2:15,talk2:15},R:{voc2:10,clz2:10,rc2:20}};
+const est=(k,h)=>{let s=0;const no=[];Object.entries((h?EQ2:EQ)[k]).forEach(([p,n])=>{const a=acc(p);a.n<5?no.push(p):s+=a.v/100*n});return{v:Math.round(s),no}};
+const estH=h=>{const N_=h?40:35,L=est('L',h),R=est('R',h),row=(t,x)=>x.no.length?`<div class="meter"><span>${t}</span><div class="bar"></div><span class="v gray">資料不夠</span></div>`:meter(t,x.v,N_),no=[...L.no,...R.no],
+ ws=(h?[...LP2,...RP].map(p=>p+'2'):[...LP,...RP]).filter(p=>acc(p).n>=5&&acc(p).v<80).sort((a,b)=>acc(a).v-acc(b).v),p=no[0]||ws[0],s=p&&weakFirst(drill(p.replace('2',''),h));
+ return`<section><h2>如果今天考${h?'中高級':'中級'}，大概會對幾題</h2>${row('聽力',L)}${row('閱讀',R)}<p class="gray small">${no.length?`${no.map(PN).join('、')}還沒做滿 5 題，做了才估得出來。`:`用最近的答對率推算，直線是 ${N_*.8} 題（80%）的練習目標。正式成績會換算，不能直接當分數。`}</p>${s?`<button class="btn main" data-a="go" data-h="${isL(s)?'listen':'read'}/${s.id}">${no.length?'先做':'補最弱的'}：${PN(p)}</button>`:'<p><b class="green">每一種題型都達到 80%。</b></p>'}</section>`};
 const vProg=()=>{const t=tnum(),ds=[...Array(14)].map((_,i)=>{const d=nday(t-13+i);return{d,m:Math.round((S.d[d]?.sec||0)/60)}}),mx=Math.max(S.set.mins,...ds.map(x=>x.m));
  let st=0;for(let i=t;;i--){const s=S.d[nday(i)]?.sec||0;if(s>=300)st++;else if(i<t)break;if(t-i>999)break}
- const tot=Object.values(S.d).reduce((a,x)=>a+(x.sec||0),0),ok=V.filter(v=>(vs(v.i)?.b||0)>=3).length;
+ const tot=Object.values(S.d).reduce((a,x)=>a+(x.sec||0),0),ok=V.filter(v=>(vs(v.i)?.b||0)>=3).length,h=curH();
  const tb=S.m.filter(m=>m.id!=='diag');
- show(`<h1>進度</h1><div class="stats"><div><span class="gray">連續練習</span><p class="score" style="margin:0">${st}<small> 天</small></p></div><div><span class="gray">總時間</span><p class="score" style="margin:0">${(tot/3600).toFixed(1)}<small> 小時</small></p></div><div><span class="gray">記住的單字</span><p class="score" style="margin:0">${ok}<small> / ${V.length}</small></p></div></div>
- ${estH()}
+ show(`${hdH('進度')}<div class="stats"><div><span class="gray">連續練習</span><p class="score" style="margin:0">${st}<small> 天</small></p></div><div><span class="gray">總時間</span><p class="score" style="margin:0">${(tot/3600).toFixed(1)}<small> 小時</small></p></div><div><span class="gray">記住的單字</span><p class="score" style="margin:0">${ok}<small> / ${goalV().length}</small></p></div></div>
+ ${estH(h)}
  <section><h2>最近 14 天練習時間（分鐘）</h2><div class="week">${ds.map(x=>`<div title="${md(x.d)}:${x.m} 分鐘"><span>${x.m||''}</span><i style="height:${x.m?Math.max(3,x.m/mx*100):0}%"></i></div>`).join('')}</div><div class="weekx">${ds.map(x=>`<span>${wk(x.d)}</span>`).join('')}</div></section>
- <section><h2>各題型答對率</h2><p class="gray small">最近 40 題的結果，直線是 80% 目標。</p>${[...LP,...RP,'gram'].map(p=>{const h=S.p[p]?.h||'';return h?meter(PART[p],[...h].filter(x=>x==='1').length,h.length):`<div class="meter"><span>${PART[p]}</span><div class="bar"></div><span class="v gray">還沒做</span></div>`}).join('')}</section>
- ${tb.length?`<section><h2>模擬考</h2><table class="tbl"><tr><th>日期</th><th>回數</th><th>聽力</th><th>閱讀</th></tr>${tb.map(m=>`<tr><td>${md(m.d)}</td><td>${EX[m.id].t.slice(4)}</td><td>${m.L[0]} / ${m.L[1]}</td><td>${m.R[0]} / ${m.R[1]}</td></tr>`).join('')}</table></section>`:''}`)};
+ <section><h2>各題型答對率</h2><p class="gray small">最近 40 題的結果，直線是 80% 目標。</p>${(h?[...LP2,...RP,'gram'].map(p=>p+'2'):[...LP,...RP,'gram']).map(p=>{const h=S.p[p]?.h||'';return h?meter(PN(p),[...h].filter(x=>x==='1').length,h.length):`<div class="meter"><span>${PN(p)}</span><div class="bar"></div><span class="v gray">還沒做</span></div>`}).join('')}</section>
+ ${tb.length?`<section><h2>模擬考</h2><table class="tbl"><tr><th>日期</th><th>回數</th><th>聽力</th><th>閱讀</th></tr>${tb.map(m=>`<tr><td>${md(m.d)}</td><td>${EX[m.id].t.replace('模擬考 ','')}</td><td>${m.L[0]} / ${m.L[1]}</td><td>${m.R[0]} / ${m.R[1]}</td></tr>`).join('')}</table></section>`:''}`)};
 
 /* ---------- 說明：考試資訊、怎麼學 ---------- */
 const helpH=c=>`<h1>說明</h1><nav class="tabs" aria-label="說明分類">${[['exam','考試資訊'],['how','怎麼學']].map(([h,t])=>`<a href="#${h}" ${h===c?'aria-current="true"':''}>${t}</a>`).join('')}</nav>`;
-const vExam=()=>{const t=today(),st=x=>t<x.a?'還沒開始':t<=x.b?'<b class="green">報名中</b>':'已截止';
- show(`${helpH('exam')}<p class="lead">先考聽讀，通過後 2 年內可以報考說寫。四項都過才有中級合格證書。</p>
- <section><h2>通過標準</h2><table class="tbl"><tr><td>聽力＋閱讀</td><td>合計 <b><mark>160</mark></b> 分，而且每項不低於 <b><mark>72</mark></b> 分</td><td class="gray">每項滿分 120</td></tr><tr><td>寫作</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr><tr><td>口說</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr></table></section>
- <section><h2>2027 年日程</h2><div class="scroll"><table class="tbl sch"><tr><th>項目</th><th>考試</th><th>報名期間</th><th>成績公布</th><th>報名狀態</th></tr>${[...LR.map(x=>({...x,k:'聽讀'})),...SW.map(x=>({...x,k:'說寫'}))].sort((a,b)=>a.d<b.d?-1:1).map(x=>`<tr><td>${x.k}</td><td><b>${md(x.d)}</b>${x.d==='2027-11-13'?'、14':''}${x.d===S.set.exam?' <span class="nowtag">你的目標</span>':''}</td><td data-h="報名">${md(x.a)}–${md(x.b)}</td><td data-h="成績公布">${md(x.r)}</td><td>${st(x)}</td></tr>`).join('')}</table></div>
- <p class="notice" style="margin-top:18px"><b>注意</b>　5/8 聽讀的成績 5/25 才公布，7/17 說寫的報名 5/28 就截止，中間只有 4 天。</p><p class="gray">報名費：聽讀 900 元；說寫兩項 1,630 元；口說單項 970 元；寫作單項 660 元。第一次考說寫必須兩項一起報。</p></section>
- <section><h2>考什麼</h2><div class="scroll"><table class="tbl"><tr><th>項目</th><th>內容</th><th>時間</th></tr><tr><td>聽力<br>35 題</td><td>看圖辨義 5、問答 10、簡短對話 10、簡短談話 10。每題只播一次</td><td>約 30 分鐘</td></tr><tr><td>閱讀<br>35 題</td><td>詞彙 10、段落填空 10、閱讀理解 15</td><td>45 分鐘</td></tr><tr><td>寫作<br>2 題</td><td>中譯英 40%、英文作文 60%（約 120 字）</td><td>40 分鐘</td></tr><tr><td>口說<br>13 題</td><td>朗讀短文 2 篇、回答問題 10 題、看圖敘述 1 題</td><td>約 15 分鐘</td></tr></table></div></section>
- <section><h2>資料來源</h2><p>語言訓練測驗中心（LTTC）<a href="https://www.gept.org.tw/info/registration_guide.pdf" target="_blank" rel="noopener">2027 年報名須知</a>、<a href="https://www.gept.org.tw/Exam_Intro/t02_introduction.asp" target="_blank" rel="noopener">中級測驗介紹</a>，2026/12/30 查。報名前請再到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>確認一次。本系統的題目是依官方題型自編，不是考古題。</p></section>`)};
+const vExam=()=>{const h=curH(),lr=h?LRH:LR,sw=h?SWH:SW,t=today(),st=x=>t<x.a?'還沒開始':t<=x.b?'<b class="green">報名中</b>':'已截止',nm=h?'中高級':'中級',
+ fee=h?['1,110','1,850','1,080','770']:['900','1,630','970','660'],
+ rows=h?[['聽力<br>40 題','問答 10、簡短對話 15、簡短談話 15。同一段錄音可能問兩到三題，每題只播一次。沒有看圖辨義','約 35 分鐘'],['閱讀<br>40 題','詞彙 10、段落填空 10、閱讀理解 20（兩篇一組，共 5 題）','50 分鐘'],['寫作<br>2 題','中譯英 40%、引導寫作 60%（150 到 180 字）','50 分鐘'],['口說<br>10 題','回答問題 8 題、看圖敘述 1 題、申述 1 題。沒有朗讀','約 15 分鐘']]:[['聽力<br>35 題','看圖辨義 5、問答 10、簡短對話 10、簡短談話 10。每題只播一次','約 30 分鐘'],['閱讀<br>35 題','詞彙 10、段落填空 10、閱讀理解 15','45 分鐘'],['寫作<br>2 題','中譯英 40%、英文作文 60%（約 120 字）','40 分鐘'],['口說<br>13 題','朗讀短文 2 篇、回答問題 10 題、看圖敘述 1 題','約 15 分鐘']];
+ show(`${helpH('exam')}<div style="margin:0 0 16px">${lvH()}</div><p class="lead">先考聽讀，通過後 2 年內可以報考說寫。四項都過才有${nm}合格證書。${h?'不必先有中級證書，也可以直接報考中高級。':''}</p>
+ <section><h2>通過標準</h2><table class="tbl"><tr><td>聽力＋閱讀</td><td>合計 <b><mark>160</mark></b> 分，而且每項不低於 <b><mark>72</mark></b> 分</td><td class="gray">每項滿分 120</td></tr><tr><td>寫作</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr><tr><td>口說</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr></table>${h?'<p class="gray" style="margin-top:12px">分數線和中級一樣，但題目難度不同。中級對應 CEFR B1，中高級對應 B2。</p>':''}</section>
+ <section><h2>2027 年${nm}日程</h2><div class="scroll"><table class="tbl sch"><tr><th>項目</th><th>考試</th><th>報名期間</th><th>成績公布</th><th>報名狀態</th></tr>${[...lr.map(x=>({...x,k:'聽讀'})),...sw.map(x=>({...x,k:'說寫'}))].sort((a,b)=>a.d<b.d?-1:1).map(x=>`<tr><td>${x.k}</td><td><b>${md(x.d)}</b>${x.d==='2027-11-13'?'、14':''}${x.d===S.set.exam?' <span class="nowtag">你的目標</span>':''}</td><td data-h="報名">${md(x.a)}–${md(x.b)}</td><td data-h="成績公布">${x.r.slice(0,4)==='2027'?'':x.r.slice(0,4)+'/'}${md(x.r)}</td><td>${st(x)}</td></tr>`).join('')}</table></div>
+ <p class="notice" style="margin-top:18px"><b>注意</b>　${h?'5/22 聽讀的成績 6/11 公布，7/31 說寫的報名 6/23 截止，中間有 12 天。9/25 聽讀的話，接 12/18 說寫。':'5/8 聽讀的成績 5/25 才公布，7/17 說寫的報名 5/28 就截止，中間只有 4 天。'}</p><p class="gray">報名費：聽讀 ${fee[0]} 元；說寫兩項 ${fee[1]} 元；口說單項 ${fee[2]} 元；寫作單項 ${fee[3]} 元。第一次考說寫必須兩項一起報。</p></section>
+ <section><h2>考什麼</h2><div class="scroll"><table class="tbl"><tr><th>項目</th><th>內容</th><th>時間</th></tr>${rows.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table></div></section>
+ <section><h2>資料來源</h2><p>語言訓練測驗中心（LTTC）<a href="https://www.gept.org.tw/info/registration_guide.pdf" target="_blank" rel="noopener">2027 年報名須知</a>、<a href="https://www.gept.org.tw/Exam_Intro/${h?'t03':'t02'}_introduction.asp" target="_blank" rel="noopener">${nm}測驗介紹</a>，2026/12/${h?31:30} 查。報名前請再到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>確認一次。本系統的題目是依官方題型自編，不是考古題。</p></section>`)};
 
 /* ---------- 怎麼學 ---------- */
 const vHow=()=>show(`${helpH('how')}<p class="lead">你只要每天打開「今天」，照順序做完。下面說明為什麼這樣排。</p>
@@ -99,6 +109,8 @@ const vHow=()=>show(`${helpH('how')}<p class="lead">你只要每天打開「今�
  <li><b>聽力做四步。</b>盲聽 → 作答 → 看稿找線索 → 跟讀。只對答案不跟讀，耳朵不會進步。</li>
  <li><b>每天都要產出。</b>寫幾句或說幾句。說寫不能等聽讀過了才開始。</li></ul></section>
  <section><h2>遇到這些情況，去這裡</h2><table class="tbl"><tr><th>情況</th><th>去哪裡</th></tr>
+ <tr><td>很多字早就會了，不想從頭學</td><td><a href="#vocab/sift">快篩</a>：一次看 12 個字，只點出不會的</td></tr>
+ <tr><td>想換成中級或中高級</td><td><a href="#settings">設定</a>：改考試日期，每天的練習會重新排</td></tr>
  <tr><td>想在考前快速複習</td><td><a href="#notes">重點整理</a>：按「考這 10 個」，一次考一個</td></tr>
  <tr><td>文法題總是分不出考哪一課</td><td><a href="#grammar">文法</a>：做「混合 10 題」</td></tr>
  <tr><td>看文章時有不會的字</td><td>點那個字，按「加入複習」，明天就會考</td></tr>
@@ -107,7 +119,7 @@ const vHow=()=>show(`${helpH('how')}<p class="lead">你只要每天打開「今�
  <tr><td>題目是猜對的</td><td>按「其實是猜的，明天再考」，會放進錯題本</td></tr>
  <tr><td>在別的地方看到生字</td><td><a href="#vocab">單字</a>：加到「我的生字」</td></tr>
  <tr><td>同一種題型一直錯</td><td><a href="#errors">錯題本</a>：看最常見的錯誤原因和補救方法</td></tr></table></section>
- <section><h2>到考試前的三個階段</h2><table class="tbl"><tr><th>階段</th><th>重點</th></tr>${(()=>{const m=mockDates();return`<tr><td>現在到 ${md(m.mock1)}</td><td><b>打底</b><br>每天新字、文法一課或閱讀一組、聽力一組</td></tr><tr><td>${md(m.mock1)} 到 ${md(m.mock2)}</td><td><b>補弱</b><br>做第 1 回模擬考，之後優先練最弱的題型</td></tr><tr><td>${md(m.mock2)} 到 ${md(S.set.exam)}</td><td><b>衝刺</b><br>做第 2 回模擬考，不再學新字，只複習和清錯題</td></tr>`})()}</table></section>
+ <section><h2>到考試前的幾個階段</h2><table class="tbl"><tr><th>階段</th><th>重點</th></tr>${phase().map(p=>`<tr><td>${md(nday(p.a))} 到 ${md(nday(p.b))}</td><td><b>${p.t}</b><br>${p.s}</td></tr>`).join('')}</table>${hi()?'<p class="gray" style="margin-top:12px">每種題型先做中級。最近答對七成以上，或中級全做過，就自動換成中高級。</p>':''}</section>
  <section><h2>顏色的意思</h2><dl class="legend"><dt><span class="sw" style="background:var(--blue);color:var(--blue-ink)">藍</span></dt><dd>可以按的按鈕、你現在的位置</dd><dt><mark class="sw">黃底</mark></dt><dd>要記住的字或數字</dd><dt><b class="green">綠字</b></dt><dd>答對、已完成、熟悉度</dd><dt><b class="red">紅字</b></dt><dd>答錯</dd><dt><b class="orange">橘字</b></dt><dd>容易錯的地方、要注意的期限</dd><dt><span class="gray">灰字</span></dt><dd>中文翻譯和補充說明</dd></dl></section>
  ${PHONE?`<section id="home"><h2>放到手機主畫面</h2><ul class="ruleset"><li><b>iPhone：</b>用 Safari 開，按分享鈕，選「加入主畫面」。</li><li><b>Android：</b>用 Chrome 開，按右上角選單，選「加到主畫面」或「安裝應用程式」。</li><li>從主畫面打開是全螢幕，開過一次之後沒有網路也能練。</li><li><b class="orange">iPhone 要注意：</b>只用 Safari 開的話，超過 7 天沒開，Safari 可能會清掉進度。放到主畫面就不會。</li><li><b class="orange">先放再練：</b>iPhone 主畫面和 Safari 的進度是分開的。已經練過的話，用「設定」的備份搬過去。</li></ul></section>`:''}
  ${PHONE?'':`<section><h2>鍵盤操作</h2><p><kbd>1</kbd>–<kbd>4</kbd> 選答案　<kbd>Enter</kbd> 下一題　<kbd>空白鍵</kbd> 再聽一次　<kbd>/</kbd> 查單字</p></section>`}`);
@@ -119,10 +131,10 @@ const mergeS=(a,b)=>{const o={...a},pick=(x,y,n,t)=>!x?y:!y?x:n(y)>n(x)||(n(y)==
  o.v=all('v',x=>(x.r||0)+(x.w||0),x=>x.b*1e6+x.d);
  ['q','g','s','sp','sm'].forEach(k=>o[k]=all(k,n,t));
  o.w=all('w',n,t);Object.keys(o.w).forEach(i=>{const x=[a.w[i]?.x,b.w[i]?.x].filter(Boolean).sort((p,q)=>q.length-p.length)[0];if(x)o.w[i]={...o.w[i],x}});
- o.p={};new Set([...Object.keys(a.p),...Object.keys(b.p)]).forEach(k=>{const c=s=>Object.keys(s.q).filter(i=>QX[i]?.part===k).reduce((m,i)=>m+s.q[i].n,0);o.p[k]=!a.p[k]?b.p[k]:!b.p[k]?a.p[k]:c(b)>c(a)?b.p[k]:a.p[k]});
+ o.p={};new Set([...Object.keys(a.p),...Object.keys(b.p)]).forEach(k=>{const c=s=>Object.keys(s.q).filter(i=>QX[i]&&pk(QX[i])===k).reduce((m,i)=>m+s.q[i].n,0);o.p[k]=!a.p[k]?b.p[k]:!b.p[k]?a.p[k]:c(b)>c(a)?b.p[k]:a.p[k]});
  /* 錯題跟著作答紀錄走：練得比較多的那一台已經移除，就算移除 */
  o.e={};new Set([...Object.keys(a.e),...Object.keys(b.e)]).forEach(i=>{const x=a.q[i],y=b.q[i],e=!x?b.e[i]:!y?a.e[i]:pick(x,y,n,t)===y&&(y.n!==x.n||y.d!==x.d)?b.e[i]:a.e[i]||b.e[i];if(e)o.e[i]=e});
- o.gone=Math.max(a.gone||0,b.gone||0);
+ o.gone=Math.max(a.gone||0,b.gone||0);o.sf=[...new Set([...a.sf||[],...b.sf||[]])];o.a2=Math.max(a.a2||0,b.a2||0);
  o.nt={};[b,a].forEach(s=>Object.entries(s.nt).forEach(([k,x])=>o.nt[k]={...o.nt[k],...x}));
  o.my=[...a.my,...b.my.filter(m=>!a.my.some(x=>x.w===m.w))];
  const id=m=>JSON.stringify([m.id,m.d,m.L,m.R]);o.m=[...a.m,...b.m.filter(m=>!a.m.some(x=>id(x)===id(m)))].sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
@@ -141,7 +153,7 @@ const REG={'en-US':'美式','en-CA':'加拿大','en-GB':'英式','en-AU':'澳洲
 const vLabel=v=>v.name.replace(/^Microsoft |^Google /,'').replace(/ Online| \(Natural\)| Multilingual| - English.*$/g,'')+(v.name.includes('Multilingual')?' 2':'')+'（'+REG[v.lang.replace('_','-')]+'）';
 const vSet=()=>{const o=S.set,vs_=TTS.all.filter(v=>REG[v.lang.replace('_','-')]).sort((a,b)=>Object.keys(REG).indexOf(a.lang.replace('_','-'))-Object.keys(REG).indexOf(b.lang.replace('_','-'))),vo=(k,cur)=>`<select data-c="${k}"><option value="">自動選擇${TTS[k==='vf'?'F':'M']&&!cur?'：'+vLabel(TTS[k==='vf'?'F':'M']):''}</option>${vs_.map(v=>`<option value="${esc(v.name)}" ${v.name===cur?'selected':''}>${esc(vLabel(v))}</option>`).join('')}</select>`;
  show(`<h1>設定</h1>
- <section><div class="field"><label for="ex">聽讀考試日期</label><select id="ex" data-c="exam">${LR.filter(x=>x.d>=today()).map(x=>`<option value="${x.d}" ${x.d===o.exam?'selected':''}>2027/${md(x.d)}（報名 ${md(x.a)}–${md(x.b)}）</option>`).join('')}</select></div>
+ <section><div class="field"><label for="ex">目標：聽讀考試日期</label>${exSel('ex')}<span class="gray small">選中高級的場次，單字、文法和題目就會加上中高級。</span></div>
  <div class="field"><label>每天練習時間</label>${segMins()}</div>
  <div class="field"><label>畫面</label><div class="seg">${[['auto','跟裝置一樣'],['dark','深色'],['light','淺色']].map(([k,t])=>`<button data-a="theme" data-v="${k}" aria-pressed="${o.theme===k}">${t}</button>`).join('')}</div></div>
  <div class="field"><label>字的大小</label><div class="seg">${[['m','標準'],['l','大']].map(([k,t])=>`<button data-a="size" data-v="${k}" aria-pressed="${o.size===k}">${t}</button>`).join('')}</div></div>
@@ -161,10 +173,10 @@ if(PHONE&&window.visualViewport)visualViewport.addEventListener('resize',()=>{co
 /* ---------- 路由 ---------- */
 let cx='';
 const route=()=>{const[a,b,c]=(location.hash.slice(1)||'today').split('/');hush();clearInterval(CD);clearInterval(exT);recStop(true);if(asrOn){asrOn.abort();asrOn=null}sxStop();
- cx=a;W=Q=P=D=WS=K=N=LS=null;theme();
+ cx=a;W=Q=P=D=WS=K=N=LS=null;if(b!=='sift')SF=null;theme();
  if(!S.init&&!['today','exam','how','settings'].includes(a))return go('today');
  ({today:vToday,vocab:()=>vVocab(b,c),grammar:()=>vGram(b),listen:()=>vListen(b),read:()=>vRead(b),write:()=>vWrite(b),speak:()=>vSpeak(b),notes:()=>vNotes(b,c),mock:()=>vMock(b,c),errors:()=>vErr(b),progress:vProg,exam:vExam,how:vHow,settings:vSet}[a]||vToday)();
- document.title=(a==='how'?'說明':NAV.find(n=>n[0]===a)?.[1]||'今天')+'|英檢中級學習系統'};
+ document.title=(a==='how'?'說明':NAV.find(n=>n[0]===a)?.[1]||'今天')+`|英檢${LVN()}學習系統`};
 
 /* ---------- 點單字 ---------- */
 let GL=null;
@@ -182,8 +194,10 @@ const A={
  go:e=>go(e.dataset.h),more:()=>menu(!document.body.classList.contains('menu')),
  pz:e=>{const on=e.closest('.passage').classList.toggle('on');e.textContent=on?'收起中文':'看中文';e.setAttribute('aria-pressed',on);if(on){const z=$('.pz',e.closest('.passage'));if(z.getBoundingClientRect().top>innerHeight*.75)z.scrollIntoView({block:'center'})}},
  say:e=>speak([{t:e.dataset.t,v:e.dataset.v||'F'}],{rate:+e.dataset.r||1}),
- begin:()=>{S.init=true;S.start=today();day().plan=null;save();route()},
+ begin:()=>{S.init=true;S.a2=1;S.start=today();day().plan=null;save();route()},
  mins:e=>{S.set.mins=+e.dataset.m;if(S.init)replan();save();$$('[data-a=mins]').forEach(b=>b.setAttribute('aria-pressed',b===e));if(S.init)toast('已更新，今天的進度也重新排好了')},
+ goal:e=>{const d=e.dataset.d;S.a2=daysTo(S.set.exam)<0?2:1;if(d){S.set.exam=d;replan()}save();toast(d?'目標改成中高級，今天的進度重新排好了':'好，先照原來的目標練');route();scrollTo(0,0)},
+ sfpick:e=>{const i=+e.dataset.i,o=!SF.no.has(i);o?SF.no.add(i):SF.no.delete(i);e.setAttribute('aria-pressed',o);$('small',e).textContent=o?'不會':SF.open?'會':''},sfopen:()=>{SF.open=true;sfShow()},sfnext:()=>sfNext(),
  extra:()=>{const d=day();const o=d.plan.length;const t=tnum()-dnum(S.start);d.plan.push(listenStep(0),o%2?gramStep():readStep(),outStep());save();vToday()},
  wnext:()=>{if(!W)return;W.at++;W.done=false;wSave();wShow()},
  wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;wSave();toast('16 天後會考一次，確認真的會');wShow()},
@@ -197,7 +211,7 @@ const A={
  myadd:e=>{MYW=e.dataset.w;TB.voc='my';VQ='';refresh();$('#mz')?.scrollIntoView({block:'center'});$('#mz')?.focus({preventScroll:true})},
  mydel:e=>{if(!e.dataset.sure){e.dataset.sure=1;e.textContent='確定刪除？';e.classList.add('red');return}S.my=S.my.filter(m=>m.w!==e.dataset.w);delete S.v[e.dataset.w];loadMy();save();refresh()},
  addrev:e=>{addRev(+e.dataset.i);popOff();toast('已加入，明天會考這個字');nav()},
- oxgo:e=>e.dataset.id[0]==='w'?wxShow(e.dataset.id):sxRun(e.dataset.id),oxnew:e=>{S.cw=null;save();wxShow(e.dataset.id)},
+ oxgo:e=>isW(e.dataset.id)?wxShow(e.dataset.id):sxRun(e.dataset.id),oxnew:e=>{S.cw=null;save();wxShow(e.dataset.id)},
  wxend:e=>{const m=OX[e.dataset.id].ids.find(k=>!(S.w[k]?.x||'').trim());if(m&&!e.dataset.sure){e.dataset.sure=1;toast('還有一題沒寫。要直接交卷就再按一次');return}wxEnd(e.dataset.id)},
  sxskip:()=>SX?.skip?.(),
  nopen:()=>nOpen(),nans:e=>nAns(+e.dataset.v),
@@ -224,9 +238,9 @@ const A={
  wmodel:e=>wModel(e.dataset.id),wcopy:e=>wCopy(e.dataset.id),wfin:e=>{doneW(e.dataset.id);const w=byId(WR,e.dataset.id);finish({t:w.t+' 完成',sub:w.k==='essay'?'隔幾天再寫一次同一題，會看到明顯差別。':'把關鍵寫法記下來，下次直接用。',back:'write',backT:'回寫作'})},
  wscheck:()=>wsCheck(),wsok:e=>{if(+e.dataset.v)WS.ok++;WS.i++;wsShow()},
  rrec:async e=>{const s=$('span',e);if(REC.mr?.state==='recording'){recStop();s.textContent='重新錄音';clearInterval(CD);$('#rt').textContent='';return}hush();if(await recStart()){s.textContent='停止';countdown(60,'#rt',()=>{recStop();s.textContent='重新錄音'})}},
- asr:()=>asr(),spdone:()=>{recStop(true);doneS(K.s.id);finish({t:K.s.t+' 完成',sub:'明天再唸一次同樣的內容，會更順。',back:'speak',backT:'回口說'})},
+ asr:()=>asr(),spdone:()=>{recStop(true);doneS(K.s.id);finish({t:K.s.t+' 完成',sub:K.s.k==='read'?'明天再唸一次同樣的內容，會更順。':'隔幾天再說一次同一題，會更順。',back:'speak',backT:'回口說'})},
  kgo:()=>kGo(),kans:()=>kAns(),knext:()=>{recStop(true);K.i++;kShow()},kretry:()=>{recStop(true);kShow()},dstart:()=>dStart(),dsay:()=>dSay(),
- exgo:()=>$('[data-a=exstart]')?.click(),exstart:e=>exStart(e.dataset.id),exreset:e=>{S.cur=null;save();exStart(e.dataset.id)},expick:e=>exPick(+e.dataset.k,e.dataset.q),exnext:()=>exNext(),exsubmit:()=>exSubmit(),jump:e=>$('#'+e.dataset.n).scrollIntoView({block:'center'}),
+ exgo:()=>$('[data-a=exstart]')?.click(),exstart:e=>exStart(e.dataset.id),exreset:e=>{S.cur=null;save();exStart(e.dataset.id)},expick:e=>exPick(+e.dataset.k,e.dataset.q),exnext:e=>exNext(+e.dataset.n||1),exsubmit:()=>exSubmit(),jump:e=>$('#'+e.dataset.n).scrollIntoView({block:'center'}),
  theme:e=>{S.set.theme=e.dataset.v;save();theme();vSet()},rate:e=>{S.set.rate=+e.dataset.v;save();vSet()},
  vtest:()=>speak([{t:'Hello. Would you like to join us for dinner tonight?',v:'F'},{t:"I'd love to, but I have to work late.",v:'M'}]),
  backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份')};
@@ -240,10 +254,10 @@ const A={
 };
 document.addEventListener('click',ev=>{const e=ev.target.closest('[data-a]');if(!ev.target.closest('#pop')&&e?.dataset.a!=='gloss')popOff();if(!e||e.disabled)return;if(e.tagName==='A')ev.preventDefault();A[e.dataset.a]?.(e)});
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f==='my')return mySave();if(ev.target.dataset.f==='wtype'){const t=$('#ti').value,x=V[W.q[W.at].i];if(!t.trim()){toast('先寫寫看，想不起來就按右邊的按鈕');return}const h=s=>norm(s).replace(/-/g,' '),n=h(t),a=h(x.ans),base=h(x.w);const q=W.q[W.at],ok=n===a||n===base;if(!ok&&!q.near&&(near1(a,n)||near1(base,n))){q.near=1;const e=$('#tn');e.textContent='很接近，只差一點。再檢查一次拼字';e.hidden=false;$('#ti').focus();return}wResult(ok,t,ok&&q.near?2:n!==a&&n===base)}});
-document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){replan();toast('已更新考試日期');nav()}if(k==='vf'||k==='vm')voices()}
+document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){S.a2=Math.max(S.a2,1);replan();toast(`目標：${LVN()} ${md(S.set.exam)}`);nav()}if(k==='vf'||k==='vm')voices()}
  if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=fillS(JSON.parse(t));e.value='';if(!Object.keys(S.v).length&&!Object.keys(S.q).length)return useS(j,'已讀取備份');BK=j;
   $('#bres').innerHTML=`<div class="panel" style="margin-top:16px"><p><b>這台</b>　${sumS(S)}<br><b>備份</b>　${sumS(j)}</p><div class="row"><button class="btn main" data-a="bmerge">合在一起（建議）</button><button class="btn" data-a="breplace">整份換成備份</button></div></div>`;$('#bres').scrollIntoView({block:'center'})}).catch(()=>toast('這個檔案不是本系統的備份'))}});
-document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;vSearch()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?'（目標約 120 字、8 至 12 句）':'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
+document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;vSearch()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?goalW(byId(WR,e.dataset.id)):'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
 document.addEventListener('keydown',ev=>{if(ev.isComposing||ev.ctrlKey||ev.metaKey||ev.altKey)return;const t=ev.target,ty=/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
  if(ev.key==='Escape'){popOff();menu(false);return}
  if(ev.key==='Enter'){if(t.id==='dt'||t.id==='st'){if(!ev.shiftKey){ev.preventDefault();$('[data-primary]')?.click()}return}if(ty||/^(BUTTON|A|SUMMARY)$/.test(t.tagName))return;const b=$$('[data-primary]').filter(x=>!x.disabled).pop();if(b){ev.preventDefault();b.click()}return}
