@@ -202,7 +202,9 @@ const speak=(list,{rate,end}={})=>{
 };
 
 /* ---------- 提示 ---------- */
-let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
+/* undo：給一顆「復原」按鈕，畫面往下走就收起來 */
+let toastT,UNDO=null;const toastOff=()=>{UNDO=null;$('#toast').hidden=true};
+const toast=(t,undo)=>{const e=$('#toast');e.textContent=t;UNDO=undo||null;if(undo)e.insertAdjacentHTML('beforeend','<button data-a="undo">復原</button>');e.hidden=false;clearTimeout(toastT);toastT=setTimeout(toastOff,undo?7000:3200)};
 const main=()=>$('#main');
 const popOff=()=>{$('#pop').hidden=true;$$('.tw.on,.gl.on').forEach(e=>e.classList.remove('on'))};
 const show=(html,keep)=>{main().innerHTML=html;popOff();findOff();if(!keep)scrollTo(0,0);nav();
@@ -242,6 +244,8 @@ const newQuota=()=>{const n=newWords().length,d=daysTo(S.set.exam)-14;if(!n||d<=
 /* 一天最多複習幾個字：跟每天練習時間走，不讓複習吃掉其他練習 */
 const rcap=()=>({30:45,60:75,90:100}[S.set.mins]||60);
 const dueN=()=>Math.min(dueWords().length,rcap());
+/* 一天最多重做幾題錯題 */
+const ecap=()=>({30:6,60:8,90:12}[S.set.mins]||8);
 const dueErr=()=>Object.keys(S.e).filter(k=>QX[k]&&S.e[k].d<=tnum());
 
 /* ---------- 作答紀錄 ---------- */
@@ -273,7 +277,7 @@ const outItem=id=>{const w=byId(WR,id),s=byId(SP,id);
   :{k:'speak',id:s.id,t:'口說：'+s.t,s:{read:'聽示範、錄音、對照',ans:'聽題目，限時回答',desc:'30 秒準備，90 秒描述',disc:'準備 90 秒，說出看法和理由 90 秒'}[s.k],m:s.k==='disc'?8:6}};
 const outStep=()=>{
  const wd=new Date().getDay(),t=tnum()-dnum(S.start),ess=nextIn(essays(),S.w);
- if((wd===0||wd===6)&&t>=7&&(S.w[ess.id]?.d||0)<tnum()-5)return outItem(ess.id);
+ if((wd===0||(wd===6&&S.set.mins>30))&&t>=7&&(S.w[ess.id]?.d||0)<tnum()-5)return outItem(ess.id);
  return outItem(nextIn(outs().filter(id=>!quiet()||isW(id)).map(id=>({id})),{...S.w,...S.sp}).id)};
 const listenStep=t=>{const all=LP.flatMap(lvSets),undone=all.some(s=>!S.s[s.id]);
  if(t%2===1&&Object.keys(S.v).length>=5||(!undone&&t%3))return{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8};
@@ -295,7 +299,8 @@ const phase=()=>{const m=mockDates(),t=tnum(),a=dnum(S.start),e=dnum(S.set.exam)
  return[...P0,{t:'補弱',a:b,b:c,s:`做完${h?'中高級':''}第 1 回模擬考，優先練最弱的題型`},{t:'衝刺',a:c,b:e,s:'做最後一回模擬考，不學新字，只複習和清錯題'}].map(p=>({...p,st:t>=p.b?'past':t>=p.a?'on':''}))};
 const mockDone=id=>S.m.some(m=>m.id===id);
 const loud=s=>['dict','speak'].includes(s.k)||(s.k==='out'&&!isW(s.id))||(s.k==='set'&&LP.includes(SETS[s.id]?.part));
-const makePlan=()=>{
+/* used：重新排的時候，今天已經花掉的分鐘數 */
+const makePlan=(used=0)=>{
  const p=[],t=tnum()-dnum(S.start),M=S.set.mins,due=dueN(),nn=newQuota(),er=dueErr().length;
  /* 聽讀考完之後，改成全力準備說寫 */
  if(daysTo(S.set.exam)<0){const wd=new Date().getDay(),rec={...S.w,...S.sp},pc=c=>outItem(nextIn([...(c==='w'?essays():[]),...outs().filter(x=>isW(x)===(c==='w')).map(id=>({id}))],rec).id);
@@ -305,17 +310,18 @@ const makePlan=()=>{
  if(!S.diag){p.push({k:'diag',id:'diag',t:'診斷測驗',s:'24 題，找出先補哪裡',m:20});if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});return p}
  if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'到期的字，快忘記時回想最有效',m:Math.max(2,Math.ceil(due*.25))});
  if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});
- if(er)p.push({k:'err',id:'err',t:`重做 ${Math.min(er,12)} 題錯題`,s:'連續答對 3 次就移除',m:Math.min(er,12)});
+ if(er)p.push({k:'err',id:'err',t:`重做 ${Math.min(er,ecap())} 題錯題`,s:'連續答對 3 次就移除',m:Math.min(er,ecap())});
  /* 剛做完一回就先休息幾天；中高級模擬考時間到了，就不再補中級的 */
  const md_=mockDates(),dm=Object.keys(md_).filter(x=>md_[x]<=today()),mk=S.m.some(m=>m.id!=='diag'&&tnum()-dnum(m.d)<4)?null:dm.filter(x=>!dm.includes('hm1')||x[0]==='h').find(x=>!mockDone(x));
- if(mk){const n=EX[mk].h?40:35;p.push({k:'mock',id:mk,t:EX[mk].t,s:`聽力 ${n} 題＋閱讀 ${n} 題，照正式時間`,m:EX[mk].h?90:80});return p}
+ if(mk){const n=EX[mk].h?40:35;p.push({k:'mock',id:mk,t:EX[mk].t,s:`聽力 ${n} 題＋閱讀 ${n} 題，照正式時間`,m:EX[mk].h?90:80});return p.filter(x=>x.k==='mock'||x.k==='review').reverse()}
  const qt=quiet(),L=()=>qt?readStep():listenStep(t),study=()=>t%2&&!qt?readStep():gramStep();
- if(M<=30){p.push([L,study,outStep][t%3]())}
- else if(M<=60||qt)p.push(L(),study(),outStep());
- else{const a=weakFirst(LP.flatMap(lvSets));p.push({k:'set',id:a.id,t:'聽力：'+a.t,s:`${a.q.length} 題，先盲聽再看稿`,m:a.q.length*2},{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8},gramStep(),readStep(),outStep())}
+ const big=M>60&&!qt?(a=>[{k:'set',id:a.id,t:'聽力：'+a.t,s:`${a.q.length} 題，先盲聽再看稿`,m:a.q.length*2},gramStep(),outStep(),readStep(),{k:'dict',id:'dict',t:'聽力：聽寫 5 句',s:'用學過的單字例句，聽一句寫一句',m:8}])(weakFirst(LP.flatMap(lvSets))):[L(),study(),outStep()];
+ /* 聽力、文法或閱讀、寫作或口說，每天換一種先排，排到設定的時間為止。寫作文那天不重做錯題 */
+ const k=M>60?t%5:t%3,q=[...big.slice(k),...big.slice(0,k)],es=q.find(x=>x.m>=25);if(es){const i=p.findIndex(x=>x.k==='err');if(i>=0)p.splice(i,1);q.splice(q.indexOf(es),1);q.unshift(es)}
+ let sum=used+p.reduce((a,x)=>a+x.m,0),c=0;q.forEach(x=>{if(!c||sum+x.m<=M+4){p.push(x);sum+=x.m;c++}});
  return p};
 const plan=()=>{const d=day();if(!d.plan){d.plan=makePlan();save()}return d.plan};
-const replan=()=>{const d=day(),done=(d.plan||[]).filter(x=>x.done);d.plan=[...done,...makePlan().filter(x=>!done.some(y=>(y.k===x.k||y.k+x.k==='mixgram'||y.k+x.k==='grammix')&&(y.id===x.id||['write','speak','set','gram','mix','dict'].includes(x.k))))];save()};
+const replan=()=>{const d=day(),done=(d.plan||[]).filter(x=>x.done);d.plan=[...done,...makePlan(done.filter(x=>x.k==='review'||x.k==='err').reduce((a,x)=>a+x.m,0)).filter(x=>!done.some(y=>(y.k===x.k||y.k+x.k==='mixgram'||y.k+x.k==='grammix')&&(y.id===x.id||['write','speak','set','gram','mix','dict'].includes(x.k))))];save()};
 const stepHash=s=>({diag:'mock/diag',review:'vocab/review',new:'vocab/new',err:'errors/run',mock:'mock/'+s.id,dict:'listen/dict',gram:'grammar/'+s.id,mix:'grammar/mix',out:'mock/'+s.id,write:'write/'+s.id,speak:'speak/'+s.id,set:(LP.includes(SETS[s.id]?.part)?'listen/':'read/')+s.id}[s.k]);
 const markStep=(k,id)=>{const p=plan(),x=p.find(s=>!s.done&&s.k===k&&(id==null||String(s.id)===String(id)));if(x){x.done=1;save()}};
 const nextStep=()=>plan().find(s=>!s.done);
