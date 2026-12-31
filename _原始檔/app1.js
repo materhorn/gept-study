@@ -208,7 +208,14 @@ const toast=(t,undo)=>{const e=$('#toast');e.textContent=t;UNDO=undo||null;if(un
 const main=()=>$('#main');
 const popOff=()=>{$('#pop').hidden=true;$$('.tw.on,.gl.on').forEach(e=>e.classList.remove('on'))};
 const show=(html,keep)=>{main().innerHTML=html;popOff();findOff();if(!keep)scrollTo(0,0);nav();
- const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);document.body.classList.toggle('home',cx==='today');LEAF=on||!!$('.fin',main());awake(on)};
+ const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);document.body.classList.toggle('home',cx==='today');LEAF=on||!!$('.fin',main());hdFit();awake(on)};
+/* 窄畫面：把頁名、等級切換、返回鍵放進頁首那一排，內容早一點出現。放不下就先拿掉旗子，再放不下就照舊（style.css 的 .hd） */
+const NAR=matchMedia('(max-width:820px)');
+const hdFit=()=>{const b=document.body.classList;b.remove('hd','hdn');if(!NAR.matches||b.contains('doing')||b.contains('home'))return;
+ const h=$('#main>.ph h1'),l=h||$('#main>.topn .back,#main>.back'),e=$('#main>.ph .lvs,#main>.topn span:not(:empty)');if(!l)return;
+ const w=x=>{const g=document.createRange();g.selectNodeContents(x);return g.getBoundingClientRect()},R=x=>x.getBoundingClientRect(),ok=()=>{const f=R($('#fbtn')).left;return w(l).right+8<=(e?R(e).left:f)&&(!e||R(e.lastElementChild).right<=f+1)};
+ b.add('hd');if(!h)b.add('hdn');if(ok())return;b.add('hdn');if(!ok())b.remove('hd','hdn')};
+NAR.addEventListener('change',hdFit);addEventListener('resize',hdFit);
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
 const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
@@ -308,7 +315,7 @@ const makePlan=(used=0)=>{
   if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'寫作和口說也要用到這些字',m:Math.max(2,Math.ceil(due*.25))});
   const o1=p.find(x=>x.k==='out')?.id;if(!o1||!isW(o1))p.push(pc('w'));if(!o1||isW(o1))p.push(pc('s'));return quiet()?p.filter(x=>!loud(x)):p}
  if(!S.diag){p.push({k:'diag',id:'diag',t:'診斷測驗',s:'24 題，找出先補哪裡',m:20});if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});return p}
- if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'到期的字，快忘記時回想最有效',m:Math.max(2,Math.ceil(due*.25))});
+ if(due)p.push({k:'review',id:'review',t:`複習 ${due} 個單字`,s:'先考快忘記的字',m:Math.max(2,Math.ceil(due*.25))});
  if(nn)p.push({k:'new',id:'new',n:nn,t:`學 ${nn} 個新單字`,s:'看例句記，學完馬上考',m:Math.ceil(nn*.8)});
  if(er)p.push({k:'err',id:'err',t:`重做 ${Math.min(er,ecap())} 題錯題`,s:'連續答對 3 次就移除',m:Math.min(er,ecap())});
  /* 剛做完一回就先休息幾天；中高級模擬考時間到了，就不再補中級的 */

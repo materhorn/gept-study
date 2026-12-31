@@ -63,7 +63,9 @@ const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,o
  $('#fb').innerHTML=`<div class="fb"><p class="verdict ${ok?'green':'red'}">${ok?'答對':'答錯'}</p><p>${esc(q.e)}</p>${tzH(q)}${Q.lesson?`<p class="gray small">這題考的是第 ${q.g+1} 課「${G[q.g].t}」</p>`:''}${isL(q)?(more?'<p class="gray">先做下一題，做完再看整段的稿。</p>':scriptH(q)):''}${ok?(Q.err?'':guessH(q.id)):whyH(q.id)}</div>
  <div class="actions"><button class="btn main big" data-a="qnext" data-primary>${Q.i+1<Q.items.length?'下一題':'看結果'}</button>${isL(q)&&!more?`<button class="btn" data-a="shadow">跟讀一遍</button>`:''}<span class="keys"><kbd>Enter</kbd> 下一題${isL(q)?'　<kbd>空白鍵</kbd> 再聽':''}</span></div>`;
  /* 捲到解說都看得到，但「答對／答錯」不能跑出畫面上緣 */
- const f=$('#fb .fb').getBoundingClientRect(),n=f.bottom+$('#fb .actions').offsetHeight-innerHeight;if(n>0)scrollBy(0,Math.min(n,f.top-12))};
+ const need=()=>{const f=$('#fb .fb').getBoundingClientRect();return Math.max(0,Math.min(f.bottom+$('#fb .actions').offsetHeight-innerHeight,f.top-12))},top=document.body.classList.contains('doing')&&NAR.matches?0:$('#top').offsetHeight;
+ if(!ok&&$('#ob .ok').getBoundingClientRect().top-need()<top-4)$('#fb .verdict').insertAdjacentHTML('afterend',`<p class="ans_"><b class="green">${TICK} 正解 ${'ABCD'[x.ord.indexOf(0)]}</b>　<span class="en">${esc(q.o[0])}</span></p>`);
+ const n=need();if(n>0)scrollBy(0,n)};
 /* 跟讀:逐句播放,每句後面留時間給人唸 */
 const shadow=()=>{const q=Q.items[Q.i].q,c=q.ctx,ls=q.part==='qa'?[['F',q.q]]:c?.lines?c.lines:c?.talk?splitS(c.talk).map(t=>['F',t]):[['F',q.o[0]]],a=[];
  ls.forEach(([v,t])=>splitS(t).forEach(z=>a.push({t:z,v},{pause:900+z.length*75})));
@@ -118,7 +120,7 @@ const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} �
 const lens=a=>{const l=a.map(s=>s.q.length),x=Math.min(...l),y=Math.max(...l);return x===y?x:`${x} 到 ${y}`};
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */
 const setList=(key,parts,rec,h)=>{const p=parts.includes(TB[key])?TB[key]:rec.part,a=acc(p+(h?'2':'')),ss=drill(p,h),r=tipOf(PART[p],h),s=p===rec.part?rec:weakFirst(ss);
- return sideH(tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]})),`<div class="row between lh"><h2>${PART[p]}<span class="gray small">正式考 ${r[1]} 題，這裡每組 ${lens(ss)} 題${a.n?`。最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:''}</span></h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${nameOf(s.t).no} 組</button>${key==='listen'?'<button class="btn" data-a="go" data-h="listen/dict">聽寫 5 句</button>':''}</div></div>${tipH(PART[p],h)}
+ return sideH(tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]})),`<div class="row between lh"><h2><span class="de">${PART[p]}</span><span class="gray small">正式考 ${r[1]} 題，這裡每組 ${lens(ss)} 題${a.n?`。最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:''}</span></h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${nameOf(s.t).no} 組</button>${key==='listen'?'<button class="btn" data-a="go" data-h="listen/dict">聽寫 5 句</button>':''}</div></div>${tipH(PART[p],h,ss.some(x=>S.s[x.id]))}
  <ul class="list">${ss.map(x=>{const r=S.s[x.id],n=nameOf(x.t);return rowH(key+'/'+x.id,n.no,n.t,rsGet('s:'+x.id)?'<b>做到一半</b>':r?scoreH(r.c,r.t):'還沒做',x===s)}).join('')}</ul>`)};
 const opened=(key,id)=>{const s=SETS[id];if(s){TB[key]=s.part;setH(s.h)}return runSet(id)};
 const vListen=(id)=>{if(id==='dict')return startDict();if(id)return opened('listen',id);
@@ -132,8 +134,13 @@ const expand=s=>norm(s).replace(/\bcan't\b/g,'can not').replace(/\bcannot\b/g,'c
 const lcs=(a,b)=>{const m=a.length,n=b.length,t=Array.from({length:m+1},()=>new Uint16Array(n+1));for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)t[i][j]=a[i]===b[j]?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);
  const o=[];let i=0,j=0;while(i<m&&j<n){if(a[i]===b[j]){o.push(['=',a[i]]);i++;j++}else if(t[i+1][j]>=t[i][j+1])o.push(['-',a[i++]]);else o.push(['+',b[j++]])}while(i<m)o.push(['-',a[i++]]);while(j<n)o.push(['+',b[j++]]);return o};
 /* 把範文逐字列出,標出沒寫到(黃底)的字;另外列出多寫的字 */
-const diffH=(model,user)=>{const d=lcs(expand(model),expand(user)),hit=d.filter(x=>x[0]==='=').length,all=expand(model).length;
- return{rate:all?hit/Math.max(all,expand(user).length):0,html:`<span class="en diff">${d.map(([k,w])=>k==='='?esc(w):k==='-'?`<span class="miss">${esc(w)}</span>`:`<span class="extra">${esc(w)}</span>`).join(' ')}</span>`}};
+/* swap：句型翻譯用。前後子句對調也是對的，挑和使用者寫法最接近的那個順序來比 */
+const turns=s=>{const w=expand(s),o=[];s.split(',').slice(0,-1).reduce((a,x)=>{a+=expand(x).length;o.push(a);return a},0);
+ w.forEach((x,i)=>{if(i>1&&(/^(because|when|while|if|unless|until|before|after|since|although|though|despite|whenever|once)$/.test(x)&&w[i-1]!=='even'||x==='even'&&/^(if|though)$/.test(w[i+1])||x==='as'&&/^(soon|long)$/.test(w[i+1])))o.push(i)});return[...new Set(o)].map(i=>[...w.slice(i),...w.slice(0,i)])};
+const diffH=(model,user,swap)=>{const u=expand(user),m=expand(model),all=m.length,run=w=>{const d=lcs(w,u);return{d,hit:d.filter(x=>x[0]==='=').length}};let b=run(m),sw=false;
+ if(swap)turns(model).forEach(w=>{const x=run(w);if(x.hit>b.hit+1){b=x;sw=true}});
+ const{d,hit}=b,cap={i:'I'};model.split(/(?<=[.?!])\s+/).forEach(s=>s.split(/\s+/).slice(1).forEach(x=>{const y=x.replace(/[^A-Za-z']/g,'');if(/^[A-Z]/.test(y))cap[y.toLowerCase()]=y}));
+ return{sw,rate:all?hit/Math.max(all,expand(user).length):0,html:`<span class="en diff">${d.map(([k,w],i)=>[k,cap[w]||(i?w:w[0].toUpperCase()+w.slice(1))]).map(([k,w])=>k==='='?esc(w):k==='-'?`<span class="miss">${esc(w)}</span>`:`<span class="extra">${esc(w)}</span>`).join(' ')}</span>`}};
 const DLEG='<p class="gray small"><span class="diff"><span class="miss">黃底</span></span> 是範例有、你沒寫到的；<span class="diff"><span class="extra">紅色刪除線</span></span> 是你多寫的。</p>';
 
 /* ---------- 聽寫 ---------- */
@@ -152,7 +159,7 @@ const dCheck=()=>{if(D.done)return;const v=D.q[D.i],u=$('#dt').value;if(!u.trim(
 const nextOf=(all,st)=>all.find(x=>!st[x.id]?.n)||[...all].sort((a,b)=>st[a.id].d-st[b.id].d)[0];
 /* 寫作和口說的清單頁。ks：[代號, 名稱, 說明, 對應的題型攻略] */
 const outList=(key,ks,all_,st,right,foot,sub=()=>'')=>{const h=curH(),all=all_.filter(w=>w.h===h),cur=ks.some(x=>x[0]===TB[key])?TB[key]:ks[0][0],k=ks.find(x=>x[0]===cur),ls=all.filter(w=>w.k===cur),s=nextOf(ls,st);
- return sideH(tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]})),`<div class="row between lh"><h2>${k[1]}</h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${ls.indexOf(s)+1} 組</button></div></div><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h):''}
+ return sideH(tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]})),`<div class="row between lh"><h2 class="de">${k[1]}</h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${ls.indexOf(s)+1} 組</button></div></div><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h,ls.some(x=>st[x.id]?.n)):''}
  <ul class="list">${ls.map((w,i)=>{const n=nameOf(w.t,'');return rowH(key+'/'+w.id,i+1,n.t+sub(w),right(st[w.id]),w===s)}).join('')}</ul><p class="gray small foot">${foot}</p>`)};
 
 /* ---------- 寫作 ---------- */
@@ -183,8 +190,8 @@ const wCopy=id=>{const w=byId(WR,id),t=(S.w[id]?.x||'').trim();if(!t){toast('還
 const wsShow=()=>{const s=WS.w.S[WS.i];if(!s){doneW(WS.w.id,{c:WS.ok});return finish({t:WS.w.t,big:`${WS.ok}<small> / 5 句自評寫對</small>`,sub:'寫錯的句型，過幾天會再排到。',back:'write',backT:'回寫作'})}
  show(`${progH(WS.i,5,'write')}<p class="gray">翻成英文</p><h1 style="margin-bottom:14px">${esc(s[0])}</h1><p><span class="gray">用這個句型：</span><b>${esc(s[2])}</b></p>
  <textarea id="st" spellcheck="false" aria-label="輸入英文句子"></textarea><div id="fb" style="margin-top:16px"></div><div class="actions" id="sa"><button class="btn main big" data-a="wscheck" data-primary>對答案</button><span class="keys"><kbd>Enter</kbd> 對答案</span></div>`);$('#st').focus({preventScroll:true})};
-const wsCheck=()=>{const s=WS.w.S[WS.i],u=$('#st').value;if(!u.trim()){toast('先試著寫，寫一半也可以');return}const r=diffH(s[1],u);$('#st').disabled=true;
- $('#fb').innerHTML=`<div class="fb">${r.rate===1&&expand(u).length===expand(s[1]).length?'<p class="verdict green">和範例完全一樣</p>':`<p>${r.html}</p>${DLEG}`}<div class="row" style="flex-wrap:nowrap;margin-bottom:10px">${sayBtn(s[1])}<b class="en">${esc(s[1])}</b></div><p class="gray">寫法不只一種。重點看句型和時態有沒有對。</p></div>`;
+const wsCheck=()=>{const s=WS.w.S[WS.i],u=$('#st').value;if(!u.trim()){toast('先試著寫，寫一半也可以');return}const r=diffH(s[1],u,true);$('#st').disabled=true;
+ $('#fb').innerHTML=`<div class="fb">${r.rate===1&&expand(u).length===expand(s[1]).length?`<p class="verdict green">${r.sw?'寫對了，和範例只差前後對調':'和範例完全一樣'}</p>`:`<p>${r.html}</p>${DLEG}${r.sw?'<p class="gray small">你把前後兩段對調了，這樣也對，所以用你的順序來比。</p>':''}`}<div class="row" style="flex-wrap:nowrap;margin-bottom:10px">${sayBtn(s[1])}<b class="en">${esc(s[1])}</b></div><p class="gray">寫法不只一種。重點看句型和時態有沒有對。</p></div>`;
  $('#sa').innerHTML=`<button class="btn main big" data-a="wsok" data-v="1" data-primary>句型寫對了</button><button class="btn big" data-a="wsok" data-v="0">有寫錯</button>`};
 
 /* ---------- 口說 ---------- */

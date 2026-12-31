@@ -837,3 +837,42 @@ section>.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr))
 .meter:has(+.pc_){grid-template-columns:5.2em minmax(0,1fr) max-content}
 .pc_:empty{display:none}
 .cmp{margin-top:18px}
+
+/* 第十二輪 */
+.tip summary{cursor:pointer;color:var(--blue);min-height:44px;padding:9px 0}
+.ans_{margin:0 0 8px}
+/* 電腦：開始按鈕在標題右邊，不用捲動就按得到 */
+@media(min-width:821px){
+ .tdy .now_{position:relative}
+ .now_ .go1{position:absolute;top:28px;right:30px;bottom:auto;padding:0}
+ .now_:has(.go1) h2{padding-right:150px}
+}
+@media(max-width:820px){
+ /* 頁首：頁名、等級切換、返回鍵 */
+ .hd .brand span,.hdn .brand{display:none}
+ .hd #main>.ph h1,.hd #main>.ph .lvs,.hd #main>.back,.hd #main>.topn{position:absolute;top:0;height:59px;margin:0;padding:0;display:flex;align-items:center;z-index:16}
+ .hd #main>.ph h1{left:66px;font-size:var(--s3);line-height:1}
+ .hdn #main>.ph h1,.hd #main>.back,.hd #main>.topn{left:16px}
+ .hd #main>.ph .lvs,.hd #main>.topn{right:112px}
+ .hd #main>.ph .lvs{top:9px;height:42px}
+ .hd #main>.ph .lvs button{min-height:40px;padding:4px 10px}
+ .hd #main>.ph:not(:has(.sub)){display:contents}
+ .hd #main>.topn :is(.back,a),.hd #main>.back,.hd #main>.ph :is(h1,button){white-space:nowrap;flex:none}
+ .hd #main>.topn a{padding:4px 10px}
+ .hd #main>.topn{gap:8px}
+ .hd.finding #main>:is(.ph,.back,.topn){visibility:hidden}
+ /* 今天：只有目前這一步有說明，做到一半的也留著 */
+ .now_ .path li:not(.now) a>span:first-child>.gray:not(:has(b)){display:none}
+ .now_ .path li:not(.now) a{min-height:50px;padding:7px 0}
+ .now_ .path li:not(.now) .dot{top:7px}
+ .now_ .path li:not(.now):not(:last-child)::before{top:43px}
+ /* 重點：開關只留一顆 */
+ .coverbar{gap:8px}
+ .coverbar .seg [data-v=""]{display:none}
+ .coverbar .seg [data-v=""]+button{border-left:0}
+ .coverbar .seg button{padding:8px 11px}
+ /* 文法清單：先做的那一課才有說明 */
+ .les li:not(:has(.nx)) small{display:none}
+ .les a{min-height:52px}
+ #main>.lsa>.btn:not(.main){flex:0 0 60px;padding:12px 0}
+}
