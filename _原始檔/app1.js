@@ -148,6 +148,16 @@ loadMy();
 /* 做到一半的練習。手機切走 App 時網頁可能被關掉，回來要能接著做。只記最近一組，隔天以後就不接 */
 const rsGet=k=>S.rs&&S.rs.k===k&&tnum()-S.rs.d<=1?S.rs:null;
 const rsSet=(k,x)=>{S.rs={k,d:tnum(),...x};save()};
+/* 做到一半的那一組：名稱、做了幾題、怎麼接回去。模擬考做到一半也算 */
+const rsInfo=()=>{const r=S.rs&&tnum()-S.rs.d<=1?S.rs:null;
+ if(r){const[k,x]=r.k.split(':'),l=r.q&&k!=='w'?r.q.map(y=>y[2]):r.a||[],n=k==='w'?r.at:l.filter(y=>y!=null).length,m=k==='w'?r.q.length:l.length,go_=h=>`data-a="go" data-h="${h}"`;
+  if(n&&n<=m){if(k==='s'&&SETS[x])return{h:(LP.includes(SETS[x].part)?'listen/':'read/')+x,t:SETS[x].t,n,m,b:go_((LP.includes(SETS[x].part)?'listen/':'read/')+x)};
+   if(k==='g'){const[i,j]=x.split('.');return G[i]&&{h:'grammar/'+i,t:G[i].t,n,m,b:`data-a="gquiz" data-i="${i}" data-k="${j}"`}}
+   if(k==='mix')return{h:'grammar/mix',t:'文法混合 10 題',n,m,b:go_('grammar/mix')};
+   if(k==='w')return{h:'vocab/'+x,t:x==='new'?'學新單字':'複習單字',n,m,b:go_('vocab/'+x)}}}
+ const c=S.cur||S.cw,X=c&&(EX[c.id]||OX[c.id]);return X?{h:'mock/'+c.id,t:X.t,b:`data-a="go" data-h="mock/${c.id}"`}:null};
+/* today：首頁的步驟裡已經看得到的，就不再重複 */
+const rsH=today_=>{const r=rsInfo();return!r||(today_&&plan().some(s=>!s.done&&stepHash(s)===r.h))?'':`<div class="notice act go_"><p><b>做到一半</b>　${esc(r.t)}${r.m?`，做了 ${r.n} / ${r.m} 題`:''}</p><button class="btn sm main" ${r.b}>接著做</button></div>`};
 const rsEnd=k=>{if(S.rs?.k===k){S.rs=null;save()}};
 const day=()=>S.d[today()]||(S.d[today()]={sec:0,plan:null});
 /* 今天的累計：n 新學的字、v 複習的字、q 做的題目、c 答對的題目 */
@@ -196,14 +206,23 @@ let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;cl
 const main=()=>$('#main');
 const popOff=()=>{$('#pop').hidden=true;$$('.tw.on,.gl.on').forEach(e=>e.classList.remove('on'))};
 const show=(html,keep)=>{main().innerHTML=html;popOff();findOff();if(!keep)scrollTo(0,0);nav();
- const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);document.body.classList.toggle('home',cx==='today');awake(on)};
+ const on=!!P||!!$('.prog,.exambar,[data-do]',main());document.body.classList.toggle('doing',on);document.body.classList.toggle('home',cx==='today');LEAF=on||!!$('.fin',main());awake(on)};
 /* 做題時不要讓手機螢幕自己關掉，關掉聽力就斷了 */
 let WL=null,wlOn=false;
 const awake=async on=>{wlOn=on;if(!on){WL?.release().catch(()=>{});WL=null;return}if(WL||!navigator.wakeLock||document.hidden)return;try{const l=await navigator.wakeLock.request('screen');if(!wlOn||WL)return l.release();WL=l;l.addEventListener('release',()=>{if(WL===l)WL=null})}catch(e){}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wlOn)awake(true)});
 /* 第三個參數：這一頁是在練習，手機上收起底部選單 */
-const backBtn=(h,t,on)=>`<button class="back" ${on?'data-do':''} data-a="go" data-h="${h}">${IC.back}${t}</button>`;
-const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+const backBtn=(h,t,on)=>`<button class="back" ${on?'data-do':''} data-a="go" data-h="${ORG||h}">${IC.back}${ORG?orgT():t}</button>`;
+/* 從哪一頁進來做練習，離開就回那一頁。ORG 是最近看過的主要頁面 */
+const MAINP=/^(today|progress|practice|exam|how|vocab(\/my)?|listen|read|grammar|write|speak|errors|mock|notes(\/\w+)?)$/;
+let ORG='',LEAF=false;
+const orgT=()=>({practice:'練習',notes:'重點',mock:'考試'}[ORG.split('/')[0]]||TT[ORG.split('/')[0]]);
+/* 練習和練習之間不留上一頁，手機按「返回」會直接回到原本的頁面，不會又開始同一組 */
+const go=h=>{if(location.hash==='#'+h)route();else if(LEAF)location.replace('#'+h);else location.hash=h};
+/* 練習上方：離開、進度條、第幾題。fix：一定要回指定的那一頁 */
+const progH=(i,n,h,fix)=>`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="${fix?h:ORG||h}">${IC.back}離開</button><div class="bar"><i style="width:${i/n*100}%"></i></div><span>${i+1} / ${n}</span></div>`;
+/* 只在手機出現、只在電腦出現的字 */
+const two=(d,m)=>`<span class="de">${d}</span><span class="mo">${m}</span>`;
 const boxes=b=>`<span class="boxes" role="img" aria-label="熟悉度 ${b} / 6">${[1,2,3,4,5,6].map(i=>`<i class="${i<=b?'on':''}"></i>`).join('')}</span>`;
 
 /* ---------- 單字排程 ---------- */
@@ -301,7 +320,7 @@ const stepHash=s=>({diag:'mock/diag',review:'vocab/review',new:'vocab/new',err:'
 const markStep=(k,id)=>{const p=plan(),x=p.find(s=>!s.done&&s.k===k&&(id==null||String(s.id)===String(id)));if(x){x.done=1;save()}};
 const nextStep=()=>plan().find(s=>!s.done);
 /* 每個練習結束都用同一個收尾畫面 */
-const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextStep(),left=plan().filter(s=>!s.done).length;
- show(`<section class="panel fin"><h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}<p class="gray">${sub}</p></section>${body}
- <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>下一步：${esc(n.t)}</button>`:`<button class="btn main big" data-a="go" data-h="today" data-primary>今天的進度完成，回首頁</button>`}
- <button class="btn" data-a="go" data-h="${back}">${backT}</button>${n?`<span class="gray small">今天還有 ${left} 步</span>`:''}</div>`)};
+const finish=({t,big,sub='',body='',back,backT})=>{hush();P=null;const n=nextStep(),p=plan(),dn=p.filter(s=>s.done).length,own=back.includes('/')||!ORG,bh=own?back:ORG,bt=own?backT:'回'+orgT();
+ show(`<section class="panel fin"><h1>${t}</h1>${big?`<p class="score">${big}</p>`:''}${sub?`<p class="gray">${sub}</p>`:''}${p.length?`<div class="tdp"><div class="bar"><i class="${n?'':'g1'}" style="width:${dn/p.length*100}%"></i></div><span>${n?`今天做完 ${dn} / ${p.length} 步`:'今天的練習都做完了'}</span></div>`:''}</section>${body}
+ <div class="actions">${n?`<button class="btn main big" data-a="go" data-h="${stepHash(n)}" data-primary>下一步：${esc(n.t)}</button>`:`<button class="btn main big" data-a="go" data-h="today" data-primary>回今天</button>`}
+ ${!n&&bh==='today'?'':`<button class="btn" data-a="go" data-h="${bh}">${bt}</button>`}</div>`)};

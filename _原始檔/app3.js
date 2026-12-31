@@ -48,7 +48,7 @@ const startQ=(items,o)=>{const r=o.key&&rsGet(o.key),old=r&&r.q.every(x=>QX[x[0]
  Q={items:it,i:k<0?it.length:k,ok:it.filter(x=>x.a!=null&&x.ord[x.a]===0).length,...o};if(old&&k>0)toast(`接著上次，從第 ${k+1} 題繼續`);qShow()};
 const qSave=()=>{if(Q.key)rsSet(Q.key,{q:Q.items.map(x=>[x.q.id,x.ord,x.a])})};
 const qShow=()=>{const x=Q.items[Q.i];if(!x){if(Q.key)rsEnd(Q.key);return Q.end(Q)}const q=x.q,L=isL(q),s=q.set&&SETS[q.set],cont=sameCtx(Q.items[Q.i-1]?.q,q),n=Q.items.filter((y,k)=>k>=Q.i&&sameCtx(q,y.q)).length;
- const bar=`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="${Q.back}">${IC.back}離開</button><div class="bar"><i style="width:${Q.i/Q.items.length*100}%"></i></div><span>${Q.i+1} / ${Q.items.length}</span></div>`;
+ const bar=progH(Q.i,Q.items.length,Q.back,Q.back.includes('/'));
  x.t=0;let h=bar;
  if(L){h+=`<div id="stg">${stage(['盲聽','作答','看稿找線索','跟讀'],0)}</div>${L&&(cont||n>1)?`<p class="gray">${cont?'同一段錄音，這題只播題目。想再聽整段就按「再聽一次」。':`這段錄音有 ${n} 題，稿子在最後一題做完後才會出現。`}</p>`:''}${ctxH(q)}
   <div class="player"><button class="btn main" data-a="qplay">${IC.play}再聽一次</button><button class="btn" data-a="qplay" data-r=".72">慢速</button><span class="st" id="pst">播放中</span></div>
@@ -68,7 +68,11 @@ const qPick=k=>{const x=Q.items[Q.i];if(!x||x.a!=null)return;x.a=k;const q=x.q,o
 const shadow=()=>{const q=Q.items[Q.i].q,c=q.ctx,ls=q.part==='qa'?[['F',q.q]]:c?.lines?c.lines:c?.talk?splitS(c.talk).map(t=>['F',t]):[['F',q.o[0]]],a=[];
  ls.forEach(([v,t])=>splitS(t).forEach(z=>a.push({t:z,v},{pause:900+z.length*75})));
  const g=$('#stg');if(g)g.innerHTML=stage(['盲聽','作答','看稿找線索','跟讀'],3);toast('每句播完會停一下，換你大聲唸');speak(a,{rate:.9})};
-const wrongBody=items=>{const w=items.filter(x=>x.a!=null&&x.ord[x.a]!==0);return w.length?`<section><h2>答錯的 ${w.length} 題已放進錯題本，明天會再考</h2></section>`:''};
+/* 題目的第一句，清單用 */
+const stemT=q=>esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'').replace(/_{3}/g,'＿＿')).slice(0,90));
+/* 做完一組：答錯的一題一列，點開看解說。答對的收在下面 */
+const wrongBody=items=>{const w=items.filter(x=>x.a!=null&&x.ord[x.a]!==0),k=items.filter(x=>x.a!=null&&x.ord[x.a]===0),li=x=>`<li><details class="ed"><summary class="it"><span class="t"><b class="${x.ord[x.a]?'red':'green'}">${x.ord[x.a]?CROSS:TICK}</b> <span class="en">${stemT(x.q)}</span></span><span class="r"></span></summary><div class="edx">${qFull(x.q,x.ord[x.a])}</div></details></li>`;
+ return`${w.length?`<section><h2>答錯的 ${w.length} 題</h2><p class="gray">點開看解說。已放進錯題本，明天會再考。</p><ul class="list one">${w.map(li).join('')}</ul></section>`:''}${k.length?`<section><details class="okd"><summary>答對的 ${k.length} 題</summary><ul class="list one">${k.map(li).join('')}</ul></details></section>`:''}`};
 const setDone=(id,c,n)=>{const r=S.s[id]||(S.s[id]={n:0});r.n++;r.c=c;r.t=n;r.d=tnum();save();markStep('set',id)};
 const runSet=id=>{const s=SETS[id];if(!s||s.use!=='drill')return go('today');const b=isL(s)?'listen':'read';
  if(s.part==='clz'||s.part==='rc')return gStart(s);
@@ -78,11 +82,11 @@ const startG=(i,k)=>{const g=G[i];startQ(g.q.slice(k*6,k*6+6),{key:`g:${i}.${k}`
 const startMix=()=>{const ls=G.filter(g=>S.g[g.i]),pool=ls.length>=4?ls:G,w=q=>{const r=S.q[q.id];return(!r?1:r.ok?2+r.n*.1+r.d/1e6:0)+Math.random()*.5};
  let qs=[];for(let r=0;qs.length<10&&r<4;r++)shuffle(pool).forEach(g=>{const q=[...g.q].filter(q=>!qs.includes(q)).sort((a,b)=>w(a)-w(b))[0];if(q&&qs.length<10)qs.push(q)});
  startQ(shuffle(qs),{key:'mix',back:'grammar',lesson:1,end:x=>{const r=S.s.mix||(S.s.mix={n:0});r.n++;r.d=tnum();save();markStep('mix');const bad=[...new Set(x.items.filter(y=>y.ord[y.a]!==0).map(y=>y.q.g))];
-  finish({t:'混合練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,sub:'答錯的題目已放進錯題本，明天會再考。',body:bad.length?`<section><h2>該回去看的課</h2><ul class="list">${bad.map(g=>`<li><a href="#grammar/${g}"><span class="t">${g+1}. ${G[g].t}<small>${enH(G[g].s)}</small></span></a></li>`).join('')}</ul></section>`:'',back:'grammar',backT:'回文法'})}})};
+  finish({t:'混合練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,body:wrongBody(x.items)+(bad.length?`<section><h2>該回去看的課</h2><ul class="list">${bad.map(g=>`<li><a href="#grammar/${g}"><span class="t">${g+1}. ${G[g].t}<small>${enH(G[g].s)}</small></span></a></li>`).join('')}</ul></section>`:''),back:'grammar',backT:'回文法'})}})};
 
 /* ---------- 一篇文章多題 ---------- */
 let P=null;
-const gStart=s=>{const r=rsGet('s:'+s.id),old=r?.ord?.length===s.q.length;P={s,ord:old?r.ord:s.q.map(()=>shuffle([0,1,2,3])),a:old?[...r.a]:s.q.map(()=>null),shown:false,cur:0};
+const gStart=s=>{const r=rsGet('s:'+s.id),old=r?.ord?.length===s.q.length;P={s,v:'p',y:{},ord:old?r.ord:s.q.map(()=>shuffle([0,1,2,3])),a:old?[...r.a]:s.q.map(()=>null),shown:false,cur:0};
  if(old){P.cur=Math.max(0,P.a.indexOf(null));toast('上次選的答案還在，接著做')}else P.t0=Date.now();gShow()};
 /* 從打開到對答案的時間。接著上次做的不算 */
 const gLim=s=>s.h?(s.part==='clz'?5:8):s.part==='clz'?4:s.H.includes('長文')?7:5;
@@ -95,20 +99,27 @@ const czShow=keep=>{const s=P.s,i=P.cur,q=s.q[i],left=P.a.filter(a=>a==null).len
  show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">先把整篇讀過一遍，再一格一格選。想改哪一格，就按文章裡的那一格。</p><div class="split"><div class="lft">${czPass()}</div><div class="czo"><p class="stem"><b>第 (${i+1}) 格</b></p><div id="ob" class="${g2(q)}">${optsH(q,P.ord[i],P.a[i],{act:'czpick'})}</div></div></div>
  <div class="actions"><button class="btn big ${left?'':'main'}" data-a="gcheck" data-primary>對答案</button><span class="gray">${left?`還有 ${left} 格沒填`:'都填好了'}</span><span class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選答案</span></div>`,keep);
  if(keep&&innerWidth<1080){const r=$('.cz.on').getBoundingClientRect();if(r.top<0||r.bottom>$('.czo').getBoundingClientRect().top-8)scrollBy(0,r.top-90)}};
-const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">每個英文字都可以點開看意思，看不懂整句就按「看中文」。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1,zh:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):guessH(q.id)}</section>`}).join('')}</div></div>
+const czDone=()=>{const s=P.s;show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">每個英文字都可以點開看意思，看不懂整句就按文章右上角的「看中文」。</p><div class="split"><div class="lft">${passageH(s,{fill:1,gloss:1,zh:1})}</div><div class="czr">${s.q.map((q,i)=>{const a=P.ord[i][P.a[i]];return`<section><p><b>(${i+1})</b> <b class="en green">${TICK} ${esc(q.o[0])}</b>${a?`　<span class="red">${CROSS} 你選 <span class="en">${esc(q.o[a])}</span></span>`:''}</p><p>${esc(q.e)}</p>${a?whyH(q.id):guessH(q.id)}</section>`}).join('')}</div></div>
  <div class="actions"><button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.c} / ${s.q.length} 題答對</b>${gTime()}</div>`,true)};
 const gShow=keep=>{const s=P.s,sh=P.shown;if(s.part==='clz')return sh?czDone():czShow(keep);
- show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'每個英文字都可以點開看意思，看不懂整句就按「看中文」。':`先看題目再讀文章，建議 ${gLim(s)} 分鐘內完成。`}</p><div class="split"><div class="lft">${passageH(s,{gloss:sh,zh:sh})}</div><div>
+ const left=P.a.filter(a=>a==null).length;
+ show(`${backBtn('read','閱讀')}<h1>${s.t}</h1><p class="lead">${sh?'每個英文字都可以點開看意思，看不懂整句就按文章右上角的「看中文」。':`先看題目再讀文章，建議 ${gLim(s)} 分鐘內完成。`}</p>
+ <div class="seg vt" role="group" aria-label="看文章或題目">${[['p','文章'],['q',`題目 <span id="gn">${sh?P.c:s.q.length-left} / ${s.q.length}</span>`]].map(([v,t])=>`<button data-a="gview" data-v="${v}" aria-pressed="${P.v===v}">${t}</button>`).join('')}</div>
+ <div class="split vs" data-v="${P.v}"><div class="lft">${passageH(s,{gloss:sh,zh:sh})}</div><div class="qs">
  ${s.q.map((q,i)=>`<section id="q${i}"><p class="stem en"><b>${i+1}.</b> ${sh?glossH(q.q):esc(q.q)}</p>${optsH(q,P.ord[i],P.a[i],{shown:sh,act:'gpick',id:i})}${sh?`<p>${P.ord[i][P.a[i]]===0?`<b class="green">${TICK} 答對</b>`:`<b class="red">${CROSS} 答錯</b>`}　${esc(q.e)}</p>${P.ord[i][P.a[i]]===0?guessH(q.id):whyH(q.id)}`:''}</section>`).join('')}</div></div>
- <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.a.filter((a,i)=>P.ord[i][a]===0).length} / ${s.q.length} 題答對</b>${gTime()}`:`<button class="btn main big" data-a="gcheck" data-primary>對答案</button><span class="gray" id="gleft">還有 ${P.a.filter(a=>a==null).length} 題沒答</span>`}</div>`,sh)};
-const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}$('#q'+m).scrollIntoView({block:'center'});return}
- P.shown=true;if(P.t0)P.sec=Math.round((Date.now()-P.t0)/1000);rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
+ <div class="actions">${sh?`<button class="btn main big" data-a="gend" data-primary>看完解說，繼續</button><b>${P.c} / ${s.q.length} 題答對</b>${gTime()}`:`<button class="btn main big toq" data-a="gview" data-v="q">讀完了，看題目</button><button class="btn big ${left?'':'main'} chk" data-a="gcheck" data-primary>對答案</button><span class="gray chk" id="gleft">${left?`還有 ${left} 題沒答`:'都答完了'}</span>`}</div>`,sh)};
+/* 窄畫面：文章和題目分開看，各自記住看到哪裡 */
+const gView=v=>{if(!P||P.v===v)return;P.y[P.v]=scrollY;P.v=v;$('.split').dataset.v=v;$$('.vt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+ const t=$('.vt').offsetParent?$('.split').getBoundingClientRect().top+scrollY-$('.vt').offsetHeight-12:0;scrollTo(0,P.y[v]??Math.min(scrollY,t))};
+const gCheck=()=>{const m=P.a.findIndex(a=>a==null);if(m>=0){toast(`第 ${m+1} 題還沒答`);if(P.s.part==='clz'){P.cur=m;return gShow(true)}gView('q');$('#q'+m).scrollIntoView({block:'center'});return}
+ P.shown=true;P.v='q';P.y={};if(P.t0)P.sec=Math.round((Date.now()-P.t0)/1000);rsEnd('s:'+P.s.id);P.s.q.forEach((q,i)=>record(q,P.ord[i][P.a[i]]===0));P.c=P.a.filter((a,i)=>P.ord[i][a]===0).length;setDone(P.s.id,P.c,P.s.q.length);gShow();scrollTo(0,0)};
 
 /* ---------- 聽力、閱讀清單 ---------- */
+const lens=a=>{const l=a.map(s=>s.q.length),x=Math.min(...l),y=Math.max(...l);return x===y?x:`${x} 到 ${y}`};
 /* 一次只看一種題型：分頁籤 → 怎麼做 → 題組 */
 const setList=(key,parts,rec,h)=>{const p=parts.includes(TB[key])?TB[key]:rec.part,a=acc(p+(h?'2':'')),ss=drill(p,h),r=tipOf(PART[p],h),s=p===rec.part?rec:weakFirst(ss);
- return sideH(tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]})),`<div class="row between" style="margin:0 0 12px"><h2 style="margin:0">${PART[p]}<span class="gray small" style="font-weight:400">　正式考 ${r[1]} 題${a.n?`，最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:''}</span></h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${s.t.replace(/^中高級/,'')}</button>${key==='listen'?'<button class="btn" data-a="go" data-h="listen/dict">聽寫 5 句</button>':''}</div></div>${tipH(PART[p],h)}
- <ul class="list">${ss.map(s=>{const r=S.s[s.id];return`<li><a href="#${key}/${s.id}"><span class="t">${s.t.replace(/^中高級/,'')}</span><span class="r">${r?scoreH(r.c,r.t):`${s.q.length} 題`}</span></a></li>`}).join('')}</ul>`)};
+ return sideH(tabsH(key,p,parts.map(x=>{const d=drill(x,h);return[x,PART[x],`${d.filter(s=>S.s[s.id]).length} / ${d.length}`]})),`<div class="row between lh"><h2>${PART[p]}<span class="gray small">正式考 ${r[1]} 題，這裡每組 ${lens(ss)} 題${a.n?`。最近 ${a.n} 題答對 <b class="${a.v>=80?'green':''}">${a.v}%</b>`:''}</span></h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${nameOf(s.t).no} 組</button>${key==='listen'?'<button class="btn" data-a="go" data-h="listen/dict">聽寫 5 句</button>':''}</div></div>${tipH(PART[p],h)}
+ <ul class="list">${ss.map(x=>{const r=S.s[x.id],n=nameOf(x.t);return rowH(key+'/'+x.id,n.no,n.t,rsGet('s:'+x.id)?'<b>做到一半</b>':r?scoreH(r.c,r.t):'還沒做',x===s)}).join('')}</ul>`)};
 const opened=(key,id)=>{const s=SETS[id];if(s){TB[key]=s.part;setH(s.h)}return runSet(id)};
 const vListen=(id)=>{if(id==='dict')return startDict();if(id)return opened('listen',id);
  const h=curH(),ps=h?LP2:LP,s=weakFirst(ps.flatMap(p=>drill(p,h)));
@@ -129,7 +140,7 @@ const DLEG='<p class="gray small"><span class="diff"><span class="miss">黃底</
 let D=null;
 const startDict=()=>{const k=V.filter(v=>vs(v.i)&&v.plain.split(' ').length<=11),pool=k.length>=5?k:V.slice(0,40).filter(v=>v.plain.split(' ').length<=9);D={q:shuffle(pool).slice(0,5),i:0,r:[]};dShow()};
 const dShow=()=>{const v=D.q[D.i];if(!v){S.s.dict={n:(S.s.dict?.n||0)+1,d:tnum()};save();markStep('dict');const a=Math.round(D.r.reduce((x,y)=>x+y,0)/D.r.length*100);return finish({t:'聽寫完成',big:`${a}<small>% 的字寫對</small>`,sub:'聽不出來的多半是連音和弱讀的小字（a、the、to、of）。',back:'listen',backT:'回聽力'})}
- D.done=false;show(`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="listen">${IC.back}離開</button><div class="bar"><i style="width:${D.i*20}%"></i></div><span>${D.i+1} / 5</span></div><h1>聽一句，寫一句</h1><p class="lead">可以重播幾次，標點和大小寫不用在意。</p>
+ D.done=false;show(`${progH(D.i,5,'listen')}<h1>聽一句，寫一句</h1><p class="lead">可以重播幾次，標點和大小寫不用在意。</p>
  <div class="player"><button class="btn main" data-a="say" data-t="${esc(v.plain)}">${IC.play}再聽一次</button><button class="btn" data-a="say" data-t="${esc(v.plain)}" data-r=".7">慢速</button></div>
  <textarea id="dt" aria-label="寫下聽到的句子" spellcheck="false" autocapitalize="off"></textarea><div id="fb" style="margin-top:16px"></div><div class="actions" id="da"><button class="btn main big" data-a="dcheck" data-primary>對答案</button><span class="keys"><kbd>Enter</kbd> 對答案</span></div>`);
  $('#dt').focus({preventScroll:true});speak([{t:v.plain,v:D.i%2?'M':'F'}])};
@@ -140,15 +151,15 @@ const dCheck=()=>{if(D.done)return;const v=D.q[D.i],u=$('#dt').value;if(!u.trim(
 /* 清單頁的主要按鈕：先做還沒練過的，都練過就挑最久沒練的 */
 const nextOf=(all,st)=>all.find(x=>!st[x.id]?.n)||[...all].sort((a,b)=>st[a.id].d-st[b.id].d)[0];
 /* 寫作和口說的清單頁。ks：[代號, 名稱, 說明, 對應的題型攻略] */
-const outList=(key,ks,all_,st,right,sub=()=>'')=>{const h=curH(),all=all_.filter(w=>w.h===h),cur=ks.some(x=>x[0]===TB[key])?TB[key]:ks[0][0],k=ks.find(x=>x[0]===cur),ls=all.filter(w=>w.k===cur),s=nextOf(ls,st),nt=t=>t.replace(/^中高級/,'');
- return sideH(tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]})),`<div class="row between" style="margin:0 0 6px"><h2 style="margin:0">${k[1]}</h2><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始：${nt(s.t)}</button></div><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h):''}
- <ul class="list">${ls.map(w=>`<li><a href="#${key}/${w.id}"><span class="t">${nt(w.t)}${sub(w)}</span><span class="r">${right(st[w.id])}</span></a></li>`).join('')}</ul>`)};
+const outList=(key,ks,all_,st,right,foot,sub=()=>'')=>{const h=curH(),all=all_.filter(w=>w.h===h),cur=ks.some(x=>x[0]===TB[key])?TB[key]:ks[0][0],k=ks.find(x=>x[0]===cur),ls=all.filter(w=>w.k===cur),s=nextOf(ls,st);
+ return sideH(tabsH(key,cur,ks.map(([c,t])=>{const l=all.filter(w=>w.k===c);return[c,t,`${l.filter(w=>st[w.id]?.n).length} / ${l.length}`]})),`<div class="row between lh"><h2>${k[1]}</h2><div class="row"><button class="btn main" data-a="go" data-h="${key}/${s.id}" data-primary>開始第 ${ls.indexOf(s)+1} 組</button></div></div><p class="gray">${k[2]}</p>${k[3]?tipH(k[3],h):''}
+ <ul class="list">${ls.map((w,i)=>{const n=nameOf(w.t,'');return rowH(key+'/'+w.id,i+1,n.t+sub(w),right(st[w.id]),w===s)}).join('')}</ul><p class="gray small foot">${foot}</p>`)};
 
 /* ---------- 寫作 ---------- */
 let WS=null;
 const doneW=(id,x={})=>{const r=S.w[id]||(S.w[id]={n:0});r.n++;r.d=tnum();Object.assign(r,x);save();markStep('write',id)};
 const vWrite=id=>{
- if(!id){const h=curH();return show(`${ph(1)}<p class="lead">正式考試 ${h?50:40} 分鐘、2 題，80 分通過。${h?'':'先練句子，再練段落，最後寫作文。'}<a href="#notes/${h?'wsent2':'wsent'}">萬用句型</a></p>${outList('write',h?[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','引導寫作','考試第二部分，佔 60%，150 到 180 字。題目給兩個重點，兩點都要回答。','引導寫作']]:[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','英文作文','考試第二部分，佔 60%，約 120 字（8 至 12 句）。','英文作文']],WR,S.w,r=>r?.n?`練過 ${r.n} 次`:r?.x?'有草稿':'還沒做')}`)}
+ if(!id){const h=curH();return show(`${ph(1)}${outList('write',h?[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','引導寫作','考試第二部分，佔 60%，150 到 180 字。題目給兩個重點，兩點都要回答。','引導寫作']]:[['sent','句型翻譯','先練單句。每組一個重點句型，5 句。'],['pass','中譯英','考試第一部分，佔 40%。','中譯英'],['essay','英文作文','考試第二部分，佔 60%，約 120 字（8 至 12 句）。','英文作文']],WR,S.w,r=>r?.n?`練過 ${r.n} 次`:r?.x?'<b>有草稿</b>':'還沒做',`正式考試 ${h?50:40} 分鐘、2 題，80 分通過。寫之前可以先看<a href="#notes/${h?'wsent2':'wsent'}">寫作句型</a>。`)}`)}
  const w=byId(WR,id);if(!w||!['sent','pass','essay'].includes(w.k))return go('write');TB.write=w.k;setH(w.h);
  if(w.k==='sent'){WS={w,i:0,ok:0};return wsShow()}
  const r=S.w[id]||{},es=w.k==='essay';
@@ -170,7 +181,7 @@ const wCopy=id=>{const w=byId(WR,id),t=(S.w[id]?.x||'').trim();if(!t){toast('還
  const s=`請依全民英檢${w.h?'中高級':'中級'}寫作的評分標準（0 到 5 級分，看內容、組織、文法、用字、拼字標點），用繁體中文批改我的${w.k==='essay'||w.k==='me'?(w.h?'引導寫作（150 到 180 字）':'英文作文'):'中譯英'}。\n\n請給我：\n1. 估計幾級分，以及理由\n2. 逐句列出錯誤：原句 → 改法 → 為什麼\n3. 最該先改進的 2 件事\n4. 保留我的原意，改寫成 4 到 5 級分的版本\n\n題目：${w.C}\n\n我的答案：\n${t}`;
  navigator.clipboard?.writeText(s).then(()=>toast('已複製，貼到 Claude 對話就可以批改'),()=>toast('複製失敗，請手動選取文字'))};
 const wsShow=()=>{const s=WS.w.S[WS.i];if(!s){doneW(WS.w.id,{c:WS.ok});return finish({t:WS.w.t,big:`${WS.ok}<small> / 5 句自評寫對</small>`,sub:'寫錯的句型，過幾天會再排到。',back:'write',backT:'回寫作'})}
- show(`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="write">${IC.back}離開</button><div class="bar"><i style="width:${WS.i*20}%"></i></div><span>${WS.i+1} / 5</span></div><p class="gray">翻成英文</p><h1 style="margin-bottom:14px">${esc(s[0])}</h1><p><span class="gray">用這個句型：</span><b>${esc(s[2])}</b></p>
+ show(`${progH(WS.i,5,'write')}<p class="gray">翻成英文</p><h1 style="margin-bottom:14px">${esc(s[0])}</h1><p><span class="gray">用這個句型：</span><b>${esc(s[2])}</b></p>
  <textarea id="st" spellcheck="false" aria-label="輸入英文句子"></textarea><div id="fb" style="margin-top:16px"></div><div class="actions" id="sa"><button class="btn main big" data-a="wscheck" data-primary>對答案</button><span class="keys"><kbd>Enter</kbd> 對答案</span></div>`);$('#st').focus({preventScroll:true})};
 const wsCheck=()=>{const s=WS.w.S[WS.i],u=$('#st').value;if(!u.trim()){toast('先試著寫，寫一半也可以');return}const r=diffH(s[1],u);$('#st').disabled=true;
  $('#fb').innerHTML=`<div class="fb">${r.rate===1&&expand(u).length===expand(s[1]).length?'<p class="verdict green">和範例完全一樣</p>':`<p>${r.html}</p>${DLEG}`}<div class="row" style="flex-wrap:nowrap;margin-bottom:10px">${sayBtn(s[1])}<b class="en">${esc(s[1])}</b></div><p class="gray">寫法不只一種。重點看句型和時態有沒有對。</p></div>`;
@@ -186,7 +197,7 @@ let CD=null;const countdown=(sec,el,end)=>{clearInterval(CD);const t=Date.now()+
 const doneS=id=>{const r=S.sp[id]||(S.sp[id]={n:0});r.n++;r.d=tnum();save();markStep('speak',id)};
 let K=null;
 const vSpeak=id=>{
- if(!id){const h=curH();return show(`${ph(1)}<p class="lead">正式考試約 15 分鐘、${h?10:13} 題，對著麥克風錄音，80 分通過。錄音只留在這個畫面，離開就清除。<a href="#notes/${h?'ssent2':'ssent'}">萬用句型</a></p>${outList('speak',h?[['ans','回答問題','考試第一部分，8 題。前 4 題各 15 秒，後 4 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第二部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述'],['disc','申述','考試第三部分，1 題。準備 90 秒，說出看法和理由 90 秒，準備時可以寫筆記。','申述']]:[['read','朗讀短文','考試第一部分，2 篇。看 1 分鐘，2 分鐘內唸完。','朗讀短文'],['ans','回答問題','考試第二部分，10 題。題目播兩次，第 1–5 題各 15 秒，第 6–10 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第三部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述']],SP,S.sp,r=>r?`練過 ${r.n} 次`:'還沒做',w=>w.k==='read'?`<small class="en">${esc(w.P.split(' ').slice(0,7).join(' '))} …</small>`:w.k==='disc'?`<small>${esc(w.Z)}</small>`:'')}`)}
+ if(!id){const h=curH();return show(`${ph(1)}${outList('speak',h?[['ans','回答問題','考試第一部分，8 題。前 4 題各 15 秒，後 4 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第二部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述'],['disc','申述','考試第三部分，1 題。準備 90 秒，說出看法和理由 90 秒，準備時可以寫筆記。','申述']]:[['read','朗讀短文','考試第一部分，2 篇。看 1 分鐘，2 分鐘內唸完。','朗讀短文'],['ans','回答問題','考試第二部分，10 題。題目播兩次，第 1–5 題各 15 秒，第 6–10 題各 30 秒。','回答問題'],['desc','看圖敘述','考試第三部分，1 題。看圖 30 秒，回答 90 秒。','看圖敘述']],SP,S.sp,r=>r?`練過 ${r.n} 次`:'還沒做',`正式考試約 15 分鐘、${h?10:13} 題，對著麥克風錄音，80 分通過。這裡的錄音離開畫面就清除。說之前可以先看<a href="#notes/${h?'ssent2':'ssent'}">口說句型</a>。`,w=>w.k==='read'?`<span class="en">${esc(w.P.split(' ').slice(0,7).join(' '))} …</span>`:w.k==='disc'?`<small>${esc(w.Z)}</small>`:'')}`)}
  const s=byId(SP,id);if(!s||!['read','ans','desc','disc'].includes(s.k))return go('speak');TB.speak=s.k;setH(s.h);K={s,i:0};
  if(s.k==='read')return show(`${backBtn('speak','口說',1)}<h1>${s.t}</h1>${stage(['聽示範','錄自己的','比較'],0)}
   <div class="player top"><button class="btn" data-a="say" data-t="${esc(s.P)}">${IC.play}聽示範</button><button class="btn" data-a="say" data-t="${esc(s.P)}" data-r=".75">慢速</button><button class="btn" data-a="rrec">${IC.rec}<span>開始錄音</span></button><span class="clock" id="rt"></span></div><div id="mine" style="margin-bottom:16px"></div><div class="passage big">${glossH(s.P)}</div><p class="trap" style="border:0;padding:0"><b>發音重點</b>　${esc(s.T)}</p><div id="asr"></div>
@@ -196,7 +207,7 @@ const vSpeak=id=>{
   <section><h2>筆記</h2><textarea id="dn" spellcheck="false" aria-label="筆記" placeholder="只寫關鍵字，不要寫整句"></textarea></section><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div><div class="actions" id="ka"><button class="btn main big" data-a="dstart" data-primary>開始計時</button><button class="btn" data-a="kans">直接看範例</button></div>`);
  kShow()};
 const kShow=()=>{const s=K.s,q=s.Q[K.i];if(!q){doneS(s.id);return finish({t:s.t,sub:'講不順的題目，把範例大聲唸三遍，再換成自己的內容。',back:'speak',backT:'回口說'})}
- K.on=false;show(`<div class="prog"><button class="back" style="margin:0" data-a="go" data-h="speak">${IC.back}離開</button><div class="bar"><i style="width:${K.i/s.Q.length*100}%"></i></div><span>${K.i+1} / ${s.Q.length}</span></div><h1 id="kq">仔細聽題目</h1><p class="lead">題目播兩次，播完有 ${q[0]} 秒回答。不必每句都完整，但要一直說。</p><div class="player"><span class="clock" id="rt">${mmss(+q[0])}</span><span class="st" id="kst">按開始後播放題目</span></div><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div>
+ K.on=false;show(`${progH(K.i,s.Q.length,'speak')}<h1 id="kq">仔細聽題目</h1><p class="lead">題目播兩次，播完有 ${q[0]} 秒回答。不必每句都完整，但要一直說。</p><div class="player"><span class="clock" id="rt">${mmss(+q[0])}</span><span class="st" id="kst">按開始後播放題目</span></div><div id="mine" style="margin-bottom:16px"></div><div id="fb"></div>
  <div class="actions" id="ka"><button class="btn main big" data-a="kgo" data-primary>開始</button><button class="btn" data-a="kans">直接看範例</button></div>`)};
 const kGo=()=>{const q=K.s.Q[K.i];$('#ka').innerHTML=`<button class="btn" data-a="kans" data-primary>提早結束</button>`;$('#kst').textContent='播放題目';
  speak([{t:q[1],v:'M'},{pause:1200},{t:q[1],v:'M'}],{end:async()=>{if(!$('#kst'))return;$('#kst').textContent='換你說';K.on=true;recStart();countdown(+q[0],'#rt',kAns)}})};

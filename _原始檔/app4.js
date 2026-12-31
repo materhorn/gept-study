@@ -64,22 +64,23 @@ const vResult=i=>{const m=S.m[i];if(!m)return go('mock');const l=pct(...m.L),r=p
 /* ---------- 錯題本 ---------- */
 const vErr=sub=>{const all=Object.keys(S.e).filter(k=>QX[k]),due=dueErr();
  if(sub==='run'||sub==='free'){const ids=(sub==='run'?due:shuffle(all)).slice(0,12);if(!ids.length)return go('errors');
-  return startQ(ids.map(k=>QX[k]),{back:'errors',err:sub==='run'?true:'free',tag:1,end:x=>{markStep('err');finish({t:'錯題練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,sub:'答對的題目過幾天再考，連續答對 3 次就從錯題本移除。',back:'errors',backT:'回錯題本'})}})}
+  return startQ(ids.map(k=>QX[k]),{back:'errors',err:sub==='run'?true:'free',tag:1,end:x=>{markStep('err');finish({t:'錯題練習完成',big:`${x.ok}<small> / ${x.items.length} 題答對</small>`,sub:'答對的題目過幾天再考，連續答對 3 次就從錯題本移除。',body:wrongBody(x.items),back:'errors',backT:'回錯題本'})}})}
  const sg=Math.min(+(TB.err||0),segN(all.length)-1),by={};all.forEach(k=>{const y=S.e[k].y||'還沒標原因';by[y]=(by[y]||0)+1});
  const tip={單字不懂:'看解說時點不會的字，按「加入複習」。',文法不會:'回到文法課，重看「考試怎麼判斷」。',沒聽清楚:'做「跟讀一遍」，重點放在連音。',看太快:'先圈出題目問什麼，再回文章找。',用猜的:'看完解說後，用自己的話說一次為什麼。'};
  show(`${ph()}<p class="lead">錯過的題目隔 1、3、7 天再考，連續答對 3 次就移除。${S.gone?`已移除 ${S.gone} 題。`:''}</p>
  ${all.length?`<section class="row">${due.length?`<button class="btn main big" data-a="go" data-h="errors/run" data-primary>重做 ${Math.min(12,due.length)} 題到期的錯題</button>`:`<button class="btn big" data-a="go" data-h="errors/free">今天沒有到期的，先隨機練 ${Math.min(12,all.length)} 題</button>`}</section>
  <section><h2>為什麼錯</h2>${Object.keys(by).length===1&&by['還沒標原因']?'<p class="gray">答錯時，順手按一下「為什麼錯」，這裡就會告訴你該怎麼補。</p>':Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([y,n])=>`<div class="meter"><span>${y}</span><div class="bar"><i style="width:${n/all.length*100}%"></i></div><span class="v">${n} 題</span></div>${tip[y]?`<p class="gray small" style="margin:-4px 0 8px">${tip[y]}</p>`:''}`).join('')}</section>
- <section><h2>全部 ${all.length} 題</h2><p class="gray">點開可以看正解和解說。</p>${segH('err',all.length,sg)}<ul class="list one" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><details class="ed"><summary class="it"><span class="t"><span class="en">${esc((q.part==='clz'?`${SETS[q.set].t} 第 (${q.q}) 格`:q.q.replace(/^.*Question \d\.\s*/,'').replace(/^Look at the picture( again)?\.\s*/,'')).slice(0,90))}</span><small>${q.h?'中高級':''}${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></summary><div class="edx">${SETS[q.set]?.P.length?passageH(SETS[q.set],{gloss:1,zh:1}):''}${qFull(q)}</div></details></li>`}).join('')}</ul></section>`
+ <section><h2>全部 ${all.length} 題</h2><p class="gray">點開可以看正解和解說。</p>${segH('err',all.length,sg)}<ul class="list one" style="margin-top:14px">${segCut(all.sort((a,b)=>S.e[a].d-S.e[b].d),sg).map(k=>{const q=QX[k],e=S.e[k],w=e.d-tnum();return`<li><details class="ed"><summary class="it"><span class="t"><span class="en">${stemT(q)}</span><small>${q.h?'中高級':''}${PART[q.part]}${e.y?'・'+e.y:''}・連續答對 ${e.k} / 3</small></span><span class="r">${w<=0?'今天':w+' 天後'}</span></summary><div class="edx">${SETS[q.set]?.P.length?passageH(SETS[q.set],{gloss:1,zh:1}):''}${qFull(q)}</div></details></li>`}).join('')}</ul></section>`
  :`<section><h2>目前沒有錯題</h2><p>做完聽力、閱讀或文法後，答錯的題目會自動收進來。</p></section>`}`)};
 
 /* ---------- 進度 ---------- */
 /* 用最近的答對率，照正式考試的題數推算會對幾題。做不到 5 題的題型先不算 */
 const EQ={L:{pic:5,qa:10,conv:10,talk:10},R:{voc:10,clz:10,rc:15}},EQ2={L:{qa2:10,conv2:15,talk2:15},R:{voc2:10,clz2:10,rc2:20}};
 const est=(k,h)=>{let s=0;const no=[];Object.entries((h?EQ2:EQ)[k]).forEach(([p,n])=>{const a=acc(p);a.n<5?no.push(p):s+=a.v/100*n});return{v:Math.round(s),no}};
-const estH=h=>{const N_=h?40:35,L=est('L',h),R=est('R',h),row=(t,x)=>x.no.length?`<div class="meter"><span>${t}</span><div class="bar"></div><span class="v gray">資料不夠</span></div>`:meter(t,x.v,N_),no=[...L.no,...R.no],
+const estH=h=>{const N_=h?40:35,L=est('L',h),R=est('R',h),row=(t,x)=>meter(t,x.v,N_),no=[...L.no,...R.no],
  ws=(h?[...LP2,...RP].map(p=>p+'2'):[...LP,...RP]).filter(p=>acc(p).n>=5&&acc(p).v<80).sort((a,b)=>acc(a).v-acc(b).v),p=no[0]||ws[0],s=p&&weakFirst(drill(p.replace('2',''),h));
- return`<section><h2>如果今天考${h?'中高級':'中級'}，大概會對幾題</h2>${row('聽力',L)}${row('閱讀',R)}<p class="gray small">${no.length?`${no.map(PN).join('、')}還沒做滿 5 題，做了才估得出來。`:`用最近的答對率推算，直線是 ${N_*.8} 題（80%）的練習目標。正式成績會換算，不能直接當分數。`}</p>${s?`<button class="btn main" data-a="go" data-h="${isL(s)?'listen':'read'}/${s.id}">${no.length?'先做':'補最弱的'}：${PN(p)}</button>`:'<p><b class="green">每一種題型都達到 80%。</b></p>'}</section>`};
+ const all=h?[...LP2,...RP].map(p=>p+'2'):[...LP,...RP];
+ return`<section><h2>如果今天考${h?'中高級':'中級'}，大概會對幾題</h2>${no.length?`<p>每種題型做滿 5 題，這裡就會估出來。按一下就去練：</p><div class="nd">${all.map(p=>{const q=p.replace('2',''),n=Math.min(5,acc(p).n);return`<button data-a="tabgo" data-k="${LP.includes(q)?'listen':'read'}" data-v="${q}" class="${n>4?'ok':''}">${n>4?TICK+' ':''}${PART[q]}<small>${n} / 5</small></button>`}).join('')}</div>`:`${row('聽力',L)}${row('閱讀',R)}<p class="gray small">用最近的答對率推算，直線是 ${N_*.8} 題（80%）的練習目標。正式成績會換算，不能直接當分數。</p>`}${s?`<button class="btn main" data-a="go" data-h="${isL(s)?'listen':'read'}/${s.id}">${no.length?'先做':'補最弱的'}：${PN(p)}</button>`:'<p><b class="green">每一種題型都達到 80%。</b></p>'}</section>`};
 const vProg=()=>{const t=tnum(),ds=[...Array(14)].map((_,i)=>{const d=nday(t-13+i);return{d,m:Math.round((S.d[d]?.sec||0)/60)}}),mx=Math.max(S.set.mins,...ds.map(x=>x.m));
  let st=0;for(let i=t;;i--){const s=S.d[nday(i)]?.sec||0;if(s>=300)st++;else if(i<t)break;if(t-i>999)break}
  const tot=Object.values(S.d).reduce((a,x)=>a+(x.sec||0),0),ok=V.filter(v=>(vs(v.i)?.b||0)>=3).length,h=curH();
@@ -87,7 +88,7 @@ const vProg=()=>{const t=tnum(),ds=[...Array(14)].map((_,i)=>{const d=nday(t-13+
  show(`${ph(1)}<section><div class="stats"><div><span class="gray">連續練習</span><p class="score" style="margin:0">${st}<small> 天</small></p></div><div><span class="gray">總時間</span><p class="score" style="margin:0">${(tot/3600).toFixed(1)}<small> 小時</small></p></div><div><span class="gray">記住的單字</span><p class="score" style="margin:0">${ok}<small> / ${goalV().length}</small></p></div></div></section>
  <div class="g2c">${estH(h)}
  <section><h2>最近 14 天練習時間（分鐘）</h2><div class="week">${ds.map(x=>`<div title="${md(x.d)}:${x.m} 分鐘"><span>${x.m||''}</span><i style="height:${x.m?Math.max(3,x.m/mx*100):0}%"></i></div>`).join('')}</div><div class="weekx">${ds.map(x=>`<span>${wk(x.d)}</span>`).join('')}</div></section></div>
- <section><h2>各題型答對率</h2><p class="gray small">最近 40 題的結果，直線是 80% 目標。</p>${(h?[...LP2,...RP,'gram'].map(p=>p+'2'):[...LP,...RP,'gram']).map(p=>{const h=S.p[p]?.h||'';return h?meter(PN(p),[...h].filter(x=>x==='1').length,h.length):`<div class="meter"><span>${PN(p)}</span><div class="bar"></div><span class="v gray">還沒做</span></div>`}).join('')}</section>
+ <section><h2>各題型答對率</h2><p class="gray small">最近 40 題的結果，直線是 80% 目標。點一下就去練那一種。</p>${(h?[...LP2,...RP,'gram'].map(p=>p+'2'):[...LP,...RP,'gram']).map(p=>{const h=S.p[p]?.h||'',q=p.replace('2','');return`<button class="mb" data-a="tabgo" data-k="${q==='gram'?'grammar':LP.includes(q)?'listen':'read'}" data-v="${q==='gram'?'':q}">${h?meter(PN(p),[...h].filter(x=>x==='1').length,h.length):`<div class="meter"><span>${PN(p)}</span><div class="bar"></div><span class="v gray">還沒做</span></div>`}</button>`}).join('')}</section>
  ${tb.length?`<section><h2>模擬考</h2><table class="tbl"><tr><th>日期</th><th>回數</th><th>聽力</th><th>閱讀</th></tr>${tb.map(m=>`<tr><td>${md(m.d)}</td><td>${EX[m.id].t.replace('模擬考 ','')}</td><td>${m.L[0]} / ${m.L[1]}</td><td>${m.R[0]} / ${m.R[1]}</td></tr>`).join('')}</table></section>`:''}`)};
 
 /* ---------- 說明：考試資訊、怎麼學 ---------- */
@@ -174,7 +175,7 @@ if(PHONE&&window.visualViewport)visualViewport.addEventListener('resize',()=>{co
 let cx='';
 const route=()=>{const[a,b,c]=(location.hash.slice(1)||'today').split('/');hush();clearInterval(CD);clearInterval(exT);recStop(true);if(asrOn){asrOn.abort();asrOn=null}sxStop();
  cx=a;W=Q=P=D=WS=K=N=LS=null;if(b!=='sift')SF=null;theme();
- if(!S.init&&!['today','exam','how','settings'].includes(a))return go('today');
+ const h=[a,b,c].filter(Boolean).join('/');if(MAINP.test(h))ORG=h;if(!S.init&&!['today','exam','how','settings'].includes(a))return go('today');
  ({today:vToday,practice:vPrac,vocab:()=>vVocab(b,c),grammar:()=>vGram(b),listen:()=>vListen(b),read:()=>vRead(b),write:()=>vWrite(b),speak:()=>vSpeak(b),notes:()=>vNotes(b,c),mock:()=>vMock(b,c),errors:()=>vErr(b),progress:vProg,exam:vExam,how:vHow,settings:vSet}[a]||vToday)();
  document.title=(TT[a]||'今天')+`|英檢${LVN()}學習系統`};
 
@@ -205,7 +206,7 @@ const A={
  wknown:()=>{const i=W.q[W.at].i;setBox(i,4);save();W.q=W.q.filter((x,k)=>k<=W.at||x.i!==i);W.at++;wSave();toast('16 天後會考一次，確認真的會');wShow()},
  wpick:e=>{if(W.done)return;const x=W.q[W.at],k=+e.dataset.k,ok=x.o[k].i===x.i;$$('.opt').forEach((b,j)=>{b.disabled=true;if(x.o[j].i===x.i){b.classList.add('ok');b.insertAdjacentHTML('beforeend',`<span class="st">${TICK} 正解</span>`)}else{if(j===k)b.classList.add('no');b.insertAdjacentHTML('beforeend',`<span class="st ${j===k?'':'z'}">${j===k?CROSS+' ':''}${esc(x.o[j].zh.replace(/（.*?）|\(.*?\)/g,'').split(/[；;]/)[0])}</span>`)}});wResult(ok)},
  wgive:()=>wResult(false),
- unitnew:e=>{const ids=UNITS[+e.dataset.i].ids.filter(x=>!vs(x)).slice(0,10);if(ids.length){startNew(ids);W.unit=1}},
+ unitnew:e=>{const ids=UNITS[+e.dataset.i].ids.filter(x=>!vs(x)).slice(0,10);if(ids.length)startNew(ids,'vocab/u/'+e.dataset.i)},
  gquiz:e=>startG(+e.dataset.i,+e.dataset.k||0),
  tab:e=>{const{k,v}=e.dataset;TB[k]=v;refresh();$(`[data-a=tab][data-k="${k}"][data-v="${v}"]`)?.focus({preventScroll:true})},
  cover:e=>{const c=$('#cover');c.className='scroll'+(e.dataset.v?' hide-'+e.dataset.v:'');$$('.open',c).forEach(x=>x.classList.remove('open'));$$('[data-a=cover]').forEach(b=>b.setAttribute('aria-pressed',b===e));$$('[data-a=peek]',c).forEach(x=>{const h=e.dataset.v&&x.classList.contains('cv-'+e.dataset.v);h?(x.tabIndex=0,x.setAttribute('role','button')):(x.removeAttribute('tabindex'),x.removeAttribute('role'))})},
@@ -220,7 +221,7 @@ const A={
  czgo:e=>{P.cur=+e.dataset.i;gShow(true)},czpick:e=>czPick(+e.dataset.k),
  qplay:e=>qPlay(+e.dataset.r||1),pick:e=>qPick(+e.dataset.k),qnext:()=>{Q.i++;qShow()},shadow,
  why:e=>{const x=S.e[e.dataset.q];if(!x)return;x.y=x.y===e.dataset.w?'':e.dataset.w;save();$$('button',e.parentNode).forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===x.y))},
- gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;gSave();$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了'},
+ gpick:e=>{const i=+e.dataset.q,k=+e.dataset.k;P.a[i]=k;gSave();$$('.opt',e.parentNode).forEach((b,j)=>{b.classList.toggle('sel',j===k);b.setAttribute('aria-pressed',j===k)});const n=P.a.filter(a=>a==null).length;$('#gleft').textContent=n?`還有 ${n} 題沒答`:'都答完了';$('#gn').textContent=`${P.a.length-n} / ${P.a.length}`;$('[data-a=gcheck]').classList.toggle('main',!n)},gview:e=>gView(e.dataset.v),
  gcheck:()=>gCheck(),gend:()=>{const s=P.s,c=P.c;finish({t:s.t,big:`${c}<small> / ${s.q.length} 題答對</small>`,sub:c===s.q.length?'全部答對。':'答錯的題目已放進錯題本，明天會再考。',back:'read',backT:'回閱讀'})},
  gloss:e=>{const t=e.textContent,c=sentOf(e),w=look(t),ph=phrAt(c.ws,c.n),p=$('#pop'),low=t.toLowerCase(),v=w?.i!=null?V[w.i]:null,h=v?v.w:w?w.w:t;popOff();GL={t:low,s:c.s};e.classList.add('on');
   p.innerHTML=`<div class="row between" style="flex-wrap:nowrap"><span><b class="en" style="font-size:var(--s4)">${esc(h)}</b>${w&&h.toLowerCase()!==low?` <span class="gray en">${esc(t)}</span>`:''}</span>${sayBtn(h)}</div>${v?`<p><b>${esc(v.zh)}</b> <span class="gray">${v.pos}</span></p>${!v.my&&DIC.has(h)?`<p class="gray">也可以是：${esc(DIC.get(h))}</p>`:''}${v.note?`<p class="small gray">${esc(v.note)}</p>`:''}${popRev(v)}`
@@ -245,10 +246,10 @@ const A={
  exgo:()=>$('[data-a=exstart]')?.click(),exstart:e=>exStart(e.dataset.id),exreset:e=>{S.cur=null;save();exStart(e.dataset.id)},expick:e=>exPick(+e.dataset.k,e.dataset.q),exnext:e=>exNext(+e.dataset.n||1),exsubmit:()=>exSubmit(),jump:e=>$('#'+e.dataset.n).scrollIntoView({block:'center'}),
  theme:e=>{S.set.theme=e.dataset.v;save();theme();vSet()},rate:e=>{S.set.rate=+e.dataset.v;save();vSet()},
  vtest:()=>speak([{t:'Hello. Would you like to join us for dinner tonight?',v:'F'},{t:"I'd love to, but I have to work late.",v:'M'}]),
- backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份')};
+ backup:async()=>{const nm=`英檢進度備份_${today()}.json`,tx=JSON.stringify({...S,backup:today()}),ok=()=>{S.backup=today();save();toast('已下載備份');if(cx==='today')route()};
   if(window.claude?.use){try{const dl=await DL;if(!dl)throw 0;await dl.save({filename:nm,data:new Blob([tx],{type:'application/json'})});ok()}catch(e){toast('這裡沒有存成備份，請再試一次，或改用瀏覽器開這個網頁')}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([tx],{type:'application/json'}));a.download=nm;a.click();ok()},
- shareb:async()=>{try{await navigator.share({files:[new File([JSON.stringify({...S,backup:today()})],bkName('txt'),{type:'text/plain'})]});S.backup=today();save();toast('傳過去後，在另一台按「讀取備份」')}catch(e){if(e.name!=='AbortError')toast('傳不出去，請改按「下載備份」')}},
+ shareb:async()=>{try{await navigator.share({files:[new File([JSON.stringify({...S,backup:today()})],bkName('txt'),{type:'text/plain'})]});S.backup=today();save();if(cx==='today'){toast('已存好備份');route()}else toast('傳過去後，在另一台按「讀取備份」')}catch(e){if(e.name!=='AbortError')toast('傳不出去，請改按「下載備份」')}},
  restore:()=>$('#bf').click(),
  bmerge:()=>{if(BK)useS(mergeS(S,BK),'兩邊的進度已經合在一起')},
  breplace:e=>{if(!BK)return;if(!e.dataset.sure){e.dataset.sure=1;e.textContent='確定？這台的進度會不見';e.classList.add('red');return}useS(BK,'已換成備份的進度')},
@@ -256,7 +257,7 @@ const A={
 };
 document.addEventListener('click',ev=>{const e=ev.target.closest('[data-a]');if(!ev.target.closest('#sf,#find,#pop,#fbtn'))findOff();if(!ev.target.closest('#pop')&&e?.dataset.a!=='gloss')popOff();if(!e||e.disabled)return;if(e.tagName==='A')ev.preventDefault();A[e.dataset.a]?.(e)});
 document.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.dataset.f==='find'){$('#vq').blur();return findUp()}if(ev.target.dataset.f==='my')return mySave();if(ev.target.dataset.f==='wtype'){const t=$('#ti').value,x=V[W.q[W.at].i];if(!t.trim()){toast('先寫寫看，想不起來就按右邊的按鈕');return}const h=s=>norm(s).replace(/-/g,' '),n=h(t),a=h(x.ans),base=h(x.w);const q=W.q[W.at],ok=n===a||n===base;if(!ok&&!q.near&&(near1(a,n)||near1(base,n))){q.near=1;const e=$('#tn');e.textContent='很接近，只差一點。再檢查一次拼字';e.hidden=false;$('#ti').focus();return}wResult(ok,t,ok&&q.near?2:n!==a&&n===base)}});
-document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c;if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){S.a2=Math.max(S.a2,1);replan();toast(`目標：${LVN()} ${md(S.set.exam)}`);nav()}if(k==='vf'||k==='vm')voices()}
+document.addEventListener('change',ev=>{const e=ev.target,k=e.dataset.c,[pt,pv]=(e.dataset.p||'').split(':');if(pt==='go')return go(pv+e.value);if(pt==='tab'){TB[pv]=e.value;return refresh()}if(k){S.set[k]=e.value;save();if(k==='exam'&&S.init){S.a2=Math.max(S.a2,1);replan();toast(`目標：${LVN()} ${md(S.set.exam)}`);nav()}if(k==='vf'||k==='vm')voices()}
  if(e.id==='bf'&&e.files[0]){e.files[0].text().then(t=>{const j=fillS(JSON.parse(t));e.value='';if(!Object.keys(S.v).length&&!Object.keys(S.q).length)return useS(j,'已讀取備份');BK=j;
   $('#bres').innerHTML=`<div class="panel" style="margin-top:16px"><p><b>這台</b>　${sumS(S)}<br><b>備份</b>　${sumS(j)}</p><div class="row"><button class="btn main" data-a="bmerge">合在一起（建議）</button><button class="btn" data-a="breplace">整份換成備份</button></div></div>`;$('#bres').scrollIntoView({block:'center'})}).catch(()=>toast('這個檔案不是本系統的備份'))}});
 document.addEventListener('input',ev=>{const e=ev.target;if(e.id==='vq'){VQ=e.value;findUp()}if(e.classList.contains('wx')){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();e.nextElementSibling.textContent=wcnt(e.value)+(e.classList.contains('tall')?goalW(byId(WR,e.dataset.id)):'')}if(e.id==='wt'){const r=S.w[e.dataset.id]||(S.w[e.dataset.id]={n:0,d:0});r.x=e.value;save();wcount()}});
