@@ -417,6 +417,10 @@ main a:where(:not([class])){color:var(--blue);text-underline-offset:3px}
 .nt-gram td:first-child{white-space:normal;width:30%}
 .nt-types td:nth-child(2){font-size:var(--s4);font-weight:700;line-height:1.3}
 .nt-verb td:first-child,.nt-wsent td:first-child,.nt-ssent td:first-child{white-space:nowrap}
+.ng h3{margin:14px 0 2px;padding:0 14px;color:var(--gray);font-size:var(--s1);font-weight:400}
+.ng h3:first-child{margin-top:0}
+.nt-ask td:nth-child(2){width:38%}.nt-chk td:nth-child(2){width:30%;font-weight:700}.nt-scene td:nth-child(2){white-space:nowrap}
+.nt-idea td:nth-child(2){font-weight:700;white-space:nowrap}.nt-fam td:nth-child(2) .en{font-weight:700}
 .nt-irr td:nth-child(2) .en,.nt-conf td:nth-child(2) .en,.nt-conf td:nth-child(4) .en{font-weight:700}
 
 /* 我的生字 */
@@ -772,6 +776,8 @@ section>.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr))
  .dk.first{order:-1;margin-top:14px;padding-top:20px}
  .dk.first::before{left:14px}
  /* 分類多的頁面改用下拉選單 */
+ .segs:has(+.pk){display:none}
+ .coverbar>.pk{display:block;flex:1;min-width:0;min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
  .side>.pk{display:block;width:100%;min-height:50px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-weight:700}
  .side:has(>.pk)>.tabs{display:none}
  .side>.pk+.panel{margin:0}

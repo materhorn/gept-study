@@ -565,7 +565,7 @@ W: She likes swimming, hiking, and to read.|She likes swimming, hiking, and read
 T: 看到 and / or，先看前一個詞的形式，空格照抄同一種。
 Q: It was not until last week ___ I heard the news.|that|when|which|then|It was not until … that …：直到…才。
 Q: The job requires patience, creativity, and ___.|honesty|honest|honestly|to be honest|前面都是名詞，and 後面也用名詞。
-Q: She decided to stay home rather than ___ in the rain.|go out|went out|going out|to going out|rather than 兩邊對等：to stay … (to) go out。
+Q: She decided to stay home rather than ___ in the rain.|go out|went out|goes out|to going out|rather than 兩邊對等：to stay … (to) go out。
 Q: It was my sister ___ broke the window, not me.|who|which|whom|what|強調的是人（主詞），用 who 或 that。
 Q: Neither the students nor the teacher ___ the answer.|knows|know|are knowing|have known|neither A nor B，動詞看 B：the teacher 單數。
 Q: He not only wrote the song but also ___ it himself.|sang|sing|singing|to sing|not only 後是過去式動詞，but also 後也用過去式。
@@ -804,3 +804,93 @@ Q: Not only the students but also the teacher ___ excited about the trip.|was|we
 Q: The more you practice, ___ you will feel.|the more confident|more confident|the most confident|confidently|the ＋ 比較級，the ＋ 比較級。
 Q: He must ___ the message, or he would have come.|not have seen|not see|have not see|not be seeing|對過去的推測：must (not) have p.p.。
 Q: ___ surprised everyone was that he refused the prize.|What|That|Which|It|What ＝ the thing that，當主詞又當 surprised 的主詞。
+## 被動進階：據說、被迫、需要修理|「大家說他…」可以改成 He is said to …；說的事發生在更早，用 to have p.p.。
+R: 據說：*It is said that* ＋ 句子 ＝ S ＋ *is said to* ＋ 原形。也可以用 believed, thought, reported, expected
+R: 說的事發生在更早：*is said to have p.p.*
+R: make、see、hear 改成被動，後面的原形要加 *to*：He was made *to* wait.
+R: 東西需要修：*need V-ing* ＝ *need to be p.p.*
+R: 正在被做：*be being p.p.*；那時已經被做了：*had been p.p.*
+R: 沒有被動：*happen, occur, appear, belong to, consist of*
+X: The painting is believed to have been stolen in 1990.|大家認為這幅畫是在 1990 年被偷的。
+X: The old roof needs repairing.|舊屋頂需要修理。
+W: The accident was happened last night.|The accident happened last night.|happen 沒有被動。
+T: 先問主詞是自己做還是「被」做，再問發生在同時還是更早。
+Q: The singer is said ___ in a small village as a child.|to have lived|to be living|to live|having lived|小時候的事發生在更早，用 to have p.p.。
+Q: It is widely ___ that the new bridge will help the local economy.|believed|believing|believes|belief|It is believed that ＝ 大家認為。
+Q: The students were made ___ the classroom after school.|to clean|clean|cleaning|cleaned|make 改成被動，後面要加 to。
+Q: Your car is really dirty. It needs ___.|washing|wash|washed|to wash|車是「被洗」的：need V-ing ＝ need to be p.p.。
+Q: You can't use the meeting room now because it ___.|is being painted|is painting|has painted|paints|正在「被」油漆：be being p.p.。
+Q: Something strange ___ in our building last night.|happened|was happened|has been happened|is happened|happen 沒有被動；last night 用過去式。
+Q: The missing boy was last seen ___ a bus near the school.|getting on|get on|got on|gets on|see 改成被動，看到他「正在」上車，用 V-ing。
+Q: The company is expected ___ its new phone this fall.|to release|releasing|release|to be released|be expected to ＋ 原形；公司是發表的人，用主動。
+Q: By the time we arrived, all the food ___.|had been eaten|had eaten|was eating|has been eaten|比「到達」更早，而且食物是「被吃」：had been p.p.。
+Q: The house ___ to my grandparents before they moved to the city.|belonged|was belonged|was belonging|had been belonged|belong to 沒有被動，也不用進行式。
+Q: The ancient city is thought ___ by a volcano.|to have been destroyed|to have been destroying|to have destroyed|having been destroyed|「被」毀，而且發生在更早：to have been p.p.。
+Q: He hated ___ what to do, so he started his own company.|being told|telling|to tell|told|他討厭「被」人告訴要做什麼：being p.p.。
+## 主詞動詞一致進階：a number of 與 the number of|先圈出真正決定單複數的那個字，中間的都跳過。
+R: *a number of* ＋ 複數 ＝ 許多，動詞用 *複數*；*the number of* ＋ 複數 ＝ …的數量，動詞用 *單數*
+R: *most of, half of, the rest of*：動詞看 *of 後面* 的名詞
+R: *each of, every, one of*：動詞用 *單數*
+R: *A with B, A as well as B, A together with B*：動詞看 *A*
+R: *either A or B, neither A nor B, not only A but also B*：動詞看 *B*
+R: 時間、金額、距離當成一個整體，用 *單數*；*the ＋ 形容詞* ＝ 一群人，用 *複數*
+X: The number of visitors has doubled, and a number of them are from Korea.|訪客人數增加一倍，其中許多人來自韓國。
+W: Ten minutes are not enough.|Ten minutes is not enough.|時間當成一個整體，用單數。
+T: 看到 of、with、as well as，先問「動詞該看前面，還是看後面」。
+Q: The number of students studying abroad ___ increased this year.|has|have|are|were|真正的主詞是 the number，用單數。
+Q: A number of passengers ___ still waiting at the gate.|are|is|was|has been|a number of ＝ 許多，動詞用複數。
+Q: The teacher, together with his students, ___ planting trees tomorrow.|is|are|were|have been|together with 不影響，動詞看 the teacher。
+Q: Two hundred dollars ___ too much for a T-shirt.|is|are|were|have been|金額當成一個整體，用單數。
+Q: The rest of the cake ___ in the fridge.|is|are|were|have been|the rest of 看後面的名詞；cake 在這裡不可數，用單數。
+Q: Neither the manager nor the workers ___ happy with the new rule.|are|is|was|has been|neither A nor B，動詞看 B（the workers）。
+Q: The elderly ___ often forgotten in our fast-changing society.|are|is|has been|was|the ＋ 形容詞 ＝ 一群人，動詞用複數。
+Q: She is one of the few people who ___ the truth.|know|knows|is knowing|has known|who 代替前面的 people，動詞用複數。
+Q: Each of the rooms ___ its own bathroom.|has|have|are having|were having|each of 當單數。
+Q: Most of the information on this website ___ out of date.|is|are|were|have been|most of 看後面；information 不可數，用單數。
+Q: What worries me most ___ the cost of the trip.|is|are|were|have been|What 子句當主詞，用單數。
+Q: Learning to cook for yourself ___ both time and patience.|takes|take|have taken|are taking|V-ing 當主詞，用單數。
+## 否定進階：「不是全部」和「全都不」|not all 是「不是每個都」，none 才是「一個也沒有」。
+R: 部分否定：*not all, not every, not both, not always* ＝ 不是全部都
+R: 全部否定：兩個用 *neither*，三個以上用 *none*
+R: 雙重否定等於肯定：*never … without* ＝ 每次都會；*not uncommon* ＝ 很常見
+R: *cannot … too* ＝ 再…也不為過；*cannot help ＋ V-ing* ＝ 忍不住
+R: *nothing but* ＝ 只有；*anything but, far from* ＝ 一點也不
+R: *the last person to V* ＝ 最不可能做這件事的人；*no longer* ＝ 不再
+X: Not all of my friends like seafood.|我的朋友不是每個都喜歡海鮮。
+X: You cannot be too careful when you cross the road.|過馬路時再小心也不為過。
+W: I can't help to laugh.|I can't help laughing.|cannot help ＋ V-ing。
+T: 看到 not 和 all、every、both 在一起，先翻成「不是全部」再選。
+Q: ___ all of the answers were correct. You missed two.|Not|None|No|Never|只錯兩題，是「不是全部」：Not all。
+Q: I have two brothers, but ___ of them can drive, so I have to take taxis.|neither|none|both|either|兩個都不會，用 neither；三個以上才用 none。
+Q: I never see this photo ___ thinking of my grandmother.|without|except|unless|besides|never … without V-ing ＝ 每次…就會…。
+Q: You cannot be ___ careful with your passport. A lost one is hard to replace.|too|so|very|enough|cannot be too careful ＝ 再小心也不為過。
+Q: We couldn't help ___ when he fell off the chair.|laughing|laugh|to laugh|laughed|cannot help ＋ V-ing ＝ 忍不住。
+Q: The exam was ___ but easy. Half of the class failed.|anything|nothing|something|everything|anything but ＝ 一點也不。一半的人不及格，可見很難。
+Q: Tom is the last person ___ a lie. Everyone trusts him.|to tell|telling|tells|told|the last person to V ＝ 最不可能做這件事的人。
+Q: For three days there was ___ but rain, so we never saw the sun.|nothing|anything|none|something|nothing but ＝ 只有。
+Q: My grandfather is ninety and can ___ longer live alone.|no|not|never|none|no longer ＝ 不再；not 要配 any longer。
+Q: It is not ___ for people to work two jobs these days. Many of my friends do.|uncommon|common|commonly|rarely|not uncommon 是雙重否定，意思是很常見。
+Q: Only half of us went to the party. In other words, ___ went.|not everyone|no one|nobody|not anyone|只有一半去，是「不是每個人都去」。
+Q: His explanation was far from ___. We were even more confused.|clear|clearly|to clear|cleared|far from ＋ 形容詞 ＝ 一點也不。
+## 同位語與插入語：先拿掉，再看句子|兩個逗號中間的補充可以整段拿掉，剩下的才是句子的骨架。
+R: 同位語：用另一個名詞說明前面的名詞，中間不加動詞。My uncle, *a retired police officer*, …
+R: *the fact that, the news that, the idea that* ＋ 完整句子：這個 that 不能換成 which
+R: 插入語：*I think, I believe, they say* 可以插在 who、what 後面，不影響動詞
+R: *that is to say* ＝ 也就是說
+R: *if any* ＝ 就算有也很少；*if ever* ＝ 就算有也很少發生
+X: The news that he had resigned surprised everyone.|他辭職的消息讓大家驚訝。
+X: She is the one who I think should be captain.|我覺得她才是該當隊長的人。
+W: The fact which he lied is clear.|The fact that he lied is clear.|後面是完整句子，用 that 說明 fact 的內容。
+T: 用手蓋住兩個逗號中間的部分，看剩下的句子缺不缺動詞。
+Q: Dr. Lin, ___, will give a talk on sleep tomorrow.|an expert on the brain|is an expert on the brain|who an expert on the brain|she is a brain expert|同位語只放名詞，不加動詞。
+Q: The fact ___ he never apologized still bothers me.|that|which|what|whose|後面句子完整，用 that 說明 the fact 的內容。
+Q: He is the man who I believe ___ the money.|took|taking|taken|having taken|拿掉插入的 I believe，who 後面還缺動詞。
+Q: Taipei 101, once the tallest building in the world, ___ visitors from everywhere.|attracts|attracting|which attracts|to attract|逗號中間拿掉，主詞 Taipei 101 還缺動詞。
+Q: There is little hope, if ___, that the shop will stay open.|any|ever|some|so|if any ＝ 就算有也很少，配名詞 hope。
+Q: The idea ___ he suggested was too expensive.|that|what|where|whose|suggested 缺受詞，這裡用關係代名詞 that（也可以用 which）。
+Q: She seldom, if ___, eats out.|ever|any|so|some|if ever ＝ 就算有也很少發生，配動詞 eats。
+Q: The message ___ our flight had been canceled came too late.|that|which|what|when|後面句子完整，用 that 說明 message 的內容。
+Q: My brother, ___ lawyer by training, now runs a bakery.|a|is a|who a|he is|同位語只放名詞：a lawyer。
+Q: What do you think ___ the best way to learn a language?|is|it is|does|that is|do you think 是插入語；What 當主詞，後面直接接 is。
+Q: The museum's most famous painting, ___ by a local artist in 1920, is worth millions.|created|creating|was created|it was created|中間是補充說明，畫是「被創作」的，用 p.p.。
+Q: He works part-time, that is ___ say, about twenty hours a week.|to|for|we|so|that is to say ＝ 也就是說。

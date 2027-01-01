@@ -343,3 +343,75 @@ K: 隨著 As ＋ 句子｜四十年來最嚴重的 its worst … in forty years�
 @@ hwm4e|me|引導寫作
 C: 你的學校（或公司）附近有一座舊倉庫，市政府正在考慮如何利用。請寫一封 150 至 180 字的信給市長，(1) 說明你希望把它改成什麼，並 (2) 說明這樣做對居民的好處。（信末署名請寫 Lee）
 A: Dear Mayor,｜I have learned that the city is looking for a new use for the old warehouse on River Street. As someone who walks past it every day, I would like to suggest turning it into a "library of things."｜In such a place, residents could borrow objects that they need only once or twice a year, such as tools, tents, and sewing machines. The building is perfect because it is dry, large, and near the MRT station. Half of the space could be used for storage, and the other half could become a workshop where retired people teach repairs.｜This would benefit the neighborhood in several ways. First, families would save money and space at home. Second, less garbage would be produced, since broken things could be fixed instead of thrown away. Most importantly, it would bring together people who seldom talk to each other. A student might learn to fix a chair from a grandfather who lives next door.｜Thank you for reading my letter. I would be happy to help as a volunteer.｜Sincerely,｜Lee
+
+@@ hws7|sent|中高級句型 7：讓步與對比
+S: 儘管很累，他還是完成了報告。|Despite being tired, he finished the report.|Despite ＋ V-ing 或名詞
+S: 不管你多忙，都應該撥時間運動。|No matter how busy you are, you should make time for exercise.|No matter how ＋ 形容詞 ＋ S ＋ V
+S: 雖然網路購物很方便，但它製造很多垃圾。|Although shopping online is convenient, it creates a lot of waste.|Although ＋ 句子，後面不再加 but
+S: 有些人喜歡城市生活，有些人則偏好鄉下的寧靜。|Some people enjoy city life, while others prefer the peace of the countryside.|while 連接對比的兩句
+S: 與其抱怨，我們應該想辦法解決問題。|Instead of complaining, we should find a way to solve the problem.|Instead of ＋ V-ing
+
+@@ hws8|sent|中高級句型 8：原因與結果
+S: 比賽因為大雨而取消。|The game was canceled because of the heavy rain.|because of ＋ 名詞
+S: 他太緊張，以致忘了自己的名字。|He was so nervous that he forgot his own name.|so ＋ 形容詞 ＋ that ＋ 句子
+S: 正是因為她的鼓勵，我才沒有放棄。|It was because of her encouragement that I did not give up.|It was … that，圈出要強調的原因
+S: 這項新政策使房價下降。|The new policy has caused housing prices to fall.|cause ＋ 受詞 ＋ to V
+S: 我把成功歸功於父母的支持。|I owe my success to my parents' support.|owe A to B
+
+@@ hws9|sent|中高級句型 9：正式書信
+S: 如果您能盡快回覆，我會非常感激。|I would appreciate it if you could reply as soon as possible.|I would appreciate it if you could …
+S: 我寫這封信是要抱怨貴飯店的服務。|I am writing to complain about the service at your hotel.|I am writing to ＋ V
+S: 很遺憾通知您，這項產品已經賣完了。|I am sorry to inform you that this product is sold out.|inform 人 that ＋ 句子
+S: 為了彌補這次的不便，我們想提供您一晚免費住宿。|To make up for the inconvenience, we would like to offer you a free night.|make up for ＋ 名詞
+S: 如果您需要更多資訊，請隨時與我聯絡。|If you need more information, please feel free to contact me.|feel free to ＋ V
+
+@@ hws10|sent|中高級句型 10：數字與變化
+S: 過去十年，騎腳踏車的人數增加了一倍。|The number of people who ride bicycles has doubled over the past ten years.|the number of ＋ 複數，動詞用單數
+S: 新圖書館是舊圖書館的三倍大。|The new library is three times as large as the old one.|倍數 ＋ as ＋ 形容詞 ＋ as
+S: 只有三分之一的學生每天吃早餐。|Only one third of the students eat breakfast every day.|分數 ＋ of ＋ 名詞，動詞看後面的名詞
+S: 你睡得越少，就越難專心。|The less you sleep, the harder it is to concentrate.|The ＋ 比較級, the ＋ 比較級
+S: 根據最近的一項調查，超過一半的人後悔自己的決定。|According to a recent survey, more than half of the people regret their decision.|According to ＋ 名詞
+
+@@ hwp15|pass|中高級中譯英 15：爬山
+C: 近年來，爬山成為台灣最受歡迎的戶外活動之一。走在安靜的森林裡，人們可以暫時忘記工作的壓力。然而，有些登山客準備不足，甚至把垃圾留在山上。專家提醒大家，出發前一定要查看天氣、帶足夠的水，並把所有垃圾帶下山。只有尊重大自然，我們才能安全地享受它的美。
+A: In recent years, hiking has become one of the most popular outdoor activities in Taiwan. Walking in a quiet forest, people can forget the pressure of work for a while. However, some hikers are not well prepared, and some even leave their garbage in the mountains. Experts remind everyone to check the weather before they leave, bring enough water, and carry all their garbage down the mountain. Only by respecting nature can we enjoy its beauty safely.
+K: 近年來 in recent years ＋ 現在完成式｜走在森林裡 Walking in …（分詞構句）｜準備不足 not well prepared｜提醒 remind 人 to V｜只有…才能 Only by V-ing can we …（倒裝）
+
+@@ hwp16|pass|中高級中譯英 16：二手衣
+C: 你知道做一件 T 恤需要兩千七百公升的水嗎？為了減少浪費，越來越多年輕人開始購買二手衣。他們認為舊衣服不但便宜，而且比新衣服更有特色。有些商店甚至讓顧客用自己不穿的衣服交換別人的。下次你想買新衣服之前，不妨先看看自己的衣櫃。
+A: Do you know that it takes 2,700 liters of water to make a T-shirt? To reduce waste, more and more young people have started to buy second-hand clothes. They think that old clothes are not only cheaper but also more special than new ones. Some stores even let customers exchange clothes they no longer wear for someone else's. Before you buy new clothes next time, why not take a look in your own closet first?
+K: 需要（水、時間）it takes … to V｜越來越多 more and more ＋ 複數名詞｜不但…而且 not only … but also｜用 A 交換 B exchange A for B｜不妨 why not ＋ 原形
+
+@@ hwp17|pass|中高級中譯英 17：停電的夜晚
+C: 昨晚颱風造成全鎮停電。一開始，孩子們抱怨不能上網，也不能看電視。後來，媽媽點了蠟燭，爸爸開始講他小時候的故事。我們圍著桌子坐在一起，笑到忘了時間。電來的時候，弟弟竟然說：「可以再停電一次嗎？」那是我們家很久以來最開心的一個晚上。
+A: Last night, the typhoon caused a power failure in the whole town. At first, the children complained that they could not go online or watch TV. Then Mom lit some candles, and Dad began to tell stories about his childhood. We sat around the table together and laughed so much that we forgot the time. When the power came back, my little brother actually said, "Can we have another power failure?" It was the happiest evening our family had had in a long time.
+K: 停電 a power failure｜一開始 at first｜點蠟燭 light a candle（過去式 lit）｜太…以致 so much that｜很久以來最… the happiest … had had in a long time
+
+@@ hwp18|pass|中高級中譯英 18：玩具圖書館
+C: 孩子長得很快，玩具往往玩幾個月就被放在角落。為了解決這個問題，有些城市設立了玩具圖書館。父母只要付一點費用，就可以像借書一樣把玩具借回家。這樣不僅替家庭省錢，也教孩子要好好愛惜東西，因為別人還要用。有位媽媽說，她的兒子學會了分享，這比任何玩具都珍貴。
+A: Children grow up quickly, and their toys are often left in a corner after a few months. To solve this problem, some cities have set up toy libraries. For a small fee, parents can borrow toys just as they borrow books. This not only saves families money but also teaches children to take good care of things, because other people will use them, too. One mother said that her son had learned to share, which was more valuable than any toy.
+K: 被放在角落 be left in a corner｜設立 set up｜付一點費用就可以 for a small fee｜像…一樣 just as ＋ 句子｜愛惜 take good care of｜這比…珍貴 , which was more valuable than …
+
+@@ hwe15|essay|引導寫作 15：養寵物之前
+C: 近年來，養寵物的人越來越多，但被丟棄的動物也不少。請寫一篇 150 至 180 字的文章，(1) 說明為什麼許多人想養寵物，並 (2) 說明養寵物之前應該考慮哪些事。
+O: 開頭：現象＋問題（1–2 句）｜第一段：想養的兩個原因，各加一個例子（4–5 句）｜第二段：時間、金錢、空間三件事（5–6 句）｜結尾：一句提醒（1–2 句）
+U: It is easy to see why …｜For people who live alone, …｜Before bringing a pet home, people should ask themselves …｜A pet is not a toy but …
+A: More and more people in Taiwan are keeping pets, but every year thousands of animals are left on the street. Love alone is clearly not enough.｜It is easy to see why people want a pet. Animals keep us company and never judge us. For people who live alone, a dog waiting at the door can make a hard day better. Parents also believe that caring for an animal teaches children to be responsible.｜However, before bringing a pet home, people should ask themselves three questions. First, do they have time? A dog needs a walk every day, even when it rains. Second, can they afford it? Food is cheap, but seeing a doctor is not. Third, will their life still have room for a pet ten years from now? Many animals are given up when their owners move or have a baby.｜A pet is not a toy that we can throw away when we are bored. We should take one home only if we are ready to look after it for its whole life.
+
+@@ hwe16|essay|引導寫作 16：應徵暑期工作
+C: 你在網路上看到一家國際旅館在找暑期工讀生，需要會說英文。請寫一封 150 至 180 字的信給旅館經理 Ms. Brown，(1) 介紹你的背景和能力，並 (2) 說明你為什麼適合這份工作。信的最後請不要寫真實姓名，用 Lin 代替。
+O: 開頭：在哪裡看到、應徵什麼（1–2 句）｜第一段：背景＋語言能力＋經驗（4–5 句）｜第二段：為什麼適合，舉一件真實的小事（4–5 句）｜結尾：何時能上班、期待回覆（2 句）
+U: I am writing to apply for …｜I have been studying English for …｜My experience at … has taught me to …｜I believe I would be a good fit because …｜I look forward to hearing from you.
+A: Dear Ms. Brown,｜I am writing to apply for the summer job that I saw on your website last week.｜I am a second-year college student, and I have been studying English for ten years. Last summer, I worked part-time in a busy coffee shop, where I often helped foreign customers order their food. That experience taught me to speak clearly and to stay calm when many people are waiting.｜I believe I would be a good fit for your hotel because I enjoy solving problems for others. Once, a tourist left her passport in our shop. I found the name of her hotel on a receipt and took the passport to her after work. She was so relieved that she almost cried. Moments like that are the reason I want to work in a hotel.｜I am free from July 1 to August 31, and I am willing to work on weekends and at night. Thank you for your time. I look forward to hearing from you.｜Sincerely,｜Lin
+
+@@ hwe17|essay|引導寫作 17：傳統節日要不要改變
+C: 有些人認為傳統節日應該保持原樣，有些人認為應該跟著時代改變。請寫一篇 150 至 180 字的文章，(1) 介紹一個你喜歡的傳統節日，並 (2) 說明你認為它是否應該改變，以及原因。
+O: 開頭：點出節日＋一句感受（1–2 句）｜第一段：什麼時候、做什麼、為什麼喜歡（4–5 句）｜第二段：立場＋什麼可以改、什麼不能改（5–6 句）｜結尾（1–2 句）
+U: Of all the traditional festivals, I like … best.｜What I enjoy most is …｜In my opinion, some customs can change, while others should not.｜What really matters is …
+A: Of all the traditional festivals in Taiwan, I like the Lunar New Year best, because it is the only time when my whole family is together.｜On New Year's Eve, we have a big dinner at my grandparents' house. My grandmother used to cook for three days, and the children would clean every window. After dinner, the adults give us red envelopes, and we play cards until midnight.｜In my opinion, some parts of the festival should change. My grandmother is now eighty, so it is unfair to expect her to cook twelve dishes. Two years ago, we began to order half of the food from a restaurant, and for the first time she sat down and ate with us from the beginning. Fireworks should also be limited, since they pollute the air and frighten animals.｜The dinner itself, however, should never disappear. What really matters is not the food or the noise but the people around the table. As long as we keep that, the festival will stay alive.
+
+@@ hwe18|essay|引導寫作 18：壓力
+C: 現代人常說自己壓力很大。請寫一篇 150 至 180 字的文章，(1) 說明現代人壓力大的原因，並 (2) 分享你自己減輕壓力的方法。
+O: 開頭：現象（1–2 句）｜第一段：兩個原因，各接一個例子（4–5 句）｜第二段：自己的兩個方法＋效果（5–6 句）｜結尾（1–2 句）
+U: These days, almost everyone I know …｜One reason is that …. Another is that …｜When I feel stressed, I …｜Stress will never disappear, but …
+A: These days, almost everyone I know says, "I'm so stressed." Even my ten-year-old cousin says it.｜One reason is that work never really ends. With a phone in our pocket, a message from the boss can arrive at eleven at night. Another reason is that we keep comparing ourselves with others. When we look at social media, everyone seems to be richer, thinner, and happier than we are, although their photos show only the best part of their lives.｜I have found two ways to feel better. First, I go for a thirty-minute walk after dinner and leave my phone at home. At first I felt nervous without it, but now it is the best part of my day. Second, before I go to bed, I write down three things that I have to do tomorrow. Once they are on paper, they stop running around in my head, and I sleep much better.｜Stress will never disappear completely, but we can learn to live with it. Sometimes all it takes is a short walk and a piece of paper.

@@ -2059,12 +2059,12 @@ Q: The government has promised to deal with the ___ of nurses in rural hospitals
 - shelter
 - shipment
 E: shortage：短缺。
-Q: The two reports contain several ___, so someone must have made a mistake.
+Q: There are several ___ between the two reports, so one of them must be wrong.
 + discrepancies
 - deficiencies
 - dependents
 - descendants
-E: discrepancy：不一致。後面說有人弄錯，是線索。
+E: discrepancy：不一致。between 和後面說有一份錯了，是線索。
 
 @@ hr-voc3|voc|中高級詞彙 3：形容詞|drill
 Q: The instructions were so ___ that every student understood them differently.
@@ -2109,12 +2109,12 @@ Q: He is a very ___ worker who never leaves the office until everything is done.
 - continental
 - controversial
 E: conscientious：認真負責的。
-Q: The old theater is no longer ___, so shows are held at the school instead.
+Q: The bridge fell down last week, so the village is no longer ___ by car.
 + accessible
 - acceptable
 - accidental
 - artificial
-E: accessible：可進入、可使用的。
+E: accessible：到得了的。橋斷了，車子到不了。
 Q: Without ___ evidence, the police could not arrest the man.
 + sufficient
 - efficient
@@ -2135,12 +2135,12 @@ Q: The two brothers are studying law and medicine ___.
 - repeatedly
 - relatively
 E: respectively：分別地。respectfully 是恭敬地。
-Q: She ___ forgot to attach the file, so nobody could read the report.
+Q: She ___ sent the email to the wrong person and had to apologize.
 + accidentally
 - deliberately
 - fluently
 - formally
-E: accidentally：不小心。忘記附檔案是無心的。
+E: accidentally：不小心。寄錯人還要道歉，是無心的。
 Q: The restaurant is ___ booked out, so you had better call early.
 + frequently
 - scarcely
@@ -2354,7 +2354,7 @@ E: habitat：棲息地。habit 是習慣。
 Q: The new device can ___ the smallest changes in temperature.
 + detect
 - protect
-- reflect
+- infect
 - neglect
 E: detect：偵測到。
 Q: Wind and sunlight are ___ sources of energy, unlike oil and coal.
@@ -2379,7 +2379,7 @@ E: impair：損害、削弱。
 @@ hr-voc8|voc|中高級詞彙 8：易混淆字|drill
 Q: The new sports center is within easy ___ of the train station.
 + reach
-- range
+- rank
 - route
 - rate
 E: within easy reach of：離…很近。
@@ -2398,7 +2398,7 @@ E: launch：推出。
 Q: We were deeply ___ by the kindness of the villagers.
 + moved
 - removed
-- motivated
+- modified
 - moderated
 E: be moved by：被…感動。
 Q: His version of the story is not ___ with what the other witnesses said.
@@ -2409,7 +2409,7 @@ Q: His version of the story is not ___ with what the other witnesses said.
 E: be consistent with：與…一致。
 Q: The teacher ___ the students' excuses and gave them no extra time.
 + dismissed
-- discussed
+- disclosed
 - disguised
 - dispatched
 E: dismiss：不予理會、駁回。
@@ -4052,7 +4052,7 @@ Q: After the scandal, the company spent millions trying to ___ its reputation.
 E: 醜聞後花大錢「重建」名聲。refund 退款、recite 背誦、relocate 搬遷。
 Q: Volunteers ___ hot meals to people whose homes had been flooded.
 + distributed
-- contributed
+- dismissed
 - attributed
 - substituted
 E: distribute A to B ＝ 發放。attribute 歸因、substitute 代替。
@@ -5122,3 +5122,473 @@ Q: Why does Chia-ling say that her daughter "does not faint easily"?
 - To show that she is healthy enough to travel
 - To remind Mrs. Lin of her own daughter
 E: 呼應先生昏倒的故事，暗示女兒也許能學這門手藝、當接班人。
+
+@@ hr-voc13|voc|中高級詞彙 13：動詞三|drill
+Q: The doctor told him to ___ from heavy exercise for two weeks after the operation.
++ refrain
+- restrain
+- prevent
+- resist
+E: refrain from ＋ 名詞或 V-ing ＝ 克制不做。restrain、prevent 後面要有受詞。
+Q: The new bridge was built to ___ even the strongest earthquakes.
++ withstand
+- withhold
+- withdraw
+- undertake
+E: withstand ＝ 承受、抵擋。withhold 扣留；withdraw 撤回。
+Q: House prices in the city have ___ so quickly that young couples can hardly afford a home.
++ soared
+- soaked
+- strayed
+- shrunk
+E: 年輕夫妻買不起，所以是暴漲。soak 是浸泡。
+Q: A local newspaper ___ the truth about the mayor's secret bank account.
++ uncovered
+- underwent
+- overslept
+- unified
+E: uncover ＝ 揭露。undergo 是經歷。
+Q: Losing the best player could ___ the team's chances of winning the final.
++ jeopardize
+- bolster
+- maximize
+- foster
+E: 少了最好的球員，機會會受到危害。其他三個都是「增加、培養」。
+Q: The meeting will ___ at two o'clock after a short lunch break.
++ resume
+- recur
+- recede
+- reside
+E: resume ＝ 中斷後重新開始。recur 是（問題、病痛）再發生。
+Q: Good teachers ___ curiosity by letting children ask as many questions as they like.
++ foster
+- hamper
+- mock
+- evade
+E: 讓孩子盡量問，是「培養」好奇心。
+Q: This year, a fall in costs helped to ___ the drop in sales, so the company still made money.
++ offset
+- trigger
+- scorn
+- besiege
+E: 成本下降「抵銷」了銷售下滑，所以仍有賺錢。
+Q: Nothing can ___ hitting a child, no matter how angry you are.
++ justify
+- clarify
+- mimic
+- notify
+E: justify ＝ 證明…有理。再生氣也沒有理由打小孩。
+Q: Heavy snow ___ the rescue work, and it took six hours to reach the hikers.
++ hampered
+- hastened
+- resumed
+- invoked
+E: 花了六小時才到，所以大雪是「妨礙」搜救。hasten 是加快。
+
+@@ hr-voc14|voc|中高級詞彙 14：形容詞三|drill
+Q: Wearing a helmet is ___ here. You will be fined if you ride without one.
++ mandatory
+- optional
+- voluntary
+- habitual
+E: 不戴會被罰，所以是強制的。
+Q: I was ___ about his story at first, but the photos proved that it was true.
++ skeptical
+- enthusiastic
+- outspoken
+- trustworthy
+E: 後來照片證明是真的，表示一開始懷疑。
+Q: The instructions were so ___ that even my grandmother put the shelf together in ten minutes.
++ straightforward
+- ambiguous
+- tedious
+- redundant
+E: 十分鐘就裝好，表示說明簡單明瞭。
+Q: Our travel plans are still ___, so please don't buy your plane ticket yet.
++ tentative
+- definite
+- outright
+- intact
+E: 先不要買票，表示計畫還是暫定的。
+Q: The box was dropped twice, but luckily all the glasses inside were ___.
++ intact
+- fragile
+- faulty
+- crooked
+E: 雖然摔了兩次，luckily 表示杯子完好無損。
+Q: After a ___ week with three deadlines, she slept for twelve hours on Saturday.
++ hectic
+- carefree
+- sparse
+- serene
+E: 三個截止日，是忙亂的一週。
+Q: People who work at night are more ___ to health problems such as headaches.
++ prone
+- immune
+- resistant
+- grateful
+E: be prone to ＝ 容易有（不好的事）。immune、resistant 意思相反。
+Q: The population in the mountains is ___. You can drive for an hour without seeing a house.
++ sparse
+- dense
+- scenic
+- random
+E: 開一小時看不到房子，表示人口稀少。
+Q: A judge must remain ___ and listen carefully to both sides.
++ impartial
+- indignant
+- influential
+- indefinite
+E: 兩邊都要聽，所以是公正的。
+Q: His phone is so ___ that it cannot open any of the new apps.
++ outdated
+- advanced
+- compact
+- lavish
+E: 新程式都開不了，表示手機過時。
+
+@@ hr-voc15|voc|中高級詞彙 15：名詞三|drill
+Q: The police did not believe the man because his story was full of ___.
++ contradictions
+- contributions
+- constitutions
+- congratulations
+E: 故事前後矛盾，所以警察不信。
+Q: Before you swim in the sea, take ___ such as checking the weather and telling a friend.
++ precautions
+- premises
+- pastimes
+- privileges
+E: take precautions ＝ 採取預防措施。
+Q: There is a strong ___ between the two sisters. Even their teachers mix them up.
++ resemblance
+- resentment
+- reluctance
+- relevance
+E: 連老師都認錯，表示長得很像。
+Q: The airline is on the ___ of closing, as it has lost money for six years.
++ verge
+- scope
+- phase
+- range
+E: on the verge of ＝ 瀕臨、快要。
+Q: That question is beyond the ___ of today's lecture, but we can talk about it after class.
++ scope
+- pace
+- height
+- outset
+E: beyond the scope of ＝ 超出範圍。
+Q: The police do not know the killer's ___, since nothing was stolen from the house.
++ motive
+- mood
+- myth
+- merit
+E: 沒有東西被偷，所以不知道殺人的動機。
+Q: The sudden ___ in demand for masks left every store with empty shelves.
++ surge
+- decline
+- shortage
+- stain
+E: 架上全空，表示需求「激增」。
+Q: It was with great ___ that she sold the house where she had grown up, and she cried for days.
++ reluctance
+- amusement
+- enthusiasm
+- efficiency
+E: 哭了好幾天，表示很不情願。
+Q: Honesty is the ___ that I value most in a friend.
++ trait
+- trace
+- trend
+- token
+E: trait ＝ 人的特質。trend 是趨勢。
+Q: The typhoon caused ___ across the island, knocking down trees and cutting off power.
++ havoc
+- haste
+- harmony
+- hypocrisy
+E: 樹倒、停電，是大混亂。cause havoc 是常用搭配。
+
+@@ hr-clz15|clz|中高級段落填空 15：圓角的飛機窗|drill
+P: If you look closely at an airplane window, you will notice that it has no sharp corners. This was not always the [1]. In the early 1950s, the world's first passenger jet, the Comet, had windows that were almost square. The plane was fast and comfortable, and airlines were eager to buy it. Then, in 1954, two Comets broke apart in the air, [2] everyone on board. To find out what had gone wrong, engineers put a whole plane in a giant tank and pushed water in and out of it again and again, [3] it were taking off and landing. After the equivalent of thousands of flights, the metal tore open. The crack had started [4]. When an opening has sharp corners, pressure gathers there, while in a rounded one it spreads more evenly. Since then, passenger planes [5] with rounded windows.
+Q: 1
++ case
+- cause
+- choice
+- matter
+E: be not always the case ＝ 並非一直如此。
+Q: 2
++ killing
+- killed
+- to be killed
+- having been killed
+E: 分詞構句，飛機解體「造成」死亡，主動用 killing。
+Q: 3
++ as if
+- even if
+- in case
+- so that
+E: as if ＋ 假設語氣（it were）＝ 就好像。
+Q: 4
++ at the corner of an opening
+- because the tank was too small
+- while the passengers were sleeping
+- after the company sold the plane
+E: 下一句解釋壓力會集中在尖角，所以裂縫從角落開始。
+Q: 5
++ have been built
+- have built
+- are building
+- had been built
+E: Since then 用現在完成式；飛機是「被製造」的，用被動。
+
+@@ hr-clz16|clz|中高級段落填空 16：走出來的路|drill
+P: Look at the grass in almost any park, and you will probably find a thin brown line that no one planned. City planners call it a "desire path." It appears when enough people ignore the official sidewalk and take a shorter [1]. Some planners see these paths as a problem. They put up fences and signs, but walkers usually [2]. Others believe that the paths are useful information. After all, it takes only a few weeks for people to show where a sidewalk is really [3]. According to a popular story, one college did not build any sidewalks when its new buildings opened. [4], it planted grass everywhere and waited. A year later, workers simply covered the brown lines with stone. The result may not have looked neat on a map, but [5].
+Q: 1
++ route
+- space
+- speed
+- direction
+E: take a shorter route ＝ 走比較短的路線。
+Q: 2
++ find a way around them
+- thank the planners for them
+- stop going to the park
+- build them even higher
+E: but 表示沒有用，走路的人還是會繞過去。
+Q: 3
++ needed
+- needing
+- need
+- to need
+E: 人行道是「被需要」的：is needed。
+Q: 4
++ Instead
+- Besides
+- Similarly
+- Otherwise
+E: 沒有蓋人行道，「而是」種草等待。
+Q: 5
++ everyone used it
+- the grass soon grew back
+- the college had to close
+- it was never finished
+E: but 後面要和「看起來不整齊」相反，是優點：大家都走。
+
+@@ hr-clz17|clz|中高級段落填空 17：麵包師的一打|drill
+P: A dozen means twelve, so why does "a baker's dozen" mean thirteen? The answer may go back to England in the thirteenth century, when bread was so important that its price and weight were [1] by law. Bakers who sold loaves that were too light could be fined or even beaten in public. The trouble was that bread is hard to control. Even when the same amount of flour is used, some loaves lose more water in the oven than [2]. Few bakers owned good scales, [3] it was difficult to check every loaf. To be on the safe side, many of them [4]. That way, if the twelve loaves were a little light, the thirteenth would make up [5] the difference. What began out of fear is now remembered as a sign of generosity.
+Q: 1
++ controlled
+- ignored
+- imitated
+- persuaded
+E: 太輕會被罰，表示重量由法律「管制」。
+Q: 2
++ others
+- another
+- the other
+- other
+E: some … others：有些…有些（後面省略 loaves）。
+Q: 3
++ so
+- yet
+- unless
+- because
+E: 前因後果：沒有好的秤，「所以」很難檢查。
+Q: 4
++ gave customers an extra loaf
+- stopped baking bread altogether
+- raised the price of flour
+- asked customers to come back later
+E: 下一句提到「第十三條」，所以是多給一條。
+Q: 5
++ for
+- with
+- to
+- out
+E: make up for ＝ 彌補。
+
+@@ hr-clz18|clz|中高級段落填空 18：辦公室搬家通知|drill
+P: To all staff: As you know, our office will move to the new building on Park Road on Friday, June 12. [1] make the move as smooth as possible, please read the following carefully. Each of you will receive two boxes tomorrow. Pack your personal things and write your name and desk number on each box. Anything [2] on the floor without a name will be thrown away. The movers will take care of the computers and furniture, so please do not [3] to move them yourself. Last year, a coworker hurt his back that way. The office will close at noon on Friday, [4]. On Monday, June 15, please come to the new building at nine. Your desk will be ready, but the coffee machine [5] until Wednesday, so you may want to bring your own coffee. Thank you for your help.
+Q: 1
++ To
+- For
+- By
+- As
+E: To ＋ 原形 ＝ 為了。For、By 後面要接名詞或 V-ing。
+Q: 2
++ left
+- leaving
+- leaves
+- to leave
+E: 東西是「被留下」的，用 p.p. 修飾 Anything。
+Q: 3
++ attempt
+- refuse
+- forget
+- hesitate
+E: 有同事因此受傷，所以請不要「試著」自己搬。
+Q: 4
++ so please finish your work by then
+- even if you have no boxes to pack
+- though everyone has moved already
+- and you must stay there until six
+E: 中午關門，所以請在那之前做完。by then 指 noon。
+Q: 5
++ will not be working
+- has not been worked
+- did not work
+- is not worked
+E: 說的是下星期一的情況，用未來式，而且 work（運作）不用被動。
+
+@@ hr-rc15|rc|中高級閱讀 15：我進來要做什麼|drill
+H: 科普文章：看研究怎麼做，再看作者怎麼解釋
+P: You get up from the sofa, walk into the kitchen, and stop. Why did you come in here? You look around, but nothing helps. Only when you return to the sofa do you remember: you wanted a pair of scissors. Almost everyone has had this experience, and many people worry that it is a sign of a failing memory.
+P: Psychologists at an American university have offered a more comforting explanation. In one study, people picked up an object, put it in a box, and carried it either across a large room or through a doorway into another room. The distance was the same in both cases. When they were asked what was in the box, those who had gone through a doorway forgot more often.
+P: The researchers believe that the brain divides life into short scenes, a bit like a film. A doorway tells the brain that one scene is over and another is about to begin. Information from the last scene is put away to make room for what may be needed next. Most of the time, this is an advantage. If every detail of the morning stayed in your mind, you would find it hard to notice a car coming toward you.
+P: So what can you do? Some people repeat what they are looking for until they have it in their hands. Others carry something related to the task, such as an empty cup when they are going for coffee. And if all else fails, go back to where you started. The sofa, it seems, remembers better than you do.
+Q: What is the passage mainly about?
++ Why we forget our purpose after changing rooms
+- How to keep a good memory in old age
+- Why large rooms make people feel lost
+- How watching films can improve the brain
+E: 整篇在說走過門後會忘記原本要做什麼，以及原因。
+Q: In the study, what was different between the two groups?
++ Whether they passed through a doorway
+- How far they had to walk
+- How heavy their boxes were
+- When they were asked the question
+E: The distance was the same，差別只在有沒有穿過門。
+Q: According to the researchers, why does the brain put information away?
++ To get ready for what comes next
+- To keep it safe for many years
+- To turn it into a story
+- To check whether it is true
+E: to make room for what may be needed next。
+Q: Why does the writer mention a car coming toward you?
++ To show that forgetting can be useful
+- To warn readers about busy streets
+- To describe a scene from a film
+- To explain where the study took place
+E: 前一句說這是 advantage（優點），車子是用來證明它的例子。
+Q: What does the writer mean by "The sofa remembers better than you do"?
++ Going back to the first place may help you remember.
+- Resting for a while is good for your memory.
+- You should write things down before you get up.
+- People who sit too much often forget things.
+E: 前一句：都沒用就回到出發的地方。
+
+@@ hr-rc16|rc|中高級閱讀 16：租電動腳踏車|drill
+H: 雙篇：規定和抱怨信，要兩邊對照才算得出答案
+P: ## NOTICE
+P: Green Wheels Bike Rental has three shops: Central Station, River Park, and the Old Harbor. City bikes are NT$200 for four hours or NT$350 for a full day. Electric bikes are NT$400 for four hours or NT$700 for a full day. A helmet and a lock are included.
+P: Bikes may be returned to a different shop for an extra NT$100. If a bike breaks down, call us, and we will bring you another one within an hour at no cost. If we cannot do so, you will get back half of what you paid for that bike. Customers under sixteen may not rent electric bikes.
+P: ## EMAIL
+P: Dear Green Wheels, My wife and I each rented an electric bike for a full day from your Central Station shop last Saturday. Everything went well until three o'clock, when the battery on my bike died near the lighthouse. I called your office at once. The young man who answered was polite, but he told me that everyone else was out. No one came. I pushed the bike for two hours and finally returned it to the Old Harbor shop, which was the closest.
+P: There, I was asked to pay an extra NT$100. I was too tired to argue, so I paid. I have read your rules again, and I believe that you owe me money, not the other way around. I don't blame the young man on the phone, who was clearly alone on a holiday weekend. But someone should make sure that there are enough workers when the shops are busy. Yours sincerely, Kevin Tsai
+Q: How much did the couple pay for the two bikes at the beginning?
++ NT$1,400
+- NT$700
+- NT$800
+- NT$1,500
+E: 電動車全天 700 元，兩輛 1,400 元。
+Q: According to the notice, how much should Mr. Tsai get back for the bike that broke down?
++ NT$350
+- NT$100
+- NT$200
+- NT$700
+E: 一小時內沒有換車，退還那輛車的一半：700 ÷ 2。
+Q: Why did Mr. Tsai return the bike to the Old Harbor shop?
++ It was nearer than the other shops.
+- It was the shop where he had rented it.
+- The young man told him to go there.
+- It was the only shop that was open.
+E: which was the closest。
+Q: What does Mr. Tsai think the company should do?
++ Have more staff on busy days
+- Train the young man to be more polite
+- Stop renting electric bikes to tourists
+- Open a new shop near the lighthouse
+E: make sure that there are enough workers when the shops are busy。
+Q: What can be inferred about Mr. Tsai?
++ He is unhappy but tries to be fair.
+- He has never ridden a bike before.
+- He did not know the price of the bikes.
+- He plans to rent from the shop again.
+E: 他要求退錢，但不怪接電話的年輕人。
+
+@@ hr-rc17|rc|中高級閱讀 17：雨刷的發明|drill
+H: 人物故事：注意先後順序，和作者最後想說什麼
+P: On a snowy day in the early 1900s, Mary Anderson was riding a streetcar in New York City. She noticed that the driver could hardly see through the front window. To see the road, he had to leave it open, letting in the snow, or get out and clean it by hand. The passengers were freezing, and the trip took forever. Everyone else seemed to accept this as normal. Anderson took out a notebook and began to draw.
+P: Back home in Alabama, she designed a rubber blade on a metal arm, which the driver could move from inside with a handle. In 1903, she received a patent for it. When she tried to sell the idea to a Canadian company, however, she was told that it was not worth any money. At the time, few people owned cars, and some even argued that a moving blade would distract the driver.
+P: Anderson never earned anything from her invention. Her patent ran out in 1920, just as cars were becoming common, and soon wipers could be seen on most of them. By then, companies were free to use the idea without paying her.
+P: Anderson was not an engineer. What she had was the ability to see a problem that others had stopped noticing. It took more than a hundred years, but in 2011 her name was finally added to the National Inventors Hall of Fame in the United States.
+Q: What problem did Mary Anderson notice on the streetcar?
++ The driver could not keep the glass clear.
+- The passengers were making too much noise.
+- The driver had forgotten to close the door.
+- The streetcar was too old to run in the snow.
+E: the driver could hardly see through the front window。
+Q: Why did the Canadian company turn down her idea?
++ It did not think the idea would make money.
+- It had already designed something similar.
+- It wanted her to finish the design first.
+- It only worked with trained engineers.
+E: she was told that it was not worth any money。
+Q: What does "ran out" in the third paragraph most likely mean?
++ Came to an end
+- Was stolen
+- Became popular
+- Left the country
+E: 下一句說公司可以自由使用，所以是專利「到期」。
+Q: Why did Anderson never earn anything from wipers?
++ They became common only after her patent ended.
+- She gave the idea to the city for free.
+- She forgot to ask for a patent in time.
+- Drivers refused to use them for safety reasons.
+E: 1920 年到期，正好是汽車開始普及的時候。
+Q: What does the writer admire most about Anderson?
++ She saw what other people ignored.
+- She became rich without any training.
+- She was the first woman to drive a car.
+- She kept working until she was very old.
+E: the ability to see a problem that others had stopped noticing。
+
+@@ hr-rc18|rc|中高級閱讀 18：博物館該不該歸還文物|drill
+H: 雙篇觀點：先找各自的立場，再找兩人都同意的事
+P: ## TEXT 1
+P: In a great museum, I can walk from ancient Egypt to China in ten minutes. Nowhere else can an ordinary person do this. That is why I worry when people demand that museums send everything back to where it came from. Many objects would have been lost in wars or floods if they had not been kept in safe rooms, and scientists have learned a great deal by studying them side by side.
+P: I do not claim that every object was obtained honestly. Things that were clearly stolen should be returned. But most cases are not so simple. Some objects were bought, some were gifts, and some came from countries that no longer exist. Instead of arguing about the past, museums should lend objects to one another more freely so that people everywhere can enjoy them. — Helen Ward, museum guide
+P: ## TEXT 2
+P: As a child, I learned about the gold mask of my people from a photograph in a schoolbook. The mask itself is in a glass case eight thousand kilometers away. To visitors there, it is a beautiful object. To my grandmother, it is the face of a king, and it was used to welcome the rain each year until soldiers carried it away.
+P: People say that our country is too poor to take care of it. That may have been true once, but last year we opened a modern museum with trained staff. Others offer to lend us the mask for six months. Would you thank a man who stole your bicycle and then offered to lend it to you? I am glad that scholars have studied the mask, and they will always be welcome here. But the time has come for it to go home. — Samuel Addo, teacher
+Q: What does Helen Ward worry about?
++ Museums might have to give up what they show.
+- Visitors might damage very old objects.
+- Scientists might stop studying ancient Egypt.
+- Museums might charge ordinary people too much.
+E: I worry when people demand that museums send everything back。
+Q: On which point would the two writers agree?
++ Objects that were stolen should be given back.
+- Lending objects is the best answer.
+- Poor countries cannot protect old objects.
+- Only scholars should be allowed to study them.
+E: Ward 說明顯偷來的該還；Addo 說被士兵搬走的面具該回家。
+Q: Why does Samuel Addo mention his grandmother?
++ To show what the mask means to his people
+- To explain who first found the mask
+- To prove that the mask is not very old
+- To thank her for teaching him history
+E: 對遊客是美麗的物品，對祖母卻是國王的臉。
+Q: What point does Addo make with the example of the bicycle?
++ Lending the mask to its owners makes no sense.
+- The mask was carried away by a thief on a bicycle.
+- Borrowing is cheaper than buying.
+- People should lock up valuable things.
+E: 偷了再借你，不值得感謝；出借不能解決問題。
+Q: What does Addo say has changed in his country?
++ It now has a proper place to keep the mask.
+- It has become richer than other countries.
+- Its schoolbooks no longer show the mask.
+- Its people no longer care about the rain.
+E: last year we opened a modern museum with trained staff。

@@ -3925,3 +3925,633 @@ turn a blind eye to|phr.|視而不見|Teachers *turned a blind eye to* the probl
 be reluctant to|phr.|不情願|He *was reluctant to* talk about it.|他不願意談這件事。
 have mixed feelings about|phr.|心情複雜|I *have mixed feelings about* leaving.|對於離開，我心情很複雜。
 turn over a new leaf|phr.|改過自新|He promised to *turn over a new leaf*.|他答應要改過自新。
+# 常考基本字：動詞|1|動作與想法
+confirm|v.|確認|Please *confirm* your booking by email.|請用電子郵件確認你的預約。
+create|v.|創造；造成|The new factory will *create* five hundred jobs.|新工廠會創造五百個工作。
+deny|v.|否認；拒絕給予|He *denied* taking the money.|他否認拿了錢。|deny ＋ V-ing
+design|v.|設計|This chair was *designed* for small children.|這張椅子是為小小孩設計的。
+focus|v.|專注；聚焦|Turn off your phone and *focus* on your work.|關掉手機，專心工作。|focus on ＋ 名詞
+maintain|v.|維持；保養|Regular exercise helps you *maintain* a healthy weight.|規律運動幫你維持健康的體重。
+occur|v.|發生|The accident *occurred* at about midnight.|意外大約在午夜發生。|沒有被動；過去式 occurred 有兩個 r
+reject|v.|拒絕；不錄用|The manager *rejected* our plan because it cost too much.|經理因為太花錢而否決我們的計畫。
+seek|v.|尋求；尋找|If the pain continues, *seek* medical help.|如果一直痛，就去就醫。|過去式 sought
+select|v.|挑選|Ten students were *selected* for the team.|十名學生被選進隊伍。
+admire|v.|欽佩；欣賞|I *admire* her for telling the truth.|我佩服她說實話。|admire 人 for 事
+appreciate|v.|感謝；欣賞|We really *appreciate* your help.|我們真的很感謝你的幫忙。|I'd appreciate it if… 我會很感謝，如果…
+omit|v.|遺漏；省略|You *omitted* your phone number from the form.|你表格上漏填了電話號碼。
+comment|v.|評論；發表意見|The mayor refused to *comment* on the news.|市長拒絕對這則新聞發表意見。|comment on ＋ 事
+contact|v.|聯絡|Please *contact* us if you have any questions.|有任何問題請聯絡我們。|後面直接接人，不加 to
+indicate|v.|指出；顯示|The red light *indicates* that the machine is on.|紅燈表示機器開著。
+revise|v.|修改|She *revised* her report three times.|她把報告修改了三次。
+debate|v.|辯論；爭論|The city is *debating* whether to build a new airport.|市府正在討論要不要蓋新機場。
+link|v.|連結|The bridge *links* the two islands.|這座橋連接兩座島。|be linked to 和…有關
+trace|v.|追查；追溯|The police *traced* the call to a hotel.|警方追查到電話是從一家飯店打的。
+# 常考基本字：名詞|1|形容與連接
+conflict|n.|衝突|There is a *conflict* between my class and the meeting.|我的課和會議時間衝突。
+error|n.|錯誤|The report is full of spelling *errors*.|報告裡到處是拼字錯誤。
+expert|n.|專家|We asked an *expert* to check the painting.|我們請專家鑑定那幅畫。
+goal|n.|目標；球門|My *goal* is to pass the exam this year.|我的目標是今年通過考試。
+image|n.|形象；影像|The company wants to improve its *image*.|公司想改善形象。
+item|n.|項目；物品|There are only two *items* on the list.|清單上只有兩項。
+partner|n.|夥伴；伴侶|He started the business with two *partners*.|他和兩個夥伴一起創業。
+period|n.|期間；句點|The shop was closed for a short *period*.|那家店關了一小段時間。
+project|n.|計畫；專案|Our team finished the *project* a week early.|我們這組提早一週完成專案。
+region|n.|地區|This *region* is famous for its tea.|這個地區以茶聞名。
+role|n.|角色；作用|Parents play an important *role* in education.|父母在教育上扮演重要角色。
+section|n.|部分；區|The book is divided into four *sections*.|這本書分成四個部分。
+style|n.|風格；款式|I like the *style* of this old house.|我喜歡這棟老房子的風格。
+symbol|n.|象徵；符號|The dove is a *symbol* of peace.|鴿子是和平的象徵。
+target|n.|目標；對象|We have already reached our sales *target*.|我們已經達到銷售目標。
+task|n.|任務；工作|Cleaning the kitchen is a boring *task*.|打掃廚房是件無聊的差事。
+topic|n.|主題；話題|The *topic* of today's talk is healthy eating.|今天演講的主題是健康飲食。
+volume|n.|音量；數量；冊|Could you turn down the *volume*?|你可以把音量轉小嗎？
+aid|n.|援助；輔助|Many countries sent *aid* after the earthquake.|地震後許多國家送來援助。|first aid 急救
+couple|n.|一對；夫妻|The young *couple* just bought their first house.|那對年輕夫妻剛買了第一間房子。|a couple of 幾個
+# 常考基本字：形容詞與副詞|1|形容與連接
+final|adj.|最後的|This is the *final* call for Flight 205.|這是 205 號班機最後一次廣播。
+individual|adj.|個別的；單獨的|Each student has an *individual* learning plan.|每個學生都有個別的學習計畫。
+legal|adj.|合法的；法律的|Is it *legal* to park here?|在這裡停車合法嗎？|相反是 illegal
+major|adj.|主要的；重大的|Traffic is a *major* problem in this city.|交通是這座城市的一大問題。|相反是 minor；也指「主修」
+military|adj.|軍事的|He joined the *military* band after graduation.|他畢業後加入軍樂隊。
+minor|adj.|次要的；輕微的|Don't worry. It is only a *minor* problem.|別擔心，只是小問題。
+overseas|adv.|在國外；到國外|My brother has worked *overseas* for six years.|我哥哥在國外工作六年了。|前面不加 in 或 to
+positive|adj.|正面的；肯定的|Try to keep a *positive* attitude.|試著保持正面的態度。|相反是 negative
+similar|adj.|相似的|The two words are *similar* in meaning.|這兩個字意思相近。|similar to ＋ 名詞
+unique|adj.|獨特的|Every snowflake has a *unique* shape.|每片雪花都有獨特的形狀。
+diligent|adj.|勤奮的|She is the most *diligent* student in the class.|她是班上最勤奮的學生。
+humble|adj.|謙虛的；簡陋的|He is a great scientist, but he is very *humble*.|他是偉大的科學家，卻很謙虛。
+joint|adj.|共同的|The show was a *joint* effort by two schools.|這場表演是兩所學校共同努力的成果。
+sincere|adj.|真誠的|Please accept my *sincere* thanks.|請接受我真誠的感謝。
+altogether|adv.|總共；完全|There were thirty people *altogether*.|總共有三十個人。|all together 是「一起」
+brief|adj.|簡短的|The manager gave a *brief* speech at lunch.|經理在午餐時簡短致詞。
+chemical|adj.|化學的|A *chemical* change turned the metal green.|化學變化讓金屬變綠。|名詞 chemicals 是化學物質
+classic|adj.|經典的|It is a *classic* film that everyone should see.|這是一部人人都該看的經典電影。
+intelligent|adj.|聰明的|Dolphins are highly *intelligent* animals.|海豚是非常聰明的動物。
+primary|adj.|主要的；初級的|Safety is our *primary* concern.|安全是我們最關心的事。|primary school 小學
+# 形容事物的樣子二|1|形容與連接
+alert|adj.|警覺的|Drivers must stay *alert* at night.|夜裡開車必須保持警覺。
+brutal|adj.|殘忍的；嚴酷的|The workers suffered in the *brutal* heat.|工人在酷熱中受苦。
+consistent|adj.|一致的；穩定的|Her work has been *consistent* all year.|她整年的表現都很穩定。|be consistent with 和…一致
+conventional|adj.|傳統的；常規的|He prefers *conventional* medicine to new treatments.|比起新療法，他偏好傳統醫學。
+dependent|adj.|依賴的|The town is *dependent* on tourism.|這座小鎮依賴觀光業。|dependent on；相反 independent of
+dim|adj.|昏暗的|The room was too *dim* for reading.|房間太暗，沒辦法看書。
+elastic|adj.|有彈性的|The pants have an *elastic* waist.|這條褲子腰部有彈性。
+environmental|adj.|環境的|Plastic waste is a serious *environmental* problem.|塑膠垃圾是嚴重的環境問題。
+fake|adj.|假的|The bag looks real, but it is *fake*.|這包包看起來像真的，其實是假的。
+faulty|adj.|有缺陷的；故障的|The fire was caused by *faulty* wiring.|火災是線路故障引起的。
+fond|adj.|喜愛的|My grandfather is *fond* of old songs.|我爺爺喜歡老歌。|be fond of ＋ 名詞或 V-ing
+influential|adj.|有影響力的|She is one of the most *influential* writers today.|她是當今最有影響力的作家之一。
+informal|adj.|非正式的|The meeting was short and *informal*.|會議簡短而不拘形式。
+offensive|adj.|冒犯的|Some people found the joke *offensive*.|有些人覺得那個笑話很冒犯。
+organic|adj.|有機的|*Organic* vegetables usually cost more.|有機蔬菜通常比較貴。
+parallel|adj.|平行的|The road runs *parallel* to the river.|這條路和河平行。|parallel to
+peculiar|adj.|奇怪的；獨特的|There is a *peculiar* smell in this room.|這房間有股怪味。
+proper|adj.|適當的|You need *proper* shoes for climbing.|爬山需要合適的鞋子。
+splendid|adj.|極好的；壯麗的|We had a *splendid* view of the valley.|我們看到壯麗的山谷景色。
+superb|adj.|極好的|The food was *superb*, and so was the service.|餐點極好，服務也是。
+# 形容詞與副詞：時間和情況|1|形容與連接
+unexpected|adj.|意想不到的|We had an *unexpected* visitor last night.|昨晚有位意外的訪客。
+unknown|adj.|未知的；不出名的|The cause of the fire is still *unknown*.|起火原因仍然不明。
+urgent|adj.|緊急的|I have an *urgent* message for Mr. Lee.|我有緊急的事要轉告李先生。
+vain|adj.|徒勞的；自負的|He made a *vain* attempt to open the door.|他想開門，但白費力氣。|in vain 白費
+voluntary|adj.|自願的|Taking part in the study is *voluntary*.|參加這項研究是自願的。
+scary|adj.|嚇人的|The movie was too *scary* for the children.|那部電影對孩子來說太嚇人。
+second-hand|adj.|二手的|She bought a *second-hand* bike for fifty dollars.|她花五十元買了一輛二手腳踏車。
+grave|adj.|嚴重的；嚴肅的|The doctor looked *grave* when he came out.|醫生出來時神情嚴肅。|名詞是「墳墓」
+content|adj.|滿足的|He seems *content* with his simple life.|他對簡單的生活似乎很滿足。|名詞 content 是「內容」，重音在前
+defensive|adj.|防禦的；防備的|He became *defensive* when I asked about the money.|我問到錢的事，他就變得很防備。
+underwater|adj.|水下的|They found an *underwater* city near the coast.|他們在海岸附近發現一座水下城市。
+eventual|adj.|最終的|The *eventual* cost was twice as high.|最後的花費是兩倍。|副詞 eventually 比較常用
+alongside|prep.|在…旁邊；和…一起|New workers learn *alongside* experienced ones.|新人和有經驗的人一起工作學習。
+apart|adv.|分開；相隔|The two towns are ten miles *apart*.|這兩個鎮相距十英里。
+aside|adv.|到一邊|She put her book *aside* and answered the phone.|她把書放到一邊，接起電話。
+meantime|n.|這段期間|Dinner will be late. In the *meantime*, have some tea.|晚餐會晚一點，這段時間先喝點茶。
+repeatedly|adv.|一再地|He was *repeatedly* late for work.|他上班一再遲到。
+roughly|adv.|大約；粗略地|The trip takes *roughly* three hours.|這趟路大約三小時。
+supreme|adj.|最高的|The case went to the *Supreme* Court.|這案子送到最高法院。
+swift|adj.|迅速的|Thank you for your *swift* reply.|謝謝你這麼快回覆。
+# 動詞：人和人之間|1|動作與想法
+abuse|v.|濫用；虐待|He was fired for *abusing* his power.|他因為濫用權力被開除。
+appeal|v.|吸引；呼籲|The design *appeals* to young people.|這個設計吸引年輕人。|appeal to 人
+beg|v.|乞求|The child *begged* his mother for a dog.|那孩子求媽媽買狗。
+bet|v.|打賭|I *bet* you can't eat ten dumplings.|我賭你吃不下十顆水餃。|過去式也是 bet；I bet 也有「我敢說」
+bump|v.|碰撞|I *bumped* into an old friend at the station.|我在車站巧遇老朋友。|bump into 也指「巧遇」
+classify|v.|分類|The books are *classified* by subject.|這些書按主題分類。
+crush|v.|壓碎；壓垮|*Crush* the garlic and put it in the pan.|把大蒜壓碎，放進鍋裡。
+dislike|v.|不喜歡|My father *dislikes* eating out.|我爸不喜歡外食。|dislike ＋ V-ing
+drift|v.|漂流|The boat *drifted* out to sea.|小船漂向外海。
+drip|v.|滴下|Water is *dripping* from the ceiling.|水正從天花板滴下來。
+ease|v.|減輕；緩和|This medicine will *ease* the pain.|這藥會減輕疼痛。
+hug|v.|擁抱|She *hugged* her daughter at the airport.|她在機場擁抱女兒。
+intrude|v.|闖入；打擾|I don't want to *intrude* on your family dinner.|我不想打擾你們的家庭晚餐。
+monitor|v.|監測；監看|The nurse *monitored* his heart all night.|護理師整晚監測他的心臟。
+pop|v.|爆開；突然出現|The balloon *popped* and scared the baby.|氣球爆了，嚇到寶寶。
+portray|v.|描繪；扮演|The film *portrays* life in a small village.|這部電影描繪小村莊的生活。
+process|v.|處理|It takes a week to *process* your application.|處理你的申請要一週。
+prompt|v.|促使|The complaint *prompted* the hotel to change its rules.|那則投訴促使飯店更改規定。|形容詞是「迅速的」
+relate|v.|有關；講述|The question does not *relate* to our topic.|這問題和我們的主題無關。|relate to
+retain|v.|保留；留住|The company is trying to *retain* its best workers.|公司正設法留住最好的員工。
+# 名詞：情況與能力|1|形容與連接
+background|n.|背景|She has a strong *background* in science.|她有很好的科學背景。
+balance|n.|平衡；餘額|He lost his *balance* and fell off the ladder.|他失去平衡，從梯子上摔下來。
+confusion|n.|混亂；困惑|The new rules caused a lot of *confusion*.|新規定造成很多混亂。
+contribution|n.|貢獻；捐款|Thank you for your *contribution* to the project.|謝謝你對這個計畫的貢獻。|make a contribution to
+cycle|n.|循環|The teacher explained the water *cycle*.|老師解釋水的循環。
+decade|n.|十年|Prices have doubled in the past *decade*.|過去十年物價漲了一倍。
+glimpse|n.|一瞥|I caught a *glimpse* of the singer as she left.|歌手離開時我瞥見一眼。|catch a glimpse of
+guidance|n.|指導|New students need *guidance* from teachers.|新生需要老師的指導。|不可數
+handicap|n.|障礙；不利條件|Not speaking the language was a real *handicap*.|不會說當地語言真的很不利。
+honor|n.|榮譽|It is an *honor* to meet you.|很榮幸見到你。|h 不發音，用 an
+lifetime|n.|一生|It was the chance of a *lifetime*.|那是一生難得的機會。
+perfection|n.|完美|The fish was cooked to *perfection*.|魚煮得恰到好處。
+pity|n.|可惜；同情|It is a *pity* that you can't stay longer.|可惜你不能多待一會兒。
+reaction|n.|反應|What was his *reaction* to the news?|他對這消息有什麼反應？|reaction to
+sake|n.|緣故|For your own *sake*, stop smoking.|為了你自己好，戒菸吧。|for the sake of 為了
+state|n.|狀態；州|The old house is in a bad *state*.|那棟老房子狀況很差。
+status|n.|地位；狀態|You can check the *status* of your order online.|你可以上網查訂單狀態。
+sum|n.|總和；金額|He spent a large *sum* of money on the car.|他花了一大筆錢買車。
+survival|n.|生存|Water is necessary for *survival*.|水是生存必需的。
+training|n.|訓練|All new drivers receive two weeks of *training*.|所有新司機都接受兩週訓練。|不可數
+# 名詞：東西與構造|1|生活
+bin|n.|垃圾桶；箱子|Put the bottles in the recycling *bin*.|把瓶子放進回收桶。
+boot|n.|靴子|You will need warm *boots* for the snow.|下雪天你需要保暖的靴子。
+chip|n.|晶片；薄片|This tiny *chip* controls the whole machine.|這塊小晶片控制整台機器。|potato chips 洋芋片
+coal|n.|煤|The power station no longer burns *coal*.|這座發電廠不再燒煤。
+column|n.|專欄；圓柱；欄|She writes a *column* about food for a newspaper.|她在報紙上寫美食專欄。|n 不發音
+dam|n.|水壩|The *dam* provides water for the whole city.|水壩供應全市用水。
+file|n.|檔案|I sent you the wrong *file* by mistake.|我不小心寄錯檔案給你。
+headphones|n.|耳機|Please use *headphones* on the train.|在火車上請用耳機。
+injection|n.|注射|The nurse gave him an *injection* in the arm.|護理師在他手臂上打一針。
+jar|n.|廣口瓶；罐子|There is a *jar* of honey on the table.|桌上有一罐蜂蜜。
+leaflet|n.|傳單|A man was handing out *leaflets* in the street.|有個人在街上發傳單。
+medal|n.|獎牌|She won a gold *medal* in swimming.|她在游泳項目贏得金牌。
+output|n.|產量；輸出|The factory has doubled its *output*.|這家工廠產量增加一倍。
+panel|n.|面板；專家小組|They put solar *panels* on the roof.|他們在屋頂裝太陽能板。
+pole|n.|竿；極|The flag hung from a tall *pole*.|旗子掛在高高的旗竿上。
+protein|n.|蛋白質|Eggs and beans are rich in *protein*.|蛋和豆類富含蛋白質。
+puppet|n.|木偶|The children watched a *puppet* show.|孩子們看了一場木偶戲。
+stem|n.|莖|Cut the *stems* before you put the flowers in water.|插花前先剪莖。
+tablet|n.|藥片；平板電腦|Take one *tablet* after each meal.|每餐飯後吃一顆藥。
+tomb|n.|墳墓|The king's *tomb* was full of gold.|國王的陵墓裡滿是黃金。|b 不發音
+# 名詞：地方與社會|1|社會與科技
+border|n.|邊界；邊境|They crossed the *border* on foot.|他們徒步越過邊界。
+bureau|n.|局；處|He works for the city's tourism *bureau*.|他在市政府的觀光局工作。
+capitalism|n.|資本主義|The book explains how *capitalism* works.|這本書解釋資本主義如何運作。
+draft|n.|草稿|This is only the first *draft* of my essay.|這只是我作文的初稿。
+farewell|n.|告別|We held a *farewell* party for our teacher.|我們為老師辦了歡送會。
+inventor|n.|發明家|The *inventor* never made any money from his idea.|那位發明家從沒靠他的點子賺到錢。
+labor|n.|勞動；勞工|The cost of *labor* has risen sharply.|勞動成本大幅上升。
+memorial|n.|紀念碑；紀念館|They built a *memorial* to the soldiers.|他們為士兵建了紀念碑。
+mob|n.|暴民；人群|An angry *mob* gathered outside the court.|憤怒的群眾聚集在法院外。
+opera|n.|歌劇|My aunt loves Italian *opera*.|我阿姨熱愛義大利歌劇。
+owl|n.|貓頭鷹|*Owls* hunt at night and sleep in the day.|貓頭鷹夜間獵食，白天睡覺。|night owl 夜貓子
+poll|n.|民意調查|A recent *poll* shows that most people support the plan.|最近的民調顯示多數人支持這項計畫。
+reception|n.|接待處；招待會|Please leave your key at *reception*.|請把鑰匙留在櫃台。
+reminder|n.|提醒|This is a *reminder* that the library closes at six.|提醒您圖書館六點關門。
+scheme|n.|計畫；方案|The government started a *scheme* to help young farmers.|政府推出幫助青年農民的方案。
+sector|n.|部門；產業|Many people work in the service *sector*.|許多人在服務業工作。
+settlement|n.|和解；定居地|The two companies finally reached a *settlement*.|兩家公司終於達成和解。
+slogan|n.|標語；口號|The *slogan* is short and easy to remember.|這句標語簡短好記。
+supporter|n.|支持者|Thousands of *supporters* cheered for the team.|數千名支持者為球隊加油。
+zone|n.|區域|This is a no-parking *zone*.|這裡是禁止停車區。
+# 動詞：常見動作二|1|動作與想法
+bid|v.|出價|Three people *bid* for the old painting.|三個人出價買那幅舊畫。|過去式也是 bid
+buzz|v.|嗡嗡叫|A bee was *buzzing* around the flowers.|一隻蜜蜂在花間嗡嗡叫。
+display|v.|展示|The shop *displays* new books near the door.|這家店把新書擺在門口附近。
+elaborate|v.|詳細說明|Could you *elaborate* on your plan?|你可以詳細說明你的計畫嗎？|elaborate on；形容詞是「精細的」
+erect|v.|建立；豎起|They *erected* a tent in the garden.|他們在花園裡搭起帳篷。
+pitch|v.|投擲；搭（帳篷）|He can *pitch* a ball at 150 kilometers an hour.|他投球時速可達一百五十公里。
+plot|v.|密謀|Two men were *plotting* to rob the bank.|兩個人密謀搶銀行。|名詞是「情節」
+rate|v.|評分|Guests *rated* the hotel four stars out of five.|房客給這家飯店五顆星中的四顆。|名詞是「比率」
+rid|v.|使擺脫|The city is trying to *rid* the streets of rats.|市府想讓街上不再有老鼠。|常用 get rid of 擺脫
+roast|v.|烤|*Roast* the chicken for an hour.|把雞烤一小時。
+scan|v.|掃描；瀏覽|*Scan* the code to see the menu.|掃描條碼就能看菜單。|scan an article 快速瀏覽文章
+signal|v.|示意；發信號|The guard *signaled* us to stop.|警衛示意我們停下來。
+spark|v.|引發|His words *sparked* an argument.|他的話引發一場爭論。|名詞是「火花」
+starve|v.|挨餓；餓死|Many animals *starve* in winter.|很多動物在冬天餓死。|I'm starving. 我餓死了
+sting|v.|叮；刺痛|A bee *stung* me on the hand.|蜜蜂叮了我的手。|sting, stung, stung
+strive|v.|努力|We *strive* to give our guests the best service.|我們努力給客人最好的服務。|strive to V
+switch|v.|轉換；開關|She *switched* to a cheaper phone plan.|她換成比較便宜的手機方案。|switch off 關掉
+whip|v.|攪打；鞭打|*Whip* the cream until it is thick.|把鮮奶油打到變濃稠。
+craft|v.|精心製作|Each bowl is *crafted* by hand.|每個碗都是手工製作。|名詞是「手工藝」
+mine|v.|開採|They have *mined* gold here for a century.|他們在這裡開採黃金一百年了。|名詞是「礦坑」
+# 動詞：說話與理解三|2|動詞
+cite|v.|引用；舉出|The article *cites* three studies on sleep.|這篇文章引用三份睡眠研究。
+comprehend|v.|理解|The child was too young to *comprehend* the danger.|那孩子太小，無法理解危險。|名詞 comprehension
+confer|v.|商議；授予|The judges *conferred* for an hour before deciding.|評審商議一小時才決定。
+contend|v.|主張；競爭|Some experts *contend* that the plan will fail.|有些專家主張這計畫會失敗。|contend with 對付
+denote|v.|表示；意指|The red marks *denote* dangerous roads.|紅色標記表示危險的道路。
+glorify|v.|美化；頌揚|The film was criticized for *glorifying* war.|這部電影因美化戰爭而被批評。
+implore|v.|懇求|She *implored* him not to leave.|她懇求他不要離開。
+invoke|v.|援引；喚起|He *invoked* an old law to defend himself.|他援引一條舊法替自己辯護。
+justify|v.|證明…有理|Nothing can *justify* such cruel behavior.|沒有什麼能替這麼殘忍的行為辯解。
+mimic|v.|模仿|The bird can *mimic* human voices.|這種鳥能模仿人聲。|過去式 mimicked
+moan|v.|呻吟；抱怨|He is always *moaning* about his job.|他老是抱怨工作。
+mock|v.|嘲笑|The other boys *mocked* his accent.|其他男孩嘲笑他的口音。|形容詞：mock exam 模擬考
+overhear|v.|無意中聽到|I *overheard* them talking about a surprise party.|我無意中聽到他們在談驚喜派對。|過去式 overheard
+preach|v.|說教；講道|My uncle *preaches* about saving money all the time.|我叔叔老是說教要存錢。
+reckon|v.|認為；估計|I *reckon* it will take two days.|我估計要兩天。
+rejoice|v.|欣喜|The whole town *rejoiced* at the news.|全鎮為這消息欣喜。
+ridicule|v.|嘲弄|His ideas were *ridiculed* at first.|他的想法起初被嘲弄。
+scorn|v.|輕視；鄙視|She *scorned* his offer of help.|她對他的幫忙不屑一顧。
+signify|v.|表示；意味著|A white flag *signifies* surrender.|白旗表示投降。
+validate|v.|證實；使生效|More tests are needed to *validate* the results.|需要更多測試來證實結果。
+# 動詞：阻止與傷害|2|動詞
+besiege|v.|圍攻；包圍|The star was *besieged* by reporters.|那位明星被記者包圍。
+deviate|v.|偏離|Please do not *deviate* from the plan.|請不要偏離計畫。|deviate from
+displace|v.|迫使離開；取代|The flood *displaced* thousands of families.|洪水迫使數千個家庭離開家園。
+eradicate|v.|根除|The country hopes to *eradicate* the disease.|這個國家希望根除這種疾病。
+evade|v.|逃避；躲避|He was caught *evading* taxes.|他逃稅被抓到。
+fabricate|v.|捏造|The reporter *fabricated* the whole story.|那名記者捏造了整個故事。
+hamper|v.|妨礙|Heavy rain *hampered* the search.|大雨妨礙搜救。
+jeopardize|v.|危及|One mistake could *jeopardize* your career.|一個錯誤就可能危及你的事業。
+negate|v.|使無效；否定|Eating cake will *negate* the effects of your run.|吃蛋糕會抵銷你跑步的效果。
+offset|v.|抵銷；彌補|Higher sales *offset* the rise in costs.|銷售增加抵銷了成本上升。|過去式也是 offset
+persecute|v.|迫害|They were *persecuted* for their religion.|他們因為宗教而受迫害。
+refrain|v.|克制；避免|Please *refrain* from smoking in the building.|請勿在大樓內吸菸。|refrain from ＋ V-ing
+repel|v.|驅除；擊退|This spray *repels* mosquitoes.|這種噴霧能驅蚊。
+restrain|v.|抑制；制止|She could not *restrain* her tears.|她忍不住淚水。
+sanction|v.|批准；制裁|The council *sanctioned* the use of the park.|議會批准使用公園。|名詞複數 sanctions 是「制裁」
+tackle|v.|處理；對付|We must *tackle* the problem before it gets worse.|我們必須在問題惡化前處理它。
+torment|v.|折磨|He was *tormented* by guilt.|他受罪惡感折磨。
+torture|v.|拷打；折磨|The prisoners had been *tortured*.|那些囚犯遭到拷打。
+withhold|v.|扣留；不給|The bank *withheld* the payment for a week.|銀行把款項扣住一週。|過去式 withheld
+withstand|v.|承受；抵擋|The bridge can *withstand* strong winds.|這座橋能承受強風。|過去式 withstood
+# 動詞：培養與建立|2|動詞
+bolster|v.|增強；支持|The victory *bolstered* their confidence.|這場勝利增強了他們的信心。
+embed|v.|嵌入|A small chip is *embedded* in the card.|卡片裡嵌著一個小晶片。
+embody|v.|體現|She *embodies* the spirit of the team.|她體現了團隊精神。
+empower|v.|使有能力；授權|Education *empowers* women to make their own choices.|教育使女性能自己做選擇。
+endow|v.|賦予；捐助|He was *endowed* with a beautiful voice.|他天生有副好嗓子。|be endowed with
+envision|v.|想像；展望|She *envisions* a city without cars.|她想像一座沒有汽車的城市。
+foster|v.|培養；收養|Team games *foster* friendship among students.|團隊遊戲培養學生間的友誼。
+maximize|v.|使最大化|We moved the desk to *maximize* the space.|我們移動書桌，讓空間變到最大。|相反是 minimize
+nurture|v.|培育；養育|A good teacher *nurtures* each child's talent.|好老師培育每個孩子的才能。
+originate|v.|起源|The custom *originated* in China.|這個習俗起源於中國。|originate in 地方
+outnumber|v.|數量超過|Girls *outnumber* boys in this school.|這所學校女生比男生多。
+outsource|v.|外包|The firm *outsources* its cleaning work.|這家公司把清潔工作外包。
+persevere|v.|堅持不懈|If you *persevere*, you will succeed.|如果堅持下去，你會成功。|persevere with
+purify|v.|淨化|This machine can *purify* dirty water.|這台機器能淨化髒水。
+rehabilitate|v.|使康復；改造|The center *rehabilitates* injured wild animals.|這個中心讓受傷的野生動物康復。
+replicate|v.|複製；重現|No one could *replicate* his experiment.|沒有人能重現他的實驗。
+thrive|v.|興盛；茁壯|Small shops are *thriving* in this area.|小店在這一區生意興隆。
+uncover|v.|揭露；發現|Reporters *uncovered* the truth about the deal.|記者揭露了這筆交易的真相。
+underlie|v.|是…的基礎|Fear *underlies* much of his anger.|他的憤怒多半源自恐懼。|形容詞 underlying 潛在的
+unify|v.|統一|The king *unified* the small states.|國王統一了那些小國。
+# 動詞：移動與轉動|2|動詞
+blur|v.|變模糊|Tears *blurred* her view.|淚水模糊了她的視線。
+brew|v.|沖泡；醞釀|He *brews* fresh coffee every morning.|他每天早上現煮咖啡。
+hoist|v.|升起；吊起|The sailors *hoisted* the flag.|水手升起旗幟。
+immerse|v.|使沉浸|She *immersed* herself in the local culture.|她沉浸在當地文化中。|immerse oneself in
+mingle|v.|混合；交際|He *mingled* with the guests after the speech.|演講後他和賓客交際。
+mount|v.|登上；增加|Pressure is *mounting* on the mayor.|市長承受的壓力愈來愈大。
+radiate|v.|散發；輻射|Heat *radiated* from the fire.|熱氣從火堆散發出來。
+reap|v.|收穫；得到|We will *reap* the benefits next year.|我們明年就會嘗到好處。
+recede|v.|後退；減弱|The flood water slowly *receded*.|洪水慢慢退去。
+revolve|v.|旋轉；圍繞|His whole life *revolves* around football.|他的生活全繞著足球轉。|revolve around
+roam|v.|漫遊|Wild horses *roam* the hills.|野馬在山丘間漫遊。
+rotate|v.|旋轉；輪流|The earth *rotates* once a day.|地球一天自轉一圈。
+scramble|v.|爬行；爭搶|Fans *scrambled* to buy the last tickets.|粉絲爭搶最後幾張票。|scrambled eggs 炒蛋
+slaughter|v.|屠殺；宰殺|Thousands of chickens were *slaughtered* to stop the disease.|為了阻止疾病，數千隻雞被撲殺。
+soak|v.|浸泡；濕透|*Soak* the beans overnight.|把豆子浸泡一晚。
+soar|v.|高飛；暴漲|House prices have *soared* this year.|今年房價暴漲。
+stray|v.|走失；偏離|The dog *strayed* from the yard.|狗從院子裡走失了。|形容詞：a stray dog 流浪狗
+stride|v.|大步走|She *strode* into the room and sat down.|她大步走進房間坐下。|過去式 strode
+stun|v.|使震驚|The news *stunned* everyone in the office.|這消息讓辦公室每個人都震驚。|形容詞 stunning 極美的
+wither|v.|枯萎|The flowers *withered* in the heat.|花在高溫中枯萎。
+# 動詞：變化與感受|2|動詞
+dedicate|v.|奉獻；獻給|She *dedicated* her life to helping the poor.|她一生奉獻給幫助窮人。|dedicate … to ＋ V-ing
+haunt|v.|縈繞；（鬼）出沒|The memory still *haunts* him.|那段記憶仍縈繞在他心頭。
+intrigue|v.|引起興趣|The old map *intrigued* the children.|那張舊地圖引起孩子們的興趣。
+obsess|v.|使著迷|He is *obsessed* with online games.|他沉迷線上遊戲。|be obsessed with
+perish|v.|死亡；毀滅|Hundreds *perished* in the earthquake.|數百人在地震中喪生。
+perplex|v.|使困惑|The question *perplexed* even the teacher.|這問題連老師都困惑。
+precede|v.|在…之前|Lightning usually *precedes* thunder.|閃電通常在雷聲之前。|proceed 是「繼續進行」
+prevail|v.|盛行；獲勝|In the end, common sense *prevailed*.|最後，常理勝出。
+recur|v.|再發生|The pain may *recur* in cold weather.|天冷時疼痛可能再發作。
+redeem|v.|兌換；彌補|You can *redeem* the points for a free drink.|你可以用點數兌換免費飲料。
+render|v.|使成為；提供|The storm *rendered* the road useless.|暴風雨使這條路無法使用。|render ＋ 受詞 ＋ 形容詞
+reside|v.|居住|She *resides* in a small town in the south.|她住在南部的小鎮。|比 live 正式；reside in
+resume|v.|重新開始|The meeting will *resume* after lunch.|會議午餐後繼續。|名詞 résumé 是「履歷表」
+soothe|v.|安撫；緩和|Soft music *soothed* the crying baby.|輕柔的音樂安撫了哭鬧的寶寶。
+tempt|v.|引誘|The smell of bread *tempted* me into the shop.|麵包香引我走進店裡。|be tempted to V 很想要
+saturate|v.|使飽和；使濕透|The market is *saturated* with cheap phones.|市場上充滿便宜手機，已經飽和。
+unveil|v.|揭幕；公布|The company *unveiled* its new car today.|公司今天公布新車。
+wield|v.|行使；揮舞|A few families *wield* great power in this town.|幾個家族在鎮上握有大權。
+yearn|v.|渴望|He *yearned* for a quiet life.|他渴望平靜的生活。|yearn for
+yield|v.|產生；屈服|The study *yielded* some surprising results.|這項研究得出一些驚人的結果。|yield to 讓步
+# 形容詞：態度與個性三|2|形容詞與副詞
+candid|adj.|坦率的|To be *candid*, I don't like the idea.|坦白說，我不喜歡這個點子。
+carefree|adj.|無憂無慮的|I miss the *carefree* days of childhood.|我懷念童年無憂無慮的日子。
+cordial|adj.|熱誠的；友好的|We received a *cordial* welcome.|我們受到熱誠的歡迎。
+discreet|adj.|謹慎的；低調的|Please be *discreet*. Nobody else knows yet.|請低調一點，還沒有別人知道。|discrete 是「分開的」
+idealistic|adj.|理想主義的|Young people are often *idealistic*.|年輕人常懷抱理想。
+impartial|adj.|公正的|A judge must be *impartial*.|法官必須公正。
+indignant|adj.|憤慨的|She was *indignant* at being called a liar.|她被說是騙子，非常憤慨。
+lenient|adj.|寬大的|The teacher was *lenient* with late homework.|老師對遲交的作業很寬容。
+masculine|adj.|男性的；陽剛的|He has a deep, *masculine* voice.|他有低沉陽剛的嗓音。
+outgoing|adj.|外向的|My sister is *outgoing* and loves parties.|我姊姊很外向，喜歡派對。
+outspoken|adj.|直言不諱的|He is an *outspoken* critic of the plan.|他公開批評這項計畫。
+prudent|adj.|謹慎的；精明的|It is *prudent* to save some money each month.|每個月存點錢是明智的。
+shrewd|adj.|精明的|She is a *shrewd* businesswoman.|她是精明的女企業家。
+skeptical|adj.|懷疑的|I am *skeptical* about his promise.|我對他的承諾存疑。|skeptical about／of
+sober|adj.|清醒的；嚴肅的|The driver was completely *sober*.|那名司機完全沒喝醉。
+solitary|adj.|單獨的；孤獨的|He enjoys long, *solitary* walks.|他喜歡獨自長距離散步。
+trustworthy|adj.|值得信賴的|We need a *trustworthy* person for this job.|這份工作需要值得信賴的人。
+vicious|adj.|惡毒的；兇猛的|It became a *vicious* circle.|那變成惡性循環。
+wary|adj.|小心提防的|Be *wary* of strangers who ask for money.|小心向你要錢的陌生人。|be wary of
+weary|adj.|疲倦的；厭倦的|The *weary* travelers fell asleep at once.|疲倦的旅人立刻睡著。
+# 形容詞：程度與狀態三|2|形容詞與副詞
+brisk|adj.|輕快的；興隆的|A *brisk* walk will wake you up.|快走一下會讓你清醒。
+hectic|adj.|忙亂的|It has been a *hectic* week at work.|這週工作忙翻了。
+imperative|adj.|必要的；緊急的|It is *imperative* that you call him now.|你務必現在打給他。|It is imperative that ＋ S ＋ 原形
+inadequate|adj.|不足的|The school has *inadequate* funds.|這所學校經費不足。
+indefinite|adj.|不確定的；無限期的|The trip was put off for an *indefinite* period.|旅行無限期延後。
+intact|adj.|完好無損的|The box arrived *intact*.|箱子完好無損地送到。
+integral|adj.|不可或缺的|Music is an *integral* part of her life.|音樂是她生活中不可或缺的部分。
+intrinsic|adj.|固有的；內在的|The old coin has little *intrinsic* value.|這枚舊硬幣本身沒什麼價值。
+lavish|adj.|奢華的；大方的|They held a *lavish* wedding by the sea.|他們在海邊辦了奢華的婚禮。
+liable|adj.|有責任的；容易…的|The company is *liable* for the damage.|公司要為損害負責。|be liable to V 容易…
+lofty|adj.|崇高的；高聳的|He has *lofty* goals but no plan.|他有崇高的目標，卻沒有計畫。
+mandatory|adj.|強制的|Wearing a helmet is *mandatory*.|戴安全帽是強制的。
+mediocre|adj.|平庸的|The food was *mediocre*, and the price was high.|餐點普通，價格又高。
+neutral|adj.|中立的|The country stayed *neutral* during the war.|那個國家在戰爭中保持中立。
+notable|adj.|顯著的；值得注意的|There has been a *notable* change in the weather.|天氣有顯著的變化。
+opaque|adj.|不透明的；難懂的|The bathroom window is made of *opaque* glass.|浴室窗戶用不透明玻璃。|相反是 transparent
+optional|adj.|可選擇的|The last question is *optional*.|最後一題可以不作答。|相反是 compulsory、mandatory
+outdated|adj.|過時的|The map is *outdated*.|這張地圖過時了。
+outright|adj.|完全的；直率的|It was an *outright* lie.|那是徹頭徹尾的謊言。
+petty|adj.|瑣碎的；小心眼的|They often argue about *petty* things.|他們常為小事爭吵。
+# 形容詞：評價與特色三|2|形容詞與副詞
+potent|adj.|強效的；有力的|This is a *potent* medicine, so take only half.|這藥很強，只吃半顆。
+predominant|adj.|主要的；佔優勢的|Blue is the *predominant* color in his paintings.|藍色是他畫作的主色。
+premature|adj.|過早的|It is *premature* to celebrate now.|現在慶祝還太早。
+prone|adj.|有…傾向的|He is *prone* to colds in winter.|他冬天容易感冒。|be prone to
+random|adj.|隨機的|They chose a *random* group of people.|他們隨機選了一群人。
+rational|adj.|理性的|Try to make a *rational* decision.|試著做出理性的決定。
+redundant|adj.|多餘的；被裁的|Remove any *redundant* words.|刪掉多餘的字。
+relentless|adj.|持續不斷的；無情的|The *relentless* heat lasted for weeks.|無情的高溫持續了好幾週。
+renowned|adj.|著名的|The town is *renowned* for its hot springs.|這個鎮以溫泉聞名。|be renowned for
+respectable|adj.|體面的；像樣的|He comes from a *respectable* family.|他來自體面的家庭。|respectful 是「恭敬的」
+robust|adj.|強健的；堅固的|The economy is still *robust*.|經濟依然強勁。
+scenic|adj.|風景優美的|We took the *scenic* route along the coast.|我們走風景優美的海岸路線。
+serene|adj.|寧靜的|The lake looked *serene* in the morning light.|晨光中的湖看起來很寧靜。
+sole|adj.|唯一的|She is the *sole* owner of the shop.|她是這家店唯一的老闆。
+sparse|adj.|稀疏的|The population here is *sparse*.|這裡人口稀少。
+straightforward|adj.|簡單明瞭的；坦率的|The instructions are *straightforward*.|說明簡單明瞭。
+strenuous|adj.|費力的|Avoid *strenuous* exercise after surgery.|手術後避免激烈運動。
+synthetic|adj.|合成的|The jacket is made of *synthetic* material.|這件外套是合成材料做的。
+tedious|adj.|冗長乏味的|Filling in the forms was *tedious*.|填那些表格很乏味。
+tentative|adj.|暫定的|We have made *tentative* plans for July.|我們訂了七月的暫定計畫。
+# 形容詞與副詞：情況三|2|形容詞與副詞
+crooked|adj.|彎曲的；不正當的|The picture on the wall is *crooked*.|牆上的畫歪了。|唸成兩個音節
+deadly|adj.|致命的|The snake's bite is *deadly*.|這種蛇咬人會致命。|是形容詞，不是副詞
+dual|adj.|雙重的|The room has a *dual* purpose.|這房間有雙重用途。
+experienced|adj.|有經驗的|We are looking for an *experienced* cook.|我們在找有經驗的廚師。
+expressive|adj.|富於表情的|She has large, *expressive* eyes.|她有一雙會說話的大眼睛。
+feeble|adj.|虛弱的；無力的|He gave a *feeble* excuse for being late.|他給了一個薄弱的遲到藉口。
+frantic|adj.|慌亂的|They made a *frantic* search for the lost child.|他們慌亂地尋找走失的孩子。
+harmless|adj.|無害的|The spider looks scary, but it is *harmless*.|那隻蜘蛛看起來可怕，其實無害。
+intangible|adj.|無形的|Experience is an *intangible* benefit of travel.|經驗是旅行的無形好處。
+invariably|adv.|總是|He is *invariably* polite to customers.|他對顧客總是很有禮貌。
+irrational|adj.|不理性的|She has an *irrational* fear of birds.|她對鳥有不理性的恐懼。
+melancholy|adj.|憂鬱的|The song has a *melancholy* tone.|這首歌的調子很憂鬱。
+miraculous|adj.|奇蹟般的|He made a *miraculous* recovery.|他奇蹟般地康復。
+pathetic|adj.|可憐的；差勁的|The hungry dog was a *pathetic* sight.|那隻餓狗看起來很可憐。
+practically|adv.|幾乎；實際上|The theater was *practically* empty.|戲院幾乎是空的。
+tangible|adj.|有形的；具體的|We need *tangible* proof.|我們需要具體的證據。
+transient|adj.|短暫的|Fame can be *transient*.|名氣可能很短暫。
+transparent|adj.|透明的；公開的|The box is made of *transparent* plastic.|盒子是透明塑膠做的。
+traumatic|adj.|造成創傷的|Losing her home was a *traumatic* experience.|失去家園是創傷的經驗。
+turbulent|adj.|動盪的；洶湧的|They lived through *turbulent* times.|他們走過動盪的年代。
+# 形容詞與其他：書面用字|2|形容詞與副詞
+civic|adj.|市民的；城市的|Voting is a *civic* duty.|投票是公民的責任。
+cognitive|adj.|認知的|Puzzles improve *cognitive* skills.|益智遊戲增進認知能力。
+discrete|adj.|分開的；個別的|The process has four *discrete* steps.|這過程有四個分開的步驟。|discreet 是「謹慎的」
+inward|adj.|內心的；向內的|She felt an *inward* peace.|她感到內心平靜。
+lest|conj.|以免|He whispered *lest* he wake the baby.|他小聲說話，以免吵醒寶寶。|lest ＋ S ＋ (should) 原形
+notwithstanding|prep.|儘管|*Notwithstanding* the rain, the match went on.|儘管下雨，比賽照常。|正式用字，和 despite 意思相同
+periodic|adj.|定期的；週期的|The machine needs *periodic* checks.|這台機器需要定期檢查。
+so-called|adj.|所謂的|The *so-called* expert knew nothing.|那位所謂的專家什麼都不懂。
+stagnant|adj.|停滯的|Mosquitoes breed in *stagnant* water.|蚊子在死水中繁殖。
+stuck|adj.|卡住的|We were *stuck* in traffic for an hour.|我們塞在車陣裡一小時。
+triple|adj.|三倍的；三重的|The price is *triple* what it was in 2010.|價格是 2010 年的三倍。
+underprivileged|adj.|弱勢的|The program helps *underprivileged* children.|這個計畫幫助弱勢兒童。
+upcoming|adj.|即將到來的|Are you ready for the *upcoming* election?|你為即將到來的選舉做好準備了嗎？
+versus|prep.|對；相對於|Tonight's game is Taiwan *versus* Japan.|今晚的比賽是台灣對日本。|縮寫 vs.
+via|prep.|經由|We flew to Paris *via* Dubai.|我們經杜拜飛往巴黎。
+void|adj.|無效的；空的|The contract is *void* without a signature.|沒有簽名，合約無效。
+volatile|adj.|不穩定的；易變的|Oil prices have been *volatile* this year.|今年油價起伏不定。
+vulgar|adj.|粗俗的|He was told off for using *vulgar* language.|他因為講粗話被罵。
+whereby|adv.|藉以；憑此|They have a system *whereby* users share cars.|他們有一套讓使用者共乘的制度。
+zealous|adj.|熱心的|She is a *zealous* supporter of the team.|她是球隊的狂熱支持者。
+# 名詞：想法與態度三|2|文化與教育
+ambiguity|n.|模稜兩可|There is some *ambiguity* in the contract.|合約裡有些模稜兩可的地方。
+clarity|n.|清楚|He explained the rules with great *clarity*.|他把規則解釋得非常清楚。
+compassion|n.|同情；憐憫|Nurses need patience and *compassion*.|護理師需要耐心和同情心。
+contradiction|n.|矛盾|There is a *contradiction* between his words and his actions.|他言行不一。
+creativity|n.|創造力|Free time helps children develop *creativity*.|自由時間幫助孩子發展創造力。
+empathy|n.|同理心|Reading novels can increase *empathy*.|讀小說能增加同理心。|能體會別人的感受
+ethic|n.|倫理；道德觀|She has a strong work *ethic*.|她工作態度非常認真。|複數 ethics 是「道德規範」
+framework|n.|架構|The law provides a *framework* for safety.|這項法律提供安全的架構。
+hypocrisy|n.|偽善|People were angry at his *hypocrisy*.|大家對他的偽善感到生氣。
+inability|n.|無能力|His *inability* to listen caused many problems.|他無法聽別人說話，造成很多問題。|inability to V
+intent|n.|意圖|He had no *intent* to hurt anyone.|他無意傷害任何人。
+likelihood|n.|可能性|There is little *likelihood* of rain today.|今天下雨的可能性很低。|likelihood of
+mechanism|n.|機制；機械裝置|The door has a safety *mechanism*.|這扇門有安全裝置。
+mindset|n.|思維；心態|You need a positive *mindset* to succeed.|要成功需要正面的心態。
+motive|n.|動機|The police are looking for a *motive*.|警方正在尋找動機。
+myth|n.|神話；迷思|It is a *myth* that we use only ten percent of our brains.|「人只用了一成大腦」是個迷思。
+norm|n.|常態；規範|Working from home has become the *norm*.|在家工作已經成為常態。
+novelty|n.|新奇；新奇的事物|The *novelty* of the game soon wore off.|這遊戲的新鮮感很快就沒了。
+obligation|n.|義務|You are under no *obligation* to buy anything.|你沒有義務要買東西。
+precaution|n.|預防措施|Take *precautions* against the cold.|做好防寒措施。|take precautions
+# 名詞：災難與困境|2|社會與法律
+blunder|n.|大錯|Sending the email to everyone was a *blunder*.|把信寄給所有人是個大錯。
+chaos|n.|混亂|The airport was in *chaos* after the storm.|暴風雨後機場一片混亂。|ch 發 k 的音
+disagreement|n.|意見不合|We had a *disagreement* about money.|我們為錢意見不合。
+disparity|n.|差距|There is a wide *disparity* between rich and poor.|貧富差距很大。
+doom|n.|厄運|She had a feeling of *doom*.|她有種大難臨頭的感覺。|be doomed to 注定
+downfall|n.|垮台；敗因|Greed led to his *downfall*.|貪婪導致他垮台。
+greed|n.|貪婪|The forest was destroyed by human *greed*.|森林毀於人類的貪婪。
+haste|n.|匆忙|In his *haste*, he forgot his passport.|他匆忙中忘了護照。|Haste makes waste. 欲速則不達
+havoc|n.|大混亂；浩劫|The typhoon caused *havoc* across the island.|颱風在全島造成浩劫。
+incidence|n.|發生率|The *incidence* of the disease is falling.|這種病的發生率正在下降。
+malnutrition|n.|營養不良|Many children there suffer from *malnutrition*.|那裡許多孩子營養不良。
+menace|n.|威脅|Drunk drivers are a *menace* to everyone.|酒駕的人對大家都是威脅。
+multitude|n.|許多；群眾|The plan has a *multitude* of problems.|這計畫有許多問題。|a multitude of
+ordeal|n.|痛苦的經歷|The passengers described their six-hour *ordeal*.|乘客描述六小時的煎熬。
+outset|n.|開始|There were problems from the *outset*.|從一開始就有問題。|at/from the outset
+peril|n.|危險|The ship was in great *peril*.|船處於極大的危險中。
+plague|n.|瘟疫；災禍|The *plague* killed millions of people in Europe.|那場瘟疫奪走歐洲數百萬人的性命。
+plight|n.|困境|The film shows the *plight* of homeless people.|這部片呈現無家者的困境。
+precedent|n.|先例|The decision set a dangerous *precedent*.|這決定開了危險的先例。|set a precedent
+premise|n.|前提|His argument is based on a false *premise*.|他的論點建立在錯誤的前提上。|複數 premises 是「房屋場所」
+# 名詞：法律與社會三|2|社會與法律
+accordance|n.|一致；符合|The money was spent in *accordance* with his wishes.|錢是依照他的心願花用的。|in accordance with
+charter|n.|憲章；包租|They took a *charter* flight to the island.|他們搭包機到島上。
+curfew|n.|宵禁|The city has a ten o'clock *curfew*.|這座城市十點起宵禁。
+discourse|n.|論述；談話|Respect is important in public *discourse*.|公開討論中，尊重很重要。
+domain|n.|領域；網域|This question is outside my *domain*.|這問題不在我的領域內。
+feud|n.|長期爭執|The *feud* between the two families lasted for years.|兩家的恩怨持續多年。
+foe|n.|敵人|Is technology a friend or a *foe*?|科技是朋友還是敵人？
+inequality|n.|不平等|The law aims to reduce *inequality*.|這項法律旨在減少不平等。
+inmate|n.|囚犯|The *inmates* learn to bake bread.|受刑人學習烤麵包。
+kin|n.|親屬|The hospital called his next of *kin*.|醫院打電話給他的近親。|next of kin 最近的親屬
+negligence|n.|疏忽；過失|The accident was caused by *negligence*.|意外是疏忽造成的。
+pact|n.|協定|The two countries signed a peace *pact*.|兩國簽訂和平協定。
+patent|n.|專利|He has a *patent* on the design.|他擁有這設計的專利。
+patrol|n.|巡邏|The police are on *patrol* tonight.|警察今晚巡邏。|on patrol
+patron|n.|贊助者；顧客|Parking is for *patrons* only.|停車位僅供顧客使用。
+practitioner|n.|執業者；從業人員|He is a *practitioner* of Chinese medicine.|他是中醫師。
+proponent|n.|支持者；提倡者|She is a *proponent* of free education.|她提倡免費教育。
+riot|n.|暴動|The price rise led to *riots*.|漲價引發暴動。
+scrutiny|n.|仔細檢查|His work is under close *scrutiny*.|他的工作正受到嚴格檢視。|under scrutiny
+tyranny|n.|暴政|The people rose up against *tyranny*.|人民起身反抗暴政。
+# 名詞：媒體、活動與商業|2|工作與商業
+banner|n.|橫幅；旗幟|A large *banner* hung over the entrance.|入口上方掛著大橫幅。
+batch|n.|一批|She baked a fresh *batch* of cookies.|她烤了一批新鮮餅乾。|a batch of
+debut|n.|首次登台|The singer made her *debut* at fifteen.|那位歌手十五歲初次登台。|t 不發音
+donation|n.|捐款；捐贈|The hospital received a large *donation*.|醫院收到一大筆捐款。
+entity|n.|實體；獨立單位|The two shops are separate legal *entities*.|這兩家店是不同的法律實體。
+facet|n.|方面|The report covers every *facet* of the problem.|報告涵蓋問題的每一面。
+format|n.|格式；形式|The *format* of the test has changed.|考試的形式改了。
+highlight|n.|最精采的部分|The boat trip was the *highlight* of our holiday.|搭船是這次假期最精采的部分。|動詞是「強調」
+layoff|n.|裁員|The *layoffs* affected two hundred workers.|這波裁員影響兩百名員工。
+lottery|n.|彩券；抽籤|He won a million dollars in the *lottery*.|他中彩券贏了一百萬。
+niche|n.|利基；適合的位置|The small shop found its *niche* in handmade toys.|這家小店在手工玩具找到自己的市場。
+prestige|n.|聲望|The award brought *prestige* to the school.|這個獎為學校帶來聲望。
+profile|n.|側面；個人簡介|Please update your *profile* on our website.|請更新你在我們網站上的個人資料。|keep a low profile 保持低調
+protagonist|n.|主角|The *protagonist* of the novel is a young doctor.|這本小說的主角是年輕醫生。
+scenario|n.|可能的情況；劇情|In the worst-case *scenario*, we will lose everything.|最壞的情況是我們失去一切。
+spectacle|n.|奇觀；壯觀場面|The fireworks were a great *spectacle*.|那場煙火非常壯觀。
+tribute|n.|致敬；頌詞|The concert was a *tribute* to the late singer.|這場音樂會向已故歌手致敬。|pay tribute to
+venue|n.|場地|The *venue* for the meeting has changed.|會議場地改了。
+villain|n.|反派；壞人|He always plays the *villain* in films.|他在電影裡總是演反派。
+vogue|n.|流行|Short hair is in *vogue* this year.|今年流行短髮。|in vogue
+# 名詞：範圍與程度|2|科學與環境
+parameter|n.|參數；限制範圍|We must work within these *parameters*.|我們必須在這些範圍內工作。
+paradigm|n.|典範；思考模式|The internet created a new business *paradigm*.|網路創造了新的商業模式。
+phase|n.|階段|The first *phase* of the work is finished.|工程第一階段完成了。
+radius|n.|半徑|There is no hospital within a *radius* of ten miles.|方圓十英里內沒有醫院。
+relevance|n.|關聯|His remark had no *relevance* to the topic.|他的話和主題無關。|relevance to
+reluctance|n.|不情願|She agreed with great *reluctance*.|她很不情願地同意了。
+remainder|n.|剩餘部分|He spent the *remainder* of his life in Spain.|他在西班牙度過餘生。
+resemblance|n.|相似|There is a strong *resemblance* between the brothers.|兄弟倆長得很像。|resemblance to／between
+scope|n.|範圍|That question is beyond the *scope* of this book.|那問題超出本書的範圍。|beyond the scope of
+sphere|n.|球體；領域|Women are active in every *sphere* of life.|女性活躍於生活各領域。
+standpoint|n.|立場；觀點|From a business *standpoint*, it is a bad idea.|從商業立場來看，這是壞主意。
+statistic|n.|統計數字|The *statistics* show that crime is falling.|統計顯示犯罪正在減少。|通常用複數
+storage|n.|儲存；儲藏空間|The apartment has plenty of *storage*.|這間公寓有很多收納空間。
+succession|n.|連續；繼任|She won three games in *succession*.|她連贏三場。|in succession
+surge|n.|激增|There was a *surge* in demand for masks.|口罩需求激增。|a surge in
+threshold|n.|門檻；界限|He has a low pain *threshold*.|他很怕痛。
+trait|n.|特徵；特質|Honesty is her best *trait*.|誠實是她最好的特質。
+variation|n.|變化；差異|There is a wide *variation* in price.|價格差異很大。|variation in
+verge|n.|邊緣|The company is on the *verge* of failure.|公司瀕臨倒閉。|on the verge of
+vocation|n.|職業；天職|She believes teaching is her *vocation*.|她相信教書是她的天職。
+# 名詞：自然與身體三|2|科學與環境
+adolescent|n.|青少年|*Adolescents* need more sleep than adults.|青少年需要的睡眠比成人多。
+alien|n.|外星人；外國人|The film is about an *alien* who visits Earth.|這部片講一個外星人造訪地球。
+blaze|n.|大火|Firefighters fought the *blaze* all night.|消防員整晚對抗大火。
+hillside|n.|山坡|The village sits on a steep *hillside*.|這村莊坐落在陡峭的山坡上。
+lizard|n.|蜥蜴|A small green *lizard* ran up the wall.|一隻綠色小蜥蜴爬上牆。
+maple|n.|楓樹|The *maple* leaves turn red in autumn.|楓葉在秋天變紅。
+millimeter|n.|公釐|The line is only one *millimeter* wide.|這條線只有一公釐寬。
+oyster|n.|牡蠣|You must try the *oyster* soup here.|你一定要試試這裡的牡蠣湯。
+pulse|n.|脈搏|The nurse checked his *pulse*.|護理師檢查他的脈搏。
+pyramid|n.|金字塔|The *pyramids* were built over four thousand years ago.|金字塔建於四千多年前。
+reef|n.|礁|The ship hit a *reef* and sank.|船撞上礁石沉沒。|coral reef 珊瑚礁
+scar|n.|疤痕|The cut left a *scar* on his chin.|傷口在他下巴留下疤痕。
+sewage|n.|汙水|*Sewage* must be treated before it enters the river.|汙水流入河川前必須先處理。
+spiral|n.|螺旋|The stairs go up in a *spiral*.|樓梯呈螺旋狀往上。
+stain|n.|汙漬|There is a coffee *stain* on your shirt.|你襯衫上有咖啡漬。
+sunshine|n.|陽光|We sat outside and enjoyed the *sunshine*.|我們坐在外面享受陽光。
+texture|n.|質地；口感|I love the soft *texture* of this cloth.|我喜歡這塊布柔軟的質地。
+venom|n.|毒液|The *venom* of this snake can kill a horse.|這種蛇的毒液能毒死一匹馬。
+parasite|n.|寄生蟲|The fish may contain *parasites*.|這種魚可能有寄生蟲。
+willpower|n.|意志力|It takes *willpower* to quit smoking.|戒菸需要意志力。
+# 名詞：人物與職業三|2|工作與商業
+attendant|n.|服務員|The flight *attendant* brought me a blanket.|空服員拿毯子給我。
+boxer|n.|拳擊手|The *boxer* won his first match.|那位拳擊手贏了第一場比賽。
+bystander|n.|旁觀者|Several *bystanders* called an ambulance.|幾位旁觀者叫了救護車。
+caregiver|n.|照顧者|The old man has a full-time *caregiver*.|那位老先生有全職照顧者。
+chef|n.|主廚|The *chef* came out to greet the guests.|主廚出來向客人打招呼。|chief 是「首領；主要的」
+diplomat|n.|外交官|Her father was a *diplomat* in Africa.|她父親曾是派駐非洲的外交官。
+enthusiast|n.|愛好者|He is a great jazz *enthusiast*.|他是爵士樂迷。
+firefighter|n.|消防員|The *firefighters* arrived within five minutes.|消防員五分鐘內趕到。
+freelancer|n.|自由工作者|She works as a *freelancer* from home.|她在家當自由工作者。
+lifeguard|n.|救生員|There is no *lifeguard* on this beach.|這片海灘沒有救生員。
+babysitter|n.|臨時保母|We need a *babysitter* for Friday night.|我們星期五晚上需要臨時保母。
+organizer|n.|主辦人|The *organizers* expected two hundred guests.|主辦單位預計有兩百位客人。
+outsider|n.|局外人|I felt like an *outsider* at first.|起初我覺得自己像局外人。
+recipient|n.|接受者；收件人|The *recipient* of the prize gave a short speech.|得獎人簡短致詞。
+roommate|n.|室友|My *roommate* snores very loudly.|我室友打呼很大聲。
+skeptic|n.|懷疑論者|The results surprised even the *skeptics*.|結果連抱持懷疑的人都驚訝。
+handyman|n.|修繕工人|We called a *handyman* to fix the door.|我們找了修繕工人來修門。
+janitor|n.|工友；大樓管理員|The *janitor* locks the gate at ten.|工友十點鎖大門。
+villager|n.|村民|The *villagers* built the school themselves.|村民自己蓋了這所學校。
+rookie|n.|新手；菜鳥|He is only a *rookie*, but he learns fast.|他只是新手，但學得很快。
+# 名詞：辦事與日常三|2|健康與生活
+cardboard|n.|硬紙板|Put the old toys in a *cardboard* box.|把舊玩具放進紙箱。
+cleanup|n.|清理|The beach *cleanup* starts at eight.|淨灘八點開始。
+correction|n.|更正；訂正|Please make the *corrections* in red ink.|請用紅筆訂正。
+grip|n.|緊握；掌控|She has a strong *grip*.|她握力很強。
+investigation|n.|調查|The police have begun an *investigation*.|警方已展開調查。|under investigation 調查中
+living|n.|生計|He makes a *living* by fixing bikes.|他靠修腳踏車維生。|make a living
+lodge|n.|山中小屋|We stayed at a *lodge* in the mountains.|我們住在山裡的小屋。
+gear|n.|裝備；排檔|Don't forget your camping *gear*.|別忘了你的露營裝備。
+orientation|n.|新生訓練；方向|All new students must attend the *orientation*.|所有新生都要參加新生訓練。
+pickup|n.|取貨；接送|Your order is ready for *pickup*.|您的訂單可以取貨了。
+setting|n.|環境；背景；設定|The story has a beautiful *setting*.|這故事的場景很美。
+shed|n.|棚；小屋|He keeps his tools in the garden *shed*.|他把工具放在花園小屋。|動詞 shed 是「流下、脫落」
+shipping|n.|運送；運費|*Shipping* is free for orders over fifty dollars.|訂單滿五十元免運費。
+solitude|n.|獨處|He enjoys the *solitude* of the forest.|他享受森林裡的獨處。
+span|n.|一段時間；跨距|Young children have a short attention *span*.|小孩的專注時間很短。
+stance|n.|立場；態度|What is your *stance* on this issue?|你對這議題的立場是什麼？|stance on
+staple|n.|主食；訂書針|Rice is a *staple* in many Asian countries.|米是許多亞洲國家的主食。
+teaspoon|n.|茶匙|Add one *teaspoon* of salt.|加一茶匙鹽。
+token|n.|象徵；代幣|Please accept this gift as a *token* of our thanks.|請收下這份禮物，代表我們的感謝。
+weakness|n.|弱點|Everyone has strengths and *weaknesses*.|每個人都有優點和弱點。
+# 片語：對話裡常聽到|2|片語
+as a matter of fact|phr.|事實上|*As a matter of fact*, I grew up here.|事實上，我是在這裡長大的。
+come in handy|phr.|派上用場|This small bag will *come in handy* on the trip.|這個小包旅行時會派上用場。
+get on one's nerves|phr.|惹人心煩|That noise is *getting on my nerves*.|那噪音讓我心煩。
+get out of hand|phr.|失控|The party soon *got out of hand*.|派對很快就失控了。
+go out of one's way|phr.|特地；不怕麻煩|She *went out of her way* to help us.|她特地費心幫助我們。
+have a point|phr.|說得有道理|I don't like it, but you *have a point*.|我不喜歡，但你說得有道理。
+in no time|phr.|很快|The bus will be here *in no time*.|公車馬上就來。
+in person|phr.|親自|You have to sign the form *in person*.|你必須親自簽這份表格。
+in the first place|phr.|一開始；當初|You shouldn't have lent him money *in the first place*.|你一開始就不該借他錢。
+keep one's fingers crossed|phr.|祈求好運|I'll *keep my fingers crossed* for you.|我會為你祈求好運。
+kill time|phr.|打發時間|We played cards to *kill time* at the airport.|我們在機場打牌打發時間。
+learn by heart|phr.|背下來|The children *learned* the poem *by heart*.|孩子們把那首詩背下來。
+let the cat out of the bag|phr.|洩漏祕密|Who *let the cat out of the bag* about the party?|誰把派對的事說溜嘴？
+lose one's temper|phr.|發脾氣|He *lost his temper* and shouted at the waiter.|他發脾氣對服務生大吼。
+make a difference|phr.|有影響；有幫助|Even a small donation can *make a difference*.|即使小額捐款也能有幫助。
+make fun of|phr.|取笑|Don't *make fun of* his accent.|不要取笑他的口音。
+on the house|phr.|店家請客|The dessert is *on the house*.|甜點由本店招待。
+on the tip of one's tongue|phr.|話到嘴邊想不起來|His name is *on the tip of my tongue*.|他的名字就在嘴邊，想不起來。
+run errands|phr.|跑腿辦事|I have to *run* some *errands* this afternoon.|我今天下午要去辦些事。
+slip one's mind|phr.|忘記|I'm sorry. It completely *slipped my mind*.|對不起，我完全忘了。
+# 片語：文章裡常看到|2|片語
+at all costs|phr.|不惜一切|We must avoid a war *at all costs*.|我們必須不惜一切避免戰爭。
+at first glance|phr.|乍看之下|*At first glance*, the two pictures look the same.|乍看之下，兩張圖一模一樣。
+be composed of|phr.|由…組成|The team *is composed of* five doctors.|這個團隊由五位醫生組成。
+be devoted to|phr.|致力於|The museum *is devoted to* local history.|這間博物館專門介紹地方歷史。|to 後面接名詞或 V-ing
+be exposed to|phr.|接觸到；暴露於|Babies *are exposed to* language from birth.|寶寶從出生就接觸語言。
+be on the rise|phr.|上升中|Food prices *are on the rise*.|食物價格正在上漲。
+be supposed to|phr.|應該|You *are supposed to* take off your shoes here.|你在這裡應該脫鞋。
+bring to light|phr.|揭露|The report *brought* several problems *to light*.|這份報告揭露了幾個問題。
+by and large|phr.|大致上|*By and large*, the plan worked well.|大致上，計畫進行得不錯。
+come into effect|phr.|生效|The new law *comes into effect* in May.|新法五月生效。
+contribute to|phr.|促成；貢獻|Stress can *contribute to* heart disease.|壓力可能促成心臟病。|好事、壞事都能用
+in contrast to|phr.|和…相比|*In contrast to* her sister, Amy is very shy.|和姊姊相反，Amy 很害羞。
+in place of|phr.|代替|You can use honey *in place of* sugar.|你可以用蜂蜜代替糖。
+in response to|phr.|為了回應|*In response to* complaints, the store now opens earlier.|為了回應抱怨，那家店現在提早開門。
+in the face of|phr.|面對|She stayed calm *in the face of* danger.|她面對危險仍保持冷靜。
+keep pace with|phr.|跟上|Wages have not *kept pace with* prices.|薪水跟不上物價。
+not to mention|phr.|更不用說|The hotel is far away, *not to mention* expensive.|那家飯店很遠，更不用說還很貴。
+on the contrary|phr.|正好相反|He isn't lazy. *On the contrary*, he works very hard.|他不懶，正好相反，他非常努力。
+put into practice|phr.|付諸實行|It is time to *put* the plan *into practice*.|該把計畫付諸實行了。
+to make matters worse|phr.|更糟的是|We got lost, and *to make matters worse*, it began to rain.|我們迷路了，更糟的是還下起雨。

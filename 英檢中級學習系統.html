@@ -427,6 +427,10 @@ main a:where(:not([class])){color:var(--blue);text-underline-offset:3px}
 .nt-gram td:first-child{white-space:normal;width:30%}
 .nt-types td:nth-child(2){font-size:var(--s4);font-weight:700;line-height:1.3}
 .nt-verb td:first-child,.nt-wsent td:first-child,.nt-ssent td:first-child{white-space:nowrap}
+.ng h3{margin:14px 0 2px;padding:0 14px;color:var(--gray);font-size:var(--s1);font-weight:400}
+.ng h3:first-child{margin-top:0}
+.nt-ask td:nth-child(2){width:38%}.nt-chk td:nth-child(2){width:30%;font-weight:700}.nt-scene td:nth-child(2){white-space:nowrap}
+.nt-idea td:nth-child(2){font-weight:700;white-space:nowrap}.nt-fam td:nth-child(2) .en{font-weight:700}
 .nt-irr td:nth-child(2) .en,.nt-conf td:nth-child(2) .en,.nt-conf td:nth-child(4) .en{font-weight:700}
 
 /* 我的生字 */
@@ -782,6 +786,8 @@ section>.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr))
  .dk.first{order:-1;margin-top:14px;padding-top:20px}
  .dk.first::before{left:14px}
  /* 分類多的頁面改用下拉選單 */
+ .segs:has(+.pk){display:none}
+ .coverbar>.pk{display:block;flex:1;min-width:0;min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
  .side>.pk{display:block;width:100%;min-height:50px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-weight:700}
  .side:has(>.pk)>.tabs{display:none}
  .side>.pk+.panel{margin:0}
@@ -4823,6 +4829,636 @@ turn a blind eye to|phr.|視而不見|Teachers *turned a blind eye to* the probl
 be reluctant to|phr.|不情願|He *was reluctant to* talk about it.|他不願意談這件事。
 have mixed feelings about|phr.|心情複雜|I *have mixed feelings about* leaving.|對於離開，我心情很複雜。
 turn over a new leaf|phr.|改過自新|He promised to *turn over a new leaf*.|他答應要改過自新。
+# 常考基本字：動詞|1|動作與想法
+confirm|v.|確認|Please *confirm* your booking by email.|請用電子郵件確認你的預約。
+create|v.|創造；造成|The new factory will *create* five hundred jobs.|新工廠會創造五百個工作。
+deny|v.|否認；拒絕給予|He *denied* taking the money.|他否認拿了錢。|deny ＋ V-ing
+design|v.|設計|This chair was *designed* for small children.|這張椅子是為小小孩設計的。
+focus|v.|專注；聚焦|Turn off your phone and *focus* on your work.|關掉手機，專心工作。|focus on ＋ 名詞
+maintain|v.|維持；保養|Regular exercise helps you *maintain* a healthy weight.|規律運動幫你維持健康的體重。
+occur|v.|發生|The accident *occurred* at about midnight.|意外大約在午夜發生。|沒有被動；過去式 occurred 有兩個 r
+reject|v.|拒絕；不錄用|The manager *rejected* our plan because it cost too much.|經理因為太花錢而否決我們的計畫。
+seek|v.|尋求；尋找|If the pain continues, *seek* medical help.|如果一直痛，就去就醫。|過去式 sought
+select|v.|挑選|Ten students were *selected* for the team.|十名學生被選進隊伍。
+admire|v.|欽佩；欣賞|I *admire* her for telling the truth.|我佩服她說實話。|admire 人 for 事
+appreciate|v.|感謝；欣賞|We really *appreciate* your help.|我們真的很感謝你的幫忙。|I'd appreciate it if… 我會很感謝，如果…
+omit|v.|遺漏；省略|You *omitted* your phone number from the form.|你表格上漏填了電話號碼。
+comment|v.|評論；發表意見|The mayor refused to *comment* on the news.|市長拒絕對這則新聞發表意見。|comment on ＋ 事
+contact|v.|聯絡|Please *contact* us if you have any questions.|有任何問題請聯絡我們。|後面直接接人，不加 to
+indicate|v.|指出；顯示|The red light *indicates* that the machine is on.|紅燈表示機器開著。
+revise|v.|修改|She *revised* her report three times.|她把報告修改了三次。
+debate|v.|辯論；爭論|The city is *debating* whether to build a new airport.|市府正在討論要不要蓋新機場。
+link|v.|連結|The bridge *links* the two islands.|這座橋連接兩座島。|be linked to 和…有關
+trace|v.|追查；追溯|The police *traced* the call to a hotel.|警方追查到電話是從一家飯店打的。
+# 常考基本字：名詞|1|形容與連接
+conflict|n.|衝突|There is a *conflict* between my class and the meeting.|我的課和會議時間衝突。
+error|n.|錯誤|The report is full of spelling *errors*.|報告裡到處是拼字錯誤。
+expert|n.|專家|We asked an *expert* to check the painting.|我們請專家鑑定那幅畫。
+goal|n.|目標；球門|My *goal* is to pass the exam this year.|我的目標是今年通過考試。
+image|n.|形象；影像|The company wants to improve its *image*.|公司想改善形象。
+item|n.|項目；物品|There are only two *items* on the list.|清單上只有兩項。
+partner|n.|夥伴；伴侶|He started the business with two *partners*.|他和兩個夥伴一起創業。
+period|n.|期間；句點|The shop was closed for a short *period*.|那家店關了一小段時間。
+project|n.|計畫；專案|Our team finished the *project* a week early.|我們這組提早一週完成專案。
+region|n.|地區|This *region* is famous for its tea.|這個地區以茶聞名。
+role|n.|角色；作用|Parents play an important *role* in education.|父母在教育上扮演重要角色。
+section|n.|部分；區|The book is divided into four *sections*.|這本書分成四個部分。
+style|n.|風格；款式|I like the *style* of this old house.|我喜歡這棟老房子的風格。
+symbol|n.|象徵；符號|The dove is a *symbol* of peace.|鴿子是和平的象徵。
+target|n.|目標；對象|We have already reached our sales *target*.|我們已經達到銷售目標。
+task|n.|任務；工作|Cleaning the kitchen is a boring *task*.|打掃廚房是件無聊的差事。
+topic|n.|主題；話題|The *topic* of today's talk is healthy eating.|今天演講的主題是健康飲食。
+volume|n.|音量；數量；冊|Could you turn down the *volume*?|你可以把音量轉小嗎？
+aid|n.|援助；輔助|Many countries sent *aid* after the earthquake.|地震後許多國家送來援助。|first aid 急救
+couple|n.|一對；夫妻|The young *couple* just bought their first house.|那對年輕夫妻剛買了第一間房子。|a couple of 幾個
+# 常考基本字：形容詞與副詞|1|形容與連接
+final|adj.|最後的|This is the *final* call for Flight 205.|這是 205 號班機最後一次廣播。
+individual|adj.|個別的；單獨的|Each student has an *individual* learning plan.|每個學生都有個別的學習計畫。
+legal|adj.|合法的；法律的|Is it *legal* to park here?|在這裡停車合法嗎？|相反是 illegal
+major|adj.|主要的；重大的|Traffic is a *major* problem in this city.|交通是這座城市的一大問題。|相反是 minor；也指「主修」
+military|adj.|軍事的|He joined the *military* band after graduation.|他畢業後加入軍樂隊。
+minor|adj.|次要的；輕微的|Don't worry. It is only a *minor* problem.|別擔心，只是小問題。
+overseas|adv.|在國外；到國外|My brother has worked *overseas* for six years.|我哥哥在國外工作六年了。|前面不加 in 或 to
+positive|adj.|正面的；肯定的|Try to keep a *positive* attitude.|試著保持正面的態度。|相反是 negative
+similar|adj.|相似的|The two words are *similar* in meaning.|這兩個字意思相近。|similar to ＋ 名詞
+unique|adj.|獨特的|Every snowflake has a *unique* shape.|每片雪花都有獨特的形狀。
+diligent|adj.|勤奮的|She is the most *diligent* student in the class.|她是班上最勤奮的學生。
+humble|adj.|謙虛的；簡陋的|He is a great scientist, but he is very *humble*.|他是偉大的科學家，卻很謙虛。
+joint|adj.|共同的|The show was a *joint* effort by two schools.|這場表演是兩所學校共同努力的成果。
+sincere|adj.|真誠的|Please accept my *sincere* thanks.|請接受我真誠的感謝。
+altogether|adv.|總共；完全|There were thirty people *altogether*.|總共有三十個人。|all together 是「一起」
+brief|adj.|簡短的|The manager gave a *brief* speech at lunch.|經理在午餐時簡短致詞。
+chemical|adj.|化學的|A *chemical* change turned the metal green.|化學變化讓金屬變綠。|名詞 chemicals 是化學物質
+classic|adj.|經典的|It is a *classic* film that everyone should see.|這是一部人人都該看的經典電影。
+intelligent|adj.|聰明的|Dolphins are highly *intelligent* animals.|海豚是非常聰明的動物。
+primary|adj.|主要的；初級的|Safety is our *primary* concern.|安全是我們最關心的事。|primary school 小學
+# 形容事物的樣子二|1|形容與連接
+alert|adj.|警覺的|Drivers must stay *alert* at night.|夜裡開車必須保持警覺。
+brutal|adj.|殘忍的；嚴酷的|The workers suffered in the *brutal* heat.|工人在酷熱中受苦。
+consistent|adj.|一致的；穩定的|Her work has been *consistent* all year.|她整年的表現都很穩定。|be consistent with 和…一致
+conventional|adj.|傳統的；常規的|He prefers *conventional* medicine to new treatments.|比起新療法，他偏好傳統醫學。
+dependent|adj.|依賴的|The town is *dependent* on tourism.|這座小鎮依賴觀光業。|dependent on；相反 independent of
+dim|adj.|昏暗的|The room was too *dim* for reading.|房間太暗，沒辦法看書。
+elastic|adj.|有彈性的|The pants have an *elastic* waist.|這條褲子腰部有彈性。
+environmental|adj.|環境的|Plastic waste is a serious *environmental* problem.|塑膠垃圾是嚴重的環境問題。
+fake|adj.|假的|The bag looks real, but it is *fake*.|這包包看起來像真的，其實是假的。
+faulty|adj.|有缺陷的；故障的|The fire was caused by *faulty* wiring.|火災是線路故障引起的。
+fond|adj.|喜愛的|My grandfather is *fond* of old songs.|我爺爺喜歡老歌。|be fond of ＋ 名詞或 V-ing
+influential|adj.|有影響力的|She is one of the most *influential* writers today.|她是當今最有影響力的作家之一。
+informal|adj.|非正式的|The meeting was short and *informal*.|會議簡短而不拘形式。
+offensive|adj.|冒犯的|Some people found the joke *offensive*.|有些人覺得那個笑話很冒犯。
+organic|adj.|有機的|*Organic* vegetables usually cost more.|有機蔬菜通常比較貴。
+parallel|adj.|平行的|The road runs *parallel* to the river.|這條路和河平行。|parallel to
+peculiar|adj.|奇怪的；獨特的|There is a *peculiar* smell in this room.|這房間有股怪味。
+proper|adj.|適當的|You need *proper* shoes for climbing.|爬山需要合適的鞋子。
+splendid|adj.|極好的；壯麗的|We had a *splendid* view of the valley.|我們看到壯麗的山谷景色。
+superb|adj.|極好的|The food was *superb*, and so was the service.|餐點極好，服務也是。
+# 形容詞與副詞：時間和情況|1|形容與連接
+unexpected|adj.|意想不到的|We had an *unexpected* visitor last night.|昨晚有位意外的訪客。
+unknown|adj.|未知的；不出名的|The cause of the fire is still *unknown*.|起火原因仍然不明。
+urgent|adj.|緊急的|I have an *urgent* message for Mr. Lee.|我有緊急的事要轉告李先生。
+vain|adj.|徒勞的；自負的|He made a *vain* attempt to open the door.|他想開門，但白費力氣。|in vain 白費
+voluntary|adj.|自願的|Taking part in the study is *voluntary*.|參加這項研究是自願的。
+scary|adj.|嚇人的|The movie was too *scary* for the children.|那部電影對孩子來說太嚇人。
+second-hand|adj.|二手的|She bought a *second-hand* bike for fifty dollars.|她花五十元買了一輛二手腳踏車。
+grave|adj.|嚴重的；嚴肅的|The doctor looked *grave* when he came out.|醫生出來時神情嚴肅。|名詞是「墳墓」
+content|adj.|滿足的|He seems *content* with his simple life.|他對簡單的生活似乎很滿足。|名詞 content 是「內容」，重音在前
+defensive|adj.|防禦的；防備的|He became *defensive* when I asked about the money.|我問到錢的事，他就變得很防備。
+underwater|adj.|水下的|They found an *underwater* city near the coast.|他們在海岸附近發現一座水下城市。
+eventual|adj.|最終的|The *eventual* cost was twice as high.|最後的花費是兩倍。|副詞 eventually 比較常用
+alongside|prep.|在…旁邊；和…一起|New workers learn *alongside* experienced ones.|新人和有經驗的人一起工作學習。
+apart|adv.|分開；相隔|The two towns are ten miles *apart*.|這兩個鎮相距十英里。
+aside|adv.|到一邊|She put her book *aside* and answered the phone.|她把書放到一邊，接起電話。
+meantime|n.|這段期間|Dinner will be late. In the *meantime*, have some tea.|晚餐會晚一點，這段時間先喝點茶。
+repeatedly|adv.|一再地|He was *repeatedly* late for work.|他上班一再遲到。
+roughly|adv.|大約；粗略地|The trip takes *roughly* three hours.|這趟路大約三小時。
+supreme|adj.|最高的|The case went to the *Supreme* Court.|這案子送到最高法院。
+swift|adj.|迅速的|Thank you for your *swift* reply.|謝謝你這麼快回覆。
+# 動詞：人和人之間|1|動作與想法
+abuse|v.|濫用；虐待|He was fired for *abusing* his power.|他因為濫用權力被開除。
+appeal|v.|吸引；呼籲|The design *appeals* to young people.|這個設計吸引年輕人。|appeal to 人
+beg|v.|乞求|The child *begged* his mother for a dog.|那孩子求媽媽買狗。
+bet|v.|打賭|I *bet* you can't eat ten dumplings.|我賭你吃不下十顆水餃。|過去式也是 bet；I bet 也有「我敢說」
+bump|v.|碰撞|I *bumped* into an old friend at the station.|我在車站巧遇老朋友。|bump into 也指「巧遇」
+classify|v.|分類|The books are *classified* by subject.|這些書按主題分類。
+crush|v.|壓碎；壓垮|*Crush* the garlic and put it in the pan.|把大蒜壓碎，放進鍋裡。
+dislike|v.|不喜歡|My father *dislikes* eating out.|我爸不喜歡外食。|dislike ＋ V-ing
+drift|v.|漂流|The boat *drifted* out to sea.|小船漂向外海。
+drip|v.|滴下|Water is *dripping* from the ceiling.|水正從天花板滴下來。
+ease|v.|減輕；緩和|This medicine will *ease* the pain.|這藥會減輕疼痛。
+hug|v.|擁抱|She *hugged* her daughter at the airport.|她在機場擁抱女兒。
+intrude|v.|闖入；打擾|I don't want to *intrude* on your family dinner.|我不想打擾你們的家庭晚餐。
+monitor|v.|監測；監看|The nurse *monitored* his heart all night.|護理師整晚監測他的心臟。
+pop|v.|爆開；突然出現|The balloon *popped* and scared the baby.|氣球爆了，嚇到寶寶。
+portray|v.|描繪；扮演|The film *portrays* life in a small village.|這部電影描繪小村莊的生活。
+process|v.|處理|It takes a week to *process* your application.|處理你的申請要一週。
+prompt|v.|促使|The complaint *prompted* the hotel to change its rules.|那則投訴促使飯店更改規定。|形容詞是「迅速的」
+relate|v.|有關；講述|The question does not *relate* to our topic.|這問題和我們的主題無關。|relate to
+retain|v.|保留；留住|The company is trying to *retain* its best workers.|公司正設法留住最好的員工。
+# 名詞：情況與能力|1|形容與連接
+background|n.|背景|She has a strong *background* in science.|她有很好的科學背景。
+balance|n.|平衡；餘額|He lost his *balance* and fell off the ladder.|他失去平衡，從梯子上摔下來。
+confusion|n.|混亂；困惑|The new rules caused a lot of *confusion*.|新規定造成很多混亂。
+contribution|n.|貢獻；捐款|Thank you for your *contribution* to the project.|謝謝你對這個計畫的貢獻。|make a contribution to
+cycle|n.|循環|The teacher explained the water *cycle*.|老師解釋水的循環。
+decade|n.|十年|Prices have doubled in the past *decade*.|過去十年物價漲了一倍。
+glimpse|n.|一瞥|I caught a *glimpse* of the singer as she left.|歌手離開時我瞥見一眼。|catch a glimpse of
+guidance|n.|指導|New students need *guidance* from teachers.|新生需要老師的指導。|不可數
+handicap|n.|障礙；不利條件|Not speaking the language was a real *handicap*.|不會說當地語言真的很不利。
+honor|n.|榮譽|It is an *honor* to meet you.|很榮幸見到你。|h 不發音，用 an
+lifetime|n.|一生|It was the chance of a *lifetime*.|那是一生難得的機會。
+perfection|n.|完美|The fish was cooked to *perfection*.|魚煮得恰到好處。
+pity|n.|可惜；同情|It is a *pity* that you can't stay longer.|可惜你不能多待一會兒。
+reaction|n.|反應|What was his *reaction* to the news?|他對這消息有什麼反應？|reaction to
+sake|n.|緣故|For your own *sake*, stop smoking.|為了你自己好，戒菸吧。|for the sake of 為了
+state|n.|狀態；州|The old house is in a bad *state*.|那棟老房子狀況很差。
+status|n.|地位；狀態|You can check the *status* of your order online.|你可以上網查訂單狀態。
+sum|n.|總和；金額|He spent a large *sum* of money on the car.|他花了一大筆錢買車。
+survival|n.|生存|Water is necessary for *survival*.|水是生存必需的。
+training|n.|訓練|All new drivers receive two weeks of *training*.|所有新司機都接受兩週訓練。|不可數
+# 名詞：東西與構造|1|生活
+bin|n.|垃圾桶；箱子|Put the bottles in the recycling *bin*.|把瓶子放進回收桶。
+boot|n.|靴子|You will need warm *boots* for the snow.|下雪天你需要保暖的靴子。
+chip|n.|晶片；薄片|This tiny *chip* controls the whole machine.|這塊小晶片控制整台機器。|potato chips 洋芋片
+coal|n.|煤|The power station no longer burns *coal*.|這座發電廠不再燒煤。
+column|n.|專欄；圓柱；欄|She writes a *column* about food for a newspaper.|她在報紙上寫美食專欄。|n 不發音
+dam|n.|水壩|The *dam* provides water for the whole city.|水壩供應全市用水。
+file|n.|檔案|I sent you the wrong *file* by mistake.|我不小心寄錯檔案給你。
+headphones|n.|耳機|Please use *headphones* on the train.|在火車上請用耳機。
+injection|n.|注射|The nurse gave him an *injection* in the arm.|護理師在他手臂上打一針。
+jar|n.|廣口瓶；罐子|There is a *jar* of honey on the table.|桌上有一罐蜂蜜。
+leaflet|n.|傳單|A man was handing out *leaflets* in the street.|有個人在街上發傳單。
+medal|n.|獎牌|She won a gold *medal* in swimming.|她在游泳項目贏得金牌。
+output|n.|產量；輸出|The factory has doubled its *output*.|這家工廠產量增加一倍。
+panel|n.|面板；專家小組|They put solar *panels* on the roof.|他們在屋頂裝太陽能板。
+pole|n.|竿；極|The flag hung from a tall *pole*.|旗子掛在高高的旗竿上。
+protein|n.|蛋白質|Eggs and beans are rich in *protein*.|蛋和豆類富含蛋白質。
+puppet|n.|木偶|The children watched a *puppet* show.|孩子們看了一場木偶戲。
+stem|n.|莖|Cut the *stems* before you put the flowers in water.|插花前先剪莖。
+tablet|n.|藥片；平板電腦|Take one *tablet* after each meal.|每餐飯後吃一顆藥。
+tomb|n.|墳墓|The king's *tomb* was full of gold.|國王的陵墓裡滿是黃金。|b 不發音
+# 名詞：地方與社會|1|社會與科技
+border|n.|邊界；邊境|They crossed the *border* on foot.|他們徒步越過邊界。
+bureau|n.|局；處|He works for the city's tourism *bureau*.|他在市政府的觀光局工作。
+capitalism|n.|資本主義|The book explains how *capitalism* works.|這本書解釋資本主義如何運作。
+draft|n.|草稿|This is only the first *draft* of my essay.|這只是我作文的初稿。
+farewell|n.|告別|We held a *farewell* party for our teacher.|我們為老師辦了歡送會。
+inventor|n.|發明家|The *inventor* never made any money from his idea.|那位發明家從沒靠他的點子賺到錢。
+labor|n.|勞動；勞工|The cost of *labor* has risen sharply.|勞動成本大幅上升。
+memorial|n.|紀念碑；紀念館|They built a *memorial* to the soldiers.|他們為士兵建了紀念碑。
+mob|n.|暴民；人群|An angry *mob* gathered outside the court.|憤怒的群眾聚集在法院外。
+opera|n.|歌劇|My aunt loves Italian *opera*.|我阿姨熱愛義大利歌劇。
+owl|n.|貓頭鷹|*Owls* hunt at night and sleep in the day.|貓頭鷹夜間獵食，白天睡覺。|night owl 夜貓子
+poll|n.|民意調查|A recent *poll* shows that most people support the plan.|最近的民調顯示多數人支持這項計畫。
+reception|n.|接待處；招待會|Please leave your key at *reception*.|請把鑰匙留在櫃台。
+reminder|n.|提醒|This is a *reminder* that the library closes at six.|提醒您圖書館六點關門。
+scheme|n.|計畫；方案|The government started a *scheme* to help young farmers.|政府推出幫助青年農民的方案。
+sector|n.|部門；產業|Many people work in the service *sector*.|許多人在服務業工作。
+settlement|n.|和解；定居地|The two companies finally reached a *settlement*.|兩家公司終於達成和解。
+slogan|n.|標語；口號|The *slogan* is short and easy to remember.|這句標語簡短好記。
+supporter|n.|支持者|Thousands of *supporters* cheered for the team.|數千名支持者為球隊加油。
+zone|n.|區域|This is a no-parking *zone*.|這裡是禁止停車區。
+# 動詞：常見動作二|1|動作與想法
+bid|v.|出價|Three people *bid* for the old painting.|三個人出價買那幅舊畫。|過去式也是 bid
+buzz|v.|嗡嗡叫|A bee was *buzzing* around the flowers.|一隻蜜蜂在花間嗡嗡叫。
+display|v.|展示|The shop *displays* new books near the door.|這家店把新書擺在門口附近。
+elaborate|v.|詳細說明|Could you *elaborate* on your plan?|你可以詳細說明你的計畫嗎？|elaborate on；形容詞是「精細的」
+erect|v.|建立；豎起|They *erected* a tent in the garden.|他們在花園裡搭起帳篷。
+pitch|v.|投擲；搭（帳篷）|He can *pitch* a ball at 150 kilometers an hour.|他投球時速可達一百五十公里。
+plot|v.|密謀|Two men were *plotting* to rob the bank.|兩個人密謀搶銀行。|名詞是「情節」
+rate|v.|評分|Guests *rated* the hotel four stars out of five.|房客給這家飯店五顆星中的四顆。|名詞是「比率」
+rid|v.|使擺脫|The city is trying to *rid* the streets of rats.|市府想讓街上不再有老鼠。|常用 get rid of 擺脫
+roast|v.|烤|*Roast* the chicken for an hour.|把雞烤一小時。
+scan|v.|掃描；瀏覽|*Scan* the code to see the menu.|掃描條碼就能看菜單。|scan an article 快速瀏覽文章
+signal|v.|示意；發信號|The guard *signaled* us to stop.|警衛示意我們停下來。
+spark|v.|引發|His words *sparked* an argument.|他的話引發一場爭論。|名詞是「火花」
+starve|v.|挨餓；餓死|Many animals *starve* in winter.|很多動物在冬天餓死。|I'm starving. 我餓死了
+sting|v.|叮；刺痛|A bee *stung* me on the hand.|蜜蜂叮了我的手。|sting, stung, stung
+strive|v.|努力|We *strive* to give our guests the best service.|我們努力給客人最好的服務。|strive to V
+switch|v.|轉換；開關|She *switched* to a cheaper phone plan.|她換成比較便宜的手機方案。|switch off 關掉
+whip|v.|攪打；鞭打|*Whip* the cream until it is thick.|把鮮奶油打到變濃稠。
+craft|v.|精心製作|Each bowl is *crafted* by hand.|每個碗都是手工製作。|名詞是「手工藝」
+mine|v.|開採|They have *mined* gold here for a century.|他們在這裡開採黃金一百年了。|名詞是「礦坑」
+# 動詞：說話與理解三|2|動詞
+cite|v.|引用；舉出|The article *cites* three studies on sleep.|這篇文章引用三份睡眠研究。
+comprehend|v.|理解|The child was too young to *comprehend* the danger.|那孩子太小，無法理解危險。|名詞 comprehension
+confer|v.|商議；授予|The judges *conferred* for an hour before deciding.|評審商議一小時才決定。
+contend|v.|主張；競爭|Some experts *contend* that the plan will fail.|有些專家主張這計畫會失敗。|contend with 對付
+denote|v.|表示；意指|The red marks *denote* dangerous roads.|紅色標記表示危險的道路。
+glorify|v.|美化；頌揚|The film was criticized for *glorifying* war.|這部電影因美化戰爭而被批評。
+implore|v.|懇求|She *implored* him not to leave.|她懇求他不要離開。
+invoke|v.|援引；喚起|He *invoked* an old law to defend himself.|他援引一條舊法替自己辯護。
+justify|v.|證明…有理|Nothing can *justify* such cruel behavior.|沒有什麼能替這麼殘忍的行為辯解。
+mimic|v.|模仿|The bird can *mimic* human voices.|這種鳥能模仿人聲。|過去式 mimicked
+moan|v.|呻吟；抱怨|He is always *moaning* about his job.|他老是抱怨工作。
+mock|v.|嘲笑|The other boys *mocked* his accent.|其他男孩嘲笑他的口音。|形容詞：mock exam 模擬考
+overhear|v.|無意中聽到|I *overheard* them talking about a surprise party.|我無意中聽到他們在談驚喜派對。|過去式 overheard
+preach|v.|說教；講道|My uncle *preaches* about saving money all the time.|我叔叔老是說教要存錢。
+reckon|v.|認為；估計|I *reckon* it will take two days.|我估計要兩天。
+rejoice|v.|欣喜|The whole town *rejoiced* at the news.|全鎮為這消息欣喜。
+ridicule|v.|嘲弄|His ideas were *ridiculed* at first.|他的想法起初被嘲弄。
+scorn|v.|輕視；鄙視|She *scorned* his offer of help.|她對他的幫忙不屑一顧。
+signify|v.|表示；意味著|A white flag *signifies* surrender.|白旗表示投降。
+validate|v.|證實；使生效|More tests are needed to *validate* the results.|需要更多測試來證實結果。
+# 動詞：阻止與傷害|2|動詞
+besiege|v.|圍攻；包圍|The star was *besieged* by reporters.|那位明星被記者包圍。
+deviate|v.|偏離|Please do not *deviate* from the plan.|請不要偏離計畫。|deviate from
+displace|v.|迫使離開；取代|The flood *displaced* thousands of families.|洪水迫使數千個家庭離開家園。
+eradicate|v.|根除|The country hopes to *eradicate* the disease.|這個國家希望根除這種疾病。
+evade|v.|逃避；躲避|He was caught *evading* taxes.|他逃稅被抓到。
+fabricate|v.|捏造|The reporter *fabricated* the whole story.|那名記者捏造了整個故事。
+hamper|v.|妨礙|Heavy rain *hampered* the search.|大雨妨礙搜救。
+jeopardize|v.|危及|One mistake could *jeopardize* your career.|一個錯誤就可能危及你的事業。
+negate|v.|使無效；否定|Eating cake will *negate* the effects of your run.|吃蛋糕會抵銷你跑步的效果。
+offset|v.|抵銷；彌補|Higher sales *offset* the rise in costs.|銷售增加抵銷了成本上升。|過去式也是 offset
+persecute|v.|迫害|They were *persecuted* for their religion.|他們因為宗教而受迫害。
+refrain|v.|克制；避免|Please *refrain* from smoking in the building.|請勿在大樓內吸菸。|refrain from ＋ V-ing
+repel|v.|驅除；擊退|This spray *repels* mosquitoes.|這種噴霧能驅蚊。
+restrain|v.|抑制；制止|She could not *restrain* her tears.|她忍不住淚水。
+sanction|v.|批准；制裁|The council *sanctioned* the use of the park.|議會批准使用公園。|名詞複數 sanctions 是「制裁」
+tackle|v.|處理；對付|We must *tackle* the problem before it gets worse.|我們必須在問題惡化前處理它。
+torment|v.|折磨|He was *tormented* by guilt.|他受罪惡感折磨。
+torture|v.|拷打；折磨|The prisoners had been *tortured*.|那些囚犯遭到拷打。
+withhold|v.|扣留；不給|The bank *withheld* the payment for a week.|銀行把款項扣住一週。|過去式 withheld
+withstand|v.|承受；抵擋|The bridge can *withstand* strong winds.|這座橋能承受強風。|過去式 withstood
+# 動詞：培養與建立|2|動詞
+bolster|v.|增強；支持|The victory *bolstered* their confidence.|這場勝利增強了他們的信心。
+embed|v.|嵌入|A small chip is *embedded* in the card.|卡片裡嵌著一個小晶片。
+embody|v.|體現|She *embodies* the spirit of the team.|她體現了團隊精神。
+empower|v.|使有能力；授權|Education *empowers* women to make their own choices.|教育使女性能自己做選擇。
+endow|v.|賦予；捐助|He was *endowed* with a beautiful voice.|他天生有副好嗓子。|be endowed with
+envision|v.|想像；展望|She *envisions* a city without cars.|她想像一座沒有汽車的城市。
+foster|v.|培養；收養|Team games *foster* friendship among students.|團隊遊戲培養學生間的友誼。
+maximize|v.|使最大化|We moved the desk to *maximize* the space.|我們移動書桌，讓空間變到最大。|相反是 minimize
+nurture|v.|培育；養育|A good teacher *nurtures* each child's talent.|好老師培育每個孩子的才能。
+originate|v.|起源|The custom *originated* in China.|這個習俗起源於中國。|originate in 地方
+outnumber|v.|數量超過|Girls *outnumber* boys in this school.|這所學校女生比男生多。
+outsource|v.|外包|The firm *outsources* its cleaning work.|這家公司把清潔工作外包。
+persevere|v.|堅持不懈|If you *persevere*, you will succeed.|如果堅持下去，你會成功。|persevere with
+purify|v.|淨化|This machine can *purify* dirty water.|這台機器能淨化髒水。
+rehabilitate|v.|使康復；改造|The center *rehabilitates* injured wild animals.|這個中心讓受傷的野生動物康復。
+replicate|v.|複製；重現|No one could *replicate* his experiment.|沒有人能重現他的實驗。
+thrive|v.|興盛；茁壯|Small shops are *thriving* in this area.|小店在這一區生意興隆。
+uncover|v.|揭露；發現|Reporters *uncovered* the truth about the deal.|記者揭露了這筆交易的真相。
+underlie|v.|是…的基礎|Fear *underlies* much of his anger.|他的憤怒多半源自恐懼。|形容詞 underlying 潛在的
+unify|v.|統一|The king *unified* the small states.|國王統一了那些小國。
+# 動詞：移動與轉動|2|動詞
+blur|v.|變模糊|Tears *blurred* her view.|淚水模糊了她的視線。
+brew|v.|沖泡；醞釀|He *brews* fresh coffee every morning.|他每天早上現煮咖啡。
+hoist|v.|升起；吊起|The sailors *hoisted* the flag.|水手升起旗幟。
+immerse|v.|使沉浸|She *immersed* herself in the local culture.|她沉浸在當地文化中。|immerse oneself in
+mingle|v.|混合；交際|He *mingled* with the guests after the speech.|演講後他和賓客交際。
+mount|v.|登上；增加|Pressure is *mounting* on the mayor.|市長承受的壓力愈來愈大。
+radiate|v.|散發；輻射|Heat *radiated* from the fire.|熱氣從火堆散發出來。
+reap|v.|收穫；得到|We will *reap* the benefits next year.|我們明年就會嘗到好處。
+recede|v.|後退；減弱|The flood water slowly *receded*.|洪水慢慢退去。
+revolve|v.|旋轉；圍繞|His whole life *revolves* around football.|他的生活全繞著足球轉。|revolve around
+roam|v.|漫遊|Wild horses *roam* the hills.|野馬在山丘間漫遊。
+rotate|v.|旋轉；輪流|The earth *rotates* once a day.|地球一天自轉一圈。
+scramble|v.|爬行；爭搶|Fans *scrambled* to buy the last tickets.|粉絲爭搶最後幾張票。|scrambled eggs 炒蛋
+slaughter|v.|屠殺；宰殺|Thousands of chickens were *slaughtered* to stop the disease.|為了阻止疾病，數千隻雞被撲殺。
+soak|v.|浸泡；濕透|*Soak* the beans overnight.|把豆子浸泡一晚。
+soar|v.|高飛；暴漲|House prices have *soared* this year.|今年房價暴漲。
+stray|v.|走失；偏離|The dog *strayed* from the yard.|狗從院子裡走失了。|形容詞：a stray dog 流浪狗
+stride|v.|大步走|She *strode* into the room and sat down.|她大步走進房間坐下。|過去式 strode
+stun|v.|使震驚|The news *stunned* everyone in the office.|這消息讓辦公室每個人都震驚。|形容詞 stunning 極美的
+wither|v.|枯萎|The flowers *withered* in the heat.|花在高溫中枯萎。
+# 動詞：變化與感受|2|動詞
+dedicate|v.|奉獻；獻給|She *dedicated* her life to helping the poor.|她一生奉獻給幫助窮人。|dedicate … to ＋ V-ing
+haunt|v.|縈繞；（鬼）出沒|The memory still *haunts* him.|那段記憶仍縈繞在他心頭。
+intrigue|v.|引起興趣|The old map *intrigued* the children.|那張舊地圖引起孩子們的興趣。
+obsess|v.|使著迷|He is *obsessed* with online games.|他沉迷線上遊戲。|be obsessed with
+perish|v.|死亡；毀滅|Hundreds *perished* in the earthquake.|數百人在地震中喪生。
+perplex|v.|使困惑|The question *perplexed* even the teacher.|這問題連老師都困惑。
+precede|v.|在…之前|Lightning usually *precedes* thunder.|閃電通常在雷聲之前。|proceed 是「繼續進行」
+prevail|v.|盛行；獲勝|In the end, common sense *prevailed*.|最後，常理勝出。
+recur|v.|再發生|The pain may *recur* in cold weather.|天冷時疼痛可能再發作。
+redeem|v.|兌換；彌補|You can *redeem* the points for a free drink.|你可以用點數兌換免費飲料。
+render|v.|使成為；提供|The storm *rendered* the road useless.|暴風雨使這條路無法使用。|render ＋ 受詞 ＋ 形容詞
+reside|v.|居住|She *resides* in a small town in the south.|她住在南部的小鎮。|比 live 正式；reside in
+resume|v.|重新開始|The meeting will *resume* after lunch.|會議午餐後繼續。|名詞 résumé 是「履歷表」
+soothe|v.|安撫；緩和|Soft music *soothed* the crying baby.|輕柔的音樂安撫了哭鬧的寶寶。
+tempt|v.|引誘|The smell of bread *tempted* me into the shop.|麵包香引我走進店裡。|be tempted to V 很想要
+saturate|v.|使飽和；使濕透|The market is *saturated* with cheap phones.|市場上充滿便宜手機，已經飽和。
+unveil|v.|揭幕；公布|The company *unveiled* its new car today.|公司今天公布新車。
+wield|v.|行使；揮舞|A few families *wield* great power in this town.|幾個家族在鎮上握有大權。
+yearn|v.|渴望|He *yearned* for a quiet life.|他渴望平靜的生活。|yearn for
+yield|v.|產生；屈服|The study *yielded* some surprising results.|這項研究得出一些驚人的結果。|yield to 讓步
+# 形容詞：態度與個性三|2|形容詞與副詞
+candid|adj.|坦率的|To be *candid*, I don't like the idea.|坦白說，我不喜歡這個點子。
+carefree|adj.|無憂無慮的|I miss the *carefree* days of childhood.|我懷念童年無憂無慮的日子。
+cordial|adj.|熱誠的；友好的|We received a *cordial* welcome.|我們受到熱誠的歡迎。
+discreet|adj.|謹慎的；低調的|Please be *discreet*. Nobody else knows yet.|請低調一點，還沒有別人知道。|discrete 是「分開的」
+idealistic|adj.|理想主義的|Young people are often *idealistic*.|年輕人常懷抱理想。
+impartial|adj.|公正的|A judge must be *impartial*.|法官必須公正。
+indignant|adj.|憤慨的|She was *indignant* at being called a liar.|她被說是騙子，非常憤慨。
+lenient|adj.|寬大的|The teacher was *lenient* with late homework.|老師對遲交的作業很寬容。
+masculine|adj.|男性的；陽剛的|He has a deep, *masculine* voice.|他有低沉陽剛的嗓音。
+outgoing|adj.|外向的|My sister is *outgoing* and loves parties.|我姊姊很外向，喜歡派對。
+outspoken|adj.|直言不諱的|He is an *outspoken* critic of the plan.|他公開批評這項計畫。
+prudent|adj.|謹慎的；精明的|It is *prudent* to save some money each month.|每個月存點錢是明智的。
+shrewd|adj.|精明的|She is a *shrewd* businesswoman.|她是精明的女企業家。
+skeptical|adj.|懷疑的|I am *skeptical* about his promise.|我對他的承諾存疑。|skeptical about／of
+sober|adj.|清醒的；嚴肅的|The driver was completely *sober*.|那名司機完全沒喝醉。
+solitary|adj.|單獨的；孤獨的|He enjoys long, *solitary* walks.|他喜歡獨自長距離散步。
+trustworthy|adj.|值得信賴的|We need a *trustworthy* person for this job.|這份工作需要值得信賴的人。
+vicious|adj.|惡毒的；兇猛的|It became a *vicious* circle.|那變成惡性循環。
+wary|adj.|小心提防的|Be *wary* of strangers who ask for money.|小心向你要錢的陌生人。|be wary of
+weary|adj.|疲倦的；厭倦的|The *weary* travelers fell asleep at once.|疲倦的旅人立刻睡著。
+# 形容詞：程度與狀態三|2|形容詞與副詞
+brisk|adj.|輕快的；興隆的|A *brisk* walk will wake you up.|快走一下會讓你清醒。
+hectic|adj.|忙亂的|It has been a *hectic* week at work.|這週工作忙翻了。
+imperative|adj.|必要的；緊急的|It is *imperative* that you call him now.|你務必現在打給他。|It is imperative that ＋ S ＋ 原形
+inadequate|adj.|不足的|The school has *inadequate* funds.|這所學校經費不足。
+indefinite|adj.|不確定的；無限期的|The trip was put off for an *indefinite* period.|旅行無限期延後。
+intact|adj.|完好無損的|The box arrived *intact*.|箱子完好無損地送到。
+integral|adj.|不可或缺的|Music is an *integral* part of her life.|音樂是她生活中不可或缺的部分。
+intrinsic|adj.|固有的；內在的|The old coin has little *intrinsic* value.|這枚舊硬幣本身沒什麼價值。
+lavish|adj.|奢華的；大方的|They held a *lavish* wedding by the sea.|他們在海邊辦了奢華的婚禮。
+liable|adj.|有責任的；容易…的|The company is *liable* for the damage.|公司要為損害負責。|be liable to V 容易…
+lofty|adj.|崇高的；高聳的|He has *lofty* goals but no plan.|他有崇高的目標，卻沒有計畫。
+mandatory|adj.|強制的|Wearing a helmet is *mandatory*.|戴安全帽是強制的。
+mediocre|adj.|平庸的|The food was *mediocre*, and the price was high.|餐點普通，價格又高。
+neutral|adj.|中立的|The country stayed *neutral* during the war.|那個國家在戰爭中保持中立。
+notable|adj.|顯著的；值得注意的|There has been a *notable* change in the weather.|天氣有顯著的變化。
+opaque|adj.|不透明的；難懂的|The bathroom window is made of *opaque* glass.|浴室窗戶用不透明玻璃。|相反是 transparent
+optional|adj.|可選擇的|The last question is *optional*.|最後一題可以不作答。|相反是 compulsory、mandatory
+outdated|adj.|過時的|The map is *outdated*.|這張地圖過時了。
+outright|adj.|完全的；直率的|It was an *outright* lie.|那是徹頭徹尾的謊言。
+petty|adj.|瑣碎的；小心眼的|They often argue about *petty* things.|他們常為小事爭吵。
+# 形容詞：評價與特色三|2|形容詞與副詞
+potent|adj.|強效的；有力的|This is a *potent* medicine, so take only half.|這藥很強，只吃半顆。
+predominant|adj.|主要的；佔優勢的|Blue is the *predominant* color in his paintings.|藍色是他畫作的主色。
+premature|adj.|過早的|It is *premature* to celebrate now.|現在慶祝還太早。
+prone|adj.|有…傾向的|He is *prone* to colds in winter.|他冬天容易感冒。|be prone to
+random|adj.|隨機的|They chose a *random* group of people.|他們隨機選了一群人。
+rational|adj.|理性的|Try to make a *rational* decision.|試著做出理性的決定。
+redundant|adj.|多餘的；被裁的|Remove any *redundant* words.|刪掉多餘的字。
+relentless|adj.|持續不斷的；無情的|The *relentless* heat lasted for weeks.|無情的高溫持續了好幾週。
+renowned|adj.|著名的|The town is *renowned* for its hot springs.|這個鎮以溫泉聞名。|be renowned for
+respectable|adj.|體面的；像樣的|He comes from a *respectable* family.|他來自體面的家庭。|respectful 是「恭敬的」
+robust|adj.|強健的；堅固的|The economy is still *robust*.|經濟依然強勁。
+scenic|adj.|風景優美的|We took the *scenic* route along the coast.|我們走風景優美的海岸路線。
+serene|adj.|寧靜的|The lake looked *serene* in the morning light.|晨光中的湖看起來很寧靜。
+sole|adj.|唯一的|She is the *sole* owner of the shop.|她是這家店唯一的老闆。
+sparse|adj.|稀疏的|The population here is *sparse*.|這裡人口稀少。
+straightforward|adj.|簡單明瞭的；坦率的|The instructions are *straightforward*.|說明簡單明瞭。
+strenuous|adj.|費力的|Avoid *strenuous* exercise after surgery.|手術後避免激烈運動。
+synthetic|adj.|合成的|The jacket is made of *synthetic* material.|這件外套是合成材料做的。
+tedious|adj.|冗長乏味的|Filling in the forms was *tedious*.|填那些表格很乏味。
+tentative|adj.|暫定的|We have made *tentative* plans for July.|我們訂了七月的暫定計畫。
+# 形容詞與副詞：情況三|2|形容詞與副詞
+crooked|adj.|彎曲的；不正當的|The picture on the wall is *crooked*.|牆上的畫歪了。|唸成兩個音節
+deadly|adj.|致命的|The snake's bite is *deadly*.|這種蛇咬人會致命。|是形容詞，不是副詞
+dual|adj.|雙重的|The room has a *dual* purpose.|這房間有雙重用途。
+experienced|adj.|有經驗的|We are looking for an *experienced* cook.|我們在找有經驗的廚師。
+expressive|adj.|富於表情的|She has large, *expressive* eyes.|她有一雙會說話的大眼睛。
+feeble|adj.|虛弱的；無力的|He gave a *feeble* excuse for being late.|他給了一個薄弱的遲到藉口。
+frantic|adj.|慌亂的|They made a *frantic* search for the lost child.|他們慌亂地尋找走失的孩子。
+harmless|adj.|無害的|The spider looks scary, but it is *harmless*.|那隻蜘蛛看起來可怕，其實無害。
+intangible|adj.|無形的|Experience is an *intangible* benefit of travel.|經驗是旅行的無形好處。
+invariably|adv.|總是|He is *invariably* polite to customers.|他對顧客總是很有禮貌。
+irrational|adj.|不理性的|She has an *irrational* fear of birds.|她對鳥有不理性的恐懼。
+melancholy|adj.|憂鬱的|The song has a *melancholy* tone.|這首歌的調子很憂鬱。
+miraculous|adj.|奇蹟般的|He made a *miraculous* recovery.|他奇蹟般地康復。
+pathetic|adj.|可憐的；差勁的|The hungry dog was a *pathetic* sight.|那隻餓狗看起來很可憐。
+practically|adv.|幾乎；實際上|The theater was *practically* empty.|戲院幾乎是空的。
+tangible|adj.|有形的；具體的|We need *tangible* proof.|我們需要具體的證據。
+transient|adj.|短暫的|Fame can be *transient*.|名氣可能很短暫。
+transparent|adj.|透明的；公開的|The box is made of *transparent* plastic.|盒子是透明塑膠做的。
+traumatic|adj.|造成創傷的|Losing her home was a *traumatic* experience.|失去家園是創傷的經驗。
+turbulent|adj.|動盪的；洶湧的|They lived through *turbulent* times.|他們走過動盪的年代。
+# 形容詞與其他：書面用字|2|形容詞與副詞
+civic|adj.|市民的；城市的|Voting is a *civic* duty.|投票是公民的責任。
+cognitive|adj.|認知的|Puzzles improve *cognitive* skills.|益智遊戲增進認知能力。
+discrete|adj.|分開的；個別的|The process has four *discrete* steps.|這過程有四個分開的步驟。|discreet 是「謹慎的」
+inward|adj.|內心的；向內的|She felt an *inward* peace.|她感到內心平靜。
+lest|conj.|以免|He whispered *lest* he wake the baby.|他小聲說話，以免吵醒寶寶。|lest ＋ S ＋ (should) 原形
+notwithstanding|prep.|儘管|*Notwithstanding* the rain, the match went on.|儘管下雨，比賽照常。|正式用字，和 despite 意思相同
+periodic|adj.|定期的；週期的|The machine needs *periodic* checks.|這台機器需要定期檢查。
+so-called|adj.|所謂的|The *so-called* expert knew nothing.|那位所謂的專家什麼都不懂。
+stagnant|adj.|停滯的|Mosquitoes breed in *stagnant* water.|蚊子在死水中繁殖。
+stuck|adj.|卡住的|We were *stuck* in traffic for an hour.|我們塞在車陣裡一小時。
+triple|adj.|三倍的；三重的|The price is *triple* what it was in 2010.|價格是 2010 年的三倍。
+underprivileged|adj.|弱勢的|The program helps *underprivileged* children.|這個計畫幫助弱勢兒童。
+upcoming|adj.|即將到來的|Are you ready for the *upcoming* election?|你為即將到來的選舉做好準備了嗎？
+versus|prep.|對；相對於|Tonight's game is Taiwan *versus* Japan.|今晚的比賽是台灣對日本。|縮寫 vs.
+via|prep.|經由|We flew to Paris *via* Dubai.|我們經杜拜飛往巴黎。
+void|adj.|無效的；空的|The contract is *void* without a signature.|沒有簽名，合約無效。
+volatile|adj.|不穩定的；易變的|Oil prices have been *volatile* this year.|今年油價起伏不定。
+vulgar|adj.|粗俗的|He was told off for using *vulgar* language.|他因為講粗話被罵。
+whereby|adv.|藉以；憑此|They have a system *whereby* users share cars.|他們有一套讓使用者共乘的制度。
+zealous|adj.|熱心的|She is a *zealous* supporter of the team.|她是球隊的狂熱支持者。
+# 名詞：想法與態度三|2|文化與教育
+ambiguity|n.|模稜兩可|There is some *ambiguity* in the contract.|合約裡有些模稜兩可的地方。
+clarity|n.|清楚|He explained the rules with great *clarity*.|他把規則解釋得非常清楚。
+compassion|n.|同情；憐憫|Nurses need patience and *compassion*.|護理師需要耐心和同情心。
+contradiction|n.|矛盾|There is a *contradiction* between his words and his actions.|他言行不一。
+creativity|n.|創造力|Free time helps children develop *creativity*.|自由時間幫助孩子發展創造力。
+empathy|n.|同理心|Reading novels can increase *empathy*.|讀小說能增加同理心。|能體會別人的感受
+ethic|n.|倫理；道德觀|She has a strong work *ethic*.|她工作態度非常認真。|複數 ethics 是「道德規範」
+framework|n.|架構|The law provides a *framework* for safety.|這項法律提供安全的架構。
+hypocrisy|n.|偽善|People were angry at his *hypocrisy*.|大家對他的偽善感到生氣。
+inability|n.|無能力|His *inability* to listen caused many problems.|他無法聽別人說話，造成很多問題。|inability to V
+intent|n.|意圖|He had no *intent* to hurt anyone.|他無意傷害任何人。
+likelihood|n.|可能性|There is little *likelihood* of rain today.|今天下雨的可能性很低。|likelihood of
+mechanism|n.|機制；機械裝置|The door has a safety *mechanism*.|這扇門有安全裝置。
+mindset|n.|思維；心態|You need a positive *mindset* to succeed.|要成功需要正面的心態。
+motive|n.|動機|The police are looking for a *motive*.|警方正在尋找動機。
+myth|n.|神話；迷思|It is a *myth* that we use only ten percent of our brains.|「人只用了一成大腦」是個迷思。
+norm|n.|常態；規範|Working from home has become the *norm*.|在家工作已經成為常態。
+novelty|n.|新奇；新奇的事物|The *novelty* of the game soon wore off.|這遊戲的新鮮感很快就沒了。
+obligation|n.|義務|You are under no *obligation* to buy anything.|你沒有義務要買東西。
+precaution|n.|預防措施|Take *precautions* against the cold.|做好防寒措施。|take precautions
+# 名詞：災難與困境|2|社會與法律
+blunder|n.|大錯|Sending the email to everyone was a *blunder*.|把信寄給所有人是個大錯。
+chaos|n.|混亂|The airport was in *chaos* after the storm.|暴風雨後機場一片混亂。|ch 發 k 的音
+disagreement|n.|意見不合|We had a *disagreement* about money.|我們為錢意見不合。
+disparity|n.|差距|There is a wide *disparity* between rich and poor.|貧富差距很大。
+doom|n.|厄運|She had a feeling of *doom*.|她有種大難臨頭的感覺。|be doomed to 注定
+downfall|n.|垮台；敗因|Greed led to his *downfall*.|貪婪導致他垮台。
+greed|n.|貪婪|The forest was destroyed by human *greed*.|森林毀於人類的貪婪。
+haste|n.|匆忙|In his *haste*, he forgot his passport.|他匆忙中忘了護照。|Haste makes waste. 欲速則不達
+havoc|n.|大混亂；浩劫|The typhoon caused *havoc* across the island.|颱風在全島造成浩劫。
+incidence|n.|發生率|The *incidence* of the disease is falling.|這種病的發生率正在下降。
+malnutrition|n.|營養不良|Many children there suffer from *malnutrition*.|那裡許多孩子營養不良。
+menace|n.|威脅|Drunk drivers are a *menace* to everyone.|酒駕的人對大家都是威脅。
+multitude|n.|許多；群眾|The plan has a *multitude* of problems.|這計畫有許多問題。|a multitude of
+ordeal|n.|痛苦的經歷|The passengers described their six-hour *ordeal*.|乘客描述六小時的煎熬。
+outset|n.|開始|There were problems from the *outset*.|從一開始就有問題。|at/from the outset
+peril|n.|危險|The ship was in great *peril*.|船處於極大的危險中。
+plague|n.|瘟疫；災禍|The *plague* killed millions of people in Europe.|那場瘟疫奪走歐洲數百萬人的性命。
+plight|n.|困境|The film shows the *plight* of homeless people.|這部片呈現無家者的困境。
+precedent|n.|先例|The decision set a dangerous *precedent*.|這決定開了危險的先例。|set a precedent
+premise|n.|前提|His argument is based on a false *premise*.|他的論點建立在錯誤的前提上。|複數 premises 是「房屋場所」
+# 名詞：法律與社會三|2|社會與法律
+accordance|n.|一致；符合|The money was spent in *accordance* with his wishes.|錢是依照他的心願花用的。|in accordance with
+charter|n.|憲章；包租|They took a *charter* flight to the island.|他們搭包機到島上。
+curfew|n.|宵禁|The city has a ten o'clock *curfew*.|這座城市十點起宵禁。
+discourse|n.|論述；談話|Respect is important in public *discourse*.|公開討論中，尊重很重要。
+domain|n.|領域；網域|This question is outside my *domain*.|這問題不在我的領域內。
+feud|n.|長期爭執|The *feud* between the two families lasted for years.|兩家的恩怨持續多年。
+foe|n.|敵人|Is technology a friend or a *foe*?|科技是朋友還是敵人？
+inequality|n.|不平等|The law aims to reduce *inequality*.|這項法律旨在減少不平等。
+inmate|n.|囚犯|The *inmates* learn to bake bread.|受刑人學習烤麵包。
+kin|n.|親屬|The hospital called his next of *kin*.|醫院打電話給他的近親。|next of kin 最近的親屬
+negligence|n.|疏忽；過失|The accident was caused by *negligence*.|意外是疏忽造成的。
+pact|n.|協定|The two countries signed a peace *pact*.|兩國簽訂和平協定。
+patent|n.|專利|He has a *patent* on the design.|他擁有這設計的專利。
+patrol|n.|巡邏|The police are on *patrol* tonight.|警察今晚巡邏。|on patrol
+patron|n.|贊助者；顧客|Parking is for *patrons* only.|停車位僅供顧客使用。
+practitioner|n.|執業者；從業人員|He is a *practitioner* of Chinese medicine.|他是中醫師。
+proponent|n.|支持者；提倡者|She is a *proponent* of free education.|她提倡免費教育。
+riot|n.|暴動|The price rise led to *riots*.|漲價引發暴動。
+scrutiny|n.|仔細檢查|His work is under close *scrutiny*.|他的工作正受到嚴格檢視。|under scrutiny
+tyranny|n.|暴政|The people rose up against *tyranny*.|人民起身反抗暴政。
+# 名詞：媒體、活動與商業|2|工作與商業
+banner|n.|橫幅；旗幟|A large *banner* hung over the entrance.|入口上方掛著大橫幅。
+batch|n.|一批|She baked a fresh *batch* of cookies.|她烤了一批新鮮餅乾。|a batch of
+debut|n.|首次登台|The singer made her *debut* at fifteen.|那位歌手十五歲初次登台。|t 不發音
+donation|n.|捐款；捐贈|The hospital received a large *donation*.|醫院收到一大筆捐款。
+entity|n.|實體；獨立單位|The two shops are separate legal *entities*.|這兩家店是不同的法律實體。
+facet|n.|方面|The report covers every *facet* of the problem.|報告涵蓋問題的每一面。
+format|n.|格式；形式|The *format* of the test has changed.|考試的形式改了。
+highlight|n.|最精采的部分|The boat trip was the *highlight* of our holiday.|搭船是這次假期最精采的部分。|動詞是「強調」
+layoff|n.|裁員|The *layoffs* affected two hundred workers.|這波裁員影響兩百名員工。
+lottery|n.|彩券；抽籤|He won a million dollars in the *lottery*.|他中彩券贏了一百萬。
+niche|n.|利基；適合的位置|The small shop found its *niche* in handmade toys.|這家小店在手工玩具找到自己的市場。
+prestige|n.|聲望|The award brought *prestige* to the school.|這個獎為學校帶來聲望。
+profile|n.|側面；個人簡介|Please update your *profile* on our website.|請更新你在我們網站上的個人資料。|keep a low profile 保持低調
+protagonist|n.|主角|The *protagonist* of the novel is a young doctor.|這本小說的主角是年輕醫生。
+scenario|n.|可能的情況；劇情|In the worst-case *scenario*, we will lose everything.|最壞的情況是我們失去一切。
+spectacle|n.|奇觀；壯觀場面|The fireworks were a great *spectacle*.|那場煙火非常壯觀。
+tribute|n.|致敬；頌詞|The concert was a *tribute* to the late singer.|這場音樂會向已故歌手致敬。|pay tribute to
+venue|n.|場地|The *venue* for the meeting has changed.|會議場地改了。
+villain|n.|反派；壞人|He always plays the *villain* in films.|他在電影裡總是演反派。
+vogue|n.|流行|Short hair is in *vogue* this year.|今年流行短髮。|in vogue
+# 名詞：範圍與程度|2|科學與環境
+parameter|n.|參數；限制範圍|We must work within these *parameters*.|我們必須在這些範圍內工作。
+paradigm|n.|典範；思考模式|The internet created a new business *paradigm*.|網路創造了新的商業模式。
+phase|n.|階段|The first *phase* of the work is finished.|工程第一階段完成了。
+radius|n.|半徑|There is no hospital within a *radius* of ten miles.|方圓十英里內沒有醫院。
+relevance|n.|關聯|His remark had no *relevance* to the topic.|他的話和主題無關。|relevance to
+reluctance|n.|不情願|She agreed with great *reluctance*.|她很不情願地同意了。
+remainder|n.|剩餘部分|He spent the *remainder* of his life in Spain.|他在西班牙度過餘生。
+resemblance|n.|相似|There is a strong *resemblance* between the brothers.|兄弟倆長得很像。|resemblance to／between
+scope|n.|範圍|That question is beyond the *scope* of this book.|那問題超出本書的範圍。|beyond the scope of
+sphere|n.|球體；領域|Women are active in every *sphere* of life.|女性活躍於生活各領域。
+standpoint|n.|立場；觀點|From a business *standpoint*, it is a bad idea.|從商業立場來看，這是壞主意。
+statistic|n.|統計數字|The *statistics* show that crime is falling.|統計顯示犯罪正在減少。|通常用複數
+storage|n.|儲存；儲藏空間|The apartment has plenty of *storage*.|這間公寓有很多收納空間。
+succession|n.|連續；繼任|She won three games in *succession*.|她連贏三場。|in succession
+surge|n.|激增|There was a *surge* in demand for masks.|口罩需求激增。|a surge in
+threshold|n.|門檻；界限|He has a low pain *threshold*.|他很怕痛。
+trait|n.|特徵；特質|Honesty is her best *trait*.|誠實是她最好的特質。
+variation|n.|變化；差異|There is a wide *variation* in price.|價格差異很大。|variation in
+verge|n.|邊緣|The company is on the *verge* of failure.|公司瀕臨倒閉。|on the verge of
+vocation|n.|職業；天職|She believes teaching is her *vocation*.|她相信教書是她的天職。
+# 名詞：自然與身體三|2|科學與環境
+adolescent|n.|青少年|*Adolescents* need more sleep than adults.|青少年需要的睡眠比成人多。
+alien|n.|外星人；外國人|The film is about an *alien* who visits Earth.|這部片講一個外星人造訪地球。
+blaze|n.|大火|Firefighters fought the *blaze* all night.|消防員整晚對抗大火。
+hillside|n.|山坡|The village sits on a steep *hillside*.|這村莊坐落在陡峭的山坡上。
+lizard|n.|蜥蜴|A small green *lizard* ran up the wall.|一隻綠色小蜥蜴爬上牆。
+maple|n.|楓樹|The *maple* leaves turn red in autumn.|楓葉在秋天變紅。
+millimeter|n.|公釐|The line is only one *millimeter* wide.|這條線只有一公釐寬。
+oyster|n.|牡蠣|You must try the *oyster* soup here.|你一定要試試這裡的牡蠣湯。
+pulse|n.|脈搏|The nurse checked his *pulse*.|護理師檢查他的脈搏。
+pyramid|n.|金字塔|The *pyramids* were built over four thousand years ago.|金字塔建於四千多年前。
+reef|n.|礁|The ship hit a *reef* and sank.|船撞上礁石沉沒。|coral reef 珊瑚礁
+scar|n.|疤痕|The cut left a *scar* on his chin.|傷口在他下巴留下疤痕。
+sewage|n.|汙水|*Sewage* must be treated before it enters the river.|汙水流入河川前必須先處理。
+spiral|n.|螺旋|The stairs go up in a *spiral*.|樓梯呈螺旋狀往上。
+stain|n.|汙漬|There is a coffee *stain* on your shirt.|你襯衫上有咖啡漬。
+sunshine|n.|陽光|We sat outside and enjoyed the *sunshine*.|我們坐在外面享受陽光。
+texture|n.|質地；口感|I love the soft *texture* of this cloth.|我喜歡這塊布柔軟的質地。
+venom|n.|毒液|The *venom* of this snake can kill a horse.|這種蛇的毒液能毒死一匹馬。
+parasite|n.|寄生蟲|The fish may contain *parasites*.|這種魚可能有寄生蟲。
+willpower|n.|意志力|It takes *willpower* to quit smoking.|戒菸需要意志力。
+# 名詞：人物與職業三|2|工作與商業
+attendant|n.|服務員|The flight *attendant* brought me a blanket.|空服員拿毯子給我。
+boxer|n.|拳擊手|The *boxer* won his first match.|那位拳擊手贏了第一場比賽。
+bystander|n.|旁觀者|Several *bystanders* called an ambulance.|幾位旁觀者叫了救護車。
+caregiver|n.|照顧者|The old man has a full-time *caregiver*.|那位老先生有全職照顧者。
+chef|n.|主廚|The *chef* came out to greet the guests.|主廚出來向客人打招呼。|chief 是「首領；主要的」
+diplomat|n.|外交官|Her father was a *diplomat* in Africa.|她父親曾是派駐非洲的外交官。
+enthusiast|n.|愛好者|He is a great jazz *enthusiast*.|他是爵士樂迷。
+firefighter|n.|消防員|The *firefighters* arrived within five minutes.|消防員五分鐘內趕到。
+freelancer|n.|自由工作者|She works as a *freelancer* from home.|她在家當自由工作者。
+lifeguard|n.|救生員|There is no *lifeguard* on this beach.|這片海灘沒有救生員。
+babysitter|n.|臨時保母|We need a *babysitter* for Friday night.|我們星期五晚上需要臨時保母。
+organizer|n.|主辦人|The *organizers* expected two hundred guests.|主辦單位預計有兩百位客人。
+outsider|n.|局外人|I felt like an *outsider* at first.|起初我覺得自己像局外人。
+recipient|n.|接受者；收件人|The *recipient* of the prize gave a short speech.|得獎人簡短致詞。
+roommate|n.|室友|My *roommate* snores very loudly.|我室友打呼很大聲。
+skeptic|n.|懷疑論者|The results surprised even the *skeptics*.|結果連抱持懷疑的人都驚訝。
+handyman|n.|修繕工人|We called a *handyman* to fix the door.|我們找了修繕工人來修門。
+janitor|n.|工友；大樓管理員|The *janitor* locks the gate at ten.|工友十點鎖大門。
+villager|n.|村民|The *villagers* built the school themselves.|村民自己蓋了這所學校。
+rookie|n.|新手；菜鳥|He is only a *rookie*, but he learns fast.|他只是新手，但學得很快。
+# 名詞：辦事與日常三|2|健康與生活
+cardboard|n.|硬紙板|Put the old toys in a *cardboard* box.|把舊玩具放進紙箱。
+cleanup|n.|清理|The beach *cleanup* starts at eight.|淨灘八點開始。
+correction|n.|更正；訂正|Please make the *corrections* in red ink.|請用紅筆訂正。
+grip|n.|緊握；掌控|She has a strong *grip*.|她握力很強。
+investigation|n.|調查|The police have begun an *investigation*.|警方已展開調查。|under investigation 調查中
+living|n.|生計|He makes a *living* by fixing bikes.|他靠修腳踏車維生。|make a living
+lodge|n.|山中小屋|We stayed at a *lodge* in the mountains.|我們住在山裡的小屋。
+gear|n.|裝備；排檔|Don't forget your camping *gear*.|別忘了你的露營裝備。
+orientation|n.|新生訓練；方向|All new students must attend the *orientation*.|所有新生都要參加新生訓練。
+pickup|n.|取貨；接送|Your order is ready for *pickup*.|您的訂單可以取貨了。
+setting|n.|環境；背景；設定|The story has a beautiful *setting*.|這故事的場景很美。
+shed|n.|棚；小屋|He keeps his tools in the garden *shed*.|他把工具放在花園小屋。|動詞 shed 是「流下、脫落」
+shipping|n.|運送；運費|*Shipping* is free for orders over fifty dollars.|訂單滿五十元免運費。
+solitude|n.|獨處|He enjoys the *solitude* of the forest.|他享受森林裡的獨處。
+span|n.|一段時間；跨距|Young children have a short attention *span*.|小孩的專注時間很短。
+stance|n.|立場；態度|What is your *stance* on this issue?|你對這議題的立場是什麼？|stance on
+staple|n.|主食；訂書針|Rice is a *staple* in many Asian countries.|米是許多亞洲國家的主食。
+teaspoon|n.|茶匙|Add one *teaspoon* of salt.|加一茶匙鹽。
+token|n.|象徵；代幣|Please accept this gift as a *token* of our thanks.|請收下這份禮物，代表我們的感謝。
+weakness|n.|弱點|Everyone has strengths and *weaknesses*.|每個人都有優點和弱點。
+# 片語：對話裡常聽到|2|片語
+as a matter of fact|phr.|事實上|*As a matter of fact*, I grew up here.|事實上，我是在這裡長大的。
+come in handy|phr.|派上用場|This small bag will *come in handy* on the trip.|這個小包旅行時會派上用場。
+get on one's nerves|phr.|惹人心煩|That noise is *getting on my nerves*.|那噪音讓我心煩。
+get out of hand|phr.|失控|The party soon *got out of hand*.|派對很快就失控了。
+go out of one's way|phr.|特地；不怕麻煩|She *went out of her way* to help us.|她特地費心幫助我們。
+have a point|phr.|說得有道理|I don't like it, but you *have a point*.|我不喜歡，但你說得有道理。
+in no time|phr.|很快|The bus will be here *in no time*.|公車馬上就來。
+in person|phr.|親自|You have to sign the form *in person*.|你必須親自簽這份表格。
+in the first place|phr.|一開始；當初|You shouldn't have lent him money *in the first place*.|你一開始就不該借他錢。
+keep one's fingers crossed|phr.|祈求好運|I'll *keep my fingers crossed* for you.|我會為你祈求好運。
+kill time|phr.|打發時間|We played cards to *kill time* at the airport.|我們在機場打牌打發時間。
+learn by heart|phr.|背下來|The children *learned* the poem *by heart*.|孩子們把那首詩背下來。
+let the cat out of the bag|phr.|洩漏祕密|Who *let the cat out of the bag* about the party?|誰把派對的事說溜嘴？
+lose one's temper|phr.|發脾氣|He *lost his temper* and shouted at the waiter.|他發脾氣對服務生大吼。
+make a difference|phr.|有影響；有幫助|Even a small donation can *make a difference*.|即使小額捐款也能有幫助。
+make fun of|phr.|取笑|Don't *make fun of* his accent.|不要取笑他的口音。
+on the house|phr.|店家請客|The dessert is *on the house*.|甜點由本店招待。
+on the tip of one's tongue|phr.|話到嘴邊想不起來|His name is *on the tip of my tongue*.|他的名字就在嘴邊，想不起來。
+run errands|phr.|跑腿辦事|I have to *run* some *errands* this afternoon.|我今天下午要去辦些事。
+slip one's mind|phr.|忘記|I'm sorry. It completely *slipped my mind*.|對不起，我完全忘了。
+# 片語：文章裡常看到|2|片語
+at all costs|phr.|不惜一切|We must avoid a war *at all costs*.|我們必須不惜一切避免戰爭。
+at first glance|phr.|乍看之下|*At first glance*, the two pictures look the same.|乍看之下，兩張圖一模一樣。
+be composed of|phr.|由…組成|The team *is composed of* five doctors.|這個團隊由五位醫生組成。
+be devoted to|phr.|致力於|The museum *is devoted to* local history.|這間博物館專門介紹地方歷史。|to 後面接名詞或 V-ing
+be exposed to|phr.|接觸到；暴露於|Babies *are exposed to* language from birth.|寶寶從出生就接觸語言。
+be on the rise|phr.|上升中|Food prices *are on the rise*.|食物價格正在上漲。
+be supposed to|phr.|應該|You *are supposed to* take off your shoes here.|你在這裡應該脫鞋。
+bring to light|phr.|揭露|The report *brought* several problems *to light*.|這份報告揭露了幾個問題。
+by and large|phr.|大致上|*By and large*, the plan worked well.|大致上，計畫進行得不錯。
+come into effect|phr.|生效|The new law *comes into effect* in May.|新法五月生效。
+contribute to|phr.|促成；貢獻|Stress can *contribute to* heart disease.|壓力可能促成心臟病。|好事、壞事都能用
+in contrast to|phr.|和…相比|*In contrast to* her sister, Amy is very shy.|和姊姊相反，Amy 很害羞。
+in place of|phr.|代替|You can use honey *in place of* sugar.|你可以用蜂蜜代替糖。
+in response to|phr.|為了回應|*In response to* complaints, the store now opens earlier.|為了回應抱怨，那家店現在提早開門。
+in the face of|phr.|面對|She stayed calm *in the face of* danger.|她面對危險仍保持冷靜。
+keep pace with|phr.|跟上|Wages have not *kept pace with* prices.|薪水跟不上物價。
+not to mention|phr.|更不用說|The hotel is far away, *not to mention* expensive.|那家飯店很遠，更不用說還很貴。
+on the contrary|phr.|正好相反|He isn't lazy. *On the contrary*, he works very hard.|他不懶，正好相反，他非常努力。
+put into practice|phr.|付諸實行|It is time to *put* the plan *into practice*.|該把計畫付諸實行了。
+to make matters worse|phr.|更糟的是|We got lost, and *to make matters worse*, it began to rain.|我們迷路了，更糟的是還下起雨。
 </script>
 <script type="text/plain" id="d-grammar">
 ## 時態一：現在式、過去式、現在完成式|先找時間線索，再選時態。
@@ -5392,7 +6028,7 @@ W: She likes swimming, hiking, and to read.|She likes swimming, hiking, and read
 T: 看到 and / or，先看前一個詞的形式，空格照抄同一種。
 Q: It was not until last week ___ I heard the news.|that|when|which|then|It was not until … that …：直到…才。
 Q: The job requires patience, creativity, and ___.|honesty|honest|honestly|to be honest|前面都是名詞，and 後面也用名詞。
-Q: She decided to stay home rather than ___ in the rain.|go out|went out|going out|to going out|rather than 兩邊對等：to stay … (to) go out。
+Q: She decided to stay home rather than ___ in the rain.|go out|went out|goes out|to going out|rather than 兩邊對等：to stay … (to) go out。
 Q: It was my sister ___ broke the window, not me.|who|which|whom|what|強調的是人（主詞），用 who 或 that。
 Q: Neither the students nor the teacher ___ the answer.|knows|know|are knowing|have known|neither A nor B，動詞看 B：the teacher 單數。
 Q: He not only wrote the song but also ___ it himself.|sang|sing|singing|to sing|not only 後是過去式動詞，but also 後也用過去式。
@@ -5631,6 +6267,96 @@ Q: Not only the students but also the teacher ___ excited about the trip.|was|we
 Q: The more you practice, ___ you will feel.|the more confident|more confident|the most confident|confidently|the ＋ 比較級，the ＋ 比較級。
 Q: He must ___ the message, or he would have come.|not have seen|not see|have not see|not be seeing|對過去的推測：must (not) have p.p.。
 Q: ___ surprised everyone was that he refused the prize.|What|That|Which|It|What ＝ the thing that，當主詞又當 surprised 的主詞。
+## 被動進階：據說、被迫、需要修理|「大家說他…」可以改成 He is said to …；說的事發生在更早，用 to have p.p.。
+R: 據說：*It is said that* ＋ 句子 ＝ S ＋ *is said to* ＋ 原形。也可以用 believed, thought, reported, expected
+R: 說的事發生在更早：*is said to have p.p.*
+R: make、see、hear 改成被動，後面的原形要加 *to*：He was made *to* wait.
+R: 東西需要修：*need V-ing* ＝ *need to be p.p.*
+R: 正在被做：*be being p.p.*；那時已經被做了：*had been p.p.*
+R: 沒有被動：*happen, occur, appear, belong to, consist of*
+X: The painting is believed to have been stolen in 1990.|大家認為這幅畫是在 1990 年被偷的。
+X: The old roof needs repairing.|舊屋頂需要修理。
+W: The accident was happened last night.|The accident happened last night.|happen 沒有被動。
+T: 先問主詞是自己做還是「被」做，再問發生在同時還是更早。
+Q: The singer is said ___ in a small village as a child.|to have lived|to be living|to live|having lived|小時候的事發生在更早，用 to have p.p.。
+Q: It is widely ___ that the new bridge will help the local economy.|believed|believing|believes|belief|It is believed that ＝ 大家認為。
+Q: The students were made ___ the classroom after school.|to clean|clean|cleaning|cleaned|make 改成被動，後面要加 to。
+Q: Your car is really dirty. It needs ___.|washing|wash|washed|to wash|車是「被洗」的：need V-ing ＝ need to be p.p.。
+Q: You can't use the meeting room now because it ___.|is being painted|is painting|has painted|paints|正在「被」油漆：be being p.p.。
+Q: Something strange ___ in our building last night.|happened|was happened|has been happened|is happened|happen 沒有被動；last night 用過去式。
+Q: The missing boy was last seen ___ a bus near the school.|getting on|get on|got on|gets on|see 改成被動，看到他「正在」上車，用 V-ing。
+Q: The company is expected ___ its new phone this fall.|to release|releasing|release|to be released|be expected to ＋ 原形；公司是發表的人，用主動。
+Q: By the time we arrived, all the food ___.|had been eaten|had eaten|was eating|has been eaten|比「到達」更早，而且食物是「被吃」：had been p.p.。
+Q: The house ___ to my grandparents before they moved to the city.|belonged|was belonged|was belonging|had been belonged|belong to 沒有被動，也不用進行式。
+Q: The ancient city is thought ___ by a volcano.|to have been destroyed|to have been destroying|to have destroyed|having been destroyed|「被」毀，而且發生在更早：to have been p.p.。
+Q: He hated ___ what to do, so he started his own company.|being told|telling|to tell|told|他討厭「被」人告訴要做什麼：being p.p.。
+## 主詞動詞一致進階：a number of 與 the number of|先圈出真正決定單複數的那個字，中間的都跳過。
+R: *a number of* ＋ 複數 ＝ 許多，動詞用 *複數*；*the number of* ＋ 複數 ＝ …的數量，動詞用 *單數*
+R: *most of, half of, the rest of*：動詞看 *of 後面* 的名詞
+R: *each of, every, one of*：動詞用 *單數*
+R: *A with B, A as well as B, A together with B*：動詞看 *A*
+R: *either A or B, neither A nor B, not only A but also B*：動詞看 *B*
+R: 時間、金額、距離當成一個整體，用 *單數*；*the ＋ 形容詞* ＝ 一群人，用 *複數*
+X: The number of visitors has doubled, and a number of them are from Korea.|訪客人數增加一倍，其中許多人來自韓國。
+W: Ten minutes are not enough.|Ten minutes is not enough.|時間當成一個整體，用單數。
+T: 看到 of、with、as well as，先問「動詞該看前面，還是看後面」。
+Q: The number of students studying abroad ___ increased this year.|has|have|are|were|真正的主詞是 the number，用單數。
+Q: A number of passengers ___ still waiting at the gate.|are|is|was|has been|a number of ＝ 許多，動詞用複數。
+Q: The teacher, together with his students, ___ planting trees tomorrow.|is|are|were|have been|together with 不影響，動詞看 the teacher。
+Q: Two hundred dollars ___ too much for a T-shirt.|is|are|were|have been|金額當成一個整體，用單數。
+Q: The rest of the cake ___ in the fridge.|is|are|were|have been|the rest of 看後面的名詞；cake 在這裡不可數，用單數。
+Q: Neither the manager nor the workers ___ happy with the new rule.|are|is|was|has been|neither A nor B，動詞看 B（the workers）。
+Q: The elderly ___ often forgotten in our fast-changing society.|are|is|has been|was|the ＋ 形容詞 ＝ 一群人，動詞用複數。
+Q: She is one of the few people who ___ the truth.|know|knows|is knowing|has known|who 代替前面的 people，動詞用複數。
+Q: Each of the rooms ___ its own bathroom.|has|have|are having|were having|each of 當單數。
+Q: Most of the information on this website ___ out of date.|is|are|were|have been|most of 看後面；information 不可數，用單數。
+Q: What worries me most ___ the cost of the trip.|is|are|were|have been|What 子句當主詞，用單數。
+Q: Learning to cook for yourself ___ both time and patience.|takes|take|have taken|are taking|V-ing 當主詞，用單數。
+## 否定進階：「不是全部」和「全都不」|not all 是「不是每個都」，none 才是「一個也沒有」。
+R: 部分否定：*not all, not every, not both, not always* ＝ 不是全部都
+R: 全部否定：兩個用 *neither*，三個以上用 *none*
+R: 雙重否定等於肯定：*never … without* ＝ 每次都會；*not uncommon* ＝ 很常見
+R: *cannot … too* ＝ 再…也不為過；*cannot help ＋ V-ing* ＝ 忍不住
+R: *nothing but* ＝ 只有；*anything but, far from* ＝ 一點也不
+R: *the last person to V* ＝ 最不可能做這件事的人；*no longer* ＝ 不再
+X: Not all of my friends like seafood.|我的朋友不是每個都喜歡海鮮。
+X: You cannot be too careful when you cross the road.|過馬路時再小心也不為過。
+W: I can't help to laugh.|I can't help laughing.|cannot help ＋ V-ing。
+T: 看到 not 和 all、every、both 在一起，先翻成「不是全部」再選。
+Q: ___ all of the answers were correct. You missed two.|Not|None|No|Never|只錯兩題，是「不是全部」：Not all。
+Q: I have two brothers, but ___ of them can drive, so I have to take taxis.|neither|none|both|either|兩個都不會，用 neither；三個以上才用 none。
+Q: I never see this photo ___ thinking of my grandmother.|without|except|unless|besides|never … without V-ing ＝ 每次…就會…。
+Q: You cannot be ___ careful with your passport. A lost one is hard to replace.|too|so|very|enough|cannot be too careful ＝ 再小心也不為過。
+Q: We couldn't help ___ when he fell off the chair.|laughing|laugh|to laugh|laughed|cannot help ＋ V-ing ＝ 忍不住。
+Q: The exam was ___ but easy. Half of the class failed.|anything|nothing|something|everything|anything but ＝ 一點也不。一半的人不及格，可見很難。
+Q: Tom is the last person ___ a lie. Everyone trusts him.|to tell|telling|tells|told|the last person to V ＝ 最不可能做這件事的人。
+Q: For three days there was ___ but rain, so we never saw the sun.|nothing|anything|none|something|nothing but ＝ 只有。
+Q: My grandfather is ninety and can ___ longer live alone.|no|not|never|none|no longer ＝ 不再；not 要配 any longer。
+Q: It is not ___ for people to work two jobs these days. Many of my friends do.|uncommon|common|commonly|rarely|not uncommon 是雙重否定，意思是很常見。
+Q: Only half of us went to the party. In other words, ___ went.|not everyone|no one|nobody|not anyone|只有一半去，是「不是每個人都去」。
+Q: His explanation was far from ___. We were even more confused.|clear|clearly|to clear|cleared|far from ＋ 形容詞 ＝ 一點也不。
+## 同位語與插入語：先拿掉，再看句子|兩個逗號中間的補充可以整段拿掉，剩下的才是句子的骨架。
+R: 同位語：用另一個名詞說明前面的名詞，中間不加動詞。My uncle, *a retired police officer*, …
+R: *the fact that, the news that, the idea that* ＋ 完整句子：這個 that 不能換成 which
+R: 插入語：*I think, I believe, they say* 可以插在 who、what 後面，不影響動詞
+R: *that is to say* ＝ 也就是說
+R: *if any* ＝ 就算有也很少；*if ever* ＝ 就算有也很少發生
+X: The news that he had resigned surprised everyone.|他辭職的消息讓大家驚訝。
+X: She is the one who I think should be captain.|我覺得她才是該當隊長的人。
+W: The fact which he lied is clear.|The fact that he lied is clear.|後面是完整句子，用 that 說明 fact 的內容。
+T: 用手蓋住兩個逗號中間的部分，看剩下的句子缺不缺動詞。
+Q: Dr. Lin, ___, will give a talk on sleep tomorrow.|an expert on the brain|is an expert on the brain|who an expert on the brain|she is a brain expert|同位語只放名詞，不加動詞。
+Q: The fact ___ he never apologized still bothers me.|that|which|what|whose|後面句子完整，用 that 說明 the fact 的內容。
+Q: He is the man who I believe ___ the money.|took|taking|taken|having taken|拿掉插入的 I believe，who 後面還缺動詞。
+Q: Taipei 101, once the tallest building in the world, ___ visitors from everywhere.|attracts|attracting|which attracts|to attract|逗號中間拿掉，主詞 Taipei 101 還缺動詞。
+Q: There is little hope, if ___, that the shop will stay open.|any|ever|some|so|if any ＝ 就算有也很少，配名詞 hope。
+Q: The idea ___ he suggested was too expensive.|that|what|where|whose|suggested 缺受詞，這裡用關係代名詞 that（也可以用 which）。
+Q: She seldom, if ___, eats out.|ever|any|so|some|if ever ＝ 就算有也很少發生，配動詞 eats。
+Q: The message ___ our flight had been canceled came too late.|that|which|what|when|後面句子完整，用 that 說明 message 的內容。
+Q: My brother, ___ lawyer by training, now runs a bakery.|a|is a|who a|he is|同位語只放名詞：a lawyer。
+Q: What do you think ___ the best way to learn a language?|is|it is|does|that is|do you think 是插入語；What 當主詞，後面直接接 is。
+Q: The museum's most famous painting, ___ by a local artist in 1920, is worth millions.|created|creating|was created|it was created|中間是補充說明，畫是「被創作」的，用 p.p.。
+Q: He works part-time, that is ___ say, about twenty hours a week.|to|for|we|so|that is to say ＝ 也就是說。
 </script>
 <script type="text/plain" id="d-listening">
 @@ d-pic|pic|診斷：看圖辨義|diag
@@ -11268,6 +11994,431 @@ Q: What kind of person does the speaker seem to be?
 - Lazy and selfish
 E: 慢慢走，又把熱茶給笑過他的人。
 Z: 大家問我怎麼爬完七大洲最高峰，都以為會聽到勇氣的故事。真相沒那麼精彩：我很慢。每次我通常都是最後一個到營地。但慢的人比較不會得高山症，也能把體力留到關鍵的那天。爬第四座山時，五個人笑著超過我。隔天早上，我經過坐在雪地裡的他們五個。我沒有笑，我把熱茶給了他們。
+
+@@ hl-qa10|qa|中高級問答 10：同事之間|drill
+Q: Shouldn't this report have been on my desk yesterday?
++ I'm sorry. The computers were down all day.
+- Your desk looks much cleaner today.
+- I read the report on the news this morning.
+- Yes, you should buy a bigger desk.
+E: Shouldn't … have been 是在問「不是昨天就該交了嗎」，要回原因。
+Q: Who's going to cover for Anna while she's on leave?
++ Mark and I are splitting her work.
+- She left her coat on the chair.
+- The cover of the book is torn.
+- She's leaving the room right now.
+E: cover for 人 ＝ 代理某人的工作；on leave ＝ 請假。
+Q: I don't think the client bought our explanation.
++ Then we'd better come up with a clearer one.
+- He paid for it with his credit card.
+- It was on sale at the store downstairs.
+- I can explain how to buy it online.
+E: buy 在這裡是「相信」，不是「買」。
+Q: Mind if I pick your brain for a minute?
++ Not at all. What do you need to know?
+- I'd rather pick the blue one, please.
+- My head has been hurting since lunch.
+- The doctor will see you in a minute.
+E: pick one's brain ＝ 請教某人。Not at all 是「不介意」。
+Q: How did the interview go with the new candidate?
++ She's skilled, but a bit nervous.
+- I went there by bus this time.
+- The view from the office is wonderful.
+- He came in second in the election.
+E: How did … go 是問「進行得怎樣」。
+Q: The boss wants the whole thing done over.
++ You're kidding! It took two weeks.
+- I'm glad that it's finally over.
+- He lives just over the bridge.
+- There's a hole in the bag.
+E: do … over ＝ 重做。聽到要重做，反應是不敢相信。
+Q: Would it kill you to knock before you come in?
++ Sorry. I didn't know you were on the phone.
+- Someone was killed in the accident.
+- Nobody knocked on my door today.
+- It came in a small brown box with no name on it.
+E: Would it kill you to … 是不高興的抱怨：「先敲個門很難嗎」。
+Q: I hear they're letting ten people go next month.
++ I hope we're not on the list.
+- Great! Can I go with them?
+- Ten tickets should be enough.
+- Let's go a little earlier, then.
+E: let 人 go ＝ 裁員，不是「讓人去」。
+
+@@ hl-qa11|qa|中高級問答 11：繞個彎說|drill
+Q: Is there any reason we have to leave at five in the morning?
++ Do you want to get stuck in traffic?
+- Yes, the leaves turn red in the fall.
+- I got up at five yesterday morning.
+- There are five reasons in the book.
+E: 用反問回答原因：不早點走就會塞車。
+Q: You didn't happen to see my glasses, did you?
++ Have you tried the top of your head?
+- It happened the day before yesterday.
+- I'll have two glasses of water, please.
+- No, I've never seen that movie.
+E: 幽默地說眼鏡就在頭上。
+Q: What's Brian like to work with?
++ Let's just say he prefers giving orders.
+- He likes to walk to work.
+- He works with his brother at a bank.
+- I'd like to work near my home.
+E: What is 人 like 是問個性。Let's just say 後面常是委婉的批評。
+Q: Are we there yet?
++ You asked me that two minutes ago.
+- There are three of us in the car.
+- We haven't been there before.
+- Yes, I've already eaten there.
+E: 兩分鐘前才問過，表示還沒到，而且有點不耐煩。
+Q: How come nobody told me the class was canceled?
++ It was on the school website last night.
+- They came by taxi an hour ago.
+- I told them a story about a class.
+- You can cancel your order at any time.
+E: How come ＝ 為什麼。回答指出其實有公告。
+Q: Do you think this shirt still fits me?
++ It must have shrunk in the wash.
+- I think you should fix it before you wear it.
+- The shoes fit perfectly, thank you very much.
+- It's a little warm for a coat.
+E: 委婉地說太緊了：shrink in the wash ＝ 洗過以後縮水。
+Q: I was wondering if you were using your car this weekend.
++ It's all yours. Just fill up the tank.
+- I wonder who parked in front of my house.
+- My car is the red one over there.
+- We had a wonderful weekend, thanks.
+E: 對方想借車。It's all yours ＝ 儘管拿去用。
+Q: You've been awfully quiet tonight.
++ Sorry. I've had a lot on my mind.
+- Yes, the hotel is in a quiet area.
+- It's awful. Don't eat it.
+- I'll be quiet when the movie starts.
+E: 對方關心你怎麼不說話。have a lot on one's mind ＝ 有心事。
+
+@@ hl-conv10|conv|中高級對話 10：生活難題|drill
+W: The washing machine is making that noise again.
+M: The one it made before we had it repaired?
+W: Exactly. And the repair cost almost half the price of a new one.
+M: When was that, February? Then it should still be covered. The shop promised six months.
+W: I hope you kept the receipt, because I certainly didn't.
+Q: Why is the woman unhappy?
++ An expensive repair did not last.
+- The shop sold her a used machine.
+- The man forgot to call the shop.
+- A new machine is too noisy.
+E: 花了快一半的錢修理，又出現同樣的聲音。
+Z: 女：洗衣機又發出那個聲音了。男：修理之前的那個聲音？女：對，而且修理費幾乎是新機的一半。男：那是二月的事吧？那應該還在保固內，店家答應保六個月。女：希望你有留收據，因為我可沒有。
+Q: What will the man probably do next?
++ Look for the receipt
+- Order a new machine
+- Repair the machine himself
+- Wait for six months
+E: 還在保固內，但要有收據才行。
+Z: 女：洗衣機又發出那個聲音了。男：修理之前的那個聲音？女：對，而且修理費幾乎是新機的一半。男：那是二月的事吧？那應該還在保固內，店家答應保六個月。女：希望你有留收據，因為我可沒有。
+M: I finally did it. I canceled my gym membership.
+W: Good for you. How long had you been paying without going?
+M: Fourteen months. I worked it out. Each visit cost me about five thousand dollars.
+W: For that money, you could have had a teacher come to your house.
+M: Or bought a very nice bicycle. Which, actually, I just did.
+Q: Why did the man cancel his membership?
++ He hardly ever used it.
+- The gym raised its price.
+- He found a private teacher.
+- The gym was too far away.
+E: 付了十四個月卻很少去，一次等於五千元。
+Z: 男：我終於做到了，把健身房會員取消了。女：很好啊。你付錢沒去多久了？男：十四個月。我算過，平均去一次要五千元。女：那些錢都可以請老師到你家了。男：或是買一輛很好的腳踏車。其實我剛買了。
+Q: What did the man recently spend money on?
++ A bicycle
+- A teacher
+- A new gym
+- A trip
+E: Which, actually, I just did，指的是買腳踏車。
+Z: 男：我終於做到了，把健身房會員取消了。女：很好啊。你付錢沒去多久了？男：十四個月。我算過，平均去一次要五千元。女：那些錢都可以請老師到你家了。男：或是買一輛很好的腳踏車。其實我剛買了。
+W: Your daughter's teacher called. She's been falling asleep in class.
+M: She goes to bed at ten every night. I turn off the light myself.
+W: And I found her phone under the pillow this morning. It was still warm.
+M: So that's why the electricity bill... no, never mind. I'll talk to her tonight.
+W: Let me do it. You'll shout, and she'll just stop listening.
+Q: Why is the girl sleepy at school?
++ She uses her phone at night.
+- She studies until midnight.
+- Her parents turn on the light.
+- Her room is too warm to sleep in.
+E: 枕頭下的手機還是熱的，表示她半夜在用。
+Z: 女：你女兒的老師打來，說她上課一直睡著。男：她每天十點就上床，燈是我親自關的。女：我今天早上在她枕頭底下找到手機，還熱熱的。男：難怪電費……算了。我今晚跟她談。女：讓我來吧。你會大吼，她就不聽了。
+Q: What does the woman suggest about the man?
++ He tends to lose his temper.
+- He is too busy to help.
+- He does not trust the teacher.
+- He often goes to bed late.
+E: You'll shout ＝ 你會大吼，表示他容易發脾氣。
+Z: 女：你女兒的老師打來，說她上課一直睡著。男：她每天十點就上床，燈是我親自關的。女：我今天早上在她枕頭底下找到手機，還熱熱的。男：難怪電費……算了。我今晚跟她談。女：讓我來吧。你會大吼，她就不聽了。
+M: Do you know anyone who wants a piano? It's free.
+W: Free? What's wrong with it?
+M: Nothing. It's just that we're moving to the sixth floor, and there's no elevator.
+W: So whoever takes it has to pay for the moving.
+M: That's the catch. It took four men to get it into the house.
+Q: Why is the man giving the piano away?
++ It would be hard to move.
+- It no longer plays well.
+- Nobody in his family can play it.
+- He needs money for a new house.
+E: 要搬到沒有電梯的六樓。
+Z: 男：你認識誰想要鋼琴嗎？免費的。女：免費？有什麼問題嗎？男：沒問題，只是我們要搬到六樓，又沒有電梯。女：所以要的人得自己付搬運費。男：這就是條件。當初四個人才把它搬進屋裡。
+Q: What does the man mean by "That's the catch"?
++ The new owner must pay to move it.
+- The piano is not really free to play.
+- Four men have already asked for it.
+- He wants the piano back one day.
+E: the catch ＝ 附帶的條件，就是女方說的搬運費。
+Z: 男：你認識誰想要鋼琴嗎？免費的。女：免費？有什麼問題嗎？男：沒問題，只是我們要搬到六樓，又沒有電梯。女：所以要的人得自己付搬運費。男：這就是條件。當初四個人才把它搬進屋裡。
+
+@@ hl-conv11|conv|中高級對話 11：看表格三|drill
+D: =Saturday Workshops
+D: Workshop|Time|Places Left
+D: Bread|09:00|2
+D: Coffee|11:00|0
+D: Cake|13:30|5
+D: Noodles|15:30|1
+W: Which workshop should we take on Saturday? I'd love the coffee one.
+M: So would everyone else, it seems. And we both need a place, remember?
+W: Then it's bread or cake. Could you get up that early on a Saturday?
+M: You already know the answer to that.
+Q: Look at the table. Which workshop will the speakers probably take?
++ Cake
+- Bread
+- Coffee
+- Noodles
+E: 要兩個位子：麵包或蛋糕；男方起不來，所以選下午的蛋糕。
+Z: 女：星期六要上哪一個工作坊？我想上咖啡的。男：看來大家都想。而且我們兩個人都要有位子，記得嗎？女：那就是麵包或蛋糕了。星期六你起得來那麼早嗎？男：答案你早就知道了。
+Q: What does the man imply about himself?
++ He does not like getting up early.
+- He has already booked a place.
+- He knows how to bake bread.
+- He is busy on Saturday afternoon.
+E: You already know the answer ＝ 你知道我起不來。
+Z: 女：星期六要上哪一個工作坊？我想上咖啡的。男：看來大家都想。而且我們兩個人都要有位子，記得嗎？女：那就是麵包或蛋糕了。星期六你起得來那麼早嗎？男：答案你早就知道了。
+D: =Apartments for Rent
+D: Apartment|Floor|Rent|Pets
+D: A|2|$18,000|No
+D: B|5|$16,000|Yes
+D: C|1|$21,000|Yes
+D: D|3|$15,000|No
+M: These four are all near the subway. What's your limit?
+W: Twenty thousand, and I can't leave my cat behind.
+M: That leaves us with just one. I should warn you, though. There are a lot of stairs.
+W: That's fine. I've been meaning to get more exercise.
+Q: Look at the table. Which apartment are the speakers talking about?
++ Apartment B
+- Apartment A
+- Apartment C
+- Apartment D
+E: 兩萬以內又能養寵物，只有 B（五樓、16,000）。
+Z: 男：這四間都在捷運附近。你的上限是多少？女：兩萬，而且我不能丟下我的貓。男：那就只剩一間了。不過我得先提醒你，要爬很多樓梯。女：沒關係，我一直想多運動。
+Q: How does the woman feel about the stairs?
++ They do not bother her.
+- They will make her cat nervous.
+- They make the rent too high.
+- They are a reason to keep looking.
+E: That's fine，還說剛好可以多運動。
+Z: 男：這四間都在捷運附近。你的上限是多少？女：兩萬，而且我不能丟下我的貓。男：那就只剩一間了。不過我得先提醒你，要爬很多樓梯。女：沒關係，我一直想多運動。
+D: =Flights to Seoul
+D: Flight|Leaves|Arrives|Price
+D: 201|06:30|10:00|$5,200
+D: 305|10:15|13:45|$7,800
+D: 417|14:00|17:30|$6,400
+D: 523|19:20|22:50|$4,900
+W: The company will pay up to seven thousand for my flight to Seoul.
+M: What time is your meeting?
+W: Ten the next morning, but there's a dinner with the client at seven the night before.
+M: So you want to be there by six at the latest. Are you OK with a very early start?
+W: If there's another choice, no.
+Q: Look at the table. Which flight will the woman probably take?
++ Flight 417
+- Flight 201
+- Flight 305
+- Flight 523
+E: 七千以內、六點前到、不要太早：417（17:30 到，6,400）。
+Z: 女：公司最多付七千元讓我飛首爾。男：你幾點開會？女：隔天早上十點，但前一晚七點要和客戶吃飯。男：那你最晚六點要到。很早出發可以嗎？女：如果有別的選擇，就不要。
+Q: Why does the woman need to arrive the day before the meeting?
++ She has to eat with a client.
+- She wants to do some shopping.
+- The flights are cheaper that day.
+- She has never been to Seoul.
+E: there's a dinner with the client at seven the night before。
+Z: 女：公司最多付七千元讓我飛首爾。男：你幾點開會？女：隔天早上十點，但前一晚七點要和客戶吃飯。男：那你最晚六點要到。很早出發可以嗎？女：如果有別的選擇，就不要。
+D: =Tonight's Specials
+D: Dish|Main Ingredient|Price
+D: Number 1|Beef|$480
+D: Number 2|Shrimp|$420
+D: Number 3|Chicken|$350
+D: Number 4|Tofu|$300
+M: Good evening. Are you ready to order, or do you need a few more minutes?
+W: I don't eat red meat, and my husband is allergic to seafood. Is there something we can share?
+M: The chicken is very popular, but I'm afraid we've just sold the last one.
+W: Then that makes it easy. And could we have some extra rice?
+Q: Look at the table. Which dish will the woman probably order?
++ Number 4
+- Number 1
+- Number 2
+- Number 3
+E: 牛肉、蝦子不行，雞肉賣完，只剩豆腐（4 號）。
+Z: 男：晚安，可以點餐了嗎，還是需要再看一下？女：我不吃紅肉，我先生對海鮮過敏。有什麼是我們可以一起吃的？男：雞肉很受歡迎，但剛剛賣完最後一份了。女：那就簡單了。可以多給我們一些飯嗎？
+Q: What do we learn about the woman's husband?
++ Shrimp would make him sick.
+- He eats only vegetables.
+- He is not very hungry.
+- He has already ordered.
+E: allergic to seafood ＝ 對海鮮過敏，吃蝦子會不舒服。
+Z: 男：晚安，可以點餐了嗎，還是需要再看一下？女：我不吃紅肉，我先生對海鮮過敏。有什麼是我們可以一起吃的？男：雞肉很受歡迎，但剛剛賣完最後一份了。女：那就簡單了。可以多給我們一些飯嗎？
+
+@@ hl-talk10|talk|中高級談話 10：聽懂重點與理由|drill
+T: Hello, this is a message for Mr. Chen from Dr. Wang's office. You have an appointment with us this Thursday at three. Unfortunately, Dr. Wang has been called away to help after the earthquake, and he won't be back until next Monday. You can see Dr. Liu at the same time on Thursday, or you can wait and see Dr. Wang next Tuesday morning. If your tooth still hurts, we strongly suggest that you do not wait. Please call us back before five o'clock today.
+Q: Why is the appointment being changed?
++ The doctor is helping in another place.
+- The doctor is ill and needs to rest.
+- The office was damaged by an earthquake.
+- Mr. Chen did not call back in time.
+E: has been called away to help after the earthquake。
+Z: 您好，這是王醫師診所給陳先生的留言。您這星期四三點有預約。很抱歉，王醫師被調去地震災區幫忙，下星期一才會回來。您可以在星期四同一時間給劉醫師看，或是等到下星期二早上給王醫師看。如果牙齒還在痛，我們強烈建議不要等。請在今天五點前回電。
+Q: What is Mr. Chen advised to do if he is in pain?
++ See a different doctor on Thursday
+- Wait until Dr. Wang comes back
+- Go to the office before five today
+- Take some medicine and rest
+E: 還在痛就不要等，也就是星期四給劉醫師看。
+Z: 您好，這是王醫師診所給陳先生的留言。您這星期四三點有預約。很抱歉，王醫師被調去地震災區幫忙，下星期一才會回來。您可以在星期四同一時間給劉醫師看，或是等到下星期二早上給王醫師看。如果牙齒還在痛，我們強烈建議不要等。請在今天五點前回電。
+T: Have you ever wondered why a song gets stuck in your head? Scientists call it an "earworm." It usually happens with music that is simple, fast, and a little bit unusual. It also tends to happen when your mind is not busy, such as when you are taking a shower or waiting for a bus. Trying not to think about the song only makes it worse. What works, strangely enough, is listening to the whole song from beginning to end. Another trick is to chew gum, which seems to stop the brain from singing along.
+Q: When are people most likely to get an earworm?
++ While they are doing something simple
+- While they are learning a new song
+- After they have chewed some gum
+- When they are working under pressure
+E: when your mind is not busy，例如洗澡、等公車。
+Z: 你有沒有想過，為什麼一首歌會卡在腦中？科學家稱它為「耳蟲」。通常發生在簡單、節奏快、又有一點特別的音樂，也常在腦袋不忙的時候出現，例如洗澡或等公車時。努力不去想只會更糟。奇怪的是，有效的方法是把整首歌從頭聽到尾。另一招是嚼口香糖，這似乎能讓大腦停止跟著唱。
+Q: What does the speaker say makes the problem worse?
++ Trying hard to forget the song
+- Listening to the whole song
+- Singing the song out loud
+- Playing another fast song
+E: Trying not to think about the song only makes it worse。
+Z: 你有沒有想過，為什麼一首歌會卡在腦中？科學家稱它為「耳蟲」。通常發生在簡單、節奏快、又有一點特別的音樂，也常在腦袋不忙的時候出現，例如洗澡或等公車時。努力不去想只會更糟。奇怪的是，有效的方法是把整首歌從頭聽到尾。另一招是嚼口香糖，這似乎能讓大腦停止跟著唱。
+T: Good afternoon, shoppers. We have found a little boy near the toy department on the fourth floor. He is about five years old, and he is wearing a yellow raincoat and green shoes. He says that his name is Leo and that he came here with his grandfather. He is safe, and he is eating ice cream with our staff. If you are Leo's grandfather, please come to the service desk on the first floor, next to the main entrance. Please bring something with your photo on it. Thank you.
+Q: Where should the grandfather go?
++ To the first floor
+- To the toy department
+- To the fourth floor
+- To the ice cream shop
+E: the service desk on the first floor。四樓是找到孩子的地方。
+Z: 各位顧客午安。我們在四樓玩具部附近找到一個小男孩，大約五歲，穿黃色雨衣、綠色鞋子。他說他叫 Leo，是跟爺爺一起來的。他很安全，正和我們的員工吃冰淇淋。如果您是 Leo 的爺爺，請到一樓大門旁的服務台，並帶有照片的證件。謝謝。
+Q: Why should the grandfather bring something with his photo?
++ To prove who he is
+- To get a free gift
+- To help the boy feel calm
+- To pay for the ice cream
+E: 接小孩要證明身分。
+Z: 各位顧客午安。我們在四樓玩具部附近找到一個小男孩，大約五歲，穿黃色雨衣、綠色鞋子。他說他叫 Leo，是跟爺爺一起來的。他很安全，正和我們的員工吃冰淇淋。如果您是 Leo 的爺爺，請到一樓大門旁的服務台，並帶有照片的證件。謝謝。
+T: When I opened my first restaurant, I did everything wrong. I chose the most expensive street in town, I offered ninety dishes, and I hired my cousins. Six months later, the restaurant was empty, and two of my cousins were no longer speaking to me. So for my second restaurant, I did the opposite. We are on a quiet street, we serve only eight dishes, and every cook had to cook for me before I hired them. People often ask me for the secret of my success. I tell them the truth: I had already paid for the lesson.
+Q: What was one problem with the first restaurant?
++ It offered too many dishes.
+- It was on a quiet street.
+- It was too small for its customers.
+- It hired cooks from other towns.
+E: 第一家賣九十道菜，第二家反過來只賣八道。
+Z: 我開第一家餐廳時，什麼都做錯了。我選了全鎮最貴的街，提供九十道菜，還請了我的表兄弟姊妹。六個月後，餐廳空空的，還有兩個表親不跟我說話了。所以第二家餐廳，我反過來做：開在安靜的街上，只賣八道菜，每位廚師都得先煮給我吃，我才錄取。常有人問我成功的祕訣，我就說實話：學費我已經付過了。
+Q: What does the speaker mean by "I had already paid for the lesson"?
++ He learned from his own failure.
+- He took an expensive cooking class.
+- He gave his cousins their money back.
+- He paid someone for good advice.
+E: 第一家失敗的代價，就是他的學費。
+Z: 我開第一家餐廳時，什麼都做錯了。我選了全鎮最貴的街，提供九十道菜，還請了我的表兄弟姊妹。六個月後，餐廳空空的，還有兩個表親不跟我說話了。所以第二家餐廳，我反過來做：開在安靜的街上，只賣八道菜，每位廚師都得先煮給我吃，我才錄取。常有人問我成功的祕訣，我就說實話：學費我已經付過了。
+
+@@ hl-talk11|talk|中高級談話 11：看表格三|drill
+D: =City Museum Tours
+D: Tour|Starts|Length|Language
+D: A|10:00|40 min|Chinese
+D: B|11:00|90 min|English
+D: C|14:00|40 min|English
+D: D|15:30|90 min|Chinese
+T: Welcome to the City Museum. We offer four free tours today. The short tours cover only the first floor, while the long ones also take you to the special exhibition upstairs. I'm sorry to say that the guide for the afternoon English tour has lost her voice, so that tour has been canceled. Visitors who were planning to join it may borrow an English audio guide from the front desk at no charge. Please remember that photos are allowed everywhere except in the special exhibition.
+Q: Look at the table. Which tour has been canceled?
++ Tour C
+- Tour A
+- Tour B
+- Tour D
+E: the afternoon English tour：14:00 的英文場。
+Z: 歡迎來到市立博物館。今天有四場免費導覽。短的導覽只介紹一樓，長的還會帶您到樓上看特展。很抱歉，下午英文場的導覽員失聲，所以那一場取消。原本要參加的訪客可以到櫃台免費借英文語音導覽。請記得，除了特展，其他地方都可以拍照。
+Q: A visitor wants to see the special exhibition with an English-speaking guide. When should the visitor come?
++ At eleven o'clock
+- At ten o'clock
+- At two o'clock
+- At half past three
+E: 長的導覽才有特展（90 分鐘），英文的是 B，11:00。
+Z: 歡迎來到市立博物館。今天有四場免費導覽。短的導覽只介紹一樓，長的還會帶您到樓上看特展。很抱歉，下午英文場的導覽員失聲，所以那一場取消。原本要參加的訪客可以到櫃台免費借英文語音導覽。請記得，除了特展，其他地方都可以拍照。
+D: =Weekend Weather
+D: City|Saturday|Sunday
+D: Taipei|Rain, 18°C|Cloudy, 20°C
+D: Taichung|Sunny, 24°C|Sunny, 25°C
+D: Hualien|Cloudy, 22°C|Rain, 19°C
+D: Kaohsiung|Sunny, 27°C|Rain, 24°C
+T: And now for the weekend weather. Cold air from the north will bring rain to Taipei on Saturday, and it will move south along the coast on Sunday. If you have been waiting to wash your blankets, there is only one city on our map that will stay dry and sunny on both days. For those of you running in the Kaohsiung Marathon, the good news is that the race is on Saturday morning. Just remember to drink plenty of water, because it will feel more like summer than winter.
+Q: Look at the table. Where is the best place to dry blankets this weekend?
++ Taichung
+- Taipei
+- Hualien
+- Kaohsiung
+E: 兩天都是 Sunny 的只有台中。
+Z: 接下來是週末天氣。北方來的冷空氣星期六會為台北帶來雨，星期天沿著海岸往南移。如果你一直等著洗棉被，我們地圖上只有一個城市兩天都是晴天。要跑高雄馬拉松的朋友，好消息是比賽在星期六早上。記得多喝水，因為感覺會像夏天，不像冬天。
+Q: What does the speaker tell the runners in Kaohsiung?
++ To be ready for warm weather
+- To bring a raincoat to the race
+- To wear thick clothes
+- To start running on Sunday
+E: 星期六 27 度、晴天，像夏天，所以要多喝水。
+Z: 接下來是週末天氣。北方來的冷空氣星期六會為台北帶來雨，星期天沿著海岸往南移。如果你一直等著洗棉被，我們地圖上只有一個城市兩天都是晴天。要跑高雄馬拉松的朋友，好消息是比賽在星期六早上。記得多喝水，因為感覺會像夏天，不像冬天。
+D: =Library Opening Hours
+D: Floor|What's There|Weekend Hours
+D: 1|Newspapers|08:00–21:00
+D: 2|Children's books|09:00–17:00
+D: 3|Novels|09:00–21:00
+D: 4|Study rooms|Closed
+T: Good evening, everyone. It is now ten to nine, and the library will close in ten minutes. If you would like to borrow books, please bring them to the front desk now. For those of you preparing for exams, please note that the study rooms, which are usually closed on weekends, will be open this Saturday and Sunday from eight to six. However, because of painting work, the children's area will be closed for the whole weekend. We are sorry for the trouble, and we wish you a good night.
+Q: Look at the table. Which floor will be closed this weekend?
++ The second floor
+- The first floor
+- The third floor
+- The fourth floor
+E: 兒童區（二樓）因為粉刷關閉；四樓自習室這週末反而開放。
+Z: 大家晚安。現在是八點五十分，圖書館十分鐘後關門。要借書的人請現在到櫃台。準備考試的朋友請注意，平常週末不開的自習室，這星期六、日八點到六點會開放。不過因為粉刷工程，兒童區整個週末都不開放。很抱歉造成不便，祝大家晚安。
+Q: What is different about the study rooms this weekend?
++ They will be open.
+- They will be painted.
+- They will stay open until nine.
+- They will be used for children's books.
+E: usually closed on weekends, will be open this Saturday and Sunday。
+Z: 大家晚安。現在是八點五十分，圖書館十分鐘後關門。要借書的人請現在到櫃台。準備考試的朋友請注意，平常週末不開的自習室，這星期六、日八點到六點會開放。不過因為粉刷工程，兒童區整個週末都不開放。很抱歉造成不便，祝大家晚安。
+D: =Phone Plans
+D: Plan|Data|Monthly Price
+D: Basic|5 GB|$199
+D: Plus|20 GB|$399
+D: Family|60 GB, 4 phones|$999
+D: Super|No limit|$699
+T: Are you paying too much for your phone? At Sky Mobile, we have a plan for everyone. If you only send messages, our cheapest plan is all you need. If you watch videos on the train every day, we suggest the plan with no limit. And here is some good news for parents. Until the end of May, when you join our Family Plan, the first two months are free. Students with a school card can also get fifty dollars off any plan except the Basic one. Visit one of our stores today, and keep your old number.
+Q: Look at the table. How much will a student pay each month for the Plus Plan?
++ $349
+- $149
+- $399
+- $649
+E: Plus 399，學生減 50，等於 349。
+Z: 你的手機費是不是太貴了？天空電信有適合每個人的方案。如果你只傳訊息，最便宜的方案就夠了。如果你每天在火車上看影片，我們建議吃到飽的方案。還有給爸媽的好消息：五月底前加入家庭方案，前兩個月免費。學生憑學生證，除了基本方案以外，任何方案都便宜五十元。今天就到我們的門市，還能保留原來的號碼。
+Q: What is true about the Family Plan?
++ The first two months cost nothing.
+- It can be used by only two phones.
+- It is only for students with a card.
+- It has no limit on data.
+E: the first two months are free（五月底前加入）。
+Z: 你的手機費是不是太貴了？天空電信有適合每個人的方案。如果你只傳訊息，最便宜的方案就夠了。如果你每天在火車上看影片，我們建議吃到飽的方案。還有給爸媽的好消息：五月底前加入家庭方案，前兩個月免費。學生憑學生證，除了基本方案以外，任何方案都便宜五十元。今天就到我們的門市，還能保留原來的號碼。
 </script>
 <script type="text/plain" id="d-reading">
 @@ d-voc|voc|診斷：詞彙|diag
@@ -13331,12 +14482,12 @@ Q: The government has promised to deal with the ___ of nurses in rural hospitals
 - shelter
 - shipment
 E: shortage：短缺。
-Q: The two reports contain several ___, so someone must have made a mistake.
+Q: There are several ___ between the two reports, so one of them must be wrong.
 + discrepancies
 - deficiencies
 - dependents
 - descendants
-E: discrepancy：不一致。後面說有人弄錯，是線索。
+E: discrepancy：不一致。between 和後面說有一份錯了，是線索。
 
 @@ hr-voc3|voc|中高級詞彙 3：形容詞|drill
 Q: The instructions were so ___ that every student understood them differently.
@@ -13381,12 +14532,12 @@ Q: He is a very ___ worker who never leaves the office until everything is done.
 - continental
 - controversial
 E: conscientious：認真負責的。
-Q: The old theater is no longer ___, so shows are held at the school instead.
+Q: The bridge fell down last week, so the village is no longer ___ by car.
 + accessible
 - acceptable
 - accidental
 - artificial
-E: accessible：可進入、可使用的。
+E: accessible：到得了的。橋斷了，車子到不了。
 Q: Without ___ evidence, the police could not arrest the man.
 + sufficient
 - efficient
@@ -13407,12 +14558,12 @@ Q: The two brothers are studying law and medicine ___.
 - repeatedly
 - relatively
 E: respectively：分別地。respectfully 是恭敬地。
-Q: She ___ forgot to attach the file, so nobody could read the report.
+Q: She ___ sent the email to the wrong person and had to apologize.
 + accidentally
 - deliberately
 - fluently
 - formally
-E: accidentally：不小心。忘記附檔案是無心的。
+E: accidentally：不小心。寄錯人還要道歉，是無心的。
 Q: The restaurant is ___ booked out, so you had better call early.
 + frequently
 - scarcely
@@ -13626,7 +14777,7 @@ E: habitat：棲息地。habit 是習慣。
 Q: The new device can ___ the smallest changes in temperature.
 + detect
 - protect
-- reflect
+- infect
 - neglect
 E: detect：偵測到。
 Q: Wind and sunlight are ___ sources of energy, unlike oil and coal.
@@ -13651,7 +14802,7 @@ E: impair：損害、削弱。
 @@ hr-voc8|voc|中高級詞彙 8：易混淆字|drill
 Q: The new sports center is within easy ___ of the train station.
 + reach
-- range
+- rank
 - route
 - rate
 E: within easy reach of：離…很近。
@@ -13670,7 +14821,7 @@ E: launch：推出。
 Q: We were deeply ___ by the kindness of the villagers.
 + moved
 - removed
-- motivated
+- modified
 - moderated
 E: be moved by：被…感動。
 Q: His version of the story is not ___ with what the other witnesses said.
@@ -13681,7 +14832,7 @@ Q: His version of the story is not ___ with what the other witnesses said.
 E: be consistent with：與…一致。
 Q: The teacher ___ the students' excuses and gave them no extra time.
 + dismissed
-- discussed
+- disclosed
 - disguised
 - dispatched
 E: dismiss：不予理會、駁回。
@@ -15324,7 +16475,7 @@ Q: After the scandal, the company spent millions trying to ___ its reputation.
 E: 醜聞後花大錢「重建」名聲。refund 退款、recite 背誦、relocate 搬遷。
 Q: Volunteers ___ hot meals to people whose homes had been flooded.
 + distributed
-- contributed
+- dismissed
 - attributed
 - substituted
 E: distribute A to B ＝ 發放。attribute 歸因、substitute 代替。
@@ -16394,6 +17545,476 @@ Q: Why does Chia-ling say that her daughter "does not faint easily"?
 - To show that she is healthy enough to travel
 - To remind Mrs. Lin of her own daughter
 E: 呼應先生昏倒的故事，暗示女兒也許能學這門手藝、當接班人。
+
+@@ hr-voc13|voc|中高級詞彙 13：動詞三|drill
+Q: The doctor told him to ___ from heavy exercise for two weeks after the operation.
++ refrain
+- restrain
+- prevent
+- resist
+E: refrain from ＋ 名詞或 V-ing ＝ 克制不做。restrain、prevent 後面要有受詞。
+Q: The new bridge was built to ___ even the strongest earthquakes.
++ withstand
+- withhold
+- withdraw
+- undertake
+E: withstand ＝ 承受、抵擋。withhold 扣留；withdraw 撤回。
+Q: House prices in the city have ___ so quickly that young couples can hardly afford a home.
++ soared
+- soaked
+- strayed
+- shrunk
+E: 年輕夫妻買不起，所以是暴漲。soak 是浸泡。
+Q: A local newspaper ___ the truth about the mayor's secret bank account.
++ uncovered
+- underwent
+- overslept
+- unified
+E: uncover ＝ 揭露。undergo 是經歷。
+Q: Losing the best player could ___ the team's chances of winning the final.
++ jeopardize
+- bolster
+- maximize
+- foster
+E: 少了最好的球員，機會會受到危害。其他三個都是「增加、培養」。
+Q: The meeting will ___ at two o'clock after a short lunch break.
++ resume
+- recur
+- recede
+- reside
+E: resume ＝ 中斷後重新開始。recur 是（問題、病痛）再發生。
+Q: Good teachers ___ curiosity by letting children ask as many questions as they like.
++ foster
+- hamper
+- mock
+- evade
+E: 讓孩子盡量問，是「培養」好奇心。
+Q: This year, a fall in costs helped to ___ the drop in sales, so the company still made money.
++ offset
+- trigger
+- scorn
+- besiege
+E: 成本下降「抵銷」了銷售下滑，所以仍有賺錢。
+Q: Nothing can ___ hitting a child, no matter how angry you are.
++ justify
+- clarify
+- mimic
+- notify
+E: justify ＝ 證明…有理。再生氣也沒有理由打小孩。
+Q: Heavy snow ___ the rescue work, and it took six hours to reach the hikers.
++ hampered
+- hastened
+- resumed
+- invoked
+E: 花了六小時才到，所以大雪是「妨礙」搜救。hasten 是加快。
+
+@@ hr-voc14|voc|中高級詞彙 14：形容詞三|drill
+Q: Wearing a helmet is ___ here. You will be fined if you ride without one.
++ mandatory
+- optional
+- voluntary
+- habitual
+E: 不戴會被罰，所以是強制的。
+Q: I was ___ about his story at first, but the photos proved that it was true.
++ skeptical
+- enthusiastic
+- outspoken
+- trustworthy
+E: 後來照片證明是真的，表示一開始懷疑。
+Q: The instructions were so ___ that even my grandmother put the shelf together in ten minutes.
++ straightforward
+- ambiguous
+- tedious
+- redundant
+E: 十分鐘就裝好，表示說明簡單明瞭。
+Q: Our travel plans are still ___, so please don't buy your plane ticket yet.
++ tentative
+- definite
+- outright
+- intact
+E: 先不要買票，表示計畫還是暫定的。
+Q: The box was dropped twice, but luckily all the glasses inside were ___.
++ intact
+- fragile
+- faulty
+- crooked
+E: 雖然摔了兩次，luckily 表示杯子完好無損。
+Q: After a ___ week with three deadlines, she slept for twelve hours on Saturday.
++ hectic
+- carefree
+- sparse
+- serene
+E: 三個截止日，是忙亂的一週。
+Q: People who work at night are more ___ to health problems such as headaches.
++ prone
+- immune
+- resistant
+- grateful
+E: be prone to ＝ 容易有（不好的事）。immune、resistant 意思相反。
+Q: The population in the mountains is ___. You can drive for an hour without seeing a house.
++ sparse
+- dense
+- scenic
+- random
+E: 開一小時看不到房子，表示人口稀少。
+Q: A judge must remain ___ and listen carefully to both sides.
++ impartial
+- indignant
+- influential
+- indefinite
+E: 兩邊都要聽，所以是公正的。
+Q: His phone is so ___ that it cannot open any of the new apps.
++ outdated
+- advanced
+- compact
+- lavish
+E: 新程式都開不了，表示手機過時。
+
+@@ hr-voc15|voc|中高級詞彙 15：名詞三|drill
+Q: The police did not believe the man because his story was full of ___.
++ contradictions
+- contributions
+- constitutions
+- congratulations
+E: 故事前後矛盾，所以警察不信。
+Q: Before you swim in the sea, take ___ such as checking the weather and telling a friend.
++ precautions
+- premises
+- pastimes
+- privileges
+E: take precautions ＝ 採取預防措施。
+Q: There is a strong ___ between the two sisters. Even their teachers mix them up.
++ resemblance
+- resentment
+- reluctance
+- relevance
+E: 連老師都認錯，表示長得很像。
+Q: The airline is on the ___ of closing, as it has lost money for six years.
++ verge
+- scope
+- phase
+- range
+E: on the verge of ＝ 瀕臨、快要。
+Q: That question is beyond the ___ of today's lecture, but we can talk about it after class.
++ scope
+- pace
+- height
+- outset
+E: beyond the scope of ＝ 超出範圍。
+Q: The police do not know the killer's ___, since nothing was stolen from the house.
++ motive
+- mood
+- myth
+- merit
+E: 沒有東西被偷，所以不知道殺人的動機。
+Q: The sudden ___ in demand for masks left every store with empty shelves.
++ surge
+- decline
+- shortage
+- stain
+E: 架上全空，表示需求「激增」。
+Q: It was with great ___ that she sold the house where she had grown up, and she cried for days.
++ reluctance
+- amusement
+- enthusiasm
+- efficiency
+E: 哭了好幾天，表示很不情願。
+Q: Honesty is the ___ that I value most in a friend.
++ trait
+- trace
+- trend
+- token
+E: trait ＝ 人的特質。trend 是趨勢。
+Q: The typhoon caused ___ across the island, knocking down trees and cutting off power.
++ havoc
+- haste
+- harmony
+- hypocrisy
+E: 樹倒、停電，是大混亂。cause havoc 是常用搭配。
+
+@@ hr-clz15|clz|中高級段落填空 15：圓角的飛機窗|drill
+P: If you look closely at an airplane window, you will notice that it has no sharp corners. This was not always the [1]. In the early 1950s, the world's first passenger jet, the Comet, had windows that were almost square. The plane was fast and comfortable, and airlines were eager to buy it. Then, in 1954, two Comets broke apart in the air, [2] everyone on board. To find out what had gone wrong, engineers put a whole plane in a giant tank and pushed water in and out of it again and again, [3] it were taking off and landing. After the equivalent of thousands of flights, the metal tore open. The crack had started [4]. When an opening has sharp corners, pressure gathers there, while in a rounded one it spreads more evenly. Since then, passenger planes [5] with rounded windows.
+Q: 1
++ case
+- cause
+- choice
+- matter
+E: be not always the case ＝ 並非一直如此。
+Q: 2
++ killing
+- killed
+- to be killed
+- having been killed
+E: 分詞構句，飛機解體「造成」死亡，主動用 killing。
+Q: 3
++ as if
+- even if
+- in case
+- so that
+E: as if ＋ 假設語氣（it were）＝ 就好像。
+Q: 4
++ at the corner of an opening
+- because the tank was too small
+- while the passengers were sleeping
+- after the company sold the plane
+E: 下一句解釋壓力會集中在尖角，所以裂縫從角落開始。
+Q: 5
++ have been built
+- have built
+- are building
+- had been built
+E: Since then 用現在完成式；飛機是「被製造」的，用被動。
+
+@@ hr-clz16|clz|中高級段落填空 16：走出來的路|drill
+P: Look at the grass in almost any park, and you will probably find a thin brown line that no one planned. City planners call it a "desire path." It appears when enough people ignore the official sidewalk and take a shorter [1]. Some planners see these paths as a problem. They put up fences and signs, but walkers usually [2]. Others believe that the paths are useful information. After all, it takes only a few weeks for people to show where a sidewalk is really [3]. According to a popular story, one college did not build any sidewalks when its new buildings opened. [4], it planted grass everywhere and waited. A year later, workers simply covered the brown lines with stone. The result may not have looked neat on a map, but [5].
+Q: 1
++ route
+- space
+- speed
+- direction
+E: take a shorter route ＝ 走比較短的路線。
+Q: 2
++ find a way around them
+- thank the planners for them
+- stop going to the park
+- build them even higher
+E: but 表示沒有用，走路的人還是會繞過去。
+Q: 3
++ needed
+- needing
+- need
+- to need
+E: 人行道是「被需要」的：is needed。
+Q: 4
++ Instead
+- Besides
+- Similarly
+- Otherwise
+E: 沒有蓋人行道，「而是」種草等待。
+Q: 5
++ everyone used it
+- the grass soon grew back
+- the college had to close
+- it was never finished
+E: but 後面要和「看起來不整齊」相反，是優點：大家都走。
+
+@@ hr-clz17|clz|中高級段落填空 17：麵包師的一打|drill
+P: A dozen means twelve, so why does "a baker's dozen" mean thirteen? The answer may go back to England in the thirteenth century, when bread was so important that its price and weight were [1] by law. Bakers who sold loaves that were too light could be fined or even beaten in public. The trouble was that bread is hard to control. Even when the same amount of flour is used, some loaves lose more water in the oven than [2]. Few bakers owned good scales, [3] it was difficult to check every loaf. To be on the safe side, many of them [4]. That way, if the twelve loaves were a little light, the thirteenth would make up [5] the difference. What began out of fear is now remembered as a sign of generosity.
+Q: 1
++ controlled
+- ignored
+- imitated
+- persuaded
+E: 太輕會被罰，表示重量由法律「管制」。
+Q: 2
++ others
+- another
+- the other
+- other
+E: some … others：有些…有些（後面省略 loaves）。
+Q: 3
++ so
+- yet
+- unless
+- because
+E: 前因後果：沒有好的秤，「所以」很難檢查。
+Q: 4
++ gave customers an extra loaf
+- stopped baking bread altogether
+- raised the price of flour
+- asked customers to come back later
+E: 下一句提到「第十三條」，所以是多給一條。
+Q: 5
++ for
+- with
+- to
+- out
+E: make up for ＝ 彌補。
+
+@@ hr-clz18|clz|中高級段落填空 18：辦公室搬家通知|drill
+P: To all staff: As you know, our office will move to the new building on Park Road on Friday, June 12. [1] make the move as smooth as possible, please read the following carefully. Each of you will receive two boxes tomorrow. Pack your personal things and write your name and desk number on each box. Anything [2] on the floor without a name will be thrown away. The movers will take care of the computers and furniture, so please do not [3] to move them yourself. Last year, a coworker hurt his back that way. The office will close at noon on Friday, [4]. On Monday, June 15, please come to the new building at nine. Your desk will be ready, but the coffee machine [5] until Wednesday, so you may want to bring your own coffee. Thank you for your help.
+Q: 1
++ To
+- For
+- By
+- As
+E: To ＋ 原形 ＝ 為了。For、By 後面要接名詞或 V-ing。
+Q: 2
++ left
+- leaving
+- leaves
+- to leave
+E: 東西是「被留下」的，用 p.p. 修飾 Anything。
+Q: 3
++ attempt
+- refuse
+- forget
+- hesitate
+E: 有同事因此受傷，所以請不要「試著」自己搬。
+Q: 4
++ so please finish your work by then
+- even if you have no boxes to pack
+- though everyone has moved already
+- and you must stay there until six
+E: 中午關門，所以請在那之前做完。by then 指 noon。
+Q: 5
++ will not be working
+- has not been worked
+- did not work
+- is not worked
+E: 說的是下星期一的情況，用未來式，而且 work（運作）不用被動。
+
+@@ hr-rc15|rc|中高級閱讀 15：我進來要做什麼|drill
+H: 科普文章：看研究怎麼做，再看作者怎麼解釋
+P: You get up from the sofa, walk into the kitchen, and stop. Why did you come in here? You look around, but nothing helps. Only when you return to the sofa do you remember: you wanted a pair of scissors. Almost everyone has had this experience, and many people worry that it is a sign of a failing memory.
+P: Psychologists at an American university have offered a more comforting explanation. In one study, people picked up an object, put it in a box, and carried it either across a large room or through a doorway into another room. The distance was the same in both cases. When they were asked what was in the box, those who had gone through a doorway forgot more often.
+P: The researchers believe that the brain divides life into short scenes, a bit like a film. A doorway tells the brain that one scene is over and another is about to begin. Information from the last scene is put away to make room for what may be needed next. Most of the time, this is an advantage. If every detail of the morning stayed in your mind, you would find it hard to notice a car coming toward you.
+P: So what can you do? Some people repeat what they are looking for until they have it in their hands. Others carry something related to the task, such as an empty cup when they are going for coffee. And if all else fails, go back to where you started. The sofa, it seems, remembers better than you do.
+Q: What is the passage mainly about?
++ Why we forget our purpose after changing rooms
+- How to keep a good memory in old age
+- Why large rooms make people feel lost
+- How watching films can improve the brain
+E: 整篇在說走過門後會忘記原本要做什麼，以及原因。
+Q: In the study, what was different between the two groups?
++ Whether they passed through a doorway
+- How far they had to walk
+- How heavy their boxes were
+- When they were asked the question
+E: The distance was the same，差別只在有沒有穿過門。
+Q: According to the researchers, why does the brain put information away?
++ To get ready for what comes next
+- To keep it safe for many years
+- To turn it into a story
+- To check whether it is true
+E: to make room for what may be needed next。
+Q: Why does the writer mention a car coming toward you?
++ To show that forgetting can be useful
+- To warn readers about busy streets
+- To describe a scene from a film
+- To explain where the study took place
+E: 前一句說這是 advantage（優點），車子是用來證明它的例子。
+Q: What does the writer mean by "The sofa remembers better than you do"?
++ Going back to the first place may help you remember.
+- Resting for a while is good for your memory.
+- You should write things down before you get up.
+- People who sit too much often forget things.
+E: 前一句：都沒用就回到出發的地方。
+
+@@ hr-rc16|rc|中高級閱讀 16：租電動腳踏車|drill
+H: 雙篇：規定和抱怨信，要兩邊對照才算得出答案
+P: ## NOTICE
+P: Green Wheels Bike Rental has three shops: Central Station, River Park, and the Old Harbor. City bikes are NT$200 for four hours or NT$350 for a full day. Electric bikes are NT$400 for four hours or NT$700 for a full day. A helmet and a lock are included.
+P: Bikes may be returned to a different shop for an extra NT$100. If a bike breaks down, call us, and we will bring you another one within an hour at no cost. If we cannot do so, you will get back half of what you paid for that bike. Customers under sixteen may not rent electric bikes.
+P: ## EMAIL
+P: Dear Green Wheels, My wife and I each rented an electric bike for a full day from your Central Station shop last Saturday. Everything went well until three o'clock, when the battery on my bike died near the lighthouse. I called your office at once. The young man who answered was polite, but he told me that everyone else was out. No one came. I pushed the bike for two hours and finally returned it to the Old Harbor shop, which was the closest.
+P: There, I was asked to pay an extra NT$100. I was too tired to argue, so I paid. I have read your rules again, and I believe that you owe me money, not the other way around. I don't blame the young man on the phone, who was clearly alone on a holiday weekend. But someone should make sure that there are enough workers when the shops are busy. Yours sincerely, Kevin Tsai
+Q: How much did the couple pay for the two bikes at the beginning?
++ NT$1,400
+- NT$700
+- NT$800
+- NT$1,500
+E: 電動車全天 700 元，兩輛 1,400 元。
+Q: According to the notice, how much should Mr. Tsai get back for the bike that broke down?
++ NT$350
+- NT$100
+- NT$200
+- NT$700
+E: 一小時內沒有換車，退還那輛車的一半：700 ÷ 2。
+Q: Why did Mr. Tsai return the bike to the Old Harbor shop?
++ It was nearer than the other shops.
+- It was the shop where he had rented it.
+- The young man told him to go there.
+- It was the only shop that was open.
+E: which was the closest。
+Q: What does Mr. Tsai think the company should do?
++ Have more staff on busy days
+- Train the young man to be more polite
+- Stop renting electric bikes to tourists
+- Open a new shop near the lighthouse
+E: make sure that there are enough workers when the shops are busy。
+Q: What can be inferred about Mr. Tsai?
++ He is unhappy but tries to be fair.
+- He has never ridden a bike before.
+- He did not know the price of the bikes.
+- He plans to rent from the shop again.
+E: 他要求退錢，但不怪接電話的年輕人。
+
+@@ hr-rc17|rc|中高級閱讀 17：雨刷的發明|drill
+H: 人物故事：注意先後順序，和作者最後想說什麼
+P: On a snowy day in the early 1900s, Mary Anderson was riding a streetcar in New York City. She noticed that the driver could hardly see through the front window. To see the road, he had to leave it open, letting in the snow, or get out and clean it by hand. The passengers were freezing, and the trip took forever. Everyone else seemed to accept this as normal. Anderson took out a notebook and began to draw.
+P: Back home in Alabama, she designed a rubber blade on a metal arm, which the driver could move from inside with a handle. In 1903, she received a patent for it. When she tried to sell the idea to a Canadian company, however, she was told that it was not worth any money. At the time, few people owned cars, and some even argued that a moving blade would distract the driver.
+P: Anderson never earned anything from her invention. Her patent ran out in 1920, just as cars were becoming common, and soon wipers could be seen on most of them. By then, companies were free to use the idea without paying her.
+P: Anderson was not an engineer. What she had was the ability to see a problem that others had stopped noticing. It took more than a hundred years, but in 2011 her name was finally added to the National Inventors Hall of Fame in the United States.
+Q: What problem did Mary Anderson notice on the streetcar?
++ The driver could not keep the glass clear.
+- The passengers were making too much noise.
+- The driver had forgotten to close the door.
+- The streetcar was too old to run in the snow.
+E: the driver could hardly see through the front window。
+Q: Why did the Canadian company turn down her idea?
++ It did not think the idea would make money.
+- It had already designed something similar.
+- It wanted her to finish the design first.
+- It only worked with trained engineers.
+E: she was told that it was not worth any money。
+Q: What does "ran out" in the third paragraph most likely mean?
++ Came to an end
+- Was stolen
+- Became popular
+- Left the country
+E: 下一句說公司可以自由使用，所以是專利「到期」。
+Q: Why did Anderson never earn anything from wipers?
++ They became common only after her patent ended.
+- She gave the idea to the city for free.
+- She forgot to ask for a patent in time.
+- Drivers refused to use them for safety reasons.
+E: 1920 年到期，正好是汽車開始普及的時候。
+Q: What does the writer admire most about Anderson?
++ She saw what other people ignored.
+- She became rich without any training.
+- She was the first woman to drive a car.
+- She kept working until she was very old.
+E: the ability to see a problem that others had stopped noticing。
+
+@@ hr-rc18|rc|中高級閱讀 18：博物館該不該歸還文物|drill
+H: 雙篇觀點：先找各自的立場，再找兩人都同意的事
+P: ## TEXT 1
+P: In a great museum, I can walk from ancient Egypt to China in ten minutes. Nowhere else can an ordinary person do this. That is why I worry when people demand that museums send everything back to where it came from. Many objects would have been lost in wars or floods if they had not been kept in safe rooms, and scientists have learned a great deal by studying them side by side.
+P: I do not claim that every object was obtained honestly. Things that were clearly stolen should be returned. But most cases are not so simple. Some objects were bought, some were gifts, and some came from countries that no longer exist. Instead of arguing about the past, museums should lend objects to one another more freely so that people everywhere can enjoy them. — Helen Ward, museum guide
+P: ## TEXT 2
+P: As a child, I learned about the gold mask of my people from a photograph in a schoolbook. The mask itself is in a glass case eight thousand kilometers away. To visitors there, it is a beautiful object. To my grandmother, it is the face of a king, and it was used to welcome the rain each year until soldiers carried it away.
+P: People say that our country is too poor to take care of it. That may have been true once, but last year we opened a modern museum with trained staff. Others offer to lend us the mask for six months. Would you thank a man who stole your bicycle and then offered to lend it to you? I am glad that scholars have studied the mask, and they will always be welcome here. But the time has come for it to go home. — Samuel Addo, teacher
+Q: What does Helen Ward worry about?
++ Museums might have to give up what they show.
+- Visitors might damage very old objects.
+- Scientists might stop studying ancient Egypt.
+- Museums might charge ordinary people too much.
+E: I worry when people demand that museums send everything back。
+Q: On which point would the two writers agree?
++ Objects that were stolen should be given back.
+- Lending objects is the best answer.
+- Poor countries cannot protect old objects.
+- Only scholars should be allowed to study them.
+E: Ward 說明顯偷來的該還；Addo 說被士兵搬走的面具該回家。
+Q: Why does Samuel Addo mention his grandmother?
++ To show what the mask means to his people
+- To explain who first found the mask
+- To prove that the mask is not very old
+- To thank her for teaching him history
+E: 對遊客是美麗的物品，對祖母卻是國王的臉。
+Q: What point does Addo make with the example of the bicycle?
++ Lending the mask to its owners makes no sense.
+- The mask was carried away by a thief on a bicycle.
+- Borrowing is cheaper than buying.
+- People should lock up valuable things.
+E: 偷了再借你，不值得感謝；出借不能解決問題。
+Q: What does Addo say has changed in his country?
++ It now has a proper place to keep the mask.
+- It has become richer than other countries.
+- Its schoolbooks no longer show the mask.
+- Its people no longer care about the rain.
+E: last year we opened a modern museum with trained staff。
 </script>
 <script type="text/plain" id="d-writing">
 @@ ws1|sent|句型 1：時間與先後
@@ -16741,6 +18362,78 @@ K: 隨著 As ＋ 句子｜四十年來最嚴重的 its worst … in forty years�
 @@ hwm4e|me|引導寫作
 C: 你的學校（或公司）附近有一座舊倉庫，市政府正在考慮如何利用。請寫一封 150 至 180 字的信給市長，(1) 說明你希望把它改成什麼，並 (2) 說明這樣做對居民的好處。（信末署名請寫 Lee）
 A: Dear Mayor,｜I have learned that the city is looking for a new use for the old warehouse on River Street. As someone who walks past it every day, I would like to suggest turning it into a "library of things."｜In such a place, residents could borrow objects that they need only once or twice a year, such as tools, tents, and sewing machines. The building is perfect because it is dry, large, and near the MRT station. Half of the space could be used for storage, and the other half could become a workshop where retired people teach repairs.｜This would benefit the neighborhood in several ways. First, families would save money and space at home. Second, less garbage would be produced, since broken things could be fixed instead of thrown away. Most importantly, it would bring together people who seldom talk to each other. A student might learn to fix a chair from a grandfather who lives next door.｜Thank you for reading my letter. I would be happy to help as a volunteer.｜Sincerely,｜Lee
+
+@@ hws7|sent|中高級句型 7：讓步與對比
+S: 儘管很累，他還是完成了報告。|Despite being tired, he finished the report.|Despite ＋ V-ing 或名詞
+S: 不管你多忙，都應該撥時間運動。|No matter how busy you are, you should make time for exercise.|No matter how ＋ 形容詞 ＋ S ＋ V
+S: 雖然網路購物很方便，但它製造很多垃圾。|Although shopping online is convenient, it creates a lot of waste.|Although ＋ 句子，後面不再加 but
+S: 有些人喜歡城市生活，有些人則偏好鄉下的寧靜。|Some people enjoy city life, while others prefer the peace of the countryside.|while 連接對比的兩句
+S: 與其抱怨，我們應該想辦法解決問題。|Instead of complaining, we should find a way to solve the problem.|Instead of ＋ V-ing
+
+@@ hws8|sent|中高級句型 8：原因與結果
+S: 比賽因為大雨而取消。|The game was canceled because of the heavy rain.|because of ＋ 名詞
+S: 他太緊張，以致忘了自己的名字。|He was so nervous that he forgot his own name.|so ＋ 形容詞 ＋ that ＋ 句子
+S: 正是因為她的鼓勵，我才沒有放棄。|It was because of her encouragement that I did not give up.|It was … that，圈出要強調的原因
+S: 這項新政策使房價下降。|The new policy has caused housing prices to fall.|cause ＋ 受詞 ＋ to V
+S: 我把成功歸功於父母的支持。|I owe my success to my parents' support.|owe A to B
+
+@@ hws9|sent|中高級句型 9：正式書信
+S: 如果您能盡快回覆，我會非常感激。|I would appreciate it if you could reply as soon as possible.|I would appreciate it if you could …
+S: 我寫這封信是要抱怨貴飯店的服務。|I am writing to complain about the service at your hotel.|I am writing to ＋ V
+S: 很遺憾通知您，這項產品已經賣完了。|I am sorry to inform you that this product is sold out.|inform 人 that ＋ 句子
+S: 為了彌補這次的不便，我們想提供您一晚免費住宿。|To make up for the inconvenience, we would like to offer you a free night.|make up for ＋ 名詞
+S: 如果您需要更多資訊，請隨時與我聯絡。|If you need more information, please feel free to contact me.|feel free to ＋ V
+
+@@ hws10|sent|中高級句型 10：數字與變化
+S: 過去十年，騎腳踏車的人數增加了一倍。|The number of people who ride bicycles has doubled over the past ten years.|the number of ＋ 複數，動詞用單數
+S: 新圖書館是舊圖書館的三倍大。|The new library is three times as large as the old one.|倍數 ＋ as ＋ 形容詞 ＋ as
+S: 只有三分之一的學生每天吃早餐。|Only one third of the students eat breakfast every day.|分數 ＋ of ＋ 名詞，動詞看後面的名詞
+S: 你睡得越少，就越難專心。|The less you sleep, the harder it is to concentrate.|The ＋ 比較級, the ＋ 比較級
+S: 根據最近的一項調查，超過一半的人後悔自己的決定。|According to a recent survey, more than half of the people regret their decision.|According to ＋ 名詞
+
+@@ hwp15|pass|中高級中譯英 15：爬山
+C: 近年來，爬山成為台灣最受歡迎的戶外活動之一。走在安靜的森林裡，人們可以暫時忘記工作的壓力。然而，有些登山客準備不足，甚至把垃圾留在山上。專家提醒大家，出發前一定要查看天氣、帶足夠的水，並把所有垃圾帶下山。只有尊重大自然，我們才能安全地享受它的美。
+A: In recent years, hiking has become one of the most popular outdoor activities in Taiwan. Walking in a quiet forest, people can forget the pressure of work for a while. However, some hikers are not well prepared, and some even leave their garbage in the mountains. Experts remind everyone to check the weather before they leave, bring enough water, and carry all their garbage down the mountain. Only by respecting nature can we enjoy its beauty safely.
+K: 近年來 in recent years ＋ 現在完成式｜走在森林裡 Walking in …（分詞構句）｜準備不足 not well prepared｜提醒 remind 人 to V｜只有…才能 Only by V-ing can we …（倒裝）
+
+@@ hwp16|pass|中高級中譯英 16：二手衣
+C: 你知道做一件 T 恤需要兩千七百公升的水嗎？為了減少浪費，越來越多年輕人開始購買二手衣。他們認為舊衣服不但便宜，而且比新衣服更有特色。有些商店甚至讓顧客用自己不穿的衣服交換別人的。下次你想買新衣服之前，不妨先看看自己的衣櫃。
+A: Do you know that it takes 2,700 liters of water to make a T-shirt? To reduce waste, more and more young people have started to buy second-hand clothes. They think that old clothes are not only cheaper but also more special than new ones. Some stores even let customers exchange clothes they no longer wear for someone else's. Before you buy new clothes next time, why not take a look in your own closet first?
+K: 需要（水、時間）it takes … to V｜越來越多 more and more ＋ 複數名詞｜不但…而且 not only … but also｜用 A 交換 B exchange A for B｜不妨 why not ＋ 原形
+
+@@ hwp17|pass|中高級中譯英 17：停電的夜晚
+C: 昨晚颱風造成全鎮停電。一開始，孩子們抱怨不能上網，也不能看電視。後來，媽媽點了蠟燭，爸爸開始講他小時候的故事。我們圍著桌子坐在一起，笑到忘了時間。電來的時候，弟弟竟然說：「可以再停電一次嗎？」那是我們家很久以來最開心的一個晚上。
+A: Last night, the typhoon caused a power failure in the whole town. At first, the children complained that they could not go online or watch TV. Then Mom lit some candles, and Dad began to tell stories about his childhood. We sat around the table together and laughed so much that we forgot the time. When the power came back, my little brother actually said, "Can we have another power failure?" It was the happiest evening our family had had in a long time.
+K: 停電 a power failure｜一開始 at first｜點蠟燭 light a candle（過去式 lit）｜太…以致 so much that｜很久以來最… the happiest … had had in a long time
+
+@@ hwp18|pass|中高級中譯英 18：玩具圖書館
+C: 孩子長得很快，玩具往往玩幾個月就被放在角落。為了解決這個問題，有些城市設立了玩具圖書館。父母只要付一點費用，就可以像借書一樣把玩具借回家。這樣不僅替家庭省錢，也教孩子要好好愛惜東西，因為別人還要用。有位媽媽說，她的兒子學會了分享，這比任何玩具都珍貴。
+A: Children grow up quickly, and their toys are often left in a corner after a few months. To solve this problem, some cities have set up toy libraries. For a small fee, parents can borrow toys just as they borrow books. This not only saves families money but also teaches children to take good care of things, because other people will use them, too. One mother said that her son had learned to share, which was more valuable than any toy.
+K: 被放在角落 be left in a corner｜設立 set up｜付一點費用就可以 for a small fee｜像…一樣 just as ＋ 句子｜愛惜 take good care of｜這比…珍貴 , which was more valuable than …
+
+@@ hwe15|essay|引導寫作 15：養寵物之前
+C: 近年來，養寵物的人越來越多，但被丟棄的動物也不少。請寫一篇 150 至 180 字的文章，(1) 說明為什麼許多人想養寵物，並 (2) 說明養寵物之前應該考慮哪些事。
+O: 開頭：現象＋問題（1–2 句）｜第一段：想養的兩個原因，各加一個例子（4–5 句）｜第二段：時間、金錢、空間三件事（5–6 句）｜結尾：一句提醒（1–2 句）
+U: It is easy to see why …｜For people who live alone, …｜Before bringing a pet home, people should ask themselves …｜A pet is not a toy but …
+A: More and more people in Taiwan are keeping pets, but every year thousands of animals are left on the street. Love alone is clearly not enough.｜It is easy to see why people want a pet. Animals keep us company and never judge us. For people who live alone, a dog waiting at the door can make a hard day better. Parents also believe that caring for an animal teaches children to be responsible.｜However, before bringing a pet home, people should ask themselves three questions. First, do they have time? A dog needs a walk every day, even when it rains. Second, can they afford it? Food is cheap, but seeing a doctor is not. Third, will their life still have room for a pet ten years from now? Many animals are given up when their owners move or have a baby.｜A pet is not a toy that we can throw away when we are bored. We should take one home only if we are ready to look after it for its whole life.
+
+@@ hwe16|essay|引導寫作 16：應徵暑期工作
+C: 你在網路上看到一家國際旅館在找暑期工讀生，需要會說英文。請寫一封 150 至 180 字的信給旅館經理 Ms. Brown，(1) 介紹你的背景和能力，並 (2) 說明你為什麼適合這份工作。信的最後請不要寫真實姓名，用 Lin 代替。
+O: 開頭：在哪裡看到、應徵什麼（1–2 句）｜第一段：背景＋語言能力＋經驗（4–5 句）｜第二段：為什麼適合，舉一件真實的小事（4–5 句）｜結尾：何時能上班、期待回覆（2 句）
+U: I am writing to apply for …｜I have been studying English for …｜My experience at … has taught me to …｜I believe I would be a good fit because …｜I look forward to hearing from you.
+A: Dear Ms. Brown,｜I am writing to apply for the summer job that I saw on your website last week.｜I am a second-year college student, and I have been studying English for ten years. Last summer, I worked part-time in a busy coffee shop, where I often helped foreign customers order their food. That experience taught me to speak clearly and to stay calm when many people are waiting.｜I believe I would be a good fit for your hotel because I enjoy solving problems for others. Once, a tourist left her passport in our shop. I found the name of her hotel on a receipt and took the passport to her after work. She was so relieved that she almost cried. Moments like that are the reason I want to work in a hotel.｜I am free from July 1 to August 31, and I am willing to work on weekends and at night. Thank you for your time. I look forward to hearing from you.｜Sincerely,｜Lin
+
+@@ hwe17|essay|引導寫作 17：傳統節日要不要改變
+C: 有些人認為傳統節日應該保持原樣，有些人認為應該跟著時代改變。請寫一篇 150 至 180 字的文章，(1) 介紹一個你喜歡的傳統節日，並 (2) 說明你認為它是否應該改變，以及原因。
+O: 開頭：點出節日＋一句感受（1–2 句）｜第一段：什麼時候、做什麼、為什麼喜歡（4–5 句）｜第二段：立場＋什麼可以改、什麼不能改（5–6 句）｜結尾（1–2 句）
+U: Of all the traditional festivals, I like … best.｜What I enjoy most is …｜In my opinion, some customs can change, while others should not.｜What really matters is …
+A: Of all the traditional festivals in Taiwan, I like the Lunar New Year best, because it is the only time when my whole family is together.｜On New Year's Eve, we have a big dinner at my grandparents' house. My grandmother used to cook for three days, and the children would clean every window. After dinner, the adults give us red envelopes, and we play cards until midnight.｜In my opinion, some parts of the festival should change. My grandmother is now eighty, so it is unfair to expect her to cook twelve dishes. Two years ago, we began to order half of the food from a restaurant, and for the first time she sat down and ate with us from the beginning. Fireworks should also be limited, since they pollute the air and frighten animals.｜The dinner itself, however, should never disappear. What really matters is not the food or the noise but the people around the table. As long as we keep that, the festival will stay alive.
+
+@@ hwe18|essay|引導寫作 18：壓力
+C: 現代人常說自己壓力很大。請寫一篇 150 至 180 字的文章，(1) 說明現代人壓力大的原因，並 (2) 分享你自己減輕壓力的方法。
+O: 開頭：現象（1–2 句）｜第一段：兩個原因，各接一個例子（4–5 句）｜第二段：自己的兩個方法＋效果（5–6 句）｜結尾（1–2 句）
+U: These days, almost everyone I know …｜One reason is that …. Another is that …｜When I feel stressed, I …｜Stress will never disappear, but …
+A: These days, almost everyone I know says, "I'm so stressed." Even my ten-year-old cousin says it.｜One reason is that work never really ends. With a phone in our pocket, a message from the boss can arrive at eleven at night. Another reason is that we keep comparing ourselves with others. When we look at social media, everyone seems to be richer, thinner, and happier than we are, although their photos show only the best part of their lives.｜I have found two ways to feel better. First, I go for a thirty-minute walk after dinner and leave my phone at home. At first I felt nervous without it, but now it is the best part of my day. Second, before I go to bed, I write down three things that I have to do tomorrow. Once they are on paper, they stop running around in my head, and I sleep much better.｜Stress will never disappear completely, but we can learn to live with it. Sometimes all it takes is a short walk and a piece of paper.
 </script>
 <script type="text/plain" id="d-speaking">
 @@ sr1|read|朗讀 1
@@ -17118,6 +18811,60 @@ C: Many people get their news from social media instead of newspapers or televis
 Z: 很多人從社群媒體得到新聞，而不是報紙或電視。這有什麼優缺點？我們要怎麼確定讀到的新聞是真的？
 O: 優點：快、免費、看得到不同聲音｜缺點：假消息、只看到想看的、標題誇張｜查證三步：看來源、找第二家、看日期｜結論
 A: Getting news from social media has both good and bad sides. The most obvious advantage is speed. When there was an earthquake last month, I saw messages from my friends within one minute, long before it was on TV. It is also free, and we can hear the voices of ordinary people, not just reporters. However, there are serious disadvantages. Anyone can post anything, so false stories spread quickly. What's more, these websites show us more of what we already like. If I only see opinions that agree with mine, I may believe that everyone thinks the same way. Many headlines are also written to make us angry, because angry people click more. So how can we find out whether the news is true? I follow three steps. First, I check where the story comes from. If there is no name or website, I don't trust it. Second, I look for the same story in at least one newspaper. Third, I check the date, because old news is often shared again as if it were new. In short, social media is a good place to hear about something, but it should not be the only place where we learn about it.
+
+@@ hsq8|ans|中高級回答問題 8：文化與旅行
+Q: 15|Which Taiwanese food would you recommend to a foreign visitor? Why?|I would recommend beef noodles. The soup is rich, the meat is tender, and you can find a good bowl almost anywhere for a low price.
+Q: 15|Do you prefer traveling with a group or on your own? Why?|I prefer traveling on my own because I can change my plans at any time. With a group, I always feel that I'm in a hurry.
+Q: 15|Have you ever had a problem while you were traveling? What happened?|Yes. I once got on the wrong train in Japan and ended up in a tiny village. Luckily, an old man drove me back to the station.
+Q: 15|Do you usually buy souvenirs when you travel? Why or why not?|Not really. They take up space, and most of them end up in a drawer. I would rather take photos or bring back some local snacks.
+Q: 30|A foreign friend wants to visit Taiwan for only three days. What would you suggest?|Three days isn't long, so I would suggest staying in the north. On the first day, my friend could see Taipei and try a night market. On the second day, we could take a train to the coast and walk along the sea. I'd leave the last day free for hot springs, because nobody should go home more tired than before.
+Q: 30|Some people say we should learn the local language before we travel. Do you agree?|I agree, but only partly. You don't have to speak it well, but learning "hello," "thank you," and "sorry" shows respect, and people are much friendlier when you try. For anything more difficult, your phone can help. I learned ten words of Korean before my last trip, and they opened many doors for me.
+Q: 30|What is one custom in your country that might surprise foreigners?|I think they would be surprised by our garbage trucks. The trucks play music, and when people hear it, they run downstairs with their bags. Foreigners often think it's an ice cream truck! It may seem strange, but it keeps the streets clean, and it's also a chance to chat with your neighbors.
+Q: 30|Do you think tourism does more good or more harm to small towns?|I think it does more good if it is well managed. Visitors bring money, and young people don't have to leave home to find a job. However, too many tourists can push up prices and make life noisy. A town could limit the number of buses each day so that both visitors and residents are happy.
+
+@@ hsq9|ans|中高級回答問題 9：學習與工作
+Q: 15|What subject did you find most difficult at school? Why?|Math was the hardest for me. I could follow the teacher in class, but when I got home and opened my book, nothing made sense.
+Q: 15|When do you study best, in the morning or at night?|I study best early in the morning. My mind is clear, the house is quiet, and nobody sends me messages before seven.
+Q: 15|Your coworker keeps borrowing your pens and never returns them. What would you say?|Hey, I'm running out of pens. If you still have any of mine, could you leave them on my desk? Thanks a lot!
+Q: 15|Would you rather have an interesting job or a well-paid one? Why?|I would rather have an interesting job. I spend eight hours a day at work, so if I hated it, no amount of money would make me happy.
+Q: 30|You have made a serious mistake at work, but nobody has noticed it yet. What would you do?|I would tell my boss right away. If I kept quiet, the problem would only get bigger, and sooner or later someone would find out. Before talking to my boss, I would think of one or two ways to fix it, so that I could bring an answer and not just bad news. People can forgive a mistake more easily than a lie.
+Q: 30|How has the way people learn English changed in recent years?|It has changed a lot. My parents only had textbooks and tapes, but now we can watch videos, join online classes, and even practice with a computer program. That's convenient, but there is also a problem: it's easy to jump from one tool to another and finish nothing. In the end, we still have to practice every day.
+Q: 30|Some companies let workers take a nap after lunch. Do you think it's a good idea?|Yes, I do. Most people feel sleepy after lunch, so they work slowly and make more mistakes anyway. A twenty-minute nap can help them feel fresh for the rest of the afternoon. Of course, there should be a time limit. If people slept for an hour, they would feel even worse, and the work wouldn't get done.
+Q: 30|What can a manager do to make workers want to stay in a company?|Good pay is important, but it isn't everything. I think a manager should listen to workers and thank them when they do a good job. Many people leave because of their boss, not because of the work. A manager can also give workers chances to learn new skills. When people can see a future in a company, they don't look for another one.
+
+@@ hsd13|disc|申述 13：該不該有動物園
+C: Some people think zoos protect animals and teach children about nature. Others think keeping animals in cages is cruel. What do you think? What could zoos do to become better?
+Z: 有人認為動物園保護動物，也讓孩子認識大自然；也有人認為把動物關起來很殘忍。你怎麼看？動物園可以怎麼改進？
+O: 立場：可以有，但要改變｜理由：保護快消失的動物、認識才會關心｜另一面：籠子小、表演不好｜改進：空間大、少一點種類、不表演、教遊客｜結論
+A: I think zoos should still exist, but not in the form we used to know. There are two reasons why I support them. First, some animals have almost disappeared in the wild, and zoos are the last safe place for them. Some kinds of animals have even been returned to nature after being raised in a zoo. Second, people only protect what they know. A child who has stood in front of an elephant will care about elephants much more than a child who has only seen a picture. On the other hand, I understand why some people are angry. When I was little, I saw a bear walking in circles in a tiny cage. It looked sick and bored, and I have never forgotten it. So what can zoos do? To begin with, they should keep fewer kinds of animals and give each of them more space. They should also stop animal shows, because riding a bicycle is not natural for a bear. Finally, they should tell visitors why these animals are in danger and what we can do to help. In short, a zoo should not be a place where animals entertain us. It should be a place where we learn to respect them.
+
+@@ hsd14|disc|申述 14：下班後要不要回訊息
+C: Some companies expect workers to answer messages after work, while others do not allow it. What do you think? How can people keep work from taking over their lives?
+Z: 有些公司希望員工下班後也回訊息，有些公司則不允許。你怎麼看？人們可以怎麼避免工作占滿生活？
+O: 立場：不該要求｜理由：需要休息、回了就沒完沒了｜例外：真正緊急用電話｜方法：關通知、先講好時間、安排下班後的事｜結論
+A: In my opinion, companies should not expect workers to answer messages after work. The main reason is that people need real rest. If you check your phone every ten minutes, your body is at home, but your mind is still in the office. A tired worker makes more mistakes the next day, so in the long run it isn't good for the company, either. My sister used to answer her boss at midnight. Soon the boss thought it was normal, and the messages never stopped. In the end, she got sick and quit. Of course, there are exceptions. If something is really urgent, for example, if a machine has broken down or someone is hurt, the company can make a phone call. Most messages, however, can wait until morning. As for protecting our own time, I have three suggestions. First, turn off the sound of work messages after seven o'clock. Second, tell your coworkers when you can be reached, so that they won't feel ignored. Third, plan something after work, such as a class or dinner with a friend, because an empty evening is easily filled with work. To sum up, work is an important part of life, but it should not be all of it.
+
+@@ hsd15|disc|申述 15：念大學還有必要嗎
+C: Some people believe that a college education is necessary for success. Others say that people can learn everything they need online or at work. What is your opinion? What advice would you give to a high school student?
+Z: 有人認為要成功就得念大學，也有人說需要的東西在網路上或工作中都學得到。你的看法是什麼？你會給高中生什麼建議？
+O: 立場：看你想做什麼｜需要：醫生、工程師｜不一定需要：廚師、設計師，舉例｜大學另外給的：朋友、時間｜建議：先問自己、先打工試試、不必急｜結論
+A: I believe that college is useful, but it is not the only road to success. It depends on what you want to do. If you want to be a doctor or an engineer, you have to go to college, because nobody wants to cross a bridge built by someone who learned everything from videos. For other jobs, however, experience matters more. My cousin, for example, left school at eighteen to work in a bakery. Today he runs two shops, and he speaks better English than I do because he had to learn it for work. That said, college gives us more than knowledge. It gives us time to find out who we are, and we meet people who think differently from us. If I were talking to a high school student, I would give three pieces of advice. First, ask yourself what you enjoy, not what your friends are choosing. Second, try a part-time job or visit a real office during the summer, so you know what the work is like. Third, don't be afraid to wait. You can work for a year or two and go to college later. In conclusion, success doesn't come from a piece of paper. It comes from knowing what you want and continuing to learn.
+
+@@ hsd16|disc|申述 16：該不該禁止賣塑膠瓶裝水
+C: To reduce plastic waste, some cities have stopped selling bottled water in public places. Is this a good idea? What else can be done to reduce plastic?
+Z: 為了減少塑膠垃圾，有些城市在公共場所不再賣瓶裝水。這是好主意嗎？還可以做什麼來減少塑膠？
+O: 立場：贊成，但要先準備好｜理由：只用幾分鐘、習慣會改變（塑膠袋的例子）｜先決條件：飲水機夠多夠乾淨｜其他做法：自備杯折扣、公司負責、少包裝｜結論
+A: I think it is a good idea, as long as the city is well prepared. The reason is simple. A plastic bottle is used for a few minutes, but it stays on the earth for hundreds of years. Some people will say it's inconvenient, and they are right, at least at the beginning. However, habits can change. When stores in Taiwan began to charge for plastic bags, many customers complained. Now most of us carry our own bags without even thinking about it. Still, a city can't just stop selling water. First, it has to provide enough water fountains, and they must be clean and easy to find. Otherwise, people will simply buy soft drinks, which are worse for their health and also come in plastic. Besides this rule, there are other things we can do. Coffee shops can give a discount to customers who bring their own cups. Companies should use less packaging, especially for things sold online. And each of us can say "No, thanks" when we are offered a straw we don't need. In short, I support the idea. No single rule will solve the problem, but each one makes people stop and think, and that is how real change begins.
+
+@@ hsp7|desc|中高級看圖敘述 7：夜市
+G: nightmarket
+N: 1. 這張圖可能是在哪裡？你怎麼看出來的？｜2. 圖中的人在做什麼？｜3. 你常去這樣的地方嗎？為什麼？｜4. 有人說夜市太吵太髒，應該關掉，你同意嗎？請說明。｜5. 如果還有時間，請盡量詳細描述圖片。
+A: This is probably a night market. I can tell from the lanterns, the food stand, and the moon in the sky. On the left, a man is frying chicken behind the counter. It must be popular, because two people are waiting in line. One of them is holding some money, and the other, a woman in a skirt, is looking down at her phone. On the right, there is a game stand with balloons on a board. A little boy is throwing a dart, while his father is standing behind him and cheering him on. If the boy breaks three balloons, he will win a bear. In the middle, I can see a garbage can that is so full that a cup has fallen on the ground. I go to a night market about once a month, usually when friends visit me. I love the smell and the energy there. Some people say that night markets are too noisy and dirty and should be closed. I don't agree. They are part of our culture, and many families depend on them for a living. Instead of closing them, the city could provide more garbage cans and ask the stands to close at midnight. That way, everyone could be happy.
+
+@@ hsp8|desc|中高級看圖敘述 8：開會
+G: meeting
+N: 1. 這張圖可能是在哪裡？你怎麼看出來的？｜2. 圖中的人在做什麼？｜3. 你參加過這樣的活動嗎？感覺如何？｜4. 有人說大部分的會議都是浪費時間，你同意嗎？請說明。｜5. 如果還有時間，請盡量詳細描述圖片。
+A: This picture was probably taken in a meeting room at a company. I can see a long table, some coffee cups, and a big chart on the wall. The chart shows that sales have been falling all year, so the meeting is probably not a happy one. On the right, a woman is pointing at the chart and explaining something. Four people are sitting at the table. The man on the left has fallen asleep with his head on his arms. Next to him, a woman is typing on her laptop, perhaps taking notes. Another man is looking at his watch, and the person beside him is raising her hand to ask a question. It is ten to seven, and it is already dark outside, so they must be working late. I have been to many meetings like this. To be honest, I often feel sleepy, too, especially when one person talks for an hour. Some people say that most meetings are a waste of time, and I partly agree. If you only want to share information, an email is enough. However, when a team has to solve a difficult problem, talking face to face is still the best way. A good meeting should be short, and everyone should know why they are there.
 </script>
 <script type="text/plain" id="d-notes">
 @@ types|題型攻略|每種題型一行：先做什麼、小心什麼。|題型|題數|*先做這件事|*小心
@@ -17383,6 +19130,30 @@ be aware of|know about|知道
 look into|investigate|調查
 be prone to|be likely to|容易有
 let alone|and certainly not|更別說
+be behind schedule|be later than planned|進度落後
+be exempt from|not have to|不必；免除
+a handful of|a few|少數幾個
+on a tight budget|without much money to spend|預算很緊
+be short-staffed|not have enough workers|人手不足
+be overbooked|have sold too many seats or rooms|超賣
+make up for|compensate for|彌補
+pull out of|decide not to take part in|退出
+lose track of time|not notice how late it is|忘了時間
+be second to none|be the best|最好的
+keep a low profile|avoid attention|保持低調
+on a regular basis|regularly|定期
+fall through|fail to happen|落空
+take its toll on|do harm to|造成傷害
+stem from|be caused by|起因於
+be in high demand|be wanted by many people|很搶手
+by word of mouth|from one person to another|口耳相傳
+free of charge|at no cost|免費
+come to a standstill|stop completely|完全停住
+in the nick of time|just before it is too late|在最後一刻趕上
+be liable for|be legally responsible for|負法律責任
+be out of stock|be sold out|沒有存貨
+break even|neither make nor lose money|不賺不賠
+have second thoughts|begin to doubt a decision|開始猶豫
 @@ affix|字首、字根、字尾|看到沒學過的字，先拆開猜意思。|字的一部分|*意思|例字
 re-|再、回|rebuild 重建、recall 想起
 pre-|之前|predict 預測、preview 預習
@@ -17431,31 +19202,36 @@ cred|相信|credible 可信的、credit 信用
 以防萬一|in case ＋ 句子|用現在式，不用 will
 只要|as long as ＋ 句子|用現在式，不用 will
 總之|to sum up / in short / in conclusion|放在最後一段開頭
-@@ conf2|進階易混淆字|成對記，只記差在哪裡。|A|*意思|B|*意思
-affect|影響（動詞）|effect|影響（名詞）
-principal|校長；主要的|principle|原則
-economic|經濟上的|economical|省錢的
-considerable|相當大的|considerate|體貼的
-sensible|明智的|sensitive|敏感的
+@@ conf2|進階易混淆字|成對記，只記差在哪裡。基本的那些在<a href="#notes/conf">中級的表</a>。|A|*意思|B|*意思
 respectful|恭敬的|respective|各自的
 industrial|工業的|industrious|勤勞的
-historic|歷史上重要的|historical|和歷史有關的
 literal|字面上的|literary|文學的
-personal|個人的|personnel|人事；員工
 stationary|不動的|stationery|文具
 moral|道德的|morale|士氣
 compliment|稱讚|complement|補足
 assure|向人保證|ensure|確保（事情）
-adapt|適應；改編|adopt|採用；領養
 imply|暗示（說的人）|infer|推論（聽的人）
-rise|上升（自己升，不接受詞）|raise|提高（把東西舉高，要接受詞）
-lie / lay / lain|躺|lay / laid / laid|放置；下蛋
-hardly|幾乎不|hard|努力地；困難的
-lately|最近|late|遲、晚
 access|使用權；通道|assess|評估
 proceed|繼續進行|precede|在…之前
 conscious|意識到的|conscience|良心
-desert|沙漠；拋棄|dessert|甜點
+alternate|輪流；交替|alternative|另一個選擇
+confident|有自信的|confidential|機密的
+continual|一再發生的|continuous|一直沒停的
+discreet|謹慎低調的|discrete|分開的
+eligible|有資格的|illegible|字跡看不清的
+eminent|著名的|imminent|即將發生的
+emigrate|移居國外（離開）|immigrate|移民進來（進入）
+extensive|廣泛的|intensive|密集的
+formally|正式地|formerly|從前
+imaginary|想像出來的|imaginative|有想像力的
+inhabit|居住在|inhibit|抑制
+involve|牽涉；包含|evolve|演變；演化
+persecute|迫害|prosecute|起訴
+preserve|保存；維護|reserve|預訂；保留
+statue|雕像|status|地位；狀態
+successful|成功的|successive|連續的
+thorough|徹底的|through|穿過
+vacation|假期|vocation|職業；天職
 @@ wsent2|寫作句型|背起來，換掉內容就能用在任何題目。|用在哪裡|*句型|意思
 開頭點出現象|In recent years, … has become increasingly common.|近年來，…愈來愈普遍。
 開頭表明立場|I am in favor of … for the following reasons.|我贊成…，理由如下。
@@ -17522,6 +19298,30 @@ desert|沙漠；拋棄|dessert|甜點
 冒險|take a risk|Sometimes you have to take a risk.
 記筆記|take notes|Take notes while you listen.
 解決問題|solve a problem|Shouting won't solve the problem.
+犯錯|make a mistake|Everyone makes mistakes.
+犯罪|commit a crime|He committed a serious crime.
+提出建議|make a suggestion|May I make a suggestion?
+提出申訴|make a complaint|She made a complaint about the noise.
+許下承諾|make a promise|Don't make a promise you can't keep.
+遵守承諾|keep a promise|He always keeps his promises.
+打破紀錄|break a record|She broke the world record.
+舉辦活動|hold an event|The school holds the event every May.
+發表演講|give a speech|The mayor gave a short speech.
+做實驗|do an experiment|They did an experiment with light.
+吃藥|take medicine|Take this medicine after meals.
+請一天假|take a day off|I took a day off to see the doctor.
+抄近路|take a shortcut|We took a shortcut through the park.
+減重|lose weight|He lost weight by walking every day.
+變胖|put on weight|I put on weight during the holidays.
+學到教訓|learn a lesson|I learned a lesson from that mistake.
+設定目標|set a goal|Set a goal that you can reach.
+達成目標|achieve a goal|She achieved her goal in two years.
+造成問題|cause a problem|The new rule caused more problems.
+大雨|heavy rain|We drove through heavy rain.
+車多、塞車|heavy traffic|We were late because of heavy traffic.
+濃咖啡|strong coffee|He drinks strong coffee every morning.
+均衡飲食|a balanced diet|A balanced diet keeps you healthy.
+激烈競爭|fierce competition|There is fierce competition for the job.
 @@ tone2|聽力語氣|聽到這些句子，真正的意思常和字面不同。|聽到|*真正的意思|可以這樣回
 You could have told me.|抱怨：你早該告訴我|I'm sorry. I forgot.
 Tell me about it.|我也有同感（不是叫你說）|I know. It's awful.
@@ -17543,6 +19343,20 @@ I'll sleep on it.|讓我考慮一個晚上|Take your time.
 It's the least I can do.|這是我該做的|Thank you. That's very kind.
 We'll see.|再說吧（還沒答應）|Please think about it.
 Over my dead body!|絕對不行|OK, OK. It was just an idea.
+Now you tell me!|抱怨：怎麼不早說|Sorry, I just found out myself.
+I'm all ears.|我很想聽，快說|Well, it happened last night.
+That'll be the day.|不可能的事|You never know.
+No wonder.|難怪|Yes, that explains it.
+Don't hold your breath.|別抱太大希望|I know, but I can still hope.
+You've got to be kidding.|不敢相信|I'm serious. Look at this.
+Easier said than done.|說比做容易|True, but let's give it a try.
+Fair enough.|有道理，我接受|Great. That's settled, then.
+You're telling me.|完全同意，我最清楚|I know. It's been a long week.
+I've had better.|不怎麼樣|Really? I thought it was good.
+Could be worse.|還過得去|That's one way to look at it.
+My hands are tied.|我也無能為力|Is there anyone else I can talk to?
+Not that I know of.|據我所知沒有|OK. I'll ask someone else.
+It's now or never.|再不做就沒機會了|Then let's do it.
 @@ werr2|寫作常見錯誤|改卷最常扣分的地方。看錯的句子，想出怎麼改。|錯的寫法|*改成|為什麼
 I very like it.|I like it very much.|very 不能直接修飾動詞
 There are many people like coffee.|Many people like coffee.|一句只能有一個主要動詞
@@ -17564,6 +19378,249 @@ I went to there by bus.|I went there by bus.|there、here、home 前面不加 to
 How to say this in English?|How do you say this in English?|問句要有主詞和動詞
 Nowadays, people's life is busy.|Nowadays, people lead busy lives.|lead a … life；多人用 lives
 I hope you can come, I will wait.|I hope you can come. I will wait.|兩個完整句子不能只用逗號連
+Please open the light.|Please turn on the light.|電器的開關用 turn on、turn off
+I spent two hours to finish it.|I spent two hours finishing it.|spend ＋ 時間 ＋ V-ing
+It cost me two hours to get here.|It took me two hours to get here.|時間用 take，錢用 cost
+He is busy to study.|He is busy studying.|be busy ＋ V-ing
+She is too tired that she can't walk.|She is so tired that she can't walk.|so … that；too … to V
+I have a lot of homeworks.|I have a lot of homework.|homework、advice、furniture 不可數
+He is one of the best student.|He is one of the best students.|one of the ＋ 最高級 ＋ 複數名詞
+The number of cars are increasing.|The number of cars is increasing.|the number of 當單數
+We discussed about the plan.|We discussed the plan.|discuss 後面直接接名詞
+She married with a doctor.|She married a doctor.|marry 後面直接接人
+We enjoyed very much.|We enjoyed ourselves very much.|enjoy 後面一定要有受詞
+I am used to get up early.|I am used to getting up early.|be used to ＋ V-ing ＝ 習慣
+I don't know when will he come.|I don't know when he will come.|句子中間的問句，主詞放前面
+Taiwan is hotter than Japan's weather.|Taiwan is hotter than Japan.|比較的兩邊要是同一種東西
+@@ ask2|看懂題目在問什麼|聽力、閱讀的問法就這幾種。先認出問法，就知道去哪裡找答案。|題目這樣問|*在問什麼|*去哪裡找
+What is the passage mainly about?|主旨：整篇在講什麼|第一段最後一句和結尾。只講到其中一段的選項不選
+What is the best title for the article?|主旨：最適合的標題|和主旨題一樣，太大或太小的都不選
+What is the main purpose of this email?|目的：為什麼寫這封信|第一段，常見 I am writing to …
+According to the passage, what …?|細節：文章有寫的事實|用題目的關鍵字回文章找，選意思相同的那個
+Which of the following is true?|哪一個符合文章|四個選項逐一對照，一個字不對就刪掉
+Which is NOT mentioned?|哪一個沒有提到|先找出有寫的三個，剩下的就是答案
+What can be inferred from …?|推論：沒明寫，但一定成立|只多想一步。需要自己補很多理由的不選
+What does the writer suggest about …?|暗示：話裡真正的意思|看作者舉的例子和語氣字
+What does "it" refer to?|這個字代替誰|往前一句找，再代回去讀讀看
+What does the word "…" most likely mean?|從上下文猜字義|看同一句的例子、相反詞，或下一句的解釋
+What is the writer's attitude toward …?|態度：贊成、反對或中立|找形容詞，和 but、however 後面那句
+Why does the writer mention …?|為什麼舉這個例子|看例子的前一句，例子就是用來證明它
+What do the two texts have in common?|雙篇：兩篇的共同點|先用一句話寫下每篇大意，再比較
+What would the writer of Text 2 say about …?|雙篇：這位作者會怎麼看|先確定第二位作者贊成還是反對
+What is the man's problem?|聽力：遇到什麼困難|前兩句，常接在 I'm afraid、Unfortunately 後面
+What will the woman probably do next?|聽力：接下來會做什麼|最後一兩句，注意 I'll …、Let me …
+What does the man mean?|聽力：這句話真正的意思|看對方前一句說什麼，不要照字面選
+What does the man suggest?|聽力：他的建議|注意 Why don't you …、You might want to …
+Where does this conversation take place?|聽力：在哪裡|抓兩三個場所字，例如 receipt、check out
+Who is most likely talking?|聽力：說話的人是誰|看他在服務誰、提醒大家什麼
+Look at the table. Which …?|聽力：對照表格|先看欄位名稱。通常要符合兩個條件
+@@ sound2|聽力連音|看得懂卻聽不出來，多半是因為連在一起唸。先看寫法，想想聽起來像什麼，再按播放。|寫出來|*聽起來像|例句
+want to|wanna|Do you want to come with us?
+going to|gonna|I'm going to call her tonight.
+have to|hafta|I have to go now.
+has to|hasta|She has to work on Sunday.
+got to|gotta|I've got to catch a train.
+kind of|kinda|It's kind of cold in here.
+a lot of|a lotta|We had a lot of rain last week.
+out of|outta|We're out of milk.
+give me|gimme|Give me a minute.
+let me|lemme|Let me check the schedule.
+don't know|dunno|I don't know where he went.
+did you|didja|Did you lock the door?
+would you|wouldja|Would you open the window?
+what do you|whaddaya|What do you think of this color?
+should have|should've（很像 should of）|You should have told me earlier.
+could have|could've|We could have taken the bus.
+must have|must've|He must have left already.
+can|k'n，很輕，重音在後面的動詞|I can swim.
+can't|唸得重又長，t 幾乎聽不到|I can't swim.
+tell him|tell'im，h 不見|Tell him I called.
+ask her|ask'er，h 不見|Ask her if she's free.
+bread and butter|bread 'n butter|I'd like some bread and butter.
+next day|nex' day，t 不見|He came back the next day.
+water, better|t 變成很輕的 d|This water tastes better.
+@@ scene2|聽力場景字|先認出場景，就猜得到會考什麼。|場景|*會聽到的字|*常考什麼
+機場|boarding pass, gate, delay, baggage claim|登機門或時間改了
+飯店|check in, reservation, front desk, complimentary|訂房出錯、要求換房
+餐廳|order, bill, today's special, allergic|餐點送錯、有什麼不能吃
+醫院、診所|appointment, symptom, prescription, side effect|藥怎麼吃、改到哪天
+銀行|account, deposit, withdraw, transfer|卡片不見了、手續費
+商店|receipt, refund, exchange, on sale|能不能退、最後付多少
+辦公室|deadline, report, client, conference|誰負責、期限改到哪天
+求職|position, résumé, apply, qualification|需要什麼條件
+學校|assignment, professor, due, semester|什麼時候交、規定是什麼
+圖書館|overdue, fine, renew, borrow|罰多少、能不能續借
+租房子|rent, landlord, lease, utilities|房租包含什麼
+車站|platform, transfer, fare, run late|在哪裡轉車
+修理|break down, engine, repair, estimate|要修多久、多少錢
+包裹|package, deliver, track, signature|包裹在哪裡、誰簽收
+博物館|exhibit, guided tour, admission, flash|路線、不能做什麼
+天氣預報|shower, temperature, drop, chance of rain|哪天適合出門
+新聞|according to, police, witness, cause|原因、什麼時候發生
+電話留言|leave a message, call back, reach, extension|要回電給誰、做什麼
+@@ fam2|詞性變化|認識一個字，就順便認識它的家人。詞彙題、段落填空常考，寫作也用得到。|動詞|*名詞|*形容詞|意思
+succeed|success|successful|成功
+compete|competition|competitive|競爭
+decide|decision|decisive|決定
+create|creation, creativity|creative|創造
+depend|dependence|dependent|依賴
+differ|difference|different|不同
+produce|product, production|productive|生產
+attract|attraction|attractive|吸引
+persuade|persuasion|persuasive|說服
+benefit|benefit|beneficial|使受益
+impress|impression|impressive|使印象深刻
+inform|information|informative|告知
+apply|application, applicant|applicable|申請；適用
+analyze|analysis|analytical|分析
+vary|variety, variation|various|變化
+rely|reliance|reliable|依靠
+prefer|preference|preferable|比較喜歡
+protect|protection|protective|保護
+destroy|destruction|destructive|破壞
+imagine|imagination|imaginative|想像
+satisfy|satisfaction|satisfactory|滿足
+tolerate|tolerance|tolerant|容忍
+exclude|exclusion|exclusive|排除
+invent|invention, inventor|inventive|發明
+describe|description|descriptive|描述
+respond|response|responsive|回應
+suspect|suspicion|suspicious|懷疑
+threaten|threat|threatening|威脅
+believe|belief|believable|相信
+admire|admiration|admirable|欽佩
+offend|offense|offensive|冒犯
+obey|obedience|obedient|服從
+know|knowledge|knowledgeable|知道
+intend|intention|intentional|打算
+excel|excellence|excellent|表現傑出
+strengthen|strength|strong|加強
+widen|width|wide|使變寬
+lengthen|length|long, lengthy|加長
+simplify|simplicity|simple|簡化
+endanger|danger|dangerous|使有危險
+@@ prep2|進階介系詞|看中文，想出英文和後面的介系詞。文法題和段落填空都會考。|中文|*英文搭配
+導致（後面接結果）|result in
+起因於（後面接原因）|result from
+專攻、專門做|specialize in
+遵守（規定）|comply with
+適應（新環境）|adapt to
+從…得到好處|benefit from
+從…恢復|recover from
+投資|invest in
+回應|respond to
+和…不同（動詞）|differ from
+用 A 代替 B|substitute A for B
+把 A 歸因於 B|attribute A to B
+把 A 誤認成 B|mistake A for B
+把 A 和 B 聯想在一起|associate A with B
+恭喜人某事|congratulate 人 on 事
+說服人去做|talk 人 into V-ing
+勸人不要做|talk 人 out of V-ing
+使人分心，無法專心於|distract 人 from 事
+使人失去|deprive 人 of 事
+不依賴|be independent of
+等於；能勝任|be equal to
+對…有害|be harmful to
+適合|be suitable for
+有資格得到|be eligible for
+和…一致|be consistent with
+對…上癮|be addicted to
+容易受到…傷害|be vulnerable to
+對…漠不關心|be indifferent to
+嫉妒|be jealous of
+比…好|be superior to
+…的解決方法|a solution to
+對…的需求|a demand for
+…的增加|an increase in
+…的例外|an exception to
+使用…的機會或權利|access to
+…的原因|the cause of
+做…的理由|a reason for
+對…的態度|an attitude toward
+對…的威脅|a threat to
+缺少…|a lack of
+對…的影響|an effect on
+對…的信心|confidence in
+@@ idea2|觀點庫|寫作和口說最怕沒想法。每個題目先背一個好處、一個壞處，考試時再加自己的例子。|題目|*好處|*壞處|好用的字
+網路購物|It saves time, and prices are easy to compare.|You can't touch the product, and the boxes create waste.|convenient, compare, packaging
+在家工作|There is no commute, so people have more free time.|Work and family life get mixed, and some people feel lonely.|commute, flexible, isolated
+社群媒體|It helps friends and family keep in touch.|It spreads false news and takes up a lot of time.|share, misleading, addictive
+青少年用手機|They can look things up and reach their parents quickly.|They lose focus in class and sleep less.|distract, concentrate, set limits
+大眾運輸|It cuts traffic and air pollution.|It can be crowded, and there are few buses in the countryside.|reduce, crowded, rural
+觀光業|It creates jobs and keeps local culture alive.|Crowds push up prices and bother the people who live there.|boost the economy, residents, noise
+出國讀書|Students become independent and learn about other cultures.|It costs a lot, and they may feel homesick.|independent, broaden one's horizons, homesick
+學生打工|They learn to manage money and work with others.|They have less time and energy for study.|gain experience, responsible, exhausted
+人工智慧|It does boring jobs quickly and helps doctors find diseases.|Some workers may lose their jobs, and it can be wrong.|replace, efficient, rely on
+少吃肉|It is better for the earth and may be good for the heart.|Some people find it hard to get enough protein.|environment, nutrition, balanced diet
+考試制度|Everyone is judged by the same standard.|Students feel stressed and only learn what will be tested.|fair, pressure, creativity
+高齡社會|Older people have skills and experience to share.|Fewer workers must support more elderly people.|elderly, take care of, burden
+電動車|They are quiet and produce no smoke on the road.|They are expensive, and charging takes time.|charge, battery, emission
+養寵物|They keep us company and teach children to care for others.|They need time and money, and some owners give them up.|companion, responsibility, abandon
+減少塑膠|Bringing your own cup cuts down on waste.|It is less convenient, and people easily forget.|disposable, reusable, pollution
+運動|It keeps you healthy and helps you relax.|It is hard to find time after a long day.|relieve stress, regularly, motivation
+住在城市|There are more jobs, hospitals, and shows.|Rent is high, and the air is worse.|opportunity, cost of living, convenient
+自己一個人旅行|You can go where you like and make new friends.|No one can help you if you get sick or lost.|freedom, independent, safety
+線上學習|You can learn anywhere and watch the lesson again.|It is easy to lose interest without classmates.|at one's own pace, self-discipline, interact
+監視器|They help the police catch criminals.|People feel that they have no privacy.|security, privacy, prevent crime
+@@ pic2|看圖用語|看圖敘述卡住，常常是動作和位置說不出來。看中文，想出英文。|中文|*英文|用在哪裡
+背景裡有…|In the background, there is …|位置
+靠近我們的地方|in the foreground|位置
+在角落|in the corner|位置
+面對面坐著|sit across from each other|位置
+並肩坐著|sit side by side|位置
+靠在牆上|lean against the wall|動作
+排隊|stand in line|動作
+低頭看手機|look down at one's phone|動作
+指著…|point at …|動作
+伸手去拿…|reach for …|動作
+彎下腰|bend over|動作
+舉起手|raise one's hand|動作
+推著推車|push a cart|動作
+綁著馬尾|wear one's hair in a ponytail|外表
+穿著條紋襯衫|wear a striped shirt|外表
+二十幾歲|in one's twenties|外表
+中年的|middle-aged|外表
+看起來很累|look exhausted|表情
+玩得很開心|have a good time|表情
+好像在爭吵|seem to be arguing|推測
+正要離開|be about to leave|推測
+剛剛下班|have just finished work|推測
+一定是（很有把握）|must be …|推測
+可能是（不確定）|might be …|推測
+我從…看得出來|I can tell from …|證據
+牆上的時鐘顯示…|The clock on the wall shows that it is …|證據
+牌子上寫著…|The sign says …|證據
+擠滿了人|be crowded with people|氣氛
+和其他人不同，…|Unlike the others, …|比較
+這讓我想起…的時候|This reminds me of the time when …|自己的經驗
+@@ mail2|書信用語|抱怨信、道歉信、邀請信都用得到。先看寫給誰：公司或陌生人用正式的，朋友用另一種，不要混用。|信的哪裡|*正式|*寫給朋友
+稱呼|Dear Ms. Lin,|Hi Amy,
+不知道對方名字|Dear Sir or Madam,|Hi there,
+說明來意|I am writing to ask about …|I just wanted to ask you about …
+抱怨|I was disappointed with …|I'm not happy about …
+說明問題|The product arrived two weeks late.|It took forever to get here!
+請求|I would appreciate it if you could …|Can you …?
+道歉|Please accept our apologies for …|I'm so sorry about …
+解釋原因|This was due to …|It's because …
+補償|To make up for this, we would like to offer …|Let me buy you dinner.
+拒絕|Unfortunately, we are unable to …|Sorry, I can't …
+附上檔案|Please find the form attached.|I'm sending you the form.
+等回覆|I look forward to hearing from you.|Write back soon!
+感謝|Thank you for your time and attention.|Thanks a lot!
+署名|Sincerely,|Take care,
+@@ chk2|寫作檢查表|交卷前留 3 分鐘，照順序看一遍。前三項最重要。|檢查什麼|*怎麼檢查
+兩個重點都寫了嗎|在文章裡找到 (1) 和 (2) 各一段。題目要你寫的，一個都不能漏
+第一句點出主題了嗎|只看第一句，別人也知道你要談什麼
+字數夠嗎|一行大約幾個字，乘上行數。目標 150 到 180 字
+每個理由有沒有例子|理由後面找得到 For example 或自己的經驗
+有沒有結尾|最後一句回到主題，不要突然停住
+時態對嗎|談看法用現在式，談過去的經驗用過去式
+每句都有主詞和動詞嗎|把每句的動詞圈起來，一句一個主要動詞
+動詞有沒有加 s|主詞是 he、she、it 或一個人、一件事，現在式要加 s
+名詞單複數對嗎|many、several 後面加 s；homework、advice 不加
+連接詞重複了嗎|although 和 but、because 和 so，一句只用一個
+大小寫、標點對嗎|句首、人名、I 要大寫；兩個完整句子不能只用逗號連
 </script>
 <script type="text/plain" id="d-zh">
 @@ d-clz
@@ -18454,7 +20511,7 @@ hr-voc2.5|使用機器前請仔細閱讀安全說明。
 hr-voc2.6|這支球隊獲勝讓人意外，因為整季他們顯然都不被看好。
 hr-voc2.7|周先生在行銷方面專業豐富，是帶領這個專案的最佳人選。
 hr-voc2.8|政府承諾處理鄉下醫院護理師短缺的問題。
-hr-voc2.9|兩份報告有好幾處不一致，一定有人弄錯了。
+hr-voc2.9|兩份報告有好幾處不一致，一定有一份是錯的。
 hr-voc3.0|說明太模稜兩可，每個學生理解都不同。
 hr-voc3.1|我爺爺對細菌很在意，每十分鐘就洗一次手。
 hr-voc3.2|醫生說均衡飲食是保持健康的關鍵。
@@ -18462,11 +20519,11 @@ hr-voc3.3|獨居老人特別容易受網路詐騙所害。
 hr-voc3.4|從飯店陽台看出去的景色非常壯觀。
 hr-voc3.5|您提供的資料我們會嚴格保密。
 hr-voc3.6|他工作非常認真，沒做完絕不離開辦公室。
-hr-voc3.7|那座老劇院已不能進入，所以表演改在學校舉行。
+hr-voc3.7|橋上星期斷了，所以開車到不了那個村莊。
 hr-voc3.8|沒有充分證據，警方無法逮捕那名男子。
 hr-voc3.9|這部電影評價兩極：有些影評喜愛，有些中途離場。
 hr-voc4.0|兩兄弟分別念法律和醫學。
-hr-voc4.1|她不小心忘了附檔案，所以沒人看得到報告。
+hr-voc4.1|她不小心把信寄錯人，只好道歉。
 hr-voc4.2|這家餐廳經常客滿，所以最好早點打電話。
 hr-voc4.3|儘管他沒什麼經驗，他還是做得很好。
 hr-voc4.4|除非出示身分證，否則不得進入考場。
@@ -19058,6 +21115,133 @@ g37.8|不只學生，連老師也對這次旅行很興奮。
 g37.9|你練習越多，就會越有自信。
 g37.10|他一定沒看到訊息，不然他就來了。
 g37.11|讓大家驚訝的是，他拒絕領獎。
+@@ hr-clz15
+仔細看飛機的窗戶，會發現它沒有尖角。以前並不是這樣。1950 年代初期，世界第一架載客噴射機「彗星號」的窗戶幾乎是方的。這種飛機又快又舒適，航空公司都急著買。然而 1954 年，兩架彗星號在空中解體，機上的人全部罹難。為了找出原因，工程師把整架飛機放進巨大的水槽，反覆把水打進打出，就像飛機在起飛降落一樣。相當於飛了幾千趟之後，金屬裂開了。裂縫是從一個開口的角落開始的。開口有尖角時，壓力會集中在那裡；圓角則會讓壓力分散得比較平均。從那之後，客機的窗戶都做成圓角。
+@@ hr-clz16
+看看幾乎任何一座公園的草地，你可能都會發現一條沒有人規劃過的棕色細線。都市規劃師稱它為「心願之路」。當夠多人不走正式的人行道，改走比較短的路，它就會出現。有些規劃師認為這是問題，於是架圍籬、立牌子，但走路的人通常會繞過去。也有人認為這些小徑是有用的資訊，畢竟只要幾週，人們就會告訴你哪裡真的需要人行道。有個流傳很廣的故事說，一所大學的新大樓啟用時，一條人行道也沒蓋，而是到處種草，然後等待。一年後，工人直接在棕色的線上鋪石頭。在地圖上看起來也許不整齊，但大家都走這些路。
+@@ hr-clz17
+一打是十二個，那為什麼「麵包師的一打」是十三個？答案可能要回到十三世紀的英國。當時麵包非常重要，價格和重量都由法律規定。賣的麵包太輕，麵包師可能被罰錢，甚至當眾挨打。麻煩的是，麵包很難控制。就算用一樣多的麵粉，有些麵包在烤箱裡流失的水分就是比較多。很少麵包師有好的秤，所以很難檢查每一條。為了保險起見，許多人會多給客人一條。這樣，如果十二條稍微輕了一點，第十三條就能補足差額。一開始是因為害怕，現在卻被當成大方的象徵。
+@@ hr-clz18
+各位同仁：如大家所知，我們的辦公室將在六月十二日星期五搬到公園路的新大樓。為了讓搬家盡量順利，請仔細閱讀以下內容。每個人明天會拿到兩個箱子，請把個人物品裝好，並在每個箱子寫上姓名和座位號碼。留在地上又沒有寫名字的東西會被丟掉。電腦和家具由搬家公司處理，請不要試著自己搬，去年就有同事這樣傷到背。辦公室星期五中午關門，所以請在那之前把工作做完。六月十五日星期一九點請到新大樓，你的座位會準備好，但咖啡機要到星期三才能用，你可能會想自己帶咖啡。謝謝大家幫忙。
+@@ hr-rc15
+你從沙發站起來，走進廚房，然後停住。我進來要做什麼？你看看四周，什麼也想不起來。直到回到沙發，你才想起來：你要拿剪刀。幾乎每個人都有過這種經驗，很多人擔心這是記憶力變差的徵兆。
+美國一所大學的心理學家提出了讓人比較安心的解釋。在一項研究中，受試者拿起一件物品放進盒子，然後帶著它走過一個大房間，或是穿過一道門到另一個房間，兩種情況的距離一樣。被問到盒子裡是什麼時，走過門的人比較常忘記。
+研究人員認為，大腦會把生活分成一段段短短的場景，有點像電影。門會告訴大腦：這一幕結束了，下一幕要開始了。上一幕的資訊就被收起來，騰出空間給接下來可能需要的東西。大部分時候這是好事。如果早上的每個細節都留在腦中，你就很難注意到有車朝你開過來。
+那可以怎麼辦？有些人會一直重複要找的東西，直到拿到手。有些人會帶著和那件事有關的東西，例如要去倒咖啡就拿著空杯子。如果都沒用，就回到你出發的地方。看來，沙發記得比你清楚。
+@@ hr-rc16
+公告
+綠輪腳踏車出租有三家店：中央車站、河濱公園、舊港口。一般腳踏車四小時 200 元，全天 350 元。電動腳踏車四小時 400 元，全天 700 元。附安全帽和鎖。
+在別家店還車，多收 100 元。車子故障請打電話，我們會在一小時內免費換一輛給您；如果做不到，就退還那輛車一半的租金。未滿十六歲不能租電動腳踏車。
+電子郵件
+綠輪您好：上星期六，我和我太太在中央車站店各租了一輛電動腳踏車，租一整天。一切都很順利，直到三點，我的車在燈塔附近沒電了。我馬上打電話到你們辦公室。接電話的年輕人很客氣，但他說其他人都出去了。沒有人來。我推車推了兩小時，最後在最近的舊港口店還車。
+在那裡，我被要求多付 100 元。我累得不想爭論，就付了。我重新看過你們的規定，認為是你們欠我錢，而不是我欠你們。我不怪電話裡的年輕人，他顯然在連假一個人上班。但應該有人確保店裡忙的時候人手足夠。Kevin Tsai 敬上
+@@ hr-rc17
+1900 年代初期一個下雪天，Mary Anderson 在紐約市搭電車。她注意到司機幾乎看不見前面的玻璃外面。為了看路，他只能開著窗讓雪飄進來，不然就得下車用手擦。乘客凍得半死，路程也拖得很久。其他人似乎都覺得這很正常。Anderson 拿出筆記本開始畫圖。
+回到阿拉巴馬州的家後，她設計了一片裝在金屬臂上的橡膠刮片，司機可以在車裡用把手移動它。1903 年，她拿到專利。但她想把這個點子賣給一家加拿大公司時，對方說它不值錢。當時很少人有車，有人甚至說會動的刮片會讓司機分心。
+Anderson 從來沒有靠這項發明賺到錢。她的專利在 1920 年到期，正好是汽車開始普及的時候，不久大部分的車都有了雨刷。那時候，公司可以自由使用這個點子，不必付錢給她。
+Anderson 不是工程師。她擁有的，是看見別人早已視而不見的問題的能力。過了一百多年，她的名字終於在 2011 年進入美國的國家發明家名人堂。
+@@ hr-rc18
+文章一
+在一座大博物館裡，我可以在十分鐘內從古埃及走到中國，一般人在別的地方做不到。所以有人要求博物館把所有東西送回原來的地方時，我很擔心。很多文物如果沒有放在安全的房間裡，早就在戰爭或水災中消失了，科學家也因為能把它們放在一起研究而學到很多。
+我不是說每件文物都來得正當。明顯是偷來的就該歸還。但大部分情況沒這麼簡單。有些是買的，有些是禮物，有些來自已經不存在的國家。與其爭論過去，博物館應該更自由地互相出借，讓各地的人都能欣賞。──博物館導覽員 Helen Ward
+文章二
+小時候，我是從課本的照片認識我們民族的黃金面具。面具本身放在八千公里外的玻璃櫃裡。對那裡的遊客來說，它是美麗的物品；對我祖母來說，它是國王的臉，每年用來迎接雨季，直到士兵把它搬走。
+有人說我們國家太窮，沒辦法照顧它。以前也許是這樣，但去年我們開了一座現代化的博物館，有受過訓練的人員。也有人提議把面具借給我們六個月。如果有人偷了你的腳踏車，再說要借給你，你會感謝他嗎？我很高興學者研究過這個面具，這裡也永遠歡迎他們。但它該回家了。──老師 Samuel Addo
+@@ q
+hr-voc13.0|醫生叫他手術後兩週內不要做激烈運動。
+hr-voc13.1|新橋蓋得連最強的地震都承受得住。
+hr-voc13.2|市區房價漲得太快，年輕夫妻幾乎買不起房子。
+hr-voc13.3|地方報紙揭露了市長祕密銀行帳戶的真相。
+hr-voc13.4|少了最好的球員，可能會危及球隊贏得決賽的機會。
+hr-voc13.5|會議在短暫的午休後，兩點繼續。
+hr-voc13.6|好老師讓孩子盡量發問，藉此培養好奇心。
+hr-voc13.7|今年成本下降，抵銷了銷售下滑，所以公司還是有賺錢。
+hr-voc13.8|不管你多生氣，都沒有理由打小孩。
+hr-voc13.9|大雪妨礙搜救，花了六小時才找到登山客。
+hr-voc14.0|這裡強制戴安全帽，沒戴騎車會被罰錢。
+hr-voc14.1|一開始我懷疑他的故事，但照片證明是真的。
+hr-voc14.2|說明非常簡單明瞭，連我祖母都在十分鐘內把架子裝好。
+hr-voc14.3|我們的旅行計畫還沒確定，請先不要買機票。
+hr-voc14.4|箱子摔了兩次，幸好裡面的杯子都完好無損。
+hr-voc14.5|忙亂的一週有三個截止日，她星期六睡了十二個小時。
+hr-voc14.6|晚上工作的人比較容易有頭痛之類的健康問題。
+hr-voc14.7|山區人口稀少，開車一小時可能都看不到一棟房子。
+hr-voc14.8|法官必須保持公正，仔細聽雙方的說法。
+hr-voc14.9|他的手機太舊了，新的應用程式一個都打不開。
+hr-voc15.0|警方不相信那個人，因為他的說法前後矛盾。
+hr-voc15.1|到海裡游泳前，要做好預防措施，例如看天氣、告訴朋友。
+hr-voc15.2|兩姊妹長得非常像，連老師都會認錯。
+hr-voc15.3|那家航空公司已經虧損六年，快要倒閉了。
+hr-voc15.4|那個問題超出今天課程的範圍，不過下課後可以談。
+hr-voc15.5|警方不知道兇手的動機，因為屋裡沒有東西被偷。
+hr-voc15.6|口罩需求突然暴增，每家店的架子都空了。
+hr-voc15.7|她很不情願地賣掉從小長大的房子，哭了好幾天。
+hr-voc15.8|誠實是我最看重的朋友特質。
+hr-voc15.9|颱風在全島造成大混亂，樹倒了，也停電了。
+hl-qa10.0|問：這份報告不是昨天就該放在我桌上了嗎？　答：對不起，電腦整天都當機。
+hl-qa10.1|問：Anna 請假時誰代理她的工作？　答：我和 Mark 分著做。
+hl-qa10.2|問：我覺得客戶不相信我們的解釋。　答：那我們最好想一個更清楚的說法。
+hl-qa10.3|問：可以請教你一下嗎？　答：可以啊，你想知道什麼？
+hl-qa10.4|問：新應徵者的面試怎麼樣？　答：能力不錯，就是有點緊張。
+hl-qa10.5|問：老闆要整個重做。　答：不會吧！那花了兩個星期耶。
+hl-qa10.6|問：進來前先敲個門很難嗎？　答：抱歉，我不知道你在講電話。
+hl-qa10.7|問：聽說下個月要裁掉十個人。　答：希望名單上沒有我們。
+hl-qa11.0|問：我們有必要早上五點出發嗎？　答：你想塞在車陣裡嗎？
+hl-qa11.1|問：你沒有剛好看到我的眼鏡吧？　答：你摸過頭頂了嗎？
+hl-qa11.2|問：和 Brian 共事怎麼樣？　答：這麼說吧，他比較喜歡下命令。
+hl-qa11.3|問：我們到了沒？　答：你兩分鐘前才問過。
+hl-qa11.4|問：怎麼沒人告訴我停課了？　答：昨晚就公布在學校網站上了。
+hl-qa11.5|問：你覺得這件襯衫我還能穿嗎？　答：它一定是洗到縮水了。
+hl-qa11.6|問：不知道你這個週末會不會用車？　答：儘管開去，把油加滿就好。
+hl-qa11.7|問：你今晚特別安靜。　答：抱歉，我心裡有很多事。
+g38.0|據說那位歌手小時候住在小村莊。
+g38.1|大家普遍認為新橋會幫助當地經濟。
+g38.2|學生放學後被要求打掃教室。
+g38.3|你的車真髒，該洗了。
+g38.4|你現在不能用會議室，因為正在粉刷。
+g38.5|昨晚我們大樓發生了奇怪的事。
+g38.6|失蹤的男孩最後被看到時，正在學校附近上公車。
+g38.7|預計這家公司今年秋天會推出新手機。
+g38.8|我們到的時候，食物全被吃光了。
+g38.9|祖父母搬到城裡之前，那棟房子是他們的。
+g38.10|這座古城據信毀於火山。
+g38.11|他討厭聽人指揮，所以自己開公司。
+g39.0|今年出國讀書的學生人數增加了。
+g39.1|許多乘客還在登機門等候。
+g39.2|老師明天要和學生一起種樹。
+g39.3|一件 T 恤兩百元太貴了。
+g39.4|剩下的蛋糕在冰箱裡。
+g39.5|經理和員工都不滿意新規定。
+g39.6|在快速變化的社會裡，長者常被遺忘。
+g39.7|她是少數知道真相的人之一。
+g39.8|每個房間都有自己的浴室。
+g39.9|這個網站上大部分資訊都過時了。
+g39.10|最讓我擔心的是旅費。
+g39.11|學會自己做菜需要時間和耐心。
+g40.0|答案不是全對，你錯了兩題。
+g40.1|我有兩個兄弟，但都不會開車，所以我得搭計程車。
+g40.2|我每次看到這張照片都會想起祖母。
+g40.3|護照再小心保管也不為過，掉了很難補辦。
+g40.4|他從椅子上跌下來，我們忍不住笑了。
+g40.5|考試一點也不簡單，班上一半的人不及格。
+g40.6|Tom 最不可能說謊，大家都信任他。
+g40.7|整整三天只有下雨，我們完全沒見到太陽。
+g40.8|我祖父九十歲了，不能再一個人住。
+g40.9|現在兼兩份工作很常見，我很多朋友都這樣。
+g40.10|我們只有一半的人去派對，也就是說，不是每個人都去了。
+g40.11|他的解釋一點也不清楚，我們更糊塗了。
+g41.0|大腦專家林博士明天會演講，談睡眠。
+g41.1|他從沒道歉這件事，我到現在還很在意。
+g41.2|我相信就是他拿了錢。
+g41.3|曾是世界最高樓的台北 101，吸引各地遊客。
+g41.4|那家店能繼續營業的希望很小，甚至沒有。
+g41.5|他建議的點子太花錢了。
+g41.6|她很少外食，幾乎沒有。
+g41.7|班機取消的訊息來得太晚。
+g41.8|我哥哥本來學的是法律，現在開麵包店。
+g41.9|你認為學語言最好的方法是什麼？
+g41.10|博物館最有名的畫是當地畫家在 1920 年畫的，價值數百萬。
+g41.11|他做兼職，也就是每週大約二十小時。
 </script>
 <script type="text/plain" id="d-dict">
 a,an|一個
@@ -19077,7 +21261,6 @@ ad|廣告
 add|加；補充說
 addition|增加；加法（in addition 此外）
 address|地址
-admire|欣賞；欽佩
 advance|前進；進步（in advance 事先）
 advice|建議（不可數名詞）
 advise|勸告；建議（動詞）
@@ -19122,7 +21305,6 @@ anyone|任何人
 anything|任何事物
 anyway|無論如何；反正
 anywhere|任何地方
-apart|分開
 apartment|公寓
 app|手機應用程式
 appear|出現；看起來
@@ -19307,8 +21489,7 @@ cheaply|便宜地
 cheat|作弊；欺騙
 check|檢查；支票
 cheese|起司
-chef|主廚
-chemical|化學物質；化學的
+chemical|化學物質
 cherry|櫻桃
 chicken|雞；雞肉
 child,children|小孩
@@ -19351,13 +21532,12 @@ college|大學；學院
 color|顏色
 colorful|色彩繽紛的
 come,came|來
-comment|評論；意見
 complete|完整的；完成
 completely|完全地
 computer|電腦
 conditioner|調節器（air conditioner 冷氣機）
 congratulation|恭喜
-contact|聯絡；接觸
+contact|接觸
 contain|包含
 continue|繼續
 contrary|相反的（on the contrary 相反地）
@@ -19422,7 +21602,6 @@ deliciousness|美味
 deliver|遞送
 dentist|牙醫
 desert|沙漠
-design|設計
 desk|書桌
 dictionary|字典
 didn't|沒有（did not）
@@ -19521,7 +21700,6 @@ exercise|運動；練習
 exit|出口
 expensive|昂貴的
 expensively|昂貴地
-experienced|有經驗的
 extra|額外的
 eye|眼睛
 face|臉；面對
@@ -19554,17 +21732,14 @@ fifth|第五
 fifty|五十
 fight,fought|打架；對抗
 figure|數字；人物；認為
-file|檔案
 fill|裝滿；填寫
 film|電影；影片
-final|最後的
 finally|終於；最後
 find,found|找到；發現
 fine|很好的；沒問題
 finger|手指
 finish|完成；結束
 fire|火；火災；開除
-firefighter|消防員
 firm|堅定的；公司
 firmly|堅定地
 first|第一；首先
@@ -19580,7 +21755,6 @@ flower|花
 fluency|流利
 fluently|流利地
 fly,flew,flown|飛
-focus|專注（focus on）
 fog|霧
 follow|跟隨；遵守
 following|接下來的
@@ -19593,7 +21767,7 @@ forget,forgot,forgotten|忘記
 form|表格；形式；形成
 forty|四十
 forward|向前
-foster|寄養的；培養
+foster|寄養的
 four|四
 fourteen|十四
 France|法國
@@ -19631,7 +21805,6 @@ glasses|眼鏡
 glove|手套
 glue|膠水
 go,goes,went,gone|去；走
-goal|目標
 gold|金色；黃金
 golf|高爾夫球
 good|好的
@@ -19714,7 +21887,6 @@ hometown|家鄉
 homework|功課
 honest|誠實的
 honey|蜂蜜
-honor|榮譽
 hope|希望
 hospital|醫院
 host|主人；主持；舉辦
@@ -19758,7 +21930,6 @@ invite|邀請
 island|島
 issue|議題；問題；一期
 it|它
-item|項目；物品
 its|它的
 itself|它自己
 jacket|夾克
@@ -19847,7 +22018,7 @@ lit|點燃（light 的過去式）
 liter|公升
 little|小的；很少（a little 一點）
 live|居住；現場的
-living|生活；活著的
+living|活著的
 loaf,loaves|一條（麵包）
 local|當地的；當地人
 lock|鎖
@@ -19876,7 +22047,7 @@ mail|郵件；郵寄
 mailman|郵差
 main|主要的
 mainly|主要地
-major|主要的；主修
+major|主修
 make,made|製作；使得
 man,men|男人；人
 manager|經理
@@ -20107,7 +22278,6 @@ pop|流行的
 popular|受歡迎的
 Portuguese|葡萄牙文；葡萄牙的
 position|位置；職位
-positive|正面的；積極的
 possible|可能的
 post|張貼；貼文；郵寄
 postcard|明信片
@@ -20133,9 +22303,7 @@ problem|問題
 produce|生產；製造
 professor|教授
 program|節目；程式；計畫
-project|計畫；專案
 promise|承諾
-protein|蛋白質
 proud|驕傲的
 public|公共的
 pull|拉
@@ -20160,7 +22328,7 @@ rain|雨；下雨
 rainy|下雨的
 raise|舉起；提高；飼養；募（款）
 rang|（電話、鈴）響（ring 的過去式）
-rate|比率；速度；評價
+rate|比率；速度
 rather|相當；寧願（would rather）
 reach|到達；伸手拿到
 read|閱讀
@@ -20178,7 +22346,6 @@ regularly|規律地
 remember|記得
 rent|租（動詞）
 repeat|重複
-repeatedly|反覆地
 reply|回覆
 report|報告；報導
 reporter|記者
@@ -20191,7 +22358,6 @@ review|評論
 rewrite|重寫
 rice|米；飯
 rich|有錢的；豐富的
-rid|擺脫（get rid of）
 ride,rode,ridden|騎；搭乘
 rider|騎士；乘客
 right|右邊；正確的；權利
@@ -20204,7 +22370,6 @@ road|路
 rock|岩石；搖滾樂
 roof|屋頂
 room|房間；空間
-roommate|室友
 rose|玫瑰；上升（rise 的過去式）
 round|圓的；一回合
 row|一排
@@ -20246,7 +22411,6 @@ sea|海
 season|季節
 seat|座位
 second|第二；秒
-second-hand|二手的
 secret|祕密
 see,saw,seen|看見；明白
 seem|似乎
@@ -20264,7 +22428,6 @@ seriously|嚴重地；認真地
 serve|服務；供應（餐點）
 service|服務
 set|設定；一組
-setting|設定；背景
 seven|七
 seventeen|十七
 seventies|七十幾；70 年代
@@ -20280,7 +22443,6 @@ she|她
 sheep|羊
 shelf,shelves|架子
 ship|船；運送
-shipping|運送；運費
 shirt|襯衫
 shock|震驚
 shoe|鞋子
@@ -20301,7 +22463,6 @@ sign|標誌；簽名；跡象
 silence|安靜；沉默
 silk|絲綢
 silver|銀色；銀
-similar|相似的
 simple|簡單的
 simply|僅僅；簡單地
 since|自從；因為
@@ -20382,7 +22543,7 @@ stamp|郵票；印章
 stand,stood|站立；忍受
 star|星星；明星
 start|開始
-state|州；狀態；說明
+state|說明；陳述
 station|車站
 stay|停留；保持
 steak|牛排
@@ -20408,10 +22569,8 @@ stressful|令人有壓力的
 strictly|嚴格地
 strong|強壯的；強烈的
 strongly|強烈地
-stuck|卡住的
 student|學生
 study|讀書；研究
-style|風格；款式
 subject|科目；主題
 subway|地下鐵
 succeed|成功（動詞）
@@ -20426,7 +22585,6 @@ sun|太陽
 Sunday|星期日
 sunglasses|太陽眼鏡
 sunny|晴朗的
-sunshine|陽光
 supermarket|超級市場
 support|支持；養活
 sure|確定的；當然
@@ -20450,7 +22608,6 @@ Taiwanese|台灣的；台灣人
 take,took,taken|拿；搭乘；花（時間）；帶
 talk|說話；談話
 tall|高的
-task|任務；工作
 taste|嘗起來；味道
 taxi|計程車
 tea|茶
@@ -20520,7 +22677,6 @@ tool|工具
 tooth,teeth|牙齒
 toothpaste|牙膏
 top|頂端；最好的
-topic|主題
 total|總共的；總數
 touch|觸摸
 tour|旅遊；導覽
@@ -20530,7 +22686,6 @@ town|城鎮
 toy|玩具
 trade|貿易；交換
 train|火車；訓練
-training|訓練
 trash|垃圾
 travel|旅行
 tree|樹
@@ -20556,7 +22711,6 @@ UK|英國
 umbrella|雨傘
 uncle|叔叔；舅舅；伯伯
 uncomfortable|不舒服的
-uncover|揭開
 under|在…下面；少於
 understand,understood|了解
 unforgettable|難忘的
@@ -20639,7 +22793,6 @@ when|什麼時候；當…時
 where|哪裡
 which|哪一個；（關係代名詞）
 while|當…時；然而
-whip|攪打；鞭子
 white|白色的
 who|誰；（關係代名詞）
 whoever|無論誰
@@ -20703,29 +22856,21 @@ abide|（abide by）遵守
 absence|缺席；沒有
 accidental|意外的
 accidentally|不小心地；意外地
-accordance|（in accordance with）依照
 accustomed|習慣的（accustomed to）
 adhere|（adhere to）遵守；黏住
 admit|承認；准許進入
 affordable|買得起的
-aid|幫助；援助
 aim|目標；瞄準
 ambulance|救護車
 anger|怒氣
-appeal|吸引；呼籲
-appreciate|感激；欣賞
+appeal|吸引力；上訴
 apron|圍裙
 arise,arose,arisen|出現；產生
-aside|在旁邊；到一邊
 associate|聯想；有關聯
 associated|有關聯的
-attendant|服務員
 aunt|阿姨；姑姑
-babysitter|保母
-background|背景
 backward|向後
 bail|（bail out）紓困；跳傘逃生
-balance|平衡；餘額
 balcony|陽台
 bar|酒吧；條狀物
 basement|地下室
@@ -20733,22 +22878,15 @@ bat|球棒；蝙蝠
 bear,bore|忍受；熊
 beat,beaten|打敗；跳動
 beaver|河狸
-beg|乞求
 behalf|（on behalf of）代表
 below|在…下面
 bend,bent|彎；彎曲
 bent|彎的
-bet|打賭
-bid|出價
-bin|桶；箱
 blank|空白的；空格
 blanket|毯子
-blur|使模糊
 blurred|模糊的
 bomb|炸彈
 bookmark|書籤
-boot|靴子
-boxer|拳擊手
 branch|樹枝；分店
 bush|灌木叢
 butterfly|蝴蝶
@@ -20763,54 +22901,39 @@ centimeter|公分
 chairman|主席；董事長
 chapter|章；章節
 cheer|歡呼；加油
-classify|分類
 clever|聰明的
 click|點擊；喀嗒聲
 climber|登山者
 closeness|親近；接近
-coal|煤
 cocoa|可可
 collection|收藏品；收集
-column|專欄；柱子
 completion|完成
 compliance|遵守
 concern|擔心；關心的事
 conclusion|結論
 confident|有自信的
-confirm|確認
-conflict|衝突
-confusion|困惑；混亂
 con|缺點（pros and cons 優缺點）
-consistent|一致的；穩定的
-content|內容；滿足的
+content|內容
 continuous|連續不斷的
-contribution|貢獻；捐款
 cookbook|食譜
 cope|（cope with）應付
 coral|珊瑚
-correction|更正
-couple|一對；夫妻（a couple of 幾個）
 coupon|優惠券
 court|法院；球場
 coworker|同事
 crazy|瘋狂的
-create|創造
-creativity|創造力
 crisis,crises|危機
 cure|治好；療法
 current|目前的；水流
 customary|習慣上的
 customize|客製；訂做
 customized|客製的
-dam|水壩
 death|死亡
-debate|辯論
-decade|十年
+debate|辯論（名詞）
 deception|欺騙
 deer|鹿
 deficient|不足的
-deny|否認；拒絕給予
-dependent|受扶養的人；依賴的
+dependent|受扶養的人
 descendant|後代
 dessert|甜點
 determine|決定；查明
@@ -20820,23 +22943,19 @@ diary|日記
 difficulty|困難
 dig,dug|挖
 director|主任；導演
-disagreement|意見不合
 disguise|偽裝
 disguised|偽裝過的
-dislike|不喜歡
 district|區；地區
-donation|捐款；捐贈
 donor|捐贈者
 dove|鴿子
 downstairs|在樓下；到樓下
-drip|滴下
 dripping|溼到滴水的
 drug|藥；毒品
 drum|鼓
 dryer|烘乾機；吹風機
 earache|耳朵痛
 earn|賺；贏得
-ease|減輕；輕鬆
+ease|輕鬆
 economist|經濟學家
 effective|有效的
 effortless|不費力的
@@ -20847,26 +22966,19 @@ elevated|高起的；高架的
 ending|結局；結尾
 enemy|敵人
 engineer|工程師
-enthusiast|熱愛的人；愛好者
 enthusiastically|熱情地
-environmental|環境的；環保的
 environmentally|在環保方面
 equip|裝備
 equipped|有裝備的
-error|錯誤
 examine|檢查；考
 exclusive|獨家的；專用的
 exhibit|展示；展覽品
 exist|存在
 expansion|擴大
-expert|專家
 expire|到期
-expressive|表情豐富的
 eyesight|視力
 fair|公平的；展覽會
-fake|假的
 false|錯誤的；假的
-farewell|告別
 farmhouse|農舍
 farther|更遠的
 fault|過錯
@@ -20880,7 +22992,6 @@ fitness|健身；健康
 flow|流動；水流
 flu|流感
 folder|資料夾
-fond|喜歡的（fond of）
 football|美式足球；足球
 force|力量；強迫
 forced|勉強的；被迫的
@@ -20914,11 +23025,9 @@ handle|處理；把手
 handling|處理
 happiness|快樂；幸福
 hardy|強健的；耐寒的
-harmless|無害的
 hat|帽子
 hateful|可恨的
 head|頭；前往
-headphones|耳機
 heartbeat|心跳
 heartbroken|心碎的
 helicopter|直升機
@@ -20927,20 +23036,16 @@ hobby|嗜好
 homemade|自製的
 honesty|誠實
 horse|馬
-hug|擁抱
 huge|巨大的
 hunt|打獵；尋找
 hunter|獵人；尋找的人
 icy|冰冷的；結冰的
 impair|損害
-impartial|公正的
 impatient|沒耐心的
 imperfect|不完美的
 impolite|沒禮貌的
 impossible|不可能的
 inconvenient|不方便的
-indicate|指出；顯示
-injection|打針；注射
 insect|昆蟲
 instance|例子（for instance 例如）
 institution|機構
@@ -20948,13 +23053,10 @@ intern|實習生
 international|國際的
 interrupt|打斷
 introduction|介紹
-inventor|發明家
 invitation|邀請
-inward|向內的
 iron|鐵；熨斗
 irregular|不規則的
 irresponsible|不負責任的
-jar|罐子
 joy|喜悅
 kick|踢
 km|公里
@@ -20967,39 +23069,29 @@ latch|門閂；鎖上
 lawyer|律師
 leadership|領導能力
 left-hander|左撇子
-legal|法律的；合法的
 lens|鏡片；鏡頭
-lest|以免
 lettuce|生菜
-lifeguard|救生員
 lighthouse|燈塔
-link|連結
-lottery|樂透；抽籤
 lurch|（leave … in the lurch）在困難時丟下
 male|男性；男性的
 mall|購物中心
-maple|楓樹
 master|大師；精通
 match|比賽；相配
 mathematics|數學
 meaningfully|有意義地
 meaningless|沒有意義的
-meantime|（in the meantime）在這期間
-medal|獎牌
 memo|備忘錄
-memorial|紀念館；紀念的
+memorial|紀念的
 mercy|慈悲（at the mercy of 任由…擺布）
 metro|捷運；地鐵
 merry|歡樂的
 mile|英里
-millimeter|公釐
 mirror|鏡子
 misread|看錯；誤讀
 model|模型；型號；模特兒
 mosquito|蚊子
 motivate|激勵
 motivated|有動力的
-motive|動機
 mushroom|香菇；蘑菇
 nation|國家
 neck|脖子
@@ -21014,25 +23106,19 @@ nut|堅果
 object|物品；反對
 objective|目標；客觀的
 obsessive|過度著迷的
-offensive|冒犯人的
 official|官方的；官員
 offline|離線的
 opener|開瓶器；開罐器
 opening|開幕；職缺
-opera|歌劇
 opt|選擇（opt for / opt out）
 orchid|蘭花
 organ|器官
-organic|有機的
 ought|（ought to）應該
 ourselves|我們自己
 outbreak|爆發
-overseas|在國外；海外的
-owl|貓頭鷹
 pan|平底鍋
 pandemic|全球大流行病
 particular|特定的
-partner|夥伴；另一半
 pasta|義大利麵
 pattern|模式；圖案
 pea|豌豆
@@ -21040,8 +23126,7 @@ peace|和平；平靜
 peach|桃子
 pencil|鉛筆
 persuasion|說服
-phase|階段（phase out 逐步淘汰）
-pickup|取貨；接送
+phase|（phase out）逐步淘汰
 pike|梭子魚
 pillow|枕頭
 pink|粉紅色
@@ -21051,7 +23136,6 @@ plate|盤子
 plus|加上；優點
 podcast|播客節目
 poem|詩
-pole|桿；極地
 pond|池塘
 potion|藥水
 pray|祈禱
@@ -21059,9 +23143,8 @@ preparation|準備
 president|總統；總裁
 prior|先前的（prior to 在…之前）
 prison|監獄
-process|過程；處理
+process|過程
 projector|投影機
-proper|適當的
 properly|適當地
 propose|提議；求婚
 pro|優點（pros and cons 優缺點）
@@ -21072,49 +23155,36 @@ racket|球拍
 railroad|鐵路
 railway|鐵路
 rainforest|雨林
-random|隨機的
-reaction|反應
 reading|讀數；閱讀
-reception|接待；接待處
 recommendation|推薦；建議
 reed|蘆葦
-reef|礁
-refrain|（refrain from）忍住不做
 regard|看待；關於
 regarding|關於
 regardless|（regardless of）不管
 regretful|後悔的；遺憾的
-relate|有關聯；說明
 remark|評論；說的話
 repetition|重複
 resort|度假村；（resort to）訴諸
-respectable|值得尊敬的；體面的
 respectfully|尊敬地
 restoration|修復
 restorative|恢復精神的
 reverse|相反的；倒轉
 reversible|可逆的；兩面可穿的
 reviewer|評論者
-roast|烤；烤的
-role|角色
 root|根；根源
 rope|繩子
 rough|粗糙的；粗略的
-roughly|大約
 ruin|毀掉；遺跡
 rumor|謠言
 sailboat|帆船
-sake|（for the sake of）為了
 salesperson,salespeople|銷售員
 sand|沙子
 sandcastle|沙堡
 sandy|沙的
-scary|可怕的
 scene|場景；現場
 score|分數；得分
 scream|尖叫
 seaside|海邊
-section|部分；區
 self-control|自制力
 servant|僕人；公務員（civil servant）
 session|一段時間；一場
@@ -21130,7 +23200,6 @@ shrink,shrank,shrunk|縮小
 shy|害羞的
 sigh|嘆氣
 signal|信號
-signify|表示
 silent|安靜的
 silently|安靜地
 simplicity|簡單；樸素
@@ -21145,7 +23214,6 @@ slide,slid|滑；溜滑梯
 slipper|拖鞋
 slowness|緩慢
 snack|點心
-soak|浸泡；弄溼
 soccer|足球
 social|社會的；社交的
 songbook|歌本
@@ -21163,9 +23231,8 @@ standard|標準
 starry|有很多星星的
 steamship|輪船
 steel|鋼
-stem|莖；（stem from）源自
+stem|（stem from）源自
 stone|石頭
-storage|儲存；收納
 storeroom|儲藏室
 strategy|策略
 straw|吸管；稻草
@@ -21173,22 +23240,16 @@ strike,struck|罷工；打擊
 successful|成功的
 sugary|很甜的；含糖的
 suit|西裝；適合
-sum|總數；（sum up）總結
+sum|（sum up）總結
 sunburn|曬傷
 sunflower|向日葵
 sunscreen|防曬乳
 superficial|表面的；膚淺的
-supporter|支持者
 survey|調查
-survival|生存
-switch|切換；開關
-symbol|象徵；符號
-tablet|平板電腦；藥片
+switch|開關
 tailor|裁縫師；量身訂做
 tardigrade|水熊蟲（很小的生物）
-target|目標
 tear,tore,torn|撕破；眼淚
-teaspoon|茶匙
 technical|技術的
 telegraph|電報
 tennis|網球
@@ -21203,11 +23264,10 @@ tiny|很小的
 tip|小費；訣竅；尖端
 tiredness|疲倦
 toast|吐司；敬酒
-tomb|墳墓
 tone|語氣；音調
 toothache|牙痛
 tough|困難的；堅強的
-trace|蹤跡；追蹤
+trace|蹤跡；痕跡
 track|軌道；追蹤
 trap|陷阱
 treat|對待；治療；請客
@@ -21223,29 +23283,21 @@ unclear|不清楚的
 uncountable|不可數的
 undeniable|不可否認的
 underdog|不被看好的人
-underwater|水面下的
-unexpected|意外的
 unfair|不公平的
-unknown|未知的
 unlike|不像
 unnecessary|不必要的
 unreasonable|不合理的
 unsafe|不安全的
-urgent|緊急的
 urgently|緊急地
-vain|徒勞的；虛榮的（in vain 白費力氣）
 value|價值；重視
 van|廂型車
 vanish|消失
-venue|場地
-verge|邊緣（on the verge of 快要）
 version|版本
 virtue|美德；優點
 visible|看得見的
 walker|走路的人
 warehouse|倉庫
 waterfall|瀑布
-weakness|弱點
 whale|鯨魚
 whichever|無論哪一個
 whomever|無論誰
@@ -21261,7 +23313,6 @@ worth|值得；價值
 worthy|值得的
 wound|傷口；使受傷
 yogurt|優格
-zone|區域
 biscuit|餅乾
 cleanliness|清潔
 fortunately|幸好
@@ -21299,14 +23350,13 @@ Tokyo|東京
 Vancouver|溫哥華
 Vietnam|越南
 American|美國的；美國人
-shed|小屋；流下（眼淚）
+shed|流下（眼淚）；脫落
 officer|官員；警察
 hiker|健行的人
 diver|潛水的人
 voter|選民
-villager|村民
 misunderstanding|誤會
-resume|重新開始；履歷表（也寫成 résumé）
+resume|履歷表（也寫成 résumé）
 acidic|酸性的
 active|活躍的；積極的
 actress|女演員
@@ -21314,24 +23364,19 @@ alphabet|字母
 beam|光束
 birth|出生
 blatant|明目張膽的
-blaze|大火；熊熊燃燒
+blaze|熊熊燃燒
 blind|失明的；盲的
-border|邊界；國界
 borrower|借用的人；借款人
 bow|鞠躬；弓
 breaker|破浪；斷路器
 brick|磚塊
-brief|簡短的
 burger|漢堡
 cafeteria|學生（員工）餐廳
 carelessness|粗心
 character|個性；人物；文字
 chief|主要的；主管
-chip|薯片；晶片
-cleanup|清理
 complimentary|免費贈送的；稱讚的
 confirmation|確認
-conventional|傳統的；一般的
 courage|勇氣
 cow|乳牛；母牛
 craft|手工藝
@@ -21340,13 +23385,11 @@ crow|烏鴉
 dawn|黎明
 daylight|日光；白天
 dedicate,dedicating|奉獻；致力
-defensive|防禦的
 desire|渴望
-dim|昏暗的
 diner|用餐的人；小餐館
 directly|直接地
 discussion|討論
-display|展示
+display|展示（名詞）
 doll|洋娃娃
 doorbell|門鈴
 doughnut|甜甜圈
@@ -21373,18 +23416,13 @@ honeybee|蜜蜂
 importance|重要性
 import,imported|進口
 info|（口語）資訊
-investigation|調查
 junk|垃圾；沒用的東西
 lateness|遲到
-lifetime|一生
 likable|討人喜歡的
 lion|獅子
 liquid|液體
-lizard|蜥蜴
-lodge|小屋；山莊
 magic|魔法；神奇的
 melon|瓜；甜瓜
-minor|較小的；次要的
 misconception|錯誤的觀念
 misspell,misspelled|拼錯
 motion|動作；移動
@@ -21392,37 +23430,28 @@ motorcycle|機車
 movable|可移動的
 nail|釘子；指甲
 necklace|項鍊
-notable|值得注意的
-occur,occurred|發生；想到
+occur,occurred|（occur to 人）想到
 omelet|煎蛋捲
-outgoing|外向的
 oven|烤箱
-oyster|牡蠣
 painkiller|止痛藥
 painter|畫家；油漆工
 pause|暫停
 payday|發薪日
 ping-pong|桌球
 pin|別針；大頭針
-pity|可惜；同情
 placebo|安慰劑
 pork|豬肉
-premature|過早的
 priest|神父；祭司
 prince|王子
 proven|經證實的
 purse|錢包；手提包
-pyramid|金字塔
 rapidly|快速地
 rare|罕見的
 rat|老鼠
-region|地區
 rejected|被拒絕的
 relocate|搬遷
-riot|暴動
 roadwork|道路施工
 rolling|滾動的
-scan|掃描
 sew,sewed,sewn|縫
 shine|發光；照耀
 sight|景象；視力
@@ -21432,21 +23461,17 @@ soul|靈魂；人
 spaceship|太空船
 spelling|拼字
 spotless|一塵不染的
-straightforward|簡單明瞭的；直率的
 stuffed|塞滿的；填充的
 sunrise|日出
 surfer|衝浪的人
-surge|激增；湧起
 swelling|腫脹
 tail|尾巴
 talkative|愛說話的
-tedious|冗長乏味的
 thumb|大拇指
 tin|錫；罐頭
 toe|腳趾
 tower|塔
 trainer|教練；訓練員
-trait|特徵；特質
 turnout|出席人數
 typist|打字員
 underwear|內衣褲
@@ -21454,8 +23479,6 @@ untidy|凌亂的
 vendor|攤販；小販
 whiteboard|白板
 yourselves|你們自己
-highlight|最精彩的部分；標示重點
-hillside|山坡
 yell|大叫
 Alaska|阿拉斯加
 Greenland|格陵蘭
@@ -21470,17 +23493,87 @@ Bangkok|曼谷
 Mars|火星
 halves|一半（half 的複數）
 butter|奶油
-deadly|致命的
 bound|一定會的（be bound to）；綁住的
 heater|暖氣機；電暖器
 caterer|承辦外燴的業者
-organizer|主辦人
 smoker|吸菸的人
 taster|試吃（試喝）的人
 timing|時機
+snowflake|雪花
+dolphin|海豚
+waist|腰
+ceiling|天花板
+gather|聚集；收集
+cruel|殘忍的
+spray|噴霧；噴灑
+prisoner|囚犯
+spirit|精神
+lightning|閃電
+thunder|雷聲
+liar|說謊的人
+businesswoman|女企業家
+circle|圓圈；循環
+spider|蜘蛛
+signature|簽名
+handmade|手工的
+chin|下巴
+jazz|爵士樂
+snore|打呼
+ink|墨水
+temper|脾氣
+tongue|舌頭
+pace|速度；步調
+tank|油箱；水槽
+earworm|耳蟲（一直在腦中響的歌）
+length|長度
+super|超級的
+hasten|加快
+habitual|習慣性的
+resistant|有抵抗力的
+killer|兇手
+amusement|娛樂；好笑
+jet|噴射機
+comet|彗星
+giant|巨大的；巨人
+planner|規劃師
+thirteen|十三
+thirteenth|第十三
+scale|秤；規模
+doorway|門口
+rental|出租
+snowy|下雪的
+streetcar|電車
+rubber|橡膠
+blade|刀片；（雨刷的）刮片
+Canadian|加拿大的
+schoolbook|課本
+belief|信念；相信
+fast-changing|變化快速的
+uncommon|不常見的
+two-year|兩年的
+first-year|一年級的
+second-year|二年級的
+English-speaking|說英文的
+fast-food|速食的
+thirty-five|三十五
+forty-five|四十五
+twenty-five|二十五
+well-known|有名的
+old-fashioned|過時的；老派的
+brand-new|全新的
+high-speed|高速的
+best-known|最有名的
+left-handed|左撇子的
+right-handed|慣用右手的
+father-in-law|岳父；公公
+check-out|退房；結帳
+worst-case|最壞情況的
+three-hour|三小時的
+six-hour|六小時的
+no-parking|禁止停車的
 </script>
 <script>
-const VER="d63d15703623";
+const VER="6b2f98e0d2fa";
 /* 題目圖:黑白線稿,模仿試題冊。一律白底,深色模式也一樣。 */
 const PIC=(()=>{
 const S='#1c1c1c';
@@ -21810,6 +23903,48 @@ P.party=()=>svg(
  +R(566,322,56,48,'#eee')+L(594,322,594,370,4)+D('M594 322 q-16 -18 -20 -4 q4 8 20 4 q16 -18 20 -4 q-4 8 -20 4','none',2.5)
  +R(20,334,46,38,'#bbb')+L(43,334,43,372,4)+D('M43 334 q-13 -15 -16 -3 q3 7 16 3 q13 -15 16 -3 q-3 7 -16 3','none',2.5)
 ,'生日派對：女孩戴著紙帽站在蛋糕前，男子在拍照，女子在拍手，桌下有一隻狗，地上有兩個禮物');
+P.nightmarket=()=>svg(
+ L(0,330,640,330)
+ +D('M330 52 a20 20 0 1 0 18 30 a16 16 0 0 1 -18 -30 Z','#eee')+[[285,70],[392,58],[372,104],[296,112]].map(([x,y])=>L(x-4,y,x+4,y,2)+L(x,y-4,x,y+4,2)).join('')
+ +D('M0 12 Q160 50 320 12 Q480 50 640 12')+[40,100,160,220,280,360,420,480,540,600].map(x=>{const t=x%320/320,y=12+76*t*(1-t);return L(x,y,x,y+8)+E(x,y+22,11,14,'#ddd')+L(x-5,y+37,x+5,y+37,3)}).join('')
+ /* 炸雞攤 */
+ +L(18,140,18,330,4)+L(238,140,238,330,4)+man(78,330,1.5,{c:'#fff',l:[-20,-60,-16,-48],r:[20,-62,34,-52],x:D('M-9 -66 L9 -66 L11 -40 L-11 -40 Z','#ccc')+D('M-12 -96 Q0 -116 12 -96 Z','#fff')})
+ +D('M14 92 L242 92 L262 142 L-6 142 Z','#fff')+[0,1,2,3].map(i=>D(`M${43+i*57} 92 L${71+i*57} 92 L${68+i*67-7} 142 L${34+i*67-7} 142 Z`,'#aaa')).join('')
+ +E(160,256,36,8,'#777')+L(196,254,222,246,6)+[138,156,174].map(x=>E(x,250,9,6,'#eee')).join('')+[140,160,180].map(x=>D(`M${x} 236 q-7 -10 0 -20 q7 -10 0 -20`,'none',1.8)).join('')
+ +R(12,262,232,70,'#eee')+T(128,304,'FRIED CHICKEN $80',21,'middle',700)
+ /* 排隊的兩個人 */
+ +man(286,374,1.55,{c:'#ddd',l:[-20,-62,-32,-72],r:[17,-58,15,-44],x:R(-44,-79,16,9,'#fff',1)})
+ +man(346,374,1.5,{long:1,skirt:1,c:'#fff',l:[-17,-62,-6,-64],r:[17,-58,15,-42],x:R(-9,-73,8,13,'#333',1.5)})
+ /* 滿出來的垃圾桶 */
+ +D('M394 322 L434 322 L430 374 L398 374 Z','#bbb')+C(404,314,8,'#eee')+C(417,309,10,'#ddd')+C(428,316,7,'#fff')+D('M438 374 L452 366 L456 373 L443 380 Z','#fff')
+ /* 射氣球攤 */
+ +R(478,128,156,112,'#fff')+[0,1,2].map(r=>[0,1,2,3,4].map(c=>(r===1&&c===1)||(r===0&&c===3)?T(500+c*28,154+r*33,'✕',13):E(500+c*28,149+r*33,9,12,['#ddd','#888','#bbb'][(r+c)%3])+L(500+c*28,161+r*33,500+c*28,166+r*33,1.5)).join('')).join('')
+ +R(478,94,156,32,'#333',4)+`<text x="556" y="115" font-size="14" fill="#fff" font-weight="700" text-anchor="middle" font-family="Arial,sans-serif">POP 3, WIN A BEAR</text>`
+ +E(598,284,17,14,'#999')+C(586,249,6,'#999')+C(610,249,6,'#999')+C(598,262,14,'#999')+`<circle cx="593" cy="260" r="1.8" fill="${S}"/><circle cx="603" cy="260" r="1.8" fill="${S}"/>`+E(598,267,4,3,'#fff')+R(560,290,76,42,'#eee')
+ +man(484,374,1.6,{c:'#999',l:[-18,-58,-16,-42],r:[20,-84,26,-104]})
+ +man(536,374,1.0,{c:'#fff',l:[-17,-58,-15,-44],r:[18,-84,26,-98],x:L(26,-98,44,-106,2.5)+D('M44 -106 l9 -4','none',1.5)})
+,'夜市：炸雞攤前有兩個人排隊，女子低頭看手機，右邊小男孩拿飛鏢射氣球，爸爸在後面加油，中間的垃圾桶滿出來');
+P.meeting=()=>svg(
+ L(0,300,640,300)
+ +R(20,34,112,112,'#444')+D('M92 54 a20 20 0 1 0 16 30 a16 16 0 0 1 -16 -30 Z','#fff')+[[40,60],[52,120],[112,118],[62,82]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2" fill="#fff"/>`).join('')+L(76,34,76,146)
+ +clock(588,62,34,6,50)
+ +R(174,20,286,150,'#fff',4)+T(317,44,'SALES THIS YEAR',17,'middle',700)+[88,66,48,26].map((h,i)=>R(206+i*62,152-h,34,h,i<3?'#ccc':'#666')+T(223+i*62,166,['Q1','Q2','Q3','Q4'][i],12)).join('')+L(194,152,442,152)
+ +D('M236 58 L424 112')+D('M410 100 L424 112 L407 117')
+ /* 報告的人 */
+ +man(520,330,1.62,{long:1,skirt:1,c:'#fff',l:[-26,-88,-46,-100],r:[18,-58,15,-44],x:D('M-9 -76 L-2 -60 L0 -76 M9 -76 L2 -60 L0 -76','none',1.5)})
+ /* 坐著的四個人 */
+ +(()=>{const sit=(x,c,a,o={})=>G(x,366,1.5,D('M-14 -76 Q0 -81 14 -76 L15 -36 L-15 -36 Z',c)+a+head(o));
+  return G(78,366,1.5,D('M-18 -60 Q0 -76 20 -60 L22 -36 L-20 -36 Z','#ccc'))
+  +sit(188,'#fff',arm([-12,-72,-20,-56,-8,-48])+arm([12,-72,20,-56,8,-48]),{long:1})
+  +sit(300,'#999',arm([-12,-72,-22,-56,-6,-62])+arm([12,-72,20,-56,4,-58])+R(-10,-66,7,7,'#fff',1))
+  +sit(408,'#ddd',arm([-12,-72,-22,-58,-14,-48])+arm([12,-72,24,-90,22,-114]),{long:1})})()
+ +D('M30 306 L566 306 L604 340 L0 340 Z','#eee')+R(0,340,604,14,'#bbb')+L(24,354,24,394,6)+L(580,354,580,394,6)
+ /* 趴著睡的人 */
+ +D('M42 318 Q56 296 82 300 Q112 298 122 318 Z','#ccc')+C(82,290,17)+D('M65 292 C62 264 102 264 99 292 C92 282 74 282 65 292 Z','#333')+D('M72 295 q4 3 8 0 M86 295 q4 3 8 0','none',1.6)+T(108,266,'z',17)+T(122,246,'Z',23)
+ +D('M164 322 L212 322 L206 290 L170 290 Z','#888')+R(158,322,60,6,'#ccc',2)
+ +[[250,316],[352,318],[452,316]].map(([x,y])=>D(`M${x-8} ${y-14} L${x+8} ${y-14} L${x+6} ${y+6} L${x-6} ${y+6} Z`,'#fff')+D(`M${x+8} ${y-10} q8 4 -1 10`)).join('')
+ +D('M374 330 L412 330 L418 312 L380 312 Z','#fff')+L(386,318,410,318,1.5)+L(384,324,406,324,1.5)
+,'會議室：女子指著下降的業績圖表，桌邊四個人，一個趴著睡著，一個打筆電，一個看手錶，一個舉手');
 const c={};
 return id=>P[id]?`<div class="pic">${c[id]||(c[id]=P[id]())}</div>`:'';
 })();
@@ -21924,8 +24059,8 @@ const PHR=V.filter(v=>v.phr).map(v=>({i:v.i,l:v.w.split(' ').map(x=>x==="one's"?
 const phrAt=(ws,n)=>{const l=ws.map(lem),ok=(a,b)=>a==='*'?/^(my|your|his|her|its|our|their)$/.test(b):a===b;
  return PHR.find(p=>{for(let s=Math.max(0,n-p.l.length+1);s<=n&&s+p.l.length<=l.length;s++)if(p.l.every((x,k)=>ok(x,l[s+k])))return true})};
 const VB=V.length,UB=UNITS.length;
-/* 做題常見的字插隊先學：每學三個一般的字，就學一個 */
-const HOT=UNITS.findIndex(u=>u.name.startsWith('做題常見')),HOT1=UNITS.findLastIndex(u=>u.name.startsWith('做題常見')),HOT0=UNITS[HOT].ids[0],turn=v=>v.u>=HOT&&v.u<=HOT1?(v.i-HOT0)*3+2.5:v.i;
+/* 常考基本字、做題常見的字插隊先學：每學三個一般的字，就各學一個 */
+const JUMP=[['常考基本字',1.5],['做題常見',2.5]].map(([t,x])=>{const u=UNITS.filter(u=>u.name.startsWith(t)&&u.lv<2).flatMap(u=>u.ids);return[new Map(u.map((i,k)=>[i,k])),x]}),turn=v=>{for(const[m,x]of JUMP)if(m.has(v.i))return m.get(v.i)*3+x;return v.i};
 
 /* 重點整理。表頭前面有 * 的欄位可以遮住自己考自己 */
 const NOTES=[];
@@ -22102,8 +24237,11 @@ const GAP=[0,1,3,7,16,35,60];
 const vs=i=>S.v[V[i].w];
 /* k＝快篩時說會的字：排在最後，一天最多抽考 10 個 */
 const dueWords=()=>{const a=V.filter(v=>{const s=vs(v.i);return s&&s.d<=tnum()}).sort((a,b)=>vs(a.i).d-vs(b.i).d||vs(a.i).b-vs(b.i).b).map(v=>v.i);return[...a.filter(i=>!vs(i).k),...a.filter(i=>vs(i).k).slice(0,10)]};
+/* 中高級字的先後：每三個字配一個片語，比較冷門的主題排最後（時間不夠時，沒學到的就是這些） */
+const LATE2=['天文地理與災害','製造與工程','戰爭與衝突','地理與天氣二','動物與植物二','物質與力學','烹飪與食物二','居家與工具二','衣著與外表二','藝術與音樂二','文學與語言二','宗教與傳統','運動與比賽二','選舉與政府','犯罪與警察二','照顧與心理','動詞：破壞與衝擊','動詞：手和身體的動作二','動詞：阻止與傷害','動詞：移動與轉動','形容詞：評價與特色三','形容詞與其他：書面用字','名詞：災難與困境','名詞：法律與社會三','名詞：自然與身體三','名詞：人物與職業三'],
+ TURN2=(()=>{const g=f=>UNITS.filter(u=>u.lv===2&&f(u)).flatMap(u=>u.ids),ph=u=>u.name.includes('片語：'),lt=u=>LATE2.includes(u.name),p=g(ph),n=g(u=>!ph(u)&&!lt(u)),o=[];while(p.length||n.length)o.push(...n.splice(0,3),...p.splice(0,1));return new Map([...o,...g(lt)].map((i,k)=>[i,k]))})();
 /* 還沒學的字，照要學的順序。快篩時說不會的排最前面；目標是中高級時，每兩個中級字配一個中高級字 */
-const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(v=>v.lv<2).sort((x,y)=>turn(x)-turn(y)),b=hi()?un.filter(v=>v.lv===2):[],o=[];
+const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(v=>v.lv<2).sort((x,y)=>turn(x)-turn(y)),b=hi()?un.filter(v=>v.lv===2).sort((x,y)=>TURN2.get(x.i)-TURN2.get(y.i)):[],o=[];
  while(a.length||b.length)o.push(...a.splice(0,2),...b.splice(0,1));const i=o.map(v=>v.i);
  return sf.size?[...i.filter(x=>sf.has(V[x].w)),...i.filter(x=>!sf.has(V[x].w))]:i};
 /* 目標範圍內的字 */
@@ -22139,7 +24277,8 @@ const nextIn=(list,rec)=>[...list].sort((a,b)=>(rec[a.id]?rec[a.id].n*1e6+rec[a.
 const up=p=>{const a=acc(p);return hi()&&((a.n>=10&&a.v>=70)||drill(p).every(s=>S.s[s.id]))};
 const lvSets=p=>{const h=drill(p,1);return hi()&&p==='pic'?[]:!up(p)?drill(p):h.every(s=>S.s[s.id])?[...h,...drill(p)]:h};
 const OUT2=['ws1','hsq1a','hwp1','hsp1','ws2','hsd1','hsq1b','hwp2','ws3','hsd2','hsq2a','ws4','hsp2','hwp3','hsq2b','ws5','hsd3','hwp4','hsq3a','ws6','hsd4','hsp3','hwp5','hsq3b','ws7','hsd5','hwp6','hsq4a','ws8','hsd6','hsp4','hwp7','hsq4b','ws9','hsd7','hwp8','ws10','hsd8',
- 'hws1','hsq5a','hwp9','hsp5','hws2','hsd9','hsq5b','hwp10','hws3','hsd10','hsq6a','hwp11','hsp6','hws4','hsq6b','hwp12','hsd11','hws5','hsq7a','hwp13','hws6','hsd12','hsq7b','hwp14'];
+ 'hws1','hsq5a','hwp9','hsp5','hws2','hsd9','hsq5b','hwp10','hws3','hsd10','hsq6a','hwp11','hsp6','hws4','hsq6b','hwp12','hsd11','hws5','hsq7a','hwp13','hws6','hsd12','hsq7b','hwp14',
+ 'hws7','hsq8a','hwp15','hsp7','hws8','hsd13','hsq8b','hwp16','hws9','hsd14','hsq9a','hwp17','hsp8','hws10','hsd15','hsq9b','hwp18','hsd16'];
 const isW=id=>/^h?w/.test(id),outs=()=>hi()?OUT2:OUT,essays=()=>WR.filter(w=>w.k==='essay'&&(hi()?w.h||/^we[12]$/.test(w.id):!w.h));
 const OUT=['ws1','sr1','ws2','sq1a','ws3','sr2','wp1','sp1','ws4','sq1b','sr3','ws5','sq2a','wp2','sr4','ws6','sp2','sq2b','ws7','sr5','wp3','sq3a','ws8','sr6','sp3','wp4','sq3b','sr7','wp5','sq4a','sp4','sr8','wp6','sq4b','ws9','sq5a','wp7','sr9','sq5b','ws10','sr10','wp8','sq6a','sr11','wp9','sq6b','sr12'];
 const outItem=id=>{const w=byId(WR,id),s=byId(SP,id);
@@ -22233,14 +24372,15 @@ const ph=lv=>{const s=secOf(cx)||SEC[0],h=location.hash.slice(1)||'today',e=dueE
  return`<div class="ph"><h1>${cx==='settings'?'設定':s[1]}</h1>${cx==='practice'||cx==='settings'||!s[3].length?'':`<nav class="sub" aria-label="${s[1]}">${s[3].map(([k,t])=>`<a href="#${k}" ${k===h||(k===cx&&!s[3].some(x=>x[0]===h))?'aria-current="page"':''}>${t}${k==='errors'&&e?`<small>${e}</small>`:''}</a>`).join('')}</nav>`}${lv?lvH():''}</div>`};
 /* 長清單切成一段 10 項，一次只看一段 */
 const SEG=10;
-const segN=n=>n>SEG+2?Math.ceil(n/SEG):1;
-const segH=(key,n,cur,f=()=>'')=>segN(n)<2?'':`<div class="seg segs" role="group" aria-label="第幾段">${[...Array(segN(n))].map((_,i)=>`<button data-a="tab" data-k="${key}" data-v="${i}" aria-pressed="${i===cur}">${i*SEG+1}–${Math.min(n,(i+1)*SEG)}${f(i)}</button>`).join('')}</div>`;
-const segCut=(a,cur)=>segN(a.length)<2?a:a.slice(cur*SEG,cur*SEG+SEG);
+/* 一段 10 個；最後只多一兩個就併進前一段，不另外開一段 */
+const segN=n=>Math.max(1,Math.ceil((n-2)/SEG)),segE=(n,i)=>i+1<segN(n)?(i+1)*SEG:n;
+const segH=(key,n,cur,f=()=>'')=>{const k=segN(n),a=[...Array(k)].map((_,i)=>[i,`${i*SEG+1}–${segE(n,i)}`]);return k<2?'':`<div class="seg segs" role="group" aria-label="第幾段">${a.map(([i,t])=>`<button data-a="tab" data-k="${key}" data-v="${i}" aria-pressed="${i===cur}">${t}${f(i)}</button>`).join('')}</div>${k>4?pickH('tab:'+key,cur,a.map(([i,t])=>[i,`第 ${t} 項`,f(i)&&'背好了']),'第幾段'):''}`};
+const segCut=(a,cur)=>segN(a.length)<2?a:a.slice(cur*SEG,segE(a.length,cur));
 const tabsH=(key,cur,items)=>`<div class="tabs" role="group">${items.map(([v,t,c])=>`<button data-a="tab" data-k="${key}" data-v="${v}" aria-pressed="${String(v)===String(cur)}">${t}${c?`<small>${c}</small>`:''}</button>`).join('')}</div>`;
 /* 左邊選分類、右邊看內容。手機上分類排在上面 */
 const sideH=(tabs,body)=>`<div class="side">${tabs}<section class="panel">${body}</section></div>`;
 /* 分類很多時，手機改用下拉選單，不讓按鈕佔掉半個畫面。p：tab:代號＝同一頁換內容，go:網址＝換頁 */
-const pickH=(p,cur,items,label)=>`<select class="pk" data-p="${p}" aria-label="${label}">${items.map(([v,t,c])=>`<option value="${v}" ${String(v)===String(cur)?'selected':''}>${t}${c?`（${c}）`:''}</option>`).join('')}</select>`;
+const pickH=(p,cur,items,label,grp)=>{const o=l=>l.map(([v,t,c])=>`<option value="${v}" ${String(v)===String(cur)?'selected':''}>${t}${c?`（${c}）`:''}</option>`).join('');return`<select class="pk" data-p="${p}" aria-label="${label}">${grp?items.map(([g,l])=>`<optgroup label="${g}">${o(l)}</optgroup>`).join(''):o(items)}</select>`};
 /* 題組名稱「中高級問答 3：工作與電話」拆成編號和名稱，清單不用每一列都重複題型 */
 const nameOf=(t,d='綜合練習')=>{const m=t.match(/^(.*?) ?(\d+)(?:：(.+))?$/);return m?{no:m[2],t:m[3]||d}:{no:'',t}};
 const rowH=(h,no,t,r,nx)=>`<li><a href="#${h}"><b class="no">${no}</b><span class="t">${t}</span>${nx?'<span class="nx">先做</span>':''}<span class="r">${r}</span></a></li>`;
@@ -22257,7 +24397,10 @@ const tipOf=(t,h)=>NOTES.find(n=>n.id===(h?'types2':'types')).r.find(r=>r[0]===t
 const LK=()=>'lv:'+cx,curH=()=>{const o=TB[LK()]||TB.lv;return o?o==='2':hi()},setH=h=>TB[LK()]=h?'2':'1';
 const lvH=()=>`<div class="seg lvs" role="group" aria-label="等級">${[['1','中級'],['2','中高級']].map(([v,t])=>`<button data-a="lv" data-v="${v}" aria-pressed="${curH()===(v==='2')}">${t}</button>`).join('')}</div>`;
 /* done：做過這種題型，手機上先收起來，要看再點開 */
-const tipH=(t,h,done)=>{const r=tipOf(t,h);return r?`<details class="tip" ${done&&NAR.matches?'':'open'}><summary class="mo">這種題型怎麼做</summary><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p></details>`:''};
+/* 每種題型先背哪幾張重點表 */
+const REL={問答:['','sound2,tone2'],簡短對話:['','scene2,ask2'],簡短談話:['','scene2,ask2'],詞彙:['conf','colo2,fam2'],段落填空:['prep,verb','link,prep2'],閱讀理解:['para','ask2,para2'],中譯英:['wsent','wsent2,werr2'],引導寫作:['','idea2,chk2'],英文作文:['wsent',''],回答問題:['ssent','ssent2,mail2'],看圖敘述:['ssent','pic2'],申述:['','idea2,ssent2']};
+const relH=(t,h)=>{const l=(REL[t]?.[h?1:0]||'').split(',').filter(Boolean).map(i=>NOTES.find(n=>n.id===i));return l.length?`<p><b>先背</b><span>${l.map(n=>`<a href="#notes/${n.id}">${n.t}</a>`).join('、')}</span></p>`:''};
+const tipH=(t,h,done)=>{const r=tipOf(t,h);return r?`<details class="tip" ${done&&NAR.matches?'':'open'}><summary class="mo">這種題型怎麼做</summary><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p>${relH(t,h)}</details>`:''};
 const scoreH=(c,n)=>c==null?'<span>還沒做</span>':`<b class="${c/n>=.8?'green':''}">${c} / ${n}</b>`;
 
 /* ---------- 今天 ---------- */
@@ -22691,13 +24834,18 @@ const asr=()=>{const R=window.webkitSpeechRecognition;if(asrOn){asrOn.stop();ret
  try{r.start()}catch(e){asrOn=null}};
 /* ---------- 重點整理 ---------- */
 let N=null;
+/* 表很多，照用途分組。順序就是左邊選單的順序 */
+const NG=[['怎麼考',['types','ask']],['聽力',['sound','scene','tone']],['單字和閱讀',['para','conf','prep','colo','fam','affix']],['文法',['gram','verb','irr']],['寫作和口說',['link','idea','wsent','ssent','pic','mail','werr','chk']]];
+/* 播放鍵唸什麼。沒列到的表沒有播放鍵 */
+const spk=s=>s.replace(/V-ing/g,'doing').replace(/(something|someone|人|事|物)/g,m=>({人:'someone',事:'something',物:'something'}[m]||m)).replace(/\bA\b/,'this').replace(/\bB\b/,'that').replace(/ … ?/g,', ').replace(/…/g,'');
+const NSAY={para:r=>r.slice(0,2),prep:r=>[spk(r[1])],conf:r=>[r[0],r[2]],irr:r=>r.slice(0,3),colo:r=>[spk(r[1]),r[2]],tone:r=>[r[0],r[2]],werr:r=>[r[1]],ask:r=>[spk(r[0])],sound:r=>[r[2]],scene:r=>[r[1]],fam:r=>r.slice(0,3),idea:r=>r.slice(1,3),pic:r=>[spk(r[1])],mail:r=>[spk(r[1]),spk(r[2])]};
 const vNotes=(id,sub)=>{const gl=NOTES.find(x=>x.id===id);if(gl||/^gram/.test(id||''))setH(gl?gl.lv===2:id==='gram2');const hh=curH(),gs=G.filter(g=>!!g.h===hh);
  const gr={id:hh?'gram2':'gram',t:`文法 ${gs.length} 課`,s:'一課一行。看不懂的那一課，點進去複習。',h:['課','一句重點','考試怎麼判斷'],cv:[false,true,true],r:gs.map(g=>[`${g.i+1}. ${g.t}`,g.s,g.T])},ns=NOTES.filter(x=>(x.lv===2)===hh);
- const all=[ns[0],gr,...ns.slice(1)],n=all.find(x=>x.id===id)||all[0],say={para:r=>r.slice(0,2),prep:r=>[r[1].replace(/人/g,'someone').replace(/事/g,'something')],conf:r=>[r[0],r[2]],irr:r=>r.slice(0,3),para2:r=>r.slice(0,2),colo2:r=>[r[1],r[2]],tone2:r=>[r[0],r[2]],werr2:r=>[r[1]],conf2:r=>[r[0],r[2]]}[n.id],can=n.cv.some(Boolean);
+ const gp=NG.map(([t,ids])=>[t,ids.map(i=>[gr,...ns].find(x=>x.id.replace('2','')===i)).filter(Boolean)]).filter(x=>x[1].length),all=gp.flatMap(x=>x[1]),n=all.find(x=>x.id===id)||all[0],say=NSAY[n.id.replace('2','')],can=n.cv.some(Boolean);
  const st=S.nt[n.id]||{},k=Math.min(+(TB['n-'+n.id]||0),segN(n.r.length)-1),rows=segCut(n.r,k),bad=n.r.filter(r=>st[r[0]]===0).length;
  if(sub!=null&&can)return nStart(n,sub,say);
  const cell=(c,i)=>{const x=/^gram/.test(n.id)&&!i?`<a href="#grammar/${parseInt(c)-1}">${esc(c)}</a>`:(n.id==='werr2'&&!i?`<b class="red">${CROSS}</b> `:'')+enH(c);return n.cv[i]?`<span class="cv-an" data-a="peek">${x}</span>`:x};
- show(`${ph(1)}${sideH((l=>`<nav class="tabs" aria-label="重點分類">${l.map(([i,t,c])=>`<a href="#notes/${i}" ${i===n.id?'aria-current="true"':''}>${t}${c?`<small>${c}</small>`:''}</a>`).join('')}</nav>`+pickH('go:notes/',n.id,l,'重點分類'))(all.map(x=>{const y=S.nt[x.id]||{},k=x.r.filter(r=>y[r[0]]===1).length;return[x.id,{verb:'動詞接法',affix:'字首字根'}[x.id]||x.t,k?`${k} / ${x.r.length}`:'']})),`<div class="row between lh"><h2 class="de">${n.t}<span class="gray small">${n.r.length} 項</span></h2>${can?`<div class="row"><button class="btn main" data-a="go" data-h="notes/${n.id}/${k}" data-primary>考這 ${rows.length} 個</button>${bad?`<button class="btn" data-a="go" data-h="notes/${n.id}/w">只考忘過的 ${bad} 個</button>`:''}</div>`:''}</div><p class="gray">${n.s}</p>${can?coverH('',[['','全部顯示'],['an','遮住答案']],segH('n-'+n.id,n.r.length,k,i=>segCut(n.r,i).every(r=>st[r[0]]===1)?' '+TICK:'')):''}
+ show(`${ph(1)}${sideH((l=>`<nav class="tabs ng" aria-label="重點分類">${l.map(([g,a])=>`<h3>${g}</h3>${a.map(([i,t,c])=>`<a href="#notes/${i}" ${i===n.id?'aria-current="true"':''}>${t}${c?`<small>${c}</small>`:''}</a>`).join('')}`).join('')}</nav>`+pickH('go:notes/',n.id,l,'重點分類',1))(gp.map(([g,a])=>[g,a.map(x=>{const y=S.nt[x.id]||{},k=x.r.filter(r=>y[r[0]]===1).length;return[x.id,{verb:'動詞接法',affix:'字首字根'}[x.id]||x.t,k?`${k} / ${x.r.length}`:'']})])),`<div class="row between lh"><h2 class="de">${n.t}<span class="gray small">${n.r.length} 項</span></h2>${can?`<div class="row"><button class="btn main" data-a="go" data-h="notes/${n.id}/${k}" data-primary>考這 ${rows.length} 個</button>${bad?`<button class="btn" data-a="go" data-h="notes/${n.id}/w">只考忘過的 ${bad} 個</button>`:''}</div>`:''}</div><p class="gray">${n.s}</p>${can?coverH('',[['','全部顯示'],['an','遮住答案']],segH('n-'+n.id,n.r.length,k,i=>segCut(n.r,i).every(r=>st[r[0]]===1)?' '+TICK:'')):''}
  <div class="scroll" id="cover"><table class="tbl nt nt-${n.id.replace('2','')}"><thead><tr>${say?'<th></th>':''}${n.h.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${say?`<td class="s">${sayBtn(say(r).join('. '))}</td>`:''}${n.h.map((h,i)=>`<td data-h="${h}">${cell(r[i],i)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`)}`)};
 
 /* 一次考一個：先自己想，再看答案。忘了的排到最後再考一次，並且記下來 */
@@ -22871,7 +25019,7 @@ const paceH=()=>{const t=tnum(),d0=dnum(S.start),e=daysTo(S.set.exam)-14;if(e<1)
  const gv=goalV().filter(v=>!v.my),gs=G.filter(g=>hi()||!g.h),ss=Object.values(SETS).filter(s=>s.use==='drill'&&(hi()||!s.h)),nd=day().n?t:t-1,k=Math.min(14,nd-d0+1),all=Math.max(1,nd-d0+1);
  let n=0;for(let i=0;i<k;i++)n+=S.d[nday(nd-i)]?.n||0;
  const rows=[['單字',gv.filter(v=>vs(v.i)).length,gv.length,n/Math.max(1,k),'個'],['文法',gs.filter(g=>S.g[g.i]).length,gs.length,0,'課'],['聽力、閱讀',ss.filter(s=>S.s[s.id]).length,ss.length,0,'組']].map(x=>{if(!x[3]&&x[4]!=='個')x[3]=x[1]/all;return x});
- let late=false;const say=([t_,a,b,p,u])=>{const l=b-a;if(!l)return'全部做過了';if(k<3)return'';if(!p)return`最近沒有進度。每${u==='個'?'天':'週'} ${Math.ceil(l/e*(u==='個'?1:7))} ${u}就做得完`;const x=l/p,z=Math.floor(p*e);if(x<=e)return`照這樣 ${md(nday(t+Math.ceil(x)))} 做完`;if(l-z<=b*.02)return'照這樣，考前剛好做完';late=true;const wd=u==='個'?1:7,f=v=>(v*wd).toFixed(v*wd<3?1:0);return`<b class="orange">考前會差 ${(l-z).toLocaleString()} ${u}</b>。每${wd>1?'週':'天'}要 ${f(l/e)} ${u}，現在是 ${f(p)} ${u}`};
+ let late=false;const say=([t_,a,b,p,u])=>{const l=b-a;if(!l)return'全部做過了';if(k<3)return'';if(!p)return`最近沒有進度。每${u==='個'?'天':'週'} ${Math.ceil(l/e*(u==='個'?1:7))} ${u}就做得完`;const x=l/p,z=Math.floor(p*e);if(x<=e)return`照這樣 ${md(nday(t+Math.ceil(x)))} 做完`;if(l-z<=b*.02)return'照這樣，考前剛好做完';late=true;if(u==='個'&&p>=newQuota()*.9)return`照每天的份量，考前學得到約 ${(a+z).toLocaleString()} 個。常考的字和片語先學，排在最後的是比較冷門的主題`;const wd=u==='個'?1:7,f=v=>(v*wd).toFixed(v*wd<3?1:0);return`<b class="orange">考前會差 ${(l-z).toLocaleString()} ${u}</b>。每${wd>1?'週':'天'}要 ${f(l/e)} ${u}，現在是 ${f(p)} ${u}`};
  const h=rows.map(r=>`<div class="meter"><span>${r[0]}</span><div class="bar"><i style="width:${pct(r[1],r[2])}%"></i></div><span class="v"><b>${r[1].toLocaleString()}</b> / ${r[2].toLocaleString()} ${r[4]}</span></div><p class="gray small pc_">${say(r)}</p>`).join('');
  return`<section><h2>考前做得完嗎</h2>${h}<p class="gray small">${k<3?'練滿 3 天，就會估出什麼時候做完。':`用最近的速度估，算到考前兩週為止。${late?'趕不上的話，先用<a href="#vocab/sift">快篩</a>跳過早就會的字，或到<a href="#settings">設定</a>調高每天的時間。題組不用全部做完，先補弱的題型就好。':''}`}</p></section>`};
 /* 這 7 天和前 7 天比 */
@@ -22892,11 +25040,12 @@ const vExam=()=>{const h=curH(),lr=h?LRH:LR,sw=h?SWH:SW,t=today(),st=x=>t<x.a?'�
  fee=h?['1,110','1,850','1,080','770']:['900','1,630','970','660'],
  rows=h?[['聽力<br>40 題','問答 10、簡短對話 15、簡短談話 15。同一段錄音可能問兩到三題，每題只播一次。沒有看圖辨義','約 35 分鐘'],['閱讀<br>40 題','詞彙 10、段落填空 10、閱讀理解 20（兩篇一組，共 5 題）','50 分鐘'],['寫作<br>2 題','中譯英 40%、引導寫作 60%（150 到 180 字）','50 分鐘'],['口說<br>10 題','回答問題 8 題、看圖敘述 1 題、申述 1 題。沒有朗讀','約 15 分鐘']]:[['聽力<br>35 題','看圖辨義 5、問答 10、簡短對話 10、簡短談話 10。每題只播一次','約 30 分鐘'],['閱讀<br>35 題','詞彙 10、段落填空 10、閱讀理解 15','45 分鐘'],['寫作<br>2 題','中譯英 40%、英文作文 60%（約 120 字）','40 分鐘'],['口說<br>13 題','朗讀短文 2 篇、回答問題 10 題、看圖敘述 1 題','約 15 分鐘']];
  show(`${ph(1)}<p class="lead">先考聽讀，通過後 2 年內可以報考說寫。四項都過才有${nm}合格證書。${h?'不必先有中級證書，也可以直接報考中高級。':''}</p>
- <div class="g2c w"><section><h2>通過標準</h2><table class="tbl kw"><tr><td>聽力＋閱讀</td><td>合計 <b><mark>160</mark></b> 分，而且每項不低於 <b><mark>72</mark></b> 分</td><td class="gray">每項滿分 120</td></tr><tr><td>寫作</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr><tr><td>口說</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr></table>${h?'<p class="gray" style="margin-top:12px">分數線和中級一樣，但題目難度不同。中級對應 CEFR B1，中高級對應 B2。</p>':''}</section>
+ <div class="g2c w"><section><h2>通過標準</h2><table class="tbl kw"><tr><td>聽力＋閱讀</td><td>合計 <b><mark>160</mark></b> 分，而且每項不低於 <b><mark>72</mark></b> 分</td><td class="gray">每項滿分 120</td></tr><tr><td>寫作</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr><tr><td>口說</td><td><b><mark>80</mark></b> 分</td><td class="gray">滿分 100</td></tr></table><p class="gray" style="margin-top:12px">寫作和口說由老師打 0 到 5 級分，再換成百分。80 分就是 4 級分。${h?'分數線和中級一樣，但題目比較難：中級對應 CEFR B1，中高級對應 B2。':''}</p></section>
  <section><h2>考什麼</h2><div class="scroll"><table class="tbl kw"><tr><th>項目</th><th>內容</th><th>時間</th></tr>${rows.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table></div></section></div>
+ <section><h2>別人考得怎樣（2025 年${nm}）</h2><table class="tbl kw"><tr><th>項目</th><th>通過的人</th><th>平均</th></tr><tr><td>聽力＋閱讀</td><td>每 100 人有 <b>${h?54:55}</b> 人</td><td class="gray">聽力 ${h?84:86} 分、閱讀 ${h?82:80} 分</td></tr><tr><td>寫作＋口說</td><td>每 100 人有 <b>${h?34:37}</b> 人</td><td class="gray">寫作 3.6 級分、口說 ${h?3.6:3.7} 級分</td></tr></table><p class="gray" style="margin-top:12px">說寫比較難過，而且通過聽讀的人才能考。所以每天都要寫幾句、說幾句，不要等聽讀考完才開始。</p></section>
  <section><h2>2027 年${nm}日程</h2><div class="scroll"><table class="tbl sch"><tr><th>項目</th><th>考試</th><th>報名期間</th><th>成績公布</th><th>報名狀態</th></tr>${[...lr.map(x=>({...x,k:'聽讀'})),...sw.map(x=>({...x,k:'說寫'}))].sort((a,b)=>a.d<b.d?-1:1).map(x=>`<tr><td>${x.k}</td><td><b>${md(x.d)}</b>${x.d==='2027-11-13'?'、14':''}${x.d===S.set.exam?' <span class="nowtag">你的目標</span>':''}</td><td data-h="報名">${md(x.a)}–${md(x.b)}</td><td data-h="成績公布">${x.r.slice(0,4)==='2027'?'':x.r.slice(0,4)+'/'}${md(x.r)}</td><td>${st(x)}</td></tr>`).join('')}</table></div>
  <p class="notice" style="margin-top:18px"><b>注意</b>　${h?'5/22 聽讀的成績 6/11 公布，7/31 說寫的報名 6/23 截止，中間有 12 天。9/25 聽讀的話，接 12/18 說寫。':'5/8 聽讀的成績 5/25 才公布，7/17 說寫的報名 5/28 就截止，中間只有 4 天。'}</p><p class="gray">報名費：聽讀 ${fee[0]} 元；說寫兩項 ${fee[1]} 元；口說單項 ${fee[2]} 元；寫作單項 ${fee[3]} 元。第一次考說寫必須兩項一起報。</p></section>
- <section><h2>資料來源</h2><p>語言訓練測驗中心（LTTC）<a href="https://www.gept.org.tw/info/registration_guide.pdf" target="_blank" rel="noopener">2027 年報名須知</a>、<a href="https://www.gept.org.tw/Exam_Intro/${h?'t03':'t02'}_introduction.asp" target="_blank" rel="noopener">${nm}測驗介紹</a>，2026/12/${h?31:30} 查。報名前請再到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>確認一次。本系統的題目是依官方題型自編，不是考古題。</p></section>`)};
+ <section><h2>資料來源</h2><p>語言訓練測驗中心（LTTC）<a href="https://www.gept.org.tw/info/registration_guide.pdf" target="_blank" rel="noopener">2027 年報名須知</a>、<a href="https://www.gept.org.tw/Exam_Intro/${h?'t03':'t02'}_introduction.asp" target="_blank" rel="noopener">${nm}測驗介紹</a>、<a href="https://www.lttc.ntu.edu.tw/resources/2025GEPTreports.pdf" target="_blank" rel="noopener">2025 年成績統計報告</a>，2027/1/1 查。報名前請再到<a href="https://www.gept.org.tw/" target="_blank" rel="noopener">全民英檢網</a>確認一次。本系統的題目是依官方題型自編，不是考古題。</p></section>`)};
 
 /* ---------- 怎麼學 ---------- */
 const vHow=()=>show(`${ph()}<p class="lead">你只要每天打開「今天」，照順序做完。下面說明為什麼這樣排。</p>
@@ -22994,7 +25143,7 @@ const DL=window.claude?.use?window.claude.use('downloads').catch(()=>null):null;
 const A={
  go:e=>go(e.dataset.h),find:()=>findOn(),findx:()=>{findOff();VQ=$('#vq').value=''},
  lv:e=>{const v=e.dataset.v;Object.keys(TB).forEach(k=>{if(k.startsWith('lv:'))TB[k]=''});TB.lv=v;refresh();$(`[data-a=lv][data-v="${v}"]`)?.focus({preventScroll:true})},
- ngo:e=>{const i=+e.dataset.i,n=NOTES.find(x=>x.id===e.dataset.n),k=segN(n.r.length)>1?Math.floor(i/SEG):0;TB['n-'+n.id]=k;findOff();go('notes/'+n.id);setTimeout(()=>{const t=$$('.nt tbody tr')[i-k*SEG];if(t){t.classList.add('hit');t.scrollIntoView({block:'center'})}},90)},
+ ngo:e=>{const i=+e.dataset.i,n=NOTES.find(x=>x.id===e.dataset.n),k=Math.min(Math.floor(i/SEG),segN(n.r.length)-1);TB['n-'+n.id]=k;findOff();go('notes/'+n.id);setTimeout(()=>{const t=$$('.nt tbody tr')[i-k*SEG];if(t){t.classList.add('hit');t.scrollIntoView({block:'center'})}},90)},
  tabgo:e=>{if(e.dataset.v)TB[e.dataset.k]=e.dataset.v;go(e.dataset.k)},
  pz:e=>{const on=e.closest('.passage').classList.toggle('on');e.textContent=on?'收起中文':'看中文';e.setAttribute('aria-pressed',on);if(on){const z=$('.pz',e.closest('.passage'));if(z.getBoundingClientRect().top>innerHeight*.75)z.scrollIntoView({block:'center'})}},
  say:e=>speak([{t:e.dataset.t,v:e.dataset.v||'F'}],{rate:+e.dataset.r||1}),

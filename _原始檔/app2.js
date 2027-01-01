@@ -31,14 +31,15 @@ const ph=lv=>{const s=secOf(cx)||SEC[0],h=location.hash.slice(1)||'today',e=dueE
  return`<div class="ph"><h1>${cx==='settings'?'設定':s[1]}</h1>${cx==='practice'||cx==='settings'||!s[3].length?'':`<nav class="sub" aria-label="${s[1]}">${s[3].map(([k,t])=>`<a href="#${k}" ${k===h||(k===cx&&!s[3].some(x=>x[0]===h))?'aria-current="page"':''}>${t}${k==='errors'&&e?`<small>${e}</small>`:''}</a>`).join('')}</nav>`}${lv?lvH():''}</div>`};
 /* 長清單切成一段 10 項，一次只看一段 */
 const SEG=10;
-const segN=n=>n>SEG+2?Math.ceil(n/SEG):1;
-const segH=(key,n,cur,f=()=>'')=>segN(n)<2?'':`<div class="seg segs" role="group" aria-label="第幾段">${[...Array(segN(n))].map((_,i)=>`<button data-a="tab" data-k="${key}" data-v="${i}" aria-pressed="${i===cur}">${i*SEG+1}–${Math.min(n,(i+1)*SEG)}${f(i)}</button>`).join('')}</div>`;
-const segCut=(a,cur)=>segN(a.length)<2?a:a.slice(cur*SEG,cur*SEG+SEG);
+/* 一段 10 個；最後只多一兩個就併進前一段，不另外開一段 */
+const segN=n=>Math.max(1,Math.ceil((n-2)/SEG)),segE=(n,i)=>i+1<segN(n)?(i+1)*SEG:n;
+const segH=(key,n,cur,f=()=>'')=>{const k=segN(n),a=[...Array(k)].map((_,i)=>[i,`${i*SEG+1}–${segE(n,i)}`]);return k<2?'':`<div class="seg segs" role="group" aria-label="第幾段">${a.map(([i,t])=>`<button data-a="tab" data-k="${key}" data-v="${i}" aria-pressed="${i===cur}">${t}${f(i)}</button>`).join('')}</div>${k>4?pickH('tab:'+key,cur,a.map(([i,t])=>[i,`第 ${t} 項`,f(i)&&'背好了']),'第幾段'):''}`};
+const segCut=(a,cur)=>segN(a.length)<2?a:a.slice(cur*SEG,segE(a.length,cur));
 const tabsH=(key,cur,items)=>`<div class="tabs" role="group">${items.map(([v,t,c])=>`<button data-a="tab" data-k="${key}" data-v="${v}" aria-pressed="${String(v)===String(cur)}">${t}${c?`<small>${c}</small>`:''}</button>`).join('')}</div>`;
 /* 左邊選分類、右邊看內容。手機上分類排在上面 */
 const sideH=(tabs,body)=>`<div class="side">${tabs}<section class="panel">${body}</section></div>`;
 /* 分類很多時，手機改用下拉選單，不讓按鈕佔掉半個畫面。p：tab:代號＝同一頁換內容，go:網址＝換頁 */
-const pickH=(p,cur,items,label)=>`<select class="pk" data-p="${p}" aria-label="${label}">${items.map(([v,t,c])=>`<option value="${v}" ${String(v)===String(cur)?'selected':''}>${t}${c?`（${c}）`:''}</option>`).join('')}</select>`;
+const pickH=(p,cur,items,label,grp)=>{const o=l=>l.map(([v,t,c])=>`<option value="${v}" ${String(v)===String(cur)?'selected':''}>${t}${c?`（${c}）`:''}</option>`).join('');return`<select class="pk" data-p="${p}" aria-label="${label}">${grp?items.map(([g,l])=>`<optgroup label="${g}">${o(l)}</optgroup>`).join(''):o(items)}</select>`};
 /* 題組名稱「中高級問答 3：工作與電話」拆成編號和名稱，清單不用每一列都重複題型 */
 const nameOf=(t,d='綜合練習')=>{const m=t.match(/^(.*?) ?(\d+)(?:：(.+))?$/);return m?{no:m[2],t:m[3]||d}:{no:'',t}};
 const rowH=(h,no,t,r,nx)=>`<li><a href="#${h}"><b class="no">${no}</b><span class="t">${t}</span>${nx?'<span class="nx">先做</span>':''}<span class="r">${r}</span></a></li>`;
@@ -55,7 +56,10 @@ const tipOf=(t,h)=>NOTES.find(n=>n.id===(h?'types2':'types')).r.find(r=>r[0]===t
 const LK=()=>'lv:'+cx,curH=()=>{const o=TB[LK()]||TB.lv;return o?o==='2':hi()},setH=h=>TB[LK()]=h?'2':'1';
 const lvH=()=>`<div class="seg lvs" role="group" aria-label="等級">${[['1','中級'],['2','中高級']].map(([v,t])=>`<button data-a="lv" data-v="${v}" aria-pressed="${curH()===(v==='2')}">${t}</button>`).join('')}</div>`;
 /* done：做過這種題型，手機上先收起來，要看再點開 */
-const tipH=(t,h,done)=>{const r=tipOf(t,h);return r?`<details class="tip" ${done&&NAR.matches?'':'open'}><summary class="mo">這種題型怎麼做</summary><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p></details>`:''};
+/* 每種題型先背哪幾張重點表 */
+const REL={問答:['','sound2,tone2'],簡短對話:['','scene2,ask2'],簡短談話:['','scene2,ask2'],詞彙:['conf','colo2,fam2'],段落填空:['prep,verb','link,prep2'],閱讀理解:['para','ask2,para2'],中譯英:['wsent','wsent2,werr2'],引導寫作:['','idea2,chk2'],英文作文:['wsent',''],回答問題:['ssent','ssent2,mail2'],看圖敘述:['ssent','pic2'],申述:['','idea2,ssent2']};
+const relH=(t,h)=>{const l=(REL[t]?.[h?1:0]||'').split(',').filter(Boolean).map(i=>NOTES.find(n=>n.id===i));return l.length?`<p><b>先背</b><span>${l.map(n=>`<a href="#notes/${n.id}">${n.t}</a>`).join('、')}</span></p>`:''};
+const tipH=(t,h,done)=>{const r=tipOf(t,h);return r?`<details class="tip" ${done&&NAR.matches?'':'open'}><summary class="mo">這種題型怎麼做</summary><p><b>先做</b><span>${esc(r[2])}</span></p><p><b class="orange">小心</b><span>${esc(r[3])}</span></p>${relH(t,h)}</details>`:''};
 const scoreH=(c,n)=>c==null?'<span>還沒做</span>':`<b class="${c/n>=.8?'green':''}">${c} / ${n}</b>`;
 
 /* ---------- 今天 ---------- */

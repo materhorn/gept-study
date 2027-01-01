@@ -261,6 +261,30 @@ be aware of|know about|知道
 look into|investigate|調查
 be prone to|be likely to|容易有
 let alone|and certainly not|更別說
+be behind schedule|be later than planned|進度落後
+be exempt from|not have to|不必；免除
+a handful of|a few|少數幾個
+on a tight budget|without much money to spend|預算很緊
+be short-staffed|not have enough workers|人手不足
+be overbooked|have sold too many seats or rooms|超賣
+make up for|compensate for|彌補
+pull out of|decide not to take part in|退出
+lose track of time|not notice how late it is|忘了時間
+be second to none|be the best|最好的
+keep a low profile|avoid attention|保持低調
+on a regular basis|regularly|定期
+fall through|fail to happen|落空
+take its toll on|do harm to|造成傷害
+stem from|be caused by|起因於
+be in high demand|be wanted by many people|很搶手
+by word of mouth|from one person to another|口耳相傳
+free of charge|at no cost|免費
+come to a standstill|stop completely|完全停住
+in the nick of time|just before it is too late|在最後一刻趕上
+be liable for|be legally responsible for|負法律責任
+be out of stock|be sold out|沒有存貨
+break even|neither make nor lose money|不賺不賠
+have second thoughts|begin to doubt a decision|開始猶豫
 @@ affix|字首、字根、字尾|看到沒學過的字，先拆開猜意思。|字的一部分|*意思|例字
 re-|再、回|rebuild 重建、recall 想起
 pre-|之前|predict 預測、preview 預習
@@ -309,31 +333,36 @@ cred|相信|credible 可信的、credit 信用
 以防萬一|in case ＋ 句子|用現在式，不用 will
 只要|as long as ＋ 句子|用現在式，不用 will
 總之|to sum up / in short / in conclusion|放在最後一段開頭
-@@ conf2|進階易混淆字|成對記，只記差在哪裡。|A|*意思|B|*意思
-affect|影響（動詞）|effect|影響（名詞）
-principal|校長；主要的|principle|原則
-economic|經濟上的|economical|省錢的
-considerable|相當大的|considerate|體貼的
-sensible|明智的|sensitive|敏感的
+@@ conf2|進階易混淆字|成對記，只記差在哪裡。基本的那些在<a href="#notes/conf">中級的表</a>。|A|*意思|B|*意思
 respectful|恭敬的|respective|各自的
 industrial|工業的|industrious|勤勞的
-historic|歷史上重要的|historical|和歷史有關的
 literal|字面上的|literary|文學的
-personal|個人的|personnel|人事；員工
 stationary|不動的|stationery|文具
 moral|道德的|morale|士氣
 compliment|稱讚|complement|補足
 assure|向人保證|ensure|確保（事情）
-adapt|適應；改編|adopt|採用；領養
 imply|暗示（說的人）|infer|推論（聽的人）
-rise|上升（自己升，不接受詞）|raise|提高（把東西舉高，要接受詞）
-lie / lay / lain|躺|lay / laid / laid|放置；下蛋
-hardly|幾乎不|hard|努力地；困難的
-lately|最近|late|遲、晚
 access|使用權；通道|assess|評估
 proceed|繼續進行|precede|在…之前
 conscious|意識到的|conscience|良心
-desert|沙漠；拋棄|dessert|甜點
+alternate|輪流；交替|alternative|另一個選擇
+confident|有自信的|confidential|機密的
+continual|一再發生的|continuous|一直沒停的
+discreet|謹慎低調的|discrete|分開的
+eligible|有資格的|illegible|字跡看不清的
+eminent|著名的|imminent|即將發生的
+emigrate|移居國外（離開）|immigrate|移民進來（進入）
+extensive|廣泛的|intensive|密集的
+formally|正式地|formerly|從前
+imaginary|想像出來的|imaginative|有想像力的
+inhabit|居住在|inhibit|抑制
+involve|牽涉；包含|evolve|演變；演化
+persecute|迫害|prosecute|起訴
+preserve|保存；維護|reserve|預訂；保留
+statue|雕像|status|地位；狀態
+successful|成功的|successive|連續的
+thorough|徹底的|through|穿過
+vacation|假期|vocation|職業；天職
 @@ wsent2|寫作句型|背起來，換掉內容就能用在任何題目。|用在哪裡|*句型|意思
 開頭點出現象|In recent years, … has become increasingly common.|近年來，…愈來愈普遍。
 開頭表明立場|I am in favor of … for the following reasons.|我贊成…，理由如下。
@@ -400,6 +429,30 @@ desert|沙漠；拋棄|dessert|甜點
 冒險|take a risk|Sometimes you have to take a risk.
 記筆記|take notes|Take notes while you listen.
 解決問題|solve a problem|Shouting won't solve the problem.
+犯錯|make a mistake|Everyone makes mistakes.
+犯罪|commit a crime|He committed a serious crime.
+提出建議|make a suggestion|May I make a suggestion?
+提出申訴|make a complaint|She made a complaint about the noise.
+許下承諾|make a promise|Don't make a promise you can't keep.
+遵守承諾|keep a promise|He always keeps his promises.
+打破紀錄|break a record|She broke the world record.
+舉辦活動|hold an event|The school holds the event every May.
+發表演講|give a speech|The mayor gave a short speech.
+做實驗|do an experiment|They did an experiment with light.
+吃藥|take medicine|Take this medicine after meals.
+請一天假|take a day off|I took a day off to see the doctor.
+抄近路|take a shortcut|We took a shortcut through the park.
+減重|lose weight|He lost weight by walking every day.
+變胖|put on weight|I put on weight during the holidays.
+學到教訓|learn a lesson|I learned a lesson from that mistake.
+設定目標|set a goal|Set a goal that you can reach.
+達成目標|achieve a goal|She achieved her goal in two years.
+造成問題|cause a problem|The new rule caused more problems.
+大雨|heavy rain|We drove through heavy rain.
+車多、塞車|heavy traffic|We were late because of heavy traffic.
+濃咖啡|strong coffee|He drinks strong coffee every morning.
+均衡飲食|a balanced diet|A balanced diet keeps you healthy.
+激烈競爭|fierce competition|There is fierce competition for the job.
 @@ tone2|聽力語氣|聽到這些句子，真正的意思常和字面不同。|聽到|*真正的意思|可以這樣回
 You could have told me.|抱怨：你早該告訴我|I'm sorry. I forgot.
 Tell me about it.|我也有同感（不是叫你說）|I know. It's awful.
@@ -421,6 +474,20 @@ I'll sleep on it.|讓我考慮一個晚上|Take your time.
 It's the least I can do.|這是我該做的|Thank you. That's very kind.
 We'll see.|再說吧（還沒答應）|Please think about it.
 Over my dead body!|絕對不行|OK, OK. It was just an idea.
+Now you tell me!|抱怨：怎麼不早說|Sorry, I just found out myself.
+I'm all ears.|我很想聽，快說|Well, it happened last night.
+That'll be the day.|不可能的事|You never know.
+No wonder.|難怪|Yes, that explains it.
+Don't hold your breath.|別抱太大希望|I know, but I can still hope.
+You've got to be kidding.|不敢相信|I'm serious. Look at this.
+Easier said than done.|說比做容易|True, but let's give it a try.
+Fair enough.|有道理，我接受|Great. That's settled, then.
+You're telling me.|完全同意，我最清楚|I know. It's been a long week.
+I've had better.|不怎麼樣|Really? I thought it was good.
+Could be worse.|還過得去|That's one way to look at it.
+My hands are tied.|我也無能為力|Is there anyone else I can talk to?
+Not that I know of.|據我所知沒有|OK. I'll ask someone else.
+It's now or never.|再不做就沒機會了|Then let's do it.
 @@ werr2|寫作常見錯誤|改卷最常扣分的地方。看錯的句子，想出怎麼改。|錯的寫法|*改成|為什麼
 I very like it.|I like it very much.|very 不能直接修飾動詞
 There are many people like coffee.|Many people like coffee.|一句只能有一個主要動詞
@@ -442,3 +509,246 @@ I went to there by bus.|I went there by bus.|there、here、home 前面不加 to
 How to say this in English?|How do you say this in English?|問句要有主詞和動詞
 Nowadays, people's life is busy.|Nowadays, people lead busy lives.|lead a … life；多人用 lives
 I hope you can come, I will wait.|I hope you can come. I will wait.|兩個完整句子不能只用逗號連
+Please open the light.|Please turn on the light.|電器的開關用 turn on、turn off
+I spent two hours to finish it.|I spent two hours finishing it.|spend ＋ 時間 ＋ V-ing
+It cost me two hours to get here.|It took me two hours to get here.|時間用 take，錢用 cost
+He is busy to study.|He is busy studying.|be busy ＋ V-ing
+She is too tired that she can't walk.|She is so tired that she can't walk.|so … that；too … to V
+I have a lot of homeworks.|I have a lot of homework.|homework、advice、furniture 不可數
+He is one of the best student.|He is one of the best students.|one of the ＋ 最高級 ＋ 複數名詞
+The number of cars are increasing.|The number of cars is increasing.|the number of 當單數
+We discussed about the plan.|We discussed the plan.|discuss 後面直接接名詞
+She married with a doctor.|She married a doctor.|marry 後面直接接人
+We enjoyed very much.|We enjoyed ourselves very much.|enjoy 後面一定要有受詞
+I am used to get up early.|I am used to getting up early.|be used to ＋ V-ing ＝ 習慣
+I don't know when will he come.|I don't know when he will come.|句子中間的問句，主詞放前面
+Taiwan is hotter than Japan's weather.|Taiwan is hotter than Japan.|比較的兩邊要是同一種東西
+@@ ask2|看懂題目在問什麼|聽力、閱讀的問法就這幾種。先認出問法，就知道去哪裡找答案。|題目這樣問|*在問什麼|*去哪裡找
+What is the passage mainly about?|主旨：整篇在講什麼|第一段最後一句和結尾。只講到其中一段的選項不選
+What is the best title for the article?|主旨：最適合的標題|和主旨題一樣，太大或太小的都不選
+What is the main purpose of this email?|目的：為什麼寫這封信|第一段，常見 I am writing to …
+According to the passage, what …?|細節：文章有寫的事實|用題目的關鍵字回文章找，選意思相同的那個
+Which of the following is true?|哪一個符合文章|四個選項逐一對照，一個字不對就刪掉
+Which is NOT mentioned?|哪一個沒有提到|先找出有寫的三個，剩下的就是答案
+What can be inferred from …?|推論：沒明寫，但一定成立|只多想一步。需要自己補很多理由的不選
+What does the writer suggest about …?|暗示：話裡真正的意思|看作者舉的例子和語氣字
+What does "it" refer to?|這個字代替誰|往前一句找，再代回去讀讀看
+What does the word "…" most likely mean?|從上下文猜字義|看同一句的例子、相反詞，或下一句的解釋
+What is the writer's attitude toward …?|態度：贊成、反對或中立|找形容詞，和 but、however 後面那句
+Why does the writer mention …?|為什麼舉這個例子|看例子的前一句，例子就是用來證明它
+What do the two texts have in common?|雙篇：兩篇的共同點|先用一句話寫下每篇大意，再比較
+What would the writer of Text 2 say about …?|雙篇：這位作者會怎麼看|先確定第二位作者贊成還是反對
+What is the man's problem?|聽力：遇到什麼困難|前兩句，常接在 I'm afraid、Unfortunately 後面
+What will the woman probably do next?|聽力：接下來會做什麼|最後一兩句，注意 I'll …、Let me …
+What does the man mean?|聽力：這句話真正的意思|看對方前一句說什麼，不要照字面選
+What does the man suggest?|聽力：他的建議|注意 Why don't you …、You might want to …
+Where does this conversation take place?|聽力：在哪裡|抓兩三個場所字，例如 receipt、check out
+Who is most likely talking?|聽力：說話的人是誰|看他在服務誰、提醒大家什麼
+Look at the table. Which …?|聽力：對照表格|先看欄位名稱。通常要符合兩個條件
+@@ sound2|聽力連音|看得懂卻聽不出來，多半是因為連在一起唸。先看寫法，想想聽起來像什麼，再按播放。|寫出來|*聽起來像|例句
+want to|wanna|Do you want to come with us?
+going to|gonna|I'm going to call her tonight.
+have to|hafta|I have to go now.
+has to|hasta|She has to work on Sunday.
+got to|gotta|I've got to catch a train.
+kind of|kinda|It's kind of cold in here.
+a lot of|a lotta|We had a lot of rain last week.
+out of|outta|We're out of milk.
+give me|gimme|Give me a minute.
+let me|lemme|Let me check the schedule.
+don't know|dunno|I don't know where he went.
+did you|didja|Did you lock the door?
+would you|wouldja|Would you open the window?
+what do you|whaddaya|What do you think of this color?
+should have|should've（很像 should of）|You should have told me earlier.
+could have|could've|We could have taken the bus.
+must have|must've|He must have left already.
+can|k'n，很輕，重音在後面的動詞|I can swim.
+can't|唸得重又長，t 幾乎聽不到|I can't swim.
+tell him|tell'im，h 不見|Tell him I called.
+ask her|ask'er，h 不見|Ask her if she's free.
+bread and butter|bread 'n butter|I'd like some bread and butter.
+next day|nex' day，t 不見|He came back the next day.
+water, better|t 變成很輕的 d|This water tastes better.
+@@ scene2|聽力場景字|先認出場景，就猜得到會考什麼。|場景|*會聽到的字|*常考什麼
+機場|boarding pass, gate, delay, baggage claim|登機門或時間改了
+飯店|check in, reservation, front desk, complimentary|訂房出錯、要求換房
+餐廳|order, bill, today's special, allergic|餐點送錯、有什麼不能吃
+醫院、診所|appointment, symptom, prescription, side effect|藥怎麼吃、改到哪天
+銀行|account, deposit, withdraw, transfer|卡片不見了、手續費
+商店|receipt, refund, exchange, on sale|能不能退、最後付多少
+辦公室|deadline, report, client, conference|誰負責、期限改到哪天
+求職|position, résumé, apply, qualification|需要什麼條件
+學校|assignment, professor, due, semester|什麼時候交、規定是什麼
+圖書館|overdue, fine, renew, borrow|罰多少、能不能續借
+租房子|rent, landlord, lease, utilities|房租包含什麼
+車站|platform, transfer, fare, run late|在哪裡轉車
+修理|break down, engine, repair, estimate|要修多久、多少錢
+包裹|package, deliver, track, signature|包裹在哪裡、誰簽收
+博物館|exhibit, guided tour, admission, flash|路線、不能做什麼
+天氣預報|shower, temperature, drop, chance of rain|哪天適合出門
+新聞|according to, police, witness, cause|原因、什麼時候發生
+電話留言|leave a message, call back, reach, extension|要回電給誰、做什麼
+@@ fam2|詞性變化|認識一個字，就順便認識它的家人。詞彙題、段落填空常考，寫作也用得到。|動詞|*名詞|*形容詞|意思
+succeed|success|successful|成功
+compete|competition|competitive|競爭
+decide|decision|decisive|決定
+create|creation, creativity|creative|創造
+depend|dependence|dependent|依賴
+differ|difference|different|不同
+produce|product, production|productive|生產
+attract|attraction|attractive|吸引
+persuade|persuasion|persuasive|說服
+benefit|benefit|beneficial|使受益
+impress|impression|impressive|使印象深刻
+inform|information|informative|告知
+apply|application, applicant|applicable|申請；適用
+analyze|analysis|analytical|分析
+vary|variety, variation|various|變化
+rely|reliance|reliable|依靠
+prefer|preference|preferable|比較喜歡
+protect|protection|protective|保護
+destroy|destruction|destructive|破壞
+imagine|imagination|imaginative|想像
+satisfy|satisfaction|satisfactory|滿足
+tolerate|tolerance|tolerant|容忍
+exclude|exclusion|exclusive|排除
+invent|invention, inventor|inventive|發明
+describe|description|descriptive|描述
+respond|response|responsive|回應
+suspect|suspicion|suspicious|懷疑
+threaten|threat|threatening|威脅
+believe|belief|believable|相信
+admire|admiration|admirable|欽佩
+offend|offense|offensive|冒犯
+obey|obedience|obedient|服從
+know|knowledge|knowledgeable|知道
+intend|intention|intentional|打算
+excel|excellence|excellent|表現傑出
+strengthen|strength|strong|加強
+widen|width|wide|使變寬
+lengthen|length|long, lengthy|加長
+simplify|simplicity|simple|簡化
+endanger|danger|dangerous|使有危險
+@@ prep2|進階介系詞|看中文，想出英文和後面的介系詞。文法題和段落填空都會考。|中文|*英文搭配
+導致（後面接結果）|result in
+起因於（後面接原因）|result from
+專攻、專門做|specialize in
+遵守（規定）|comply with
+適應（新環境）|adapt to
+從…得到好處|benefit from
+從…恢復|recover from
+投資|invest in
+回應|respond to
+和…不同（動詞）|differ from
+用 A 代替 B|substitute A for B
+把 A 歸因於 B|attribute A to B
+把 A 誤認成 B|mistake A for B
+把 A 和 B 聯想在一起|associate A with B
+恭喜人某事|congratulate 人 on 事
+說服人去做|talk 人 into V-ing
+勸人不要做|talk 人 out of V-ing
+使人分心，無法專心於|distract 人 from 事
+使人失去|deprive 人 of 事
+不依賴|be independent of
+等於；能勝任|be equal to
+對…有害|be harmful to
+適合|be suitable for
+有資格得到|be eligible for
+和…一致|be consistent with
+對…上癮|be addicted to
+容易受到…傷害|be vulnerable to
+對…漠不關心|be indifferent to
+嫉妒|be jealous of
+比…好|be superior to
+…的解決方法|a solution to
+對…的需求|a demand for
+…的增加|an increase in
+…的例外|an exception to
+使用…的機會或權利|access to
+…的原因|the cause of
+做…的理由|a reason for
+對…的態度|an attitude toward
+對…的威脅|a threat to
+缺少…|a lack of
+對…的影響|an effect on
+對…的信心|confidence in
+@@ idea2|觀點庫|寫作和口說最怕沒想法。每個題目先背一個好處、一個壞處，考試時再加自己的例子。|題目|*好處|*壞處|好用的字
+網路購物|It saves time, and prices are easy to compare.|You can't touch the product, and the boxes create waste.|convenient, compare, packaging
+在家工作|There is no commute, so people have more free time.|Work and family life get mixed, and some people feel lonely.|commute, flexible, isolated
+社群媒體|It helps friends and family keep in touch.|It spreads false news and takes up a lot of time.|share, misleading, addictive
+青少年用手機|They can look things up and reach their parents quickly.|They lose focus in class and sleep less.|distract, concentrate, set limits
+大眾運輸|It cuts traffic and air pollution.|It can be crowded, and there are few buses in the countryside.|reduce, crowded, rural
+觀光業|It creates jobs and keeps local culture alive.|Crowds push up prices and bother the people who live there.|boost the economy, residents, noise
+出國讀書|Students become independent and learn about other cultures.|It costs a lot, and they may feel homesick.|independent, broaden one's horizons, homesick
+學生打工|They learn to manage money and work with others.|They have less time and energy for study.|gain experience, responsible, exhausted
+人工智慧|It does boring jobs quickly and helps doctors find diseases.|Some workers may lose their jobs, and it can be wrong.|replace, efficient, rely on
+少吃肉|It is better for the earth and may be good for the heart.|Some people find it hard to get enough protein.|environment, nutrition, balanced diet
+考試制度|Everyone is judged by the same standard.|Students feel stressed and only learn what will be tested.|fair, pressure, creativity
+高齡社會|Older people have skills and experience to share.|Fewer workers must support more elderly people.|elderly, take care of, burden
+電動車|They are quiet and produce no smoke on the road.|They are expensive, and charging takes time.|charge, battery, emission
+養寵物|They keep us company and teach children to care for others.|They need time and money, and some owners give them up.|companion, responsibility, abandon
+減少塑膠|Bringing your own cup cuts down on waste.|It is less convenient, and people easily forget.|disposable, reusable, pollution
+運動|It keeps you healthy and helps you relax.|It is hard to find time after a long day.|relieve stress, regularly, motivation
+住在城市|There are more jobs, hospitals, and shows.|Rent is high, and the air is worse.|opportunity, cost of living, convenient
+自己一個人旅行|You can go where you like and make new friends.|No one can help you if you get sick or lost.|freedom, independent, safety
+線上學習|You can learn anywhere and watch the lesson again.|It is easy to lose interest without classmates.|at one's own pace, self-discipline, interact
+監視器|They help the police catch criminals.|People feel that they have no privacy.|security, privacy, prevent crime
+@@ pic2|看圖用語|看圖敘述卡住，常常是動作和位置說不出來。看中文，想出英文。|中文|*英文|用在哪裡
+背景裡有…|In the background, there is …|位置
+靠近我們的地方|in the foreground|位置
+在角落|in the corner|位置
+面對面坐著|sit across from each other|位置
+並肩坐著|sit side by side|位置
+靠在牆上|lean against the wall|動作
+排隊|stand in line|動作
+低頭看手機|look down at one's phone|動作
+指著…|point at …|動作
+伸手去拿…|reach for …|動作
+彎下腰|bend over|動作
+舉起手|raise one's hand|動作
+推著推車|push a cart|動作
+綁著馬尾|wear one's hair in a ponytail|外表
+穿著條紋襯衫|wear a striped shirt|外表
+二十幾歲|in one's twenties|外表
+中年的|middle-aged|外表
+看起來很累|look exhausted|表情
+玩得很開心|have a good time|表情
+好像在爭吵|seem to be arguing|推測
+正要離開|be about to leave|推測
+剛剛下班|have just finished work|推測
+一定是（很有把握）|must be …|推測
+可能是（不確定）|might be …|推測
+我從…看得出來|I can tell from …|證據
+牆上的時鐘顯示…|The clock on the wall shows that it is …|證據
+牌子上寫著…|The sign says …|證據
+擠滿了人|be crowded with people|氣氛
+和其他人不同，…|Unlike the others, …|比較
+這讓我想起…的時候|This reminds me of the time when …|自己的經驗
+@@ mail2|書信用語|抱怨信、道歉信、邀請信都用得到。先看寫給誰：公司或陌生人用正式的，朋友用另一種，不要混用。|信的哪裡|*正式|*寫給朋友
+稱呼|Dear Ms. Lin,|Hi Amy,
+不知道對方名字|Dear Sir or Madam,|Hi there,
+說明來意|I am writing to ask about …|I just wanted to ask you about …
+抱怨|I was disappointed with …|I'm not happy about …
+說明問題|The product arrived two weeks late.|It took forever to get here!
+請求|I would appreciate it if you could …|Can you …?
+道歉|Please accept our apologies for …|I'm so sorry about …
+解釋原因|This was due to …|It's because …
+補償|To make up for this, we would like to offer …|Let me buy you dinner.
+拒絕|Unfortunately, we are unable to …|Sorry, I can't …
+附上檔案|Please find the form attached.|I'm sending you the form.
+等回覆|I look forward to hearing from you.|Write back soon!
+感謝|Thank you for your time and attention.|Thanks a lot!
+署名|Sincerely,|Take care,
+@@ chk2|寫作檢查表|交卷前留 3 分鐘，照順序看一遍。前三項最重要。|檢查什麼|*怎麼檢查
+兩個重點都寫了嗎|在文章裡找到 (1) 和 (2) 各一段。題目要你寫的，一個都不能漏
+第一句點出主題了嗎|只看第一句，別人也知道你要談什麼
+字數夠嗎|一行大約幾個字，乘上行數。目標 150 到 180 字
+每個理由有沒有例子|理由後面找得到 For example 或自己的經驗
+有沒有結尾|最後一句回到主題，不要突然停住
+時態對嗎|談看法用現在式，談過去的經驗用過去式
+每句都有主詞和動詞嗎|把每句的動詞圈起來，一句一個主要動詞
+動詞有沒有加 s|主詞是 he、she、it 或一個人、一件事，現在式要加 s
+名詞單複數對嗎|many、several 後面加 s；homework、advice 不加
+連接詞重複了嗎|although 和 but、because 和 so，一句只用一個
+大小寫、標點對嗎|句首、人名、I 要大寫；兩個完整句子不能只用逗號連

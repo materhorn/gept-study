@@ -61,8 +61,8 @@ const PHR=V.filter(v=>v.phr).map(v=>({i:v.i,l:v.w.split(' ').map(x=>x==="one's"?
 const phrAt=(ws,n)=>{const l=ws.map(lem),ok=(a,b)=>a==='*'?/^(my|your|his|her|its|our|their)$/.test(b):a===b;
  return PHR.find(p=>{for(let s=Math.max(0,n-p.l.length+1);s<=n&&s+p.l.length<=l.length;s++)if(p.l.every((x,k)=>ok(x,l[s+k])))return true})};
 const VB=V.length,UB=UNITS.length;
-/* 做題常見的字插隊先學：每學三個一般的字，就學一個 */
-const HOT=UNITS.findIndex(u=>u.name.startsWith('做題常見')),HOT1=UNITS.findLastIndex(u=>u.name.startsWith('做題常見')),HOT0=UNITS[HOT].ids[0],turn=v=>v.u>=HOT&&v.u<=HOT1?(v.i-HOT0)*3+2.5:v.i;
+/* 常考基本字、做題常見的字插隊先學：每學三個一般的字，就各學一個 */
+const JUMP=[['常考基本字',1.5],['做題常見',2.5]].map(([t,x])=>{const u=UNITS.filter(u=>u.name.startsWith(t)&&u.lv<2).flatMap(u=>u.ids);return[new Map(u.map((i,k)=>[i,k])),x]}),turn=v=>{for(const[m,x]of JUMP)if(m.has(v.i))return m.get(v.i)*3+x;return v.i};
 
 /* 重點整理。表頭前面有 * 的欄位可以遮住自己考自己 */
 const NOTES=[];
@@ -239,8 +239,11 @@ const GAP=[0,1,3,7,16,35,60];
 const vs=i=>S.v[V[i].w];
 /* k＝快篩時說會的字：排在最後，一天最多抽考 10 個 */
 const dueWords=()=>{const a=V.filter(v=>{const s=vs(v.i);return s&&s.d<=tnum()}).sort((a,b)=>vs(a.i).d-vs(b.i).d||vs(a.i).b-vs(b.i).b).map(v=>v.i);return[...a.filter(i=>!vs(i).k),...a.filter(i=>vs(i).k).slice(0,10)]};
+/* 中高級字的先後：每三個字配一個片語，比較冷門的主題排最後（時間不夠時，沒學到的就是這些） */
+const LATE2=['天文地理與災害','製造與工程','戰爭與衝突','地理與天氣二','動物與植物二','物質與力學','烹飪與食物二','居家與工具二','衣著與外表二','藝術與音樂二','文學與語言二','宗教與傳統','運動與比賽二','選舉與政府','犯罪與警察二','照顧與心理','動詞：破壞與衝擊','動詞：手和身體的動作二','動詞：阻止與傷害','動詞：移動與轉動','形容詞：評價與特色三','形容詞與其他：書面用字','名詞：災難與困境','名詞：法律與社會三','名詞：自然與身體三','名詞：人物與職業三'],
+ TURN2=(()=>{const g=f=>UNITS.filter(u=>u.lv===2&&f(u)).flatMap(u=>u.ids),ph=u=>u.name.includes('片語：'),lt=u=>LATE2.includes(u.name),p=g(ph),n=g(u=>!ph(u)&&!lt(u)),o=[];while(p.length||n.length)o.push(...n.splice(0,3),...p.splice(0,1));return new Map([...o,...g(lt)].map((i,k)=>[i,k]))})();
 /* 還沒學的字，照要學的順序。快篩時說不會的排最前面；目標是中高級時，每兩個中級字配一個中高級字 */
-const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(v=>v.lv<2).sort((x,y)=>turn(x)-turn(y)),b=hi()?un.filter(v=>v.lv===2):[],o=[];
+const newWords=()=>{const un=V.filter(v=>!vs(v.i)),sf=new Set(S.sf),a=un.filter(v=>v.lv<2).sort((x,y)=>turn(x)-turn(y)),b=hi()?un.filter(v=>v.lv===2).sort((x,y)=>TURN2.get(x.i)-TURN2.get(y.i)):[],o=[];
  while(a.length||b.length)o.push(...a.splice(0,2),...b.splice(0,1));const i=o.map(v=>v.i);
  return sf.size?[...i.filter(x=>sf.has(V[x].w)),...i.filter(x=>!sf.has(V[x].w))]:i};
 /* 目標範圍內的字 */
@@ -276,7 +279,8 @@ const nextIn=(list,rec)=>[...list].sort((a,b)=>(rec[a.id]?rec[a.id].n*1e6+rec[a.
 const up=p=>{const a=acc(p);return hi()&&((a.n>=10&&a.v>=70)||drill(p).every(s=>S.s[s.id]))};
 const lvSets=p=>{const h=drill(p,1);return hi()&&p==='pic'?[]:!up(p)?drill(p):h.every(s=>S.s[s.id])?[...h,...drill(p)]:h};
 const OUT2=['ws1','hsq1a','hwp1','hsp1','ws2','hsd1','hsq1b','hwp2','ws3','hsd2','hsq2a','ws4','hsp2','hwp3','hsq2b','ws5','hsd3','hwp4','hsq3a','ws6','hsd4','hsp3','hwp5','hsq3b','ws7','hsd5','hwp6','hsq4a','ws8','hsd6','hsp4','hwp7','hsq4b','ws9','hsd7','hwp8','ws10','hsd8',
- 'hws1','hsq5a','hwp9','hsp5','hws2','hsd9','hsq5b','hwp10','hws3','hsd10','hsq6a','hwp11','hsp6','hws4','hsq6b','hwp12','hsd11','hws5','hsq7a','hwp13','hws6','hsd12','hsq7b','hwp14'];
+ 'hws1','hsq5a','hwp9','hsp5','hws2','hsd9','hsq5b','hwp10','hws3','hsd10','hsq6a','hwp11','hsp6','hws4','hsq6b','hwp12','hsd11','hws5','hsq7a','hwp13','hws6','hsd12','hsq7b','hwp14',
+ 'hws7','hsq8a','hwp15','hsp7','hws8','hsd13','hsq8b','hwp16','hws9','hsd14','hsq9a','hwp17','hsp8','hws10','hsd15','hsq9b','hwp18','hsd16'];
 const isW=id=>/^h?w/.test(id),outs=()=>hi()?OUT2:OUT,essays=()=>WR.filter(w=>w.k==='essay'&&(hi()?w.h||/^we[12]$/.test(w.id):!w.h));
 const OUT=['ws1','sr1','ws2','sq1a','ws3','sr2','wp1','sp1','ws4','sq1b','sr3','ws5','sq2a','wp2','sr4','ws6','sp2','sq2b','ws7','sr5','wp3','sq3a','ws8','sr6','sp3','wp4','sq3b','sr7','wp5','sq4a','sp4','sr8','wp6','sq4b','ws9','sq5a','wp7','sr9','sq5b','ws10','sr10','wp8','sq6a','sr11','wp9','sq6b','sr12'];
 const outItem=id=>{const w=byId(WR,id),s=byId(SP,id);
